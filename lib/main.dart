@@ -14580,16 +14580,16 @@ class _DailyPuzzleScreenState extends State<DailyPuzzleScreen> {
                               isSolved: solvedToday,
                               onBack: () => Navigator.of(context).maybePop(),
                             ),
-                            const SizedBox(height: 20),
-                            DailyPuzzleHeader(isSolved: solvedToday, streak: streak),
-                            const SizedBox(height: 18),
+                            const SizedBox(height: 12),
                       Expanded(
                         child: LevelEntranceTransition(
                           child: SingleChildScrollView(
+                            physics: const BouncingScrollPhysics(),
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.stretch,
                               children: [
-                                const SizedBox(height: 6),
+                                DailyPuzzleHeader(isSolved: solvedToday, streak: streak),
+                                const SizedBox(height: 16),
                                 PuzzleQuestionCard(
                                   question: dailyPuzzle.question,
                                   showBrandPill: false,
@@ -16537,10 +16537,10 @@ class _PuzzleAnswerButtonState extends State<PuzzleAnswerButton> {
                   sigmaY: isWrongFeedback ? 10 : 0,
                 ),
                 child: AnimatedContainer(
-                  height: 64,
+                  constraints: const BoxConstraints(minHeight: 64),
                   duration: const Duration(milliseconds: 280),
                   curve: Curves.easeOutCubic,
-                  padding: const EdgeInsets.symmetric(horizontal: 24),
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
                   decoration: BoxDecoration(
                     color: isCorrectFeedback
                         ? null
@@ -16594,6 +16594,7 @@ class _PuzzleAnswerButtonState extends State<PuzzleAnswerButton> {
                     ],
                   ),
                   child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
                           SizedBox(
                             width: 40,
@@ -16654,38 +16655,38 @@ class _PuzzleAnswerButtonState extends State<PuzzleAnswerButton> {
                               ),
                             ),
                           ),
-                          const SizedBox(width: 26),
+                          const SizedBox(width: 14),
                           Expanded(
-                            child: Text(
-                              widget.label,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: TextStyle(
-                                fontFamily: 'Roboto',
-                                fontSize: 17,
-                                fontWeight: optionFontWeight,
-                                letterSpacing: 0,
-                                color: labelColor,
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 2),
+                              child: Text(
+                                widget.label,
+                                softWrap: true,
+                                style: TextStyle(
+                                  fontFamily: 'Roboto',
+                                  fontSize: 16,
+                                  height: 1.25,
+                                  fontWeight: optionFontWeight,
+                                  letterSpacing: 0,
+                                  color: labelColor,
+                                ),
                               ),
                             ),
                           ),
-                          AnimatedSwitcher(
-                            duration: const Duration(milliseconds: 220),
-                            child: widget.trailingIcon == null
-                                ? const SizedBox(
-                                    key: ValueKey('empty'),
-                                    width: 20,
-                                    height: 24,
-                                  )
-                                : Icon(
-                                    widget.trailingIcon,
-                                    key: ValueKey(widget.trailingIcon),
-                                    size: isCorrectFeedback ? 20 : 24,
-                                    color: isWrongFeedback
-                                        ? const Color(0xFFD92D20)
-                                        : Colors.white,
-                                  ),
-                          ),
+                          if (widget.trailingIcon != null) ...[
+                            const SizedBox(width: 8),
+                            AnimatedSwitcher(
+                              duration: const Duration(milliseconds: 220),
+                              child: Icon(
+                                widget.trailingIcon,
+                                key: ValueKey(widget.trailingIcon),
+                                size: isCorrectFeedback ? 20 : 24,
+                                color: isWrongFeedback
+                                    ? const Color(0xFFD92D20)
+                                    : Colors.white,
+                              ),
+                            ),
+                          ],
                         ],
                       ),
                     ),
@@ -19866,8 +19867,8 @@ class _AnswerButtonState extends State<AnswerButton> {
         scale: widget.isSelectedCorrect ? 1.05 : (isPressed ? 0.97 : 1),
         duration: const Duration(milliseconds: 180),
         curve: Curves.easeOutCubic,
-        child: SizedBox(
-          height: 54,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 54),
           child: AnimatedContainer(
             duration: const Duration(milliseconds: 340),
             curve: Curves.easeOutCubic,
@@ -19890,28 +19891,28 @@ class _AnswerButtonState extends State<AnswerButton> {
                 onTap: widget.isEnabled ? handleTap : null,
                 borderRadius: BorderRadius.circular(16),
                 child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 18),
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const SizedBox(width: 30),
+                      const SizedBox(width: 12),
                       Expanded(
                         child: Text(
                           widget.label,
                           textAlign: TextAlign.center,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
+                          softWrap: true,
                           style: const TextStyle(
                             color: Colors.white,
-                            fontSize: 20,
+                            fontSize: 18,
+                            height: 1.25,
                             fontWeight: FontWeight.w800,
                             letterSpacing: 0,
                           ),
                         ),
                       ),
-                      SizedBox(
-                        width: 30,
-                        child: AnimatedSwitcher(
+                      if (widget.icon != null) ...[
+                        const SizedBox(width: 8),
+                        AnimatedSwitcher(
                           duration: const Duration(milliseconds: 260),
                           reverseDuration: const Duration(milliseconds: 180),
                           switchInCurve: Curves.easeOutCubic,
@@ -19928,20 +19929,14 @@ class _AnswerButtonState extends State<AnswerButton> {
                               ),
                             );
                           },
-                          child: widget.icon == null
-                              ? const SizedBox(
-                                  key: ValueKey('empty-icon'),
-                                  width: 30,
-                                  height: 22,
-                                )
-                              : Icon(
-                                  widget.icon,
-                                  key: ValueKey(widget.icon),
-                                  size: 22,
-                                  color: Colors.white,
-                                ),
+                          child: Icon(
+                            widget.icon,
+                            key: ValueKey(widget.icon),
+                            size: 22,
+                            color: Colors.white,
+                          ),
                         ),
-                      ),
+                      ],
                     ],
                   ),
                 ),
