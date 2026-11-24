@@ -35,12 +35,12 @@ class LanguageController {
   Future<void> setLanguage(String code, {Future<void> Function(String)? onSave}) async {
     AppStrings.currentCode = code;
     await LanguageQuestionService.instance.loadLanguageBank(code);
-    activeLanguage.value = code;
     if (onSave != null) {
       await onSave(code);
     } else if (onLanguageSaved != null) {
       await onLanguageSaved!(code);
     }
+    activeLanguage.value = code;
   }
 
   /// Formats numbers to standard digits as requested by user

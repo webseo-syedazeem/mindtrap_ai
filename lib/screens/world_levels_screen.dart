@@ -51,6 +51,12 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
       return false;
     }
     if (levelIndex == 0) return true;
+
+    // If this level or any subsequent level already has stars, this level must be unlocked!
+    for (int i = levelIndex; i < widget.world.levelsCount; i++) {
+      if (_starsForLevel(i) > 0) return true;
+    }
+
     return _starsForLevel(levelIndex - 1) > 0;
   }
 
@@ -66,6 +72,10 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
     return ValueListenableBuilder<String>(
       valueListenable: LanguageController.instance.activeLanguage,
       builder: (context, langCode, _) {
+        if (widget.getStarsMap != null) {
+          _starsMap = widget.getStarsMap!();
+        }
+
         return Scaffold(
           backgroundColor: const Color(0xFF0A0E17),
           body: Stack(
@@ -110,21 +120,7 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
                             icon: Icons.arrow_back_rounded,
                             onPressed: () => Navigator.of(context).maybePop(),
                           ),
-                          _buildCircleButton(
-                            icon: Icons.translate_rounded,
-                            onPressed: () async {
-                              await Navigator.push(
-                                context,
-                                MaterialPageRoute(
-                                  builder: (_) => const LanguageSelectionScreen(
-                                    isFromSettings: true,
-                                  ),
-                                ),
-                              );
-                              if (mounted) setState(() {});
-                            },
-                          ),
-                          const SizedBox(width: 14),
+                          const SizedBox(width: 12),
                           Expanded(
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
@@ -132,19 +128,19 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
                                 Row(
                                   children: [
                                     Container(
-                                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                                      padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
                                       decoration: BoxDecoration(
                                         color: world.primaryColor.withAlpha(60),
                                         borderRadius: BorderRadius.circular(6),
                                         border: Border.all(color: world.glowColor),
                                       ),
                                       child: Text(
-                                        '${tr('world').toUpperCase()} ${world.worldNumber}',
+                                        '${tr('world').toUpperCase()} ${formatNumber(world.worldNumber)}',
                                         style: TextStyle(
                                           color: world.glowColor,
                                           fontSize: 10,
                                           fontWeight: FontWeight.w900,
-                                          letterSpacing: 1.0,
+                                          letterSpacing: 0.8,
                                         ),
                                       ),
                                     ),
@@ -156,7 +152,7 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
                                         overflow: TextOverflow.ellipsis,
                                         style: const TextStyle(
                                           color: Colors.white,
-                                          fontSize: 19,
+                                          fontSize: 18,
                                           fontWeight: FontWeight.w900,
                                           shadows: [
                                             Shadow(color: Colors.black, blurRadius: 10),
@@ -169,6 +165,8 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
                                 const SizedBox(height: 2),
                                 Text(
                                   world.localizedSubtitle,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
                                   style: TextStyle(
                                     color: world.glowColor,
                                     fontSize: 12,
@@ -181,9 +179,27 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
                               ],
                             ),
                           ),
+                          const SizedBox(width: 8),
+                          _buildCircleButton(
+                            icon: Icons.translate_rounded,
+                            onPressed: () async {
+                              await Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (_) => const LanguageSelectionScreen(
+                                    isFromSettings: true,
+                                  ),
+                                ),
+                              );
+                              if (mounted) {
+                                _refreshStars();
+                              }
+                            },
+                          ),
+                          const SizedBox(width: 8),
                           // World stars badge with 3D star
                           Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
                             decoration: BoxDecoration(
                               color: Colors.black.withAlpha(160),
                               borderRadius: BorderRadius.circular(18),
@@ -196,6 +212,7 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
                               ],
                             ),
                             child: Row(
+                              mainAxisSize: MainAxisSize.min,
                               children: [
                                 Image.asset(
                                   'assets/images/Golden_Star_Icon.png',
@@ -204,7 +221,7 @@ class _WorldLevelsScreenState extends State<WorldLevelsScreen> {
                                 ),
                                 const SizedBox(width: 5),
                                 Text(
-                                  '$totalWorldStars/${world.maxStars}',
+                                  '${formatNumber(totalWorldStars)}/${formatNumber(world.maxStars)}',
                                   style: const TextStyle(
                                     color: Colors.white,
                                     fontWeight: FontWeight.w900,
@@ -407,13 +424,13 @@ class _LevelCard extends StatelessWidget {
                 child: Container(color: Colors.black.withAlpha(160)),
               ),
 
-            // 2b. Left-to-right readability gradient
+            // 2b. Start-to-end readability gradient (proper for LTR & RTL)
             Positioned.fill(
               child: DecoratedBox(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
-                    begin: Alignment.centerLeft,
-                    end: Alignment.centerRight,
+                    begin: AlignmentDirectional.centerStart,
+                    end: AlignmentDirectional.centerEnd,
                     colors: [
                       Colors.black.withAlpha(150),
                       Colors.black.withAlpha(40),
@@ -505,7 +522,7 @@ class _LevelCard extends StatelessWidget {
                           children: List.generate(3, (starIdx) {
                             final hasStar = isUnlocked && starIdx < stars;
                             return Padding(
-                              padding: const EdgeInsets.only(right: 4),
+                              padding: const EdgeInsetsDirectional.only(end: 4),
                               child: hasStar
                                   ? Image.asset(
                                       'assets/images/Golden_Star_Icon.png',

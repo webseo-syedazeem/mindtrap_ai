@@ -584,6 +584,11 @@ class GameStorage {
       return true;
     }
 
+    // If this level or any subsequent level in this stage already has stars, it is unlocked
+    for (int l = levelIndex; l < 40; l++) {
+      if (starsForStageLevel(stageIndex, l) > 0) return true;
+    }
+
     if (levelIndex > 0) {
       return starsForStageLevel(stageIndex, levelIndex - 1) > 0;
     }
@@ -950,16 +955,20 @@ class GameStorage {
     selectedLanguageCode = targetCode;
     AppStrings.currentCode = targetCode;
 
-    // 3. Load target language's stage stars (starts from level 0 if brand new!)
+    // 3. Load target language's stage stars (merge with existing/global stars so progress is never lost!)
     final targetKey = stageLevelStarsKeyFor(targetCode);
     var targetStarsJson = storage.getString(targetKey);
-    if ((targetStarsJson == null || targetStarsJson.isEmpty) && targetCode == 'en') {
-      final legacy = storage.getString(stageLevelStarsKey);
-      if (legacy != null && legacy.isNotEmpty) {
-        targetStarsJson = legacy;
-      }
+    Map<String, int> targetMap = {};
+    if (targetStarsJson != null && targetStarsJson.isNotEmpty) {
+      targetMap = decodeStageLevelStars(targetStarsJson);
     }
-    stageLevelStars = decodeStageLevelStars(targetStarsJson ?? '');
+    final globalStarsJson = storage.getString(stageLevelStarsKey) ?? currentStarsJson;
+    final globalMap = decodeStageLevelStars(globalStarsJson);
+    final merged = Map<String, int>.from(globalMap);
+    for (final e in targetMap.entries) {
+      merged[e.key] = max(merged[e.key] ?? 0, e.value);
+    }
+    stageLevelStars = merged;
 
     // 4. Update LanguageController activeLanguage
     if (LanguageController.instance.activeLanguage.value != targetCode) {

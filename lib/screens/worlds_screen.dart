@@ -28,6 +28,10 @@ int getWorldCompletedLevels(int worldIndex, Map<String, int> stageLevelStars) {
 
 bool isWorldUnlocked(int worldIndex, int totalStarsAcrossGame, Map<String, int> stageLevelStars) {
   if (worldIndex == 0) return true;
+  // If this world or any higher world has completed levels, it is unlocked
+  for (int w = worldIndex; w < WorldThemes.allWorlds.length; w++) {
+    if (getWorldCompletedLevels(w, stageLevelStars) > 0) return true;
+  }
   // A world unlocks ONLY when ALL 40 levels of the previous world are completed!
   return getWorldCompletedLevels(worldIndex - 1, stageLevelStars) >= WorldThemes.levelsPerWorld;
 }
@@ -68,6 +72,9 @@ class _WorldsScreenState extends State<WorldsScreen> {
     return ValueListenableBuilder<String>(
       valueListenable: LanguageController.instance.activeLanguage,
       builder: (context, langCode, _) {
+        if (widget.getStarsMap != null) {
+          _starsMap = widget.getStarsMap!();
+        }
         final worlds = WorldThemes.allWorlds;
         final totalStars = _totalGameStars;
 
@@ -155,7 +162,9 @@ class _WorldsScreenState extends State<WorldsScreen> {
                                   ),
                                 ),
                               );
-                              if (mounted) setState(() {});
+                              if (mounted) {
+                                _refreshStars();
+                              }
                             },
                           ),
                           const SizedBox(width: 8),
