@@ -40,8 +40,8 @@ Download Word Puzzle – Language Quest today and start your global brain traini
   ```text
   com.mindtrap.ai.brainpuzzle
   ```
-* **Version Name:** `1.0.2`
-* **Version Code:** `3`
+* **Version Name:** `1.0.3`
+* **Version Code:** `5`
 * **Target Android Version:** Android 16 / 17 (API 36 / 37)
 * **Minimum Android Version:** Android 5.0 (API 21+)
 
