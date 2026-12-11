@@ -78,8 +78,8 @@ Download MindTrap AI today and begin your global brain training journey!
 2. TECHNICAL SPECIFICATIONS
 ============================================================
 * Package Name (Application ID): com.mindtrap.ai.brainpuzzle
-* Version Name: 1.0.3
-* Version Code: 5
+* Version Name: 1.0.4
+* Version Code: 6
 * Target SDK: 36 (Android 16 / 17 ready)
 * Min SDK: 21 (Android 5.0+)
 

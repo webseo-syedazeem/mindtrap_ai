@@ -15451,24 +15451,6 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
               : null,
           onBack: () => Navigator.of(context).maybePop(),
           onHint: useHint,
-          onLanguage: () {
-            Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => LanguageSelectionScreen(
-                  isFromSettings: true,
-                  onLanguageChosen: () {
-                    GameStorage.setSelectedLanguageCode(
-                      LanguageController.instance.currentCode,
-                    );
-                    Navigator.of(context).pop();
-                    if (mounted) setState(() {});
-                  },
-                ),
-              ),
-            ).then((_) {
-              if (mounted) setState(() {});
-            });
-          },
         ),
         const SizedBox(height: 20),
         ProgressHeader(
@@ -15749,7 +15731,6 @@ class PuzzleTopHud extends StatelessWidget {
     required this.scoreFeedbackWasCorrect,
     required this.onBack,
     this.onHint,
-    this.onLanguage,
   });
 
   final bool canPop;
@@ -15758,7 +15739,6 @@ class PuzzleTopHud extends StatelessWidget {
   final bool? scoreFeedbackWasCorrect;
   final VoidCallback onBack;
   final VoidCallback? onHint;
-  final VoidCallback? onLanguage;
 
   @override
   Widget build(BuildContext context) {
@@ -15792,29 +15772,6 @@ class PuzzleTopHud extends StatelessWidget {
                       ? const Color(0xFF244169)
                       : const Color(0x66244169),
                   size: 24,
-                ),
-              ),
-            ),
-          );
-        }
-
-        Widget? buildLangBtn() {
-          if (onLanguage == null) return null;
-          return Material(
-            color: Colors.white,
-            shape: const CircleBorder(),
-            elevation: 2,
-            shadowColor: const Color(0x332178BA),
-            child: InkWell(
-              customBorder: const CircleBorder(),
-              onTap: withButtonFeedback(onLanguage!),
-              child: const SizedBox(
-                width: 36,
-                height: 36,
-                child: Icon(
-                  Icons.translate_rounded,
-                  color: Color(0xFF244169),
-                  size: 19,
                 ),
               ),
             ),
@@ -15899,8 +15856,6 @@ class PuzzleTopHud extends StatelessWidget {
           );
         }
 
-        final langBtn = buildLangBtn();
-
         if (isCompact) {
           // Responsive layout: break into 2 clean lines when screen width is constrained
           return Column(
@@ -15910,10 +15865,6 @@ class PuzzleTopHud extends StatelessWidget {
               Row(
                 children: [
                   buildBackBtn(),
-                  if (langBtn != null) ...[
-                    const SizedBox(width: 8),
-                    langBtn,
-                  ],
                   const Spacer(),
                   buildCurrencies(),
                 ],
@@ -15931,10 +15882,6 @@ class PuzzleTopHud extends StatelessWidget {
         return Row(
           children: [
             buildBackBtn(),
-            if (langBtn != null) ...[
-              const SizedBox(width: 8),
-              langBtn,
-            ],
             const Spacer(),
             buildCurrencies(),
             const SizedBox(width: 8),
