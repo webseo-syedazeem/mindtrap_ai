@@ -1042,6 +1042,18 @@ class GameStorage {
     debugPrint('Purchased coins awarded: +$amount (new total: $coinBalance)');
   }
 
+  static Future<bool> spendCoins(int amount) async {
+    if (amount <= 0) return true;
+    if (coinBalance < amount) return false;
+    coinBalance -= amount;
+    final storage = await prefs;
+    await storage.setInt(coinBalanceKey, coinBalance);
+    notifyCurrencyChanged();
+    await _saveAll(notifyAchievementUnlocks: false);
+    debugPrint('Coins spent: -$amount (remaining: $coinBalance)');
+    return true;
+  }
+
   static Future<bool> useHint() async {
     if (hintBalance <= 0) return false;
     hintBalance--;
@@ -14340,6 +14352,8 @@ class _DailyPuzzleScreenState extends State<DailyPuzzleScreen> {
   bool attemptedToday = false;
   bool isShowingFeedback = false;
   bool lastAnswerWasCorrect = false;
+  bool isAnswerRevealed = false;
+  bool _isUnlockingAnswer = false;
   bool isLoadingDailyState = true;
   String? selectedAnswer;
 
@@ -14477,22 +14491,56 @@ class _DailyPuzzleScreenState extends State<DailyPuzzleScreen> {
     });
   }
 
+  Future<void> _revealDailyAnswer() async {
+    if (isAnswerRevealed || _isUnlockingAnswer) return;
+    _isUnlockingAnswer = true;
+    try {
+      final spent = await GameStorage.spendCoins(20);
+      if (!mounted) return;
+      if (spent) {
+        playCoinSound();
+        triggerSuccessFeedback();
+        setState(() {
+          isAnswerRevealed = true;
+        });
+        showGameNotification(
+          context: context,
+          message: '${tr('answer_unlocked')} (-20 ${tr('coins')})',
+          icon: Icons.lock_open_rounded,
+          accentColor: const Color(0xFF10B981),
+          iconColor: const Color(0xFF6EE7B7),
+        );
+      } else {
+        triggerHeavyFeedback();
+        await showInsufficientCoinsForAnswerDialog(context);
+        if (mounted) setState(() {});
+      }
+    } finally {
+      _isUnlockingAnswer = false;
+    }
+  }
+
   Color getAnswerColor(String option) {
     if (!isShowingFeedback) {
       return const Color(0xFF272D42);
     }
 
-    if (option == dailyPuzzle.correctAnswer) {
-      return lastAnswerWasCorrect ? const Color(0xFF00C853) : Colors.green;
+    if (lastAnswerWasCorrect) {
+      if (option == dailyPuzzle.correctAnswer) {
+        return const Color(0xFF00C853);
+      }
+      return const Color(0xFF272D42);
     }
 
-    if (lastAnswerWasCorrect || option != selectedAnswer) {
-      return lastAnswerWasCorrect
-          ? const Color(0xFF272D42)
-          : const Color(0xFFB84A4A);
+    if (isAnswerRevealed && option == dailyPuzzle.correctAnswer) {
+      return const Color(0xFF00C853);
     }
 
-    return const Color(0xFF7A1F1F);
+    if (option == selectedAnswer) {
+      return const Color(0xFF7A1F1F);
+    }
+
+    return const Color(0xFF272D42);
   }
 
   Color getAnswerBorderColor(String option) {
@@ -14512,7 +14560,8 @@ class _DailyPuzzleScreenState extends State<DailyPuzzleScreen> {
       return null;
     }
 
-    if (option == dailyPuzzle.correctAnswer) {
+    if ((lastAnswerWasCorrect || isAnswerRevealed) &&
+        option == dailyPuzzle.correctAnswer) {
       return Icons.check_rounded;
     }
 
@@ -14636,9 +14685,14 @@ class _DailyPuzzleScreenState extends State<DailyPuzzleScreen> {
                                   switchOutCurve: Curves.easeInCubic,
                                   child: isShowingFeedback
                                       ? DailyPuzzleCompleteCard(
-                                          key: ValueKey(lastAnswerWasCorrect),
+                                          key: ValueKey(
+                                            '${lastAnswerWasCorrect}_$isAnswerRevealed',
+                                          ),
                                           isCorrect: lastAnswerWasCorrect,
                                           streak: streak,
+                                          correctAnswer: dailyPuzzle.correctAnswer,
+                                          isAnswerRevealed: isAnswerRevealed,
+                                          onRevealAnswer: _revealDailyAnswer,
                                           onBackHome: () =>
                                               Navigator.pop(context),
                                         )
@@ -15516,17 +15570,20 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
       return const Color(0xFF272D42);
     }
 
-    if (option == currentLevel.correctAnswer) {
-      return lastAnswerWasCorrect ? const Color(0xFF00C853) : Colors.green;
+    if (lastAnswerWasCorrect) {
+      if (option == currentLevel.correctAnswer) {
+        return const Color(0xFF00C853);
+      }
+      return const Color(0xFF272D42);
     }
 
-    if (lastAnswerWasCorrect || option != selectedAnswer) {
-      return lastAnswerWasCorrect
-          ? const Color(0xFF272D42)
-          : const Color(0xFFB84A4A);
+    // Wrong option chosen: highlight ONLY the chosen wrong option in red;
+    // keep the correct option hidden until unlocked with 20 coins.
+    if (option == selectedAnswer) {
+      return const Color(0xFF7A1F1F);
     }
 
-    return const Color(0xFF7A1F1F);
+    return const Color(0xFF272D42);
   }
 
   Color getAnswerBorderColor(String option) {
@@ -15546,11 +15603,11 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
       return null;
     }
 
-    if (option == currentLevel.correctAnswer) {
+    if (lastAnswerWasCorrect && option == currentLevel.correctAnswer) {
       return Icons.check_rounded;
     }
 
-    if (option == selectedAnswer && !lastAnswerWasCorrect) {
+    if (!lastAnswerWasCorrect && option == selectedAnswer) {
       return Icons.close_rounded;
     }
 
@@ -16184,11 +16241,17 @@ class DailyPuzzleCompleteCard extends StatelessWidget {
     required this.isCorrect,
     required this.onBackHome,
     this.streak = 1,
+    this.correctAnswer,
+    this.isAnswerRevealed = false,
+    this.onRevealAnswer,
   });
 
   final bool isCorrect;
   final VoidCallback onBackHome;
   final int streak;
+  final String? correctAnswer;
+  final bool isAnswerRevealed;
+  final VoidCallback? onRevealAnswer;
 
   @override
   Widget build(BuildContext context) {
@@ -16202,9 +16265,9 @@ class DailyPuzzleCompleteCard extends StatelessWidget {
           Container(
             padding: const EdgeInsets.fromLTRB(18, 15, 18, 16),
             decoration: BoxDecoration(
-              color: Colors.white.withAlpha(174),
+              color: Colors.white.withAlpha(192),
               borderRadius: BorderRadius.circular(18),
-              border: Border.all(color: Colors.white.withAlpha(148)),
+              border: Border.all(color: Colors.white.withAlpha(165)),
               boxShadow: const [
                 BoxShadow(
                   color: Color(0x182178BA),
@@ -16214,6 +16277,7 @@ class DailyPuzzleCompleteCard extends StatelessWidget {
               ],
             ),
             child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Row(
                   children: [
@@ -16229,7 +16293,7 @@ class DailyPuzzleCompleteCard extends StatelessWidget {
                       child: Text(
                         isCorrect
                             ? tr('daily_subtitle_completed')
-                            : tr('completed_today'),
+                            : tr('wrong_answer'),
                         style: const TextStyle(
                           fontSize: 15,
                           fontWeight: FontWeight.w800,
@@ -16286,6 +16350,146 @@ class DailyPuzzleCompleteCard extends StatelessWidget {
                       ],
                     ),
                   ),
+                ] else if (correctAnswer != null) ...[
+                  const SizedBox(height: 12),
+                  if (isAnswerRevealed)
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 14,
+                        vertical: 11,
+                      ),
+                      decoration: BoxDecoration(
+                        color: const Color(0xFFF0FDF4),
+                        borderRadius: BorderRadius.circular(14),
+                        border: Border.all(
+                          color: const Color(0xFF34D399),
+                          width: 1.5,
+                        ),
+                      ),
+                      child: Row(
+                        children: [
+                          Container(
+                            width: 30,
+                            height: 30,
+                            decoration: const BoxDecoration(
+                              color: Color(0xFFD1FAE5),
+                              shape: BoxShape.circle,
+                            ),
+                            child: const Icon(
+                              Icons.check_rounded,
+                              color: Color(0xFF059669),
+                              size: 20,
+                            ),
+                          ),
+                          const SizedBox(width: 10),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  tr('correct_answer'),
+                                  style: const TextStyle(
+                                    fontSize: 11.5,
+                                    fontWeight: FontWeight.w800,
+                                    color: Color(0xFF059669),
+                                  ),
+                                ),
+                                const SizedBox(height: 2),
+                                Text(
+                                  correctAnswer!,
+                                  style: const TextStyle(
+                                    fontSize: 14.5,
+                                    fontWeight: FontWeight.w900,
+                                    color: Color(0xFF0F172A),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ],
+                      ),
+                    )
+                  else if (onRevealAnswer != null)
+                    SizedBox(
+                      height: 48,
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          gradient: const LinearGradient(
+                            begin: Alignment.topLeft,
+                            end: Alignment.bottomRight,
+                            colors: [Color(0xFFF59E0B), Color(0xFFD97706)],
+                          ),
+                          borderRadius: BorderRadius.circular(14),
+                          boxShadow: const [
+                            BoxShadow(
+                              color: Color(0x44D97706),
+                              blurRadius: 10,
+                              offset: Offset(0, 4),
+                            ),
+                          ],
+                        ),
+                        child: ElevatedButton(
+                          onPressed: withButtonFeedback(onRevealAnswer),
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: Colors.transparent,
+                            shadowColor: Colors.transparent,
+                            foregroundColor: Colors.white,
+                            padding: const EdgeInsets.symmetric(horizontal: 14),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(14),
+                            ),
+                          ),
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              const Icon(Icons.lock_open_rounded, size: 19),
+                              const SizedBox(width: 8),
+                              Flexible(
+                                child: Text(
+                                  tr('reveal_right_answer'),
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w900,
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 8,
+                                  vertical: 3,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: Colors.black.withAlpha(45),
+                                  borderRadius: BorderRadius.circular(999),
+                                ),
+                                child: Row(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    Image.asset(
+                                      'assets/images/coin.webp',
+                                      width: 16,
+                                      height: 16,
+                                    ),
+                                    const SizedBox(width: 4),
+                                    const Text(
+                                      '20',
+                                      style: TextStyle(
+                                        fontSize: 13,
+                                        fontWeight: FontWeight.w900,
+                                        color: Colors.white,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
                 ],
               ],
             ),
@@ -18673,7 +18877,456 @@ class LevelCompleteStatCard extends StatelessWidget {
   }
 }
 
-class WrongAnswerScreen extends StatelessWidget {
+const int kRevealAnswerCoinCost = 20;
+
+Future<void> showInsufficientCoinsForAnswerDialog(BuildContext context) async {
+  await showDialog<void>(
+    context: context,
+    barrierColor: Colors.black.withAlpha(110),
+    builder: (ctx) => AlertDialog(
+      backgroundColor: Colors.white,
+      surfaceTintColor: Colors.transparent,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(24),
+        side: const BorderSide(color: Color(0xFFFDE68A), width: 1.8),
+      ),
+      title: Row(
+        children: [
+          Container(
+            padding: const EdgeInsets.all(8),
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: const Color(0xFFFEF3C7),
+              border: Border.all(color: const Color(0xFFFCD34D)),
+            ),
+            child: Image.asset('assets/images/coin.webp', width: 24, height: 24),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              tr('not_enough_coins'),
+              style: const TextStyle(
+                color: Color(0xFF0F172A),
+                fontWeight: FontWeight.w900,
+                fontSize: 18,
+              ),
+            ),
+          ),
+        ],
+      ),
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            tr('need_20_coins_msg'),
+            style: const TextStyle(
+              color: Color(0xFF475569),
+              fontSize: 14.5,
+              fontWeight: FontWeight.w600,
+              height: 1.4,
+            ),
+          ),
+          const SizedBox(height: 12),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+            decoration: BoxDecoration(
+              color: const Color(0xFFFFFBEB),
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: const Color(0xFFFDE68A)),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Image.asset('assets/images/coin.webp', width: 18, height: 18),
+                const SizedBox(width: 6),
+                Text(
+                  '${formatNumber(GameStorage.coinBalance)} / $kRevealAnswerCoinCost ${tr('coins')}',
+                  style: const TextStyle(
+                    color: Color(0xFFB45309),
+                    fontSize: 13.5,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(ctx).pop(),
+          child: Text(
+            tr('cancel'),
+            style: const TextStyle(
+              color: Color(0xFF64748B),
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+        ),
+        ElevatedButton.icon(
+          style: ElevatedButton.styleFrom(
+            backgroundColor: const Color(0xFFD97706),
+            foregroundColor: Colors.white,
+            elevation: 4,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(14),
+            ),
+          ),
+          icon: Image.asset('assets/images/coin.webp', width: 18, height: 18),
+          label: Text(
+            tr('get_coins'),
+            style: const TextStyle(fontWeight: FontWeight.w800),
+          ),
+          onPressed: () {
+            Navigator.of(ctx).pop();
+            Navigator.of(context).push(
+              smoothPageRoute(const StoreScreen(initialTabIndex: 1)),
+            );
+          },
+        ),
+      ],
+    ),
+  );
+}
+
+class WrongScreenCoinPill extends StatelessWidget {
+  const WrongScreenCoinPill({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return ValueListenableBuilder<int>(
+      valueListenable: GameStorage.coinNotifier,
+      builder: (context, coins, _) {
+        return Align(
+          alignment: AlignmentDirectional.centerEnd,
+          child: Material(
+            color: Colors.transparent,
+            child: InkWell(
+              borderRadius: BorderRadius.circular(999),
+              onTap: withButtonFeedback(() {
+                Navigator.of(context).push(
+                  smoothPageRoute(const StoreScreen(initialTabIndex: 1)),
+                );
+              }),
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 7),
+                decoration: BoxDecoration(
+                  color: Colors.white.withAlpha(220),
+                  borderRadius: BorderRadius.circular(999),
+                  border: Border.all(
+                    color: const Color(0xFFF59E0B).withAlpha(150),
+                    width: 1.5,
+                  ),
+                  boxShadow: const [
+                    BoxShadow(
+                      color: Color(0x1F2178BA),
+                      blurRadius: 10,
+                      offset: Offset(0, 4),
+                    ),
+                  ],
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Image.asset('assets/images/coin.webp', width: 20, height: 20),
+                    const SizedBox(width: 6),
+                    Text(
+                      formatNumber(coins),
+                      style: const TextStyle(
+                        color: Color(0xFF92400E),
+                        fontSize: 14,
+                        fontWeight: FontWeight.w900,
+                      ),
+                    ),
+                    const SizedBox(width: 4),
+                    const Icon(
+                      Icons.add_circle_rounded,
+                      color: Color(0xFFD97706),
+                      size: 16,
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class LockedAnswerChoiceCard extends StatelessWidget {
+  const LockedAnswerChoiceCard({
+    super.key,
+    required this.label,
+    required this.onTap,
+  });
+
+  final String label;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: Colors.transparent,
+      borderRadius: BorderRadius.circular(16),
+      child: InkWell(
+        onTap: withButtonFeedback(onTap),
+        borderRadius: BorderRadius.circular(16),
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 136),
+          padding: const EdgeInsets.fromLTRB(10, 12, 10, 12),
+          decoration: BoxDecoration(
+            color: Colors.white.withAlpha(155),
+            borderRadius: BorderRadius.circular(16),
+            border: Border.all(
+              color: const Color(0xFFF59E0B).withAlpha(170),
+              width: 1.6,
+            ),
+            boxShadow: const [
+              BoxShadow(
+                color: Color(0x22D97706),
+                blurRadius: 12,
+                offset: Offset(0, 5),
+              ),
+            ],
+          ),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Container(
+                width: 36,
+                height: 36,
+                decoration: const BoxDecoration(
+                  color: Color(0xFFFEF3C7),
+                  shape: BoxShape.circle,
+                ),
+                child: const Icon(
+                  Icons.lock_rounded,
+                  color: Color(0xFFD97706),
+                  size: 21,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                label,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  color: Color(0xFFB45309),
+                  fontSize: 15,
+                  fontWeight: FontWeight.w900,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                decoration: BoxDecoration(
+                  gradient: const LinearGradient(
+                    colors: [Color(0xFFF59E0B), Color(0xFFD97706)],
+                  ),
+                  borderRadius: BorderRadius.circular(999),
+                  boxShadow: const [
+                    BoxShadow(
+                      color: Color(0x33D97706),
+                      blurRadius: 6,
+                      offset: Offset(0, 2),
+                    ),
+                  ],
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Image.asset('assets/images/coin.webp', width: 15, height: 15),
+                    const SizedBox(width: 4),
+                    Text(
+                      '$kRevealAnswerCoinCost',
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 13,
+                        fontWeight: FontWeight.w900,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class RevealAnswerCoinCard extends StatelessWidget {
+  const RevealAnswerCoinCard({
+    super.key,
+    required this.onUnlock,
+    this.isUnlocking = false,
+  });
+
+  final VoidCallback onUnlock;
+  final bool isUnlocking;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
+      decoration: BoxDecoration(
+        color: Colors.white.withAlpha(185),
+        borderRadius: BorderRadius.circular(22),
+        border: Border.all(
+          color: const Color(0xFFF59E0B).withAlpha(180),
+          width: 1.6,
+        ),
+        boxShadow: const [
+          BoxShadow(
+            color: Color(0x26D97706),
+            blurRadius: 16,
+            offset: Offset(0, 6),
+          ),
+        ],
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 46,
+                height: 46,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  gradient: const LinearGradient(
+                    begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                    colors: [Color(0xFFFEF3C7), Color(0xFFFDE68A)],
+                  ),
+                  border: Border.all(color: const Color(0xFFF59E0B), width: 1.5),
+                ),
+                child: const Icon(
+                  Icons.visibility_rounded,
+                  color: Color(0xFFB45309),
+                  size: 24,
+                ),
+              ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      tr('reveal_right_answer'),
+                      style: const TextStyle(
+                        color: Color(0xFF172D56),
+                        fontSize: 16,
+                        fontWeight: FontWeight.w900,
+                      ),
+                    ),
+                    const SizedBox(height: 3),
+                    Text(
+                      tr('reveal_answer_desc'),
+                      style: const TextStyle(
+                        color: Color(0xFF334155),
+                        fontSize: 12.8,
+                        fontWeight: FontWeight.w600,
+                        height: 1.3,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 14),
+          SizedBox(
+            height: 52,
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: const LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [Color(0xFFFBBF24), Color(0xFFF59E0B), Color(0xFFD97706)],
+                ),
+                borderRadius: BorderRadius.circular(18),
+                boxShadow: const [
+                  BoxShadow(
+                    color: Color(0x55D97706),
+                    blurRadius: 12,
+                    offset: Offset(0, 5),
+                  ),
+                ],
+              ),
+              child: ElevatedButton(
+                onPressed: isUnlocking ? null : withButtonFeedback(onUnlock),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.transparent,
+                  disabledBackgroundColor: Colors.transparent,
+                  shadowColor: Colors.transparent,
+                  foregroundColor: Colors.white,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(18),
+                  ),
+                ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    const Icon(Icons.lock_open_rounded, size: 21, color: Colors.white),
+                    const SizedBox(width: 8),
+                    Flexible(
+                      child: Text(
+                        tr('reveal_right_answer'),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontSize: 15.5,
+                          fontWeight: FontWeight.w900,
+                          color: Colors.white,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                      decoration: BoxDecoration(
+                        color: Colors.black.withAlpha(48),
+                        borderRadius: BorderRadius.circular(999),
+                        border: Border.all(color: Colors.white.withAlpha(90)),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Image.asset(
+                            'assets/images/coin.webp',
+                            width: 17,
+                            height: 17,
+                          ),
+                          const SizedBox(width: 4),
+                          Text(
+                            '$kRevealAnswerCoinCost',
+                            style: const TextStyle(
+                              color: Colors.white,
+                              fontSize: 14,
+                              fontWeight: FontWeight.w900,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class WrongAnswerScreen extends StatefulWidget {
   const WrongAnswerScreen({
     super.key,
     required this.selectedAnswer,
@@ -18694,12 +19347,63 @@ class WrongAnswerScreen extends StatelessWidget {
   final VoidCallback onBackToHome;
 
   @override
+  State<WrongAnswerScreen> createState() => _WrongAnswerScreenState();
+}
+
+class _WrongAnswerScreenState extends State<WrongAnswerScreen> {
+  bool _isAnswerRevealed = false;
+  bool _isUnlocking = false;
+
+  @override
+  void didUpdateWidget(covariant WrongAnswerScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.correctAnswer != widget.correctAnswer ||
+        oldWidget.selectedAnswer != widget.selectedAnswer) {
+      _isAnswerRevealed = false;
+      _isUnlocking = false;
+    }
+  }
+
+  Future<void> _handleUnlockAnswer() async {
+    if (_isAnswerRevealed || _isUnlocking || widget.isExiting) return;
+    setState(() => _isUnlocking = true);
+    try {
+      final spent = await GameStorage.spendCoins(kRevealAnswerCoinCost);
+      if (!mounted) return;
+      if (spent) {
+        playCoinSound();
+        triggerSuccessFeedback();
+        setState(() {
+          _isAnswerRevealed = true;
+        });
+        showGameNotification(
+          context: context,
+          message: '${tr('answer_unlocked')} (-$kRevealAnswerCoinCost ${tr('coins')})',
+          icon: Icons.lock_open_rounded,
+          accentColor: const Color(0xFF10B981),
+          iconColor: const Color(0xFF6EE7B7),
+        );
+      } else {
+        triggerHeavyFeedback();
+        await showInsufficientCoinsForAnswerDialog(context);
+      }
+    } finally {
+      if (mounted) {
+        setState(() => _isUnlocking = false);
+      }
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Positioned.fill(
       child: TweenAnimationBuilder<double>(
-        tween: Tween<double>(begin: isExiting ? 1 : 0, end: isExiting ? 0 : 1),
-        duration: Duration(milliseconds: isExiting ? 360 : 620),
-        curve: isExiting ? Curves.easeInCubic : Curves.easeOutCubic,
+        tween: Tween<double>(
+          begin: widget.isExiting ? 1 : 0,
+          end: widget.isExiting ? 0 : 1,
+        ),
+        duration: Duration(milliseconds: widget.isExiting ? 360 : 620),
+        curve: widget.isExiting ? Curves.easeInCubic : Curves.easeOutCubic,
         builder: (context, value, child) {
           final opacity = value.clamp(0.0, 1.0);
           final scale = 0.96 + (value * 0.04);
@@ -18730,12 +19434,14 @@ class WrongAnswerScreen extends StatelessWidget {
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(maxWidth: 430),
                     child: SingleChildScrollView(
-                      padding: const EdgeInsets.fromLTRB(24, 26, 24, 28),
+                      padding: const EdgeInsets.fromLTRB(24, 14, 24, 28),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
+                          const WrongScreenCoinPill(),
+                          const SizedBox(height: 8),
                           const WrongAnswerHeroIcon(),
-                          const SizedBox(height: 18),
+                          const SizedBox(height: 16),
                           Text(
                             tr('wrong_answer'),
                             textAlign: TextAlign.center,
@@ -18747,41 +19453,74 @@ class WrongAnswerScreen extends StatelessWidget {
                             ),
                           ),
                           const SizedBox(height: 8),
-                          const Text(
-                            "Oops! That's not the right one.",
+                          Text(
+                            tr('wrong_answer_subtitle'),
                             textAlign: TextAlign.center,
-                            style: TextStyle(
+                            style: const TextStyle(
                               color: Color(0xFF223A63),
                               fontSize: 16,
                               fontWeight: FontWeight.w500,
                             ),
                           ),
-                          const SizedBox(height: 24),
-                          Row(
-                            children: [
-                              Expanded(
-                                child: WrongAnswerChoiceCard(
-                                  label: tr('wrong_answer'),
-                                  answer: selectedAnswer,
-                                  icon: Icons.close_rounded,
-                                  accentColor: const Color(0xFFFF4A63),
-                                  bubbleColor: const Color(0xFFFFCDD4),
+                          const SizedBox(height: 22),
+                          IntrinsicHeight(
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                Expanded(
+                                  child: WrongAnswerChoiceCard(
+                                    label: tr('your_answer'),
+                                    answer: widget.selectedAnswer,
+                                    icon: Icons.close_rounded,
+                                    accentColor: const Color(0xFFFF4A63),
+                                    bubbleColor: const Color(0xFFFFCDD4),
+                                  ),
                                 ),
-                              ),
-                              const SizedBox(width: 14),
-                              Expanded(
-                                child: WrongAnswerChoiceCard(
-                                  label: tr('correct_answer'),
-                                  answer: correctAnswer,
-                                  icon: Icons.check_rounded,
-                                  accentColor: Color(0xFF18B978),
-                                  bubbleColor: Color(0xFFD9F2CC),
+                                const SizedBox(width: 14),
+                                Expanded(
+                                  child: AnimatedSwitcher(
+                                    duration: const Duration(milliseconds: 380),
+                                    switchInCurve: Curves.easeOutBack,
+                                    switchOutCurve: Curves.easeInCubic,
+                                    child: _isAnswerRevealed
+                                        ? WrongAnswerChoiceCard(
+                                            key: const ValueKey('revealed'),
+                                            label: tr('correct_answer'),
+                                            answer: widget.correctAnswer,
+                                            icon: Icons.check_rounded,
+                                            accentColor: const Color(0xFF18B978),
+                                            bubbleColor: const Color(0xFFD9F2CC),
+                                          )
+                                        : LockedAnswerChoiceCard(
+                                            key: const ValueKey('locked'),
+                                            label: tr('correct_answer'),
+                                            onTap: _handleUnlockAnswer,
+                                          ),
+                                  ),
                                 ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
                           const SizedBox(height: 14),
-                          WrongAnswerInfoCard(explanation: explanation),
+                          AnimatedSwitcher(
+                            duration: const Duration(milliseconds: 380),
+                            switchInCurve: Curves.easeOutCubic,
+                            switchOutCurve: Curves.easeInCubic,
+                            child: _isAnswerRevealed
+                                ? (widget.explanation.trim().isNotEmpty
+                                    ? WrongAnswerInfoCard(
+                                        key: const ValueKey('explanation_shown'),
+                                        explanation: widget.explanation,
+                                      )
+                                    : const SizedBox.shrink(
+                                        key: ValueKey('explanation_empty'),
+                                      ))
+                                : RevealAnswerCoinCard(
+                                    key: const ValueKey('reveal_cta'),
+                                    onUnlock: _handleUnlockAnswer,
+                                    isUnlocking: _isUnlocking,
+                                  ),
+                          ),
                           const SizedBox(height: 14),
                           const WrongAnswerPracticeCard(),
                           const SizedBox(height: 18),
@@ -18789,7 +19528,7 @@ class WrongAnswerScreen extends StatelessWidget {
                             height: 64,
                             child: ElevatedButton.icon(
                               onPressed: withButtonFeedback(
-                                isExiting ? null : onContinue,
+                                widget.isExiting ? null : widget.onContinue,
                               ),
                               icon: const Icon(
                                 Icons.arrow_forward_rounded,
@@ -18797,7 +19536,7 @@ class WrongAnswerScreen extends StatelessWidget {
                                 size: 28,
                               ),
                               label: Text(
-                                continueLabel,
+                                widget.continueLabel,
                                 style: const TextStyle(
                                   fontSize: 22,
                                   fontWeight: FontWeight.w900,
@@ -18824,16 +19563,16 @@ class WrongAnswerScreen extends StatelessWidget {
                             height: 56,
                             child: ElevatedButton.icon(
                               onPressed: withButtonFeedback(
-                                isExiting ? null : onBackToHome,
+                                widget.isExiting ? null : widget.onBackToHome,
                               ),
                               icon: const Icon(
                                 Icons.home_rounded,
                                 color: Color(0xFF3B466A),
                                 size: 27,
                               ),
-                              label: const Text(
-                                'Back to Home',
-                                style: TextStyle(
+                              label: Text(
+                                tr('back_to_home'),
+                                style: const TextStyle(
                                   fontSize: 18,
                                   fontWeight: FontWeight.w900,
                                   color: Color(0xFF3B466A),
@@ -18868,7 +19607,7 @@ class WrongAnswerScreen extends StatelessWidget {
   }
 }
 
-class TimeOutScreen extends StatelessWidget {
+class TimeOutScreen extends StatefulWidget {
   const TimeOutScreen({
     super.key,
     required this.selectedAnswer,
@@ -18887,12 +19626,63 @@ class TimeOutScreen extends StatelessWidget {
   final VoidCallback onBackToHome;
 
   @override
+  State<TimeOutScreen> createState() => _TimeOutScreenState();
+}
+
+class _TimeOutScreenState extends State<TimeOutScreen> {
+  bool _isAnswerRevealed = false;
+  bool _isUnlocking = false;
+
+  @override
+  void didUpdateWidget(covariant TimeOutScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.correctAnswer != widget.correctAnswer ||
+        oldWidget.selectedAnswer != widget.selectedAnswer) {
+      _isAnswerRevealed = false;
+      _isUnlocking = false;
+    }
+  }
+
+  Future<void> _handleUnlockAnswer() async {
+    if (_isAnswerRevealed || _isUnlocking || widget.isExiting) return;
+    setState(() => _isUnlocking = true);
+    try {
+      final spent = await GameStorage.spendCoins(kRevealAnswerCoinCost);
+      if (!mounted) return;
+      if (spent) {
+        playCoinSound();
+        triggerSuccessFeedback();
+        setState(() {
+          _isAnswerRevealed = true;
+        });
+        showGameNotification(
+          context: context,
+          message: '${tr('answer_unlocked')} (-$kRevealAnswerCoinCost ${tr('coins')})',
+          icon: Icons.lock_open_rounded,
+          accentColor: const Color(0xFF10B981),
+          iconColor: const Color(0xFF6EE7B7),
+        );
+      } else {
+        triggerHeavyFeedback();
+        await showInsufficientCoinsForAnswerDialog(context);
+      }
+    } finally {
+      if (mounted) {
+        setState(() => _isUnlocking = false);
+      }
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Positioned.fill(
       child: TweenAnimationBuilder<double>(
-        tween: Tween<double>(begin: isExiting ? 1 : 0, end: isExiting ? 0 : 1),
-        duration: Duration(milliseconds: isExiting ? 360 : 620),
-        curve: isExiting ? Curves.easeInCubic : Curves.easeOutCubic,
+        tween: Tween<double>(
+          begin: widget.isExiting ? 1 : 0,
+          end: widget.isExiting ? 0 : 1,
+        ),
+        duration: Duration(milliseconds: widget.isExiting ? 360 : 620),
+        curve: widget.isExiting ? Curves.easeInCubic : Curves.easeOutCubic,
         builder: (context, value, child) {
           final opacity = value.clamp(0.0, 1.0);
           final scale = 0.96 + (value * 0.04);
@@ -18923,12 +19713,14 @@ class TimeOutScreen extends StatelessWidget {
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(maxWidth: 430),
                     child: SingleChildScrollView(
-                      padding: const EdgeInsets.fromLTRB(24, 24, 24, 28),
+                      padding: const EdgeInsets.fromLTRB(24, 14, 24, 28),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
+                          const WrongScreenCoinPill(),
+                          const SizedBox(height: 8),
                           const TimeOutHeroIcon(),
-                          const SizedBox(height: 18),
+                          const SizedBox(height: 16),
                           Text(
                             tr('time_out'),
                             textAlign: TextAlign.center,
@@ -18949,30 +19741,52 @@ class TimeOutScreen extends StatelessWidget {
                               fontWeight: FontWeight.w600,
                             ),
                           ),
-                          const SizedBox(height: 24),
-                          Row(
-                            children: [
-                              Expanded(
-                                child: WrongAnswerChoiceCard(
-                                  label: 'Your Answer',
-                                  answer: selectedAnswer,
-                                  icon: Icons.close_rounded,
-                                  accentColor: Color(0xFFFF4A63),
-                                  bubbleColor: Color(0xFFFFCDD4),
+                          const SizedBox(height: 22),
+                          IntrinsicHeight(
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                Expanded(
+                                  child: WrongAnswerChoiceCard(
+                                    label: tr('your_answer'),
+                                    answer: widget.selectedAnswer,
+                                    icon: Icons.close_rounded,
+                                    accentColor: const Color(0xFFFF4A63),
+                                    bubbleColor: const Color(0xFFFFCDD4),
+                                  ),
                                 ),
-                              ),
-                              const SizedBox(width: 14),
-                              Expanded(
-                                child: WrongAnswerChoiceCard(
-                                  label: 'Correct Answer',
-                                  answer: correctAnswer,
-                                  icon: Icons.check_rounded,
-                                  accentColor: Color(0xFF18B978),
-                                  bubbleColor: Color(0xFFD9F2CC),
+                                const SizedBox(width: 14),
+                                Expanded(
+                                  child: AnimatedSwitcher(
+                                    duration: const Duration(milliseconds: 380),
+                                    switchInCurve: Curves.easeOutBack,
+                                    switchOutCurve: Curves.easeInCubic,
+                                    child: _isAnswerRevealed
+                                        ? WrongAnswerChoiceCard(
+                                            key: const ValueKey('timeout_revealed'),
+                                            label: tr('correct_answer'),
+                                            answer: widget.correctAnswer,
+                                            icon: Icons.check_rounded,
+                                            accentColor: const Color(0xFF18B978),
+                                            bubbleColor: const Color(0xFFD9F2CC),
+                                          )
+                                        : LockedAnswerChoiceCard(
+                                            key: const ValueKey('timeout_locked'),
+                                            label: tr('correct_answer'),
+                                            onTap: _handleUnlockAnswer,
+                                          ),
+                                  ),
                                 ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
+                          if (!_isAnswerRevealed) ...[
+                            const SizedBox(height: 14),
+                            RevealAnswerCoinCard(
+                              onUnlock: _handleUnlockAnswer,
+                              isUnlocking: _isUnlocking,
+                            ),
+                          ],
                           const SizedBox(height: 14),
                           const TimeOutDetailCard(
                             icon: Icons.hourglass_bottom_rounded,
@@ -18994,7 +19808,7 @@ class TimeOutScreen extends StatelessWidget {
                             height: 64,
                             child: ElevatedButton.icon(
                               onPressed: withButtonFeedback(
-                                isExiting ? null : onContinue,
+                                widget.isExiting ? null : widget.onContinue,
                               ),
                               icon: const Icon(
                                 Icons.arrow_forward_rounded,
@@ -19002,7 +19816,7 @@ class TimeOutScreen extends StatelessWidget {
                                 size: 28,
                               ),
                               label: Text(
-                                continueLabel,
+                                widget.continueLabel,
                                 style: const TextStyle(
                                   fontSize: 22,
                                   fontWeight: FontWeight.w900,
@@ -19029,16 +19843,16 @@ class TimeOutScreen extends StatelessWidget {
                             height: 56,
                             child: ElevatedButton.icon(
                               onPressed: withButtonFeedback(
-                                isExiting ? null : onBackToHome,
+                                widget.isExiting ? null : widget.onBackToHome,
                               ),
                               icon: const Icon(
                                 Icons.home_rounded,
                                 color: Color(0xFF3B466A),
                                 size: 27,
                               ),
-                              label: const Text(
-                                'Back to Home',
-                                style: TextStyle(
+                              label: Text(
+                                tr('back_to_home'),
+                                style: const TextStyle(
                                   fontSize: 18,
                                   fontWeight: FontWeight.w900,
                                   color: Color(0xFF3B466A),
@@ -19227,12 +20041,15 @@ class WrongAnswerChoiceCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      constraints: const BoxConstraints(minHeight: 132),
-      padding: const EdgeInsets.fromLTRB(10, 10, 10, 10),
+      constraints: const BoxConstraints(minHeight: 136),
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
       decoration: BoxDecoration(
-        color: Colors.white.withAlpha(128),
+        color: Colors.white.withAlpha(165),
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: Colors.white.withAlpha(128)),
+        border: Border.all(
+          color: accentColor.withAlpha(90),
+          width: 1.4,
+        ),
         boxShadow: const [
           BoxShadow(
             color: Color(0x182178BA),
@@ -19245,13 +20062,13 @@ class WrongAnswerChoiceCard extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Container(
-            width: 34,
-            height: 34,
+            width: 36,
+            height: 36,
             decoration: BoxDecoration(
               color: bubbleColor,
               shape: BoxShape.circle,
             ),
-            child: Icon(icon, color: accentColor, size: 25),
+            child: Icon(icon, color: accentColor, size: 24),
           ),
           const SizedBox(height: 6),
           Text(
@@ -19261,22 +20078,20 @@ class WrongAnswerChoiceCard extends StatelessWidget {
             textAlign: TextAlign.center,
             style: TextStyle(
               color: accentColor,
-              fontSize: 16,
+              fontSize: 15,
               fontWeight: FontWeight.w900,
             ),
           ),
           const SizedBox(height: 5),
-          FittedBox(
-            fit: BoxFit.scaleDown,
-            child: Text(
-              answer,
-              maxLines: 1,
-              textAlign: TextAlign.center,
-              style: const TextStyle(
-                color: Color(0xFF172D56),
-                fontSize: 16,
-                fontWeight: FontWeight.w700,
-              ),
+          Text(
+            answer,
+            softWrap: true,
+            textAlign: TextAlign.center,
+            style: const TextStyle(
+              color: Color(0xFF172D56),
+              fontSize: 14.5,
+              fontWeight: FontWeight.w700,
+              height: 1.25,
             ),
           ),
         ],

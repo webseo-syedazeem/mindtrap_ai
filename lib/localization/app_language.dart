@@ -7055,7 +7055,98 @@ class AppStrings {
 
   static String currentCode = 'en';
 
+  static const Map<String, Map<String, String>> _revealAnswerStrings = {
+    'en': {
+      'reveal_right_answer': 'Show Right Answer',
+      'reveal_answer_desc': 'Spend 20 coins to unlock the correct answer',
+      'answer_hidden': 'Hidden',
+      'answer_unlocked': 'Right answer unlocked!',
+      'get_coins': 'Get Coins',
+      'need_20_coins_msg': 'You need 20 coins to reveal the right answer.',
+      'your_answer': 'Your Answer',
+      'wrong_answer_subtitle': "Oops! That's not the right one.",
+    },
+    'ur': {
+      'reveal_right_answer': 'صحیح جواب دیکھیں',
+      'reveal_answer_desc': 'صحیح جواب جاننے کے لیے 20 سکے استعمال کریں',
+      'answer_hidden': 'مقفل',
+      'answer_unlocked': 'صحیح جواب کھل گیا!',
+      'get_coins': 'سکے حاصل کریں',
+      'need_20_coins_msg': 'صحیح جواب دیکھنے کے لیے 20 سکے درکار ہیں۔',
+      'your_answer': 'آپ کا جواب',
+      'wrong_answer_subtitle': 'اوہ! یہ صحیح جواب نہیں ہے۔',
+    },
+    'hi': {
+      'reveal_right_answer': 'सही उत्तर देखें',
+      'reveal_answer_desc': 'सही उत्तर जानने के लिए 20 सिक्के उपयोग करें',
+      'answer_hidden': 'छिपा हुआ',
+      'answer_unlocked': 'सही उत्तर अनलॉक हो गया!',
+      'get_coins': 'सिक्के प्राप्त करें',
+      'need_20_coins_msg': 'सही उत्तर देखने के लिए 20 सिक्के चाहिए।',
+      'your_answer': 'आपका उत्तर',
+      'wrong_answer_subtitle': 'ओह! यह सही उत्तर नहीं है।',
+    },
+    'ar': {
+      'reveal_right_answer': 'إظهار الإجابة الصحيحة',
+      'reveal_answer_desc': 'استخدم 20 عملة لكشف الإجابة الصحيحة',
+      'answer_hidden': 'مخفي',
+      'answer_unlocked': 'تم كشف الإجابة الصحيحة!',
+      'get_coins': 'احصل على عملات',
+      'need_20_coins_msg': 'تحتاج إلى 20 عملة لكشف الإجابة الصحيحة.',
+      'your_answer': 'إجابتك',
+      'wrong_answer_subtitle': 'عذراً! هذه ليست الإجابة الصحيحة.',
+    },
+    'es': {
+      'reveal_right_answer': 'Ver respuesta correcta',
+      'reveal_answer_desc': 'Usa 20 monedas para desbloquear la respuesta',
+      'answer_hidden': 'Oculta',
+      'answer_unlocked': '¡Respuesta correcta desbloqueada!',
+      'get_coins': 'Obtener monedas',
+      'need_20_coins_msg': 'Necesitas 20 monedas para ver la respuesta correcta.',
+      'your_answer': 'Tu respuesta',
+      'wrong_answer_subtitle': '¡Ups! Esa no es la respuesta correcta.',
+    },
+    'fr': {
+      'reveal_right_answer': 'Voir la bonne réponse',
+      'reveal_answer_desc': 'Utilisez 20 pièces pour révéler la réponse',
+      'answer_hidden': 'Masquée',
+      'answer_unlocked': 'Bonne réponse débloquée !',
+      'get_coins': 'Obtenir des pièces',
+      'need_20_coins_msg': 'Il vous faut 20 pièces pour voir la bonne réponse.',
+      'your_answer': 'Votre réponse',
+      'wrong_answer_subtitle': "Oups ! Ce n'est pas la bonne réponse.",
+    },
+    'nl': {
+      'reveal_right_answer': 'Juiste antwoord tonen',
+      'reveal_answer_desc': 'Gebruik 20 munten om het antwoord te zien',
+      'answer_hidden': 'Verborgen',
+      'answer_unlocked': 'Juiste antwoord ontgrendeld!',
+      'get_coins': 'Munten halen',
+      'need_20_coins_msg': 'Je hebt 20 munten nodig om het juiste antwoord te zien.',
+      'your_answer': 'Jouw antwoord',
+      'wrong_answer_subtitle': 'Oeps! Dat is niet het juiste antwoord.',
+    },
+    'bn': {
+      'reveal_right_answer': 'সঠিক উত্তর দেখুন',
+      'reveal_answer_desc': 'সঠিক উত্তর জানতে ২০টি কয়েন ব্যবহার করুন',
+      'answer_hidden': 'লুকানো',
+      'answer_unlocked': 'সঠিক উত্তর আনলক হয়েছে!',
+      'get_coins': 'কয়েন নিন',
+      'need_20_coins_msg': 'সঠিক উত্তর দেখতে আপনার ২০টি কয়েন প্রয়োজন।',
+      'your_answer': 'আপনার উত্তর',
+      'wrong_answer_subtitle': 'উফ! এটি সঠিক উত্তর নয়।',
+    },
+  };
+
   static String get(String key) {
+    final revealMap = _revealAnswerStrings[currentCode];
+    if (revealMap != null && revealMap.containsKey(key)) {
+      return revealMap[key]!;
+    }
+    final revealEn = _revealAnswerStrings['en']!;
+    if (revealEn.containsKey(key)) {
+      return revealEn[key]!;
+    }
     final authMap = AuthTranslations.data[currentCode];
     if (authMap != null && authMap.containsKey(key)) {
       final val = authMap[key]!;
