@@ -96,8 +96,8 @@
     "question": "Yini ehlezi phambi kwakho kodwa ingabonwa?",
     "options": [
       "Ikusasa",
-      "Umoya",
-      "Ikhala lakho",
+      "Isibuko",
+      "Ingubo yakho",
       "Ubumnyama"
     ],
     "correctAnswer": "Ikusasa",
@@ -136,8 +136,8 @@
     "options": [
       "Iminyaka yakho",
       "I-kite",
-      "Ibhakede",
-      "Ugesi"
+      "Indiza",
+      "I-elevator"
     ],
     "correctAnswer": "Iminyaka yakho",
     "explanation": "Iminyaka yakho yanda kuphela minyaka yonke ephuma."
@@ -149,8 +149,8 @@
     "options": [
       "Wayenehlamvu",
       "Wagijima ngokushesha",
-      "Wagqoka i-hood",
-      "Kwakumusi"
+      "Kwasebusuku kakhulu",
+      "Umgwaqo wawungenamuntu"
     ],
     "correctAnswer": "Wayenehlamvu",
     "explanation": "Wayengenawo izinwele ekhanda lakhe ukuze zimanzi."
@@ -161,8 +161,8 @@
     "question": "Yini enekhanda kodwa engenakho ikhanda?",
     "options": [
       "Ibhodlela",
-      "I-guitar",
-      "Ishembe",
+      "Ihhashi",
+      "Igiraffe",
       "Ingwe"
     ],
     "correctAnswer": "Ibhodlela",
@@ -174,9 +174,9 @@
     "question": "Yini enesithupha kanye neminwe emine, kodwa ayiphili?",
     "options": [
       "Igilavu",
-      "Irobhothi",
-      "Imodeli yomzimba",
-      "Isikhumba"
+      "Umsila womshado",
+      "Iwashi esihlakaleni",
+      "Isitsha sokupheka"
     ],
     "correctAnswer": "Igilavu",
     "explanation": "Igilavu linezikhala zemunwe ezinhlanu kodwa liyingubo engaphili."
@@ -187,9 +187,9 @@
     "question": "Yini enamazinyo amaningi, kodwa ayikwazi ukuluma?",
     "options": [
       "Ikombe",
-      "Isaha",
-      "Iziphu",
-      "Igiya"
+      "Isamaki",
+      "Inja",
+      "I-beaver"
     ],
     "correctAnswer": "Ikombe",
     "explanation": "Ikombe lezinwele linezinyo elakhiwe ngokuklama izinwele, hhayi ukuluma."
@@ -214,7 +214,7 @@
     "options": [
       "Isibuko",
       "Ikhamera",
-      "Ichibi",
+      "Ibhulankethi",
       "Umthunzi"
     ],
     "correctAnswer": "Isibuko",
@@ -226,9 +226,9 @@
     "question": "Yini enelele elilodwa kuphela, kodwa ayikwazi ukubona lutho?",
     "options": [
       "Ushukela wokuthunga",
-      "Isiphepho",
-      "I-bhotela",
-      "Ikhamera"
+      "I-owl",
+      "I-goldfish",
+      "Inja"
     ],
     "correctAnswer": "Ushukela wokuthunga",
     "explanation": "Iliso lenedo lingumgodi wokudlulisela intambo."
@@ -254,7 +254,7 @@
       "Itafula",
       "Ihhashi",
       "Ingane",
-      "Isitulo"
+      "Inja"
     ],
     "correctAnswer": "Itafula",
     "explanation": "Amathebula anezinyawo ezine zensimbi noma zokhuni zokusekela, kodwa awakwazi ukuhamba."
@@ -293,7 +293,7 @@
       "Umlilo",
       "Isiphono",
       "Isitshalo sendle",
-      "Injini"
+      "I-goldfish"
     ],
     "correctAnswer": "Umlilo",
     "explanation": "Ukushiswa kudla uphethiloli nomoya-mpilo, kodwa amanzi acisha umlilo."
@@ -317,7 +317,7 @@
     "question": "Yiliphi elinokhiye omnyama nomhlophe kodwa alinakho ukuvula noma yiziphi izikhiya zomnyango?",
     "options": [
       "Ipiyano",
-      "Ikhibhodi",
+      "Ithundela",
       "Imephu",
       "Ibhokisi lokuphepha"
     ],
@@ -358,7 +358,7 @@
       "Izitebhisi",
       "I-elevator",
       "Ugwadule",
-      "Isilingo"
+      "Indiza"
     ],
     "correctAnswer": "Izitebhisi",
     "explanation": "Izitebhisi ziholela phezulu naphansi phakathi kwamazinga okwakhiwa kuyilapho zihlala zinqabile."
@@ -369,7 +369,7 @@
     "question": "Yini enyuka phezulu ngaphandle kwezindiza futhi ikhale ngaphandle kokuwa namehlo?",
     "options": [
       "Ifu",
-      "Umoya",
+      "I-kite",
       "Umlilo",
       "Indiza"
     ],
@@ -384,7 +384,7 @@
       "Ibhakhodi lesipuni",
       "Isiponji",
       "Ithawula",
-      "Iqhwa"
+      "Isipuni sosuphu"
     ],
     "correctAnswer": "Ibhakhodi lesipuni",
     "explanation": "Insipho iyanyamalala ibeumle ngokusetshenziswa ukugeza."
@@ -395,8 +395,8 @@
     "question": "Yini engagcwalisa igumbi lonke ngokuphelele ngaphandle kokuthatha noma yisisindo?",
     "options": [
       "Umlilo",
-      "Umoya",
-      "Umsindo",
+      "Ikhadi lokudlala",
+      "Ibhulankethi",
       "Izinsiza"
     ],
     "correctAnswer": "Umlilo",
@@ -408,9 +408,9 @@
     "question": "Yini enamagatsha edolobheni kodwa ingenazo izingalo, amagatsha, noma izithelo?",
     "options": [
       "Ibhange",
-      "Umfula",
+      "Isibani solwandle",
       "Isihlahla",
-      "Umzila wesitimela"
+      "Ibhuloho"
     ],
     "correctAnswer": "Ibhange",
     "explanation": "Izikhungo zezezimali zinehhovisi legatsha kunokuba zibe namagatsha ezihlahla."
@@ -434,7 +434,7 @@
     "question": "Iyiphi isakhiwo esiqukethe inani eliphezulu lezindaba kunoma yisiphi isixeko?",
     "options": [
       "Umthombo wolwazi womphakathi",
-      "I-skyscraper",
+      "Isibani solwandle",
       "Isibhedlela",
       "Iyunivesithi"
     ],
@@ -472,12 +472,12 @@
     "difficulty": "easy",
     "question": "Iyiphi igama lesiNgisi eliba mfushane uma wengeza izincwadi ezimbili kulo?",
     "options": [
-      "Mfushane",
-      "Ncane",
-      "Muncu",
-      "Fushane"
+      "Short",
+      "Small",
+      "Tiny",
+      "Brief"
     ],
-    "correctAnswer": "Mfushane",
+    "correctAnswer": "Short",
     "explanation": "Ukuhlanganisa 'er' ku-'Short' kwakha igama eliqhathanisayo elithi 'Shorter'."
   },
   {
@@ -499,7 +499,7 @@
     "question": "Yiliphi isitshalo sokupheka esinenhliziyo engashayi?",
     "options": [
       "I-artichoke",
-      "Ikhabe",
+      "Imbewu yerayisi",
       "Ikhephu",
       "Iradishi"
     ],
@@ -514,7 +514,7 @@
       "Ukuthula",
       "Ibhamuza",
       "Ikristali elihle",
-      "Imfihlo"
+      "Umgqomo"
     ],
     "correctAnswer": "Ukuthula",
     "explanation": "Ukukhuluma noma isiphi isibhakabhaka kuphazamisa ukuthula okuphelele."
@@ -566,7 +566,7 @@
       "I-piano",
       "I-accordion",
       "I-harp",
-      "I-harpsichord"
+      "Ithundela"
     ],
     "correctAnswer": "I-piano",
     "explanation": "I-piano ye-acoustic yesimanje inezihluthulelo ezimhlophe ezingama-52 nezimnyama ezingama-36."
@@ -683,7 +683,7 @@
       "I-cockroach",
       "Inambuzane",
       "I-bhetele",
-      "I-termite"
+      "Umakhwenkwe"
     ],
     "correctAnswer": "I-cockroach",
     "explanation": "Ama-cockroach anezinhlelo zokujikeleza zivulekile futhi aphaphamisa ngemiphongolo yezisu."
@@ -721,8 +721,8 @@
     "options": [
       "I-ostrich",
       "Inkonyane",
-      "U-hawu",
-      "I-vulture"
+      "I-penguin",
+      "I-kingfisher"
     ],
     "correctAnswer": "I-ostrich",
     "explanation": "I-ostrich inamehlo amayintshi amabili okusinda ngakunye kunengqondo yayo engramu ezingamashumi amane."
@@ -733,7 +733,7 @@
     "question": "Yimuphi isilwane sase-Australia esihlala emanzini ngezikhathi ezithile esibeka amaqanda anesikhumba esikhundleni sokubeletha bukhoma?",
     "options": [
       "I-platypus",
-      "I-echidna",
+      "I-kangaroo",
       "I-beaver",
       "I-otter"
     ],
@@ -746,7 +746,7 @@
     "question": "Iyiphi inyamazane ekhwela izihlahla enezimpawu zeminwe zesikhumba ezifanayo kakhulu nezabantu?",
     "options": [
       "I-koala",
-      "I-chimpanzee",
+      "I-kangaroo",
       "I-lemur",
       "I-sloth"
     ],
@@ -759,9 +759,9 @@
     "question": "Yini into yasolwandle enegwebu ephila kahle ngamanzi angamaphesenti angamashumi ayisishiyagalolunye nanhlanu futhi engenakho ubuchopho obuphakathi?",
     "options": [
       "I-jellyfish",
-      "I-sea anemone",
-      "I-sea urchin",
-      "Ikhothali"
+      "I-dolphin",
+      "I-seal",
+      "I-crab"
     ],
     "correctAnswer": "I-jellyfish",
     "explanation": "Ama-jellyfish alawula ukunciphisa kwemisipha ngendandatho yothando omlilo esikhundleni sobuchopho."
@@ -787,7 +787,7 @@
       "Usipongoti",
       "Umlingo",
       "IGecko",
-      "Isalamanda"
+      "I-owl"
     ],
     "correctAnswer": "Usipongoti",
     "explanation": "Izimpongoti azivami ukuchumatha amanzi okusela; zimunca uketshezi ngokuqondile ngezikhumba."
@@ -837,8 +837,8 @@
     "question": "Iyiphi izinambuzane ezisebenzayo zokuhlwanyela ezinezinhlamvu ezinhlanu: amehlo amabili amakhulu ahlanganisiwe kanye namanye amathathu aphezulu ocelli?",
     "options": [
       "Ubhekeni",
-      "I-dragoni",
-      "Ufly wasekhaya",
+      "I-bhetele",
+      "I-desert snail",
       "Umakhwenkwe"
     ],
     "correctAnswer": "Ubhekeni",
@@ -865,7 +865,7 @@
       "Mhlophe",
       "Mthubi",
       "Luhlaza lwasemkhathini",
-      "Isiliva"
+      "Orenji eliphuzi"
     ],
     "correctAnswer": "Mhlophe",
     "explanation": "Ubuso obumhlophe ngokuphelele bubuyisa cishe wonke ama-wavelength abonakalayo, okubenza babe ne-albedo ephakeme."
@@ -1383,7 +1383,7 @@
     "question": "Ungawela kanjani iqanda elingaphekiwe nelibuthakathaka lenkukhu phansi kukhonkco oluqinile olusuka kumamitha amahlanu ngaphandle kokuliphula?",
     "options": [
       "Ama-floor wekhonkrithi awaphuki ngenxa yeqanda eliweliweyo",
-      "Liwela esibhakabhakeni",
+      "Faka kuwasha iphakathi",
       "Bilisa iqanda kuqala",
       "Faka phansi umhlaba"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Abangane abadala abathathu bahamba emgwaqweni wedolobha emvula enkulu ngaphansi kombhoxo omncane owodwa, kodwa akekho othintekayo emanzini. Kanjani?",
     "options": [
       "Bekungekho mvula ngesikhathi",
-      "Bagqoke izingubo zemvula",
-      "Bagijimela ngaphakathi kwethekisi",
+      "Kwasebusuku kakhulu",
+      "Umgwaqo wawungenamuntu",
       "Bahamba ngokushesha kakhulu"
     ],
     "correctAnswer": "Bekungekho mvula ngesikhathi",
@@ -1424,7 +1424,7 @@
       "Umama womfana",
       "Ugogo wakhe",
       "Ubaba wakhe omncane",
-      "Umuntu ongumzali wesibili"
+      "Ingane"
     ],
     "correctAnswer": "Umama womfana",
     "explanation": "Udokotela nguyena umama womfana okwenzelwe ngokwemvelo."
@@ -1474,9 +1474,9 @@
     "question": "Umhambi ohambayo ogqoke konke okumnyama uhamba emgwaqeni omnyama onezikhalazo zomgwaqo eziphukile futhi kungekho ukukhanya kwenyanga. Imoto esheshayo ngaphandle kwamalambu okukhanyisa imile ngesikhathi esifanele. Umshayeli wambona kanjani?",
     "options": [
       "Bekuyisilungu sobusuku",
-      "Umshayeli wayegqoke izibuko zasebusuku",
-      "Ukushaywa komkhuhlane kukhanyise umgwaqo",
-      "Umhambi ogqoke izicathulo ezikhanyayo"
+      "Wayenehlamvu",
+      "Wagijima ngokushesha",
+      "Umgwaqo wawungenamuntu"
     ],
     "correctAnswer": "Bekuyisilungu sobusuku",
     "explanation": "Imehlo ibonisa ukuthi kungekho nyanga namalambu aphukile, kodwa kwakuyisikhathi sosuku lapho ilanga likhanyisa konke."
@@ -1643,9 +1643,9 @@
     "question": "Iyiphi ithuluzi lasekhaya elihlikihla uthuli phansi lonke usuku lihlala ekhoneni ebusuku?",
     "options": [
       "Umshanelo wenkhi",
-      "Umshini wokukhipha uthuli",
+      "Ummese",
       "Isikebhe sothuli",
-      "Uthuli lwaphansi"
+      "Isikhunta"
     ],
     "correctAnswer": "Umshanelo wenkhi",
     "explanation": "Umshanelo uhlanza uthuli futhi ngokwesiko ugcinwa ume emgqeni ekhoneni legumbi."
@@ -1657,7 +1657,7 @@
     "options": [
       "Isikhwama sephephandaba",
       "Injini",
-      "Iso",
+      "Indlovu",
       "I-elite"
     ],
     "correctAnswer": "Isikhwama sephephandaba",
@@ -1697,7 +1697,7 @@
       "Isipuni sezikelo",
       "Isikhasi sokhuni",
       "Ishaya lekhishi",
-      "Umsiki wezihlahla"
+      "Ummese"
     ],
     "correctAnswer": "Isipuni sezikelo",
     "explanation": "Izikelo zisebenzisa amabala amabili ahlangene adonsa indandatho ezungeze isikulufa esiphakathi."
@@ -1736,7 +1736,7 @@
       "Ikhamera",
       "Itheleskopu",
       "Isikhulisi",
-      "Amabhinokhula"
+      "Iwashi esihlakaleni"
     ],
     "correctAnswer": "Ikhamera",
     "explanation": "Amakhamera agxila ekukhanyeni emakhasini noma kumafilimu ukuze athwebule izithombe ezimisiwe."
@@ -1775,7 +1775,7 @@
       "Ipulatifomu yezitsha",
       "Isitsha sokupheka",
       "Isipuni sosuphu",
-      "Itafula lasemini"
+      "Umese webhotela"
     ],
     "correctAnswer": "Ipulatifomu yezitsha",
     "explanation": "Izitsha zibamba ukudla ukuze abantu badle ngaphandle kokuzidla zona iziphumo zamakhalori."
@@ -1814,7 +1814,7 @@
       "Isikhunta",
       "Udonga",
       "Ibhuloho",
-      "Izitebhisi"
+      "Ifanisha esiphakeme"
     ],
     "correctAnswer": "Isikhunta",
     "explanation": "Izikhunta zinikeza ukufinyelela okuphezulu ngezinyathelo ezihlukanisiwe."
@@ -1840,7 +1840,7 @@
       "Ikhalenda",
       "Iphephandaba",
       "Inoveli",
-      "Idayari"
+      "Iglobe"
     ],
     "correctAnswer": "Ikhalenda",
     "explanation": "Amakhalenda odongeni alandelela izinyanga nezinsuku kulo nyaka wesikhala."
@@ -1866,7 +1866,7 @@
       "Isikhwama semali sesikhumba",
       "Isikhwama sangemuva",
       "Isikhwama sokuhamba",
-      "Isikhwama sowesifazane"
+      "Isiqhude samazinyo"
     ],
     "correctAnswer": "Isikhwama semali sesikhumba",
     "explanation": "Izikhwama zemali zihlela izinqola zemali namakhredithi wobunikazi kumafayili amancane afanelwe ephaketheni."
@@ -1890,9 +1890,9 @@
     "question": "Iyini izingxenye zensimbi ezincane zomlomo ezikhala ngezwi eliphakeme emkhakheni wezokudlala lapho zikhunjulwa umqondisi womdlalo?",
     "options": [
       "Umshayi-moya",
-      "Iflutshi",
+      "Ikhamera",
       "Ithundela",
-      "Ihoroni"
+      "Isipuni sosuphu"
     ],
     "correctAnswer": "Umshayi-moya",
     "explanation": "Imishayi-moya idala ama-wave acoustic aqinile lapho umoya ujika ngaphakathi kwegumbi lawo."
@@ -1944,7 +1944,7 @@
       "Ipilo elithambile",
       "Ibhulankethi",
       "Ishidi lombhede",
-      "Iragi"
+      "Isikhunta"
     ],
     "correctAnswer": "Ipilo elithambile",
     "explanation": "Amakhaza ahlinzeka ngokwesekwa kwe-cervical ngaphansi kwekhanda ngesikhathi sokulala."

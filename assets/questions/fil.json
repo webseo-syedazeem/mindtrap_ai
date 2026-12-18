@@ -96,8 +96,8 @@
     "question": "Ano ang laging nasa harapan mo ngunit hindi nakikita?",
     "options": [
       "Ang hinaharap",
-      "Hangin",
-      "Iyong ilong",
+      "Isang salamin",
+      "Ang iyong coat",
       "Kadiliman"
     ],
     "correctAnswer": "Ang hinaharap",
@@ -136,8 +136,8 @@
     "options": [
       "Ang iyong edad",
       "Isang saranggola",
-      "Isang lobo",
-      "Usok"
+      "Isang eroplano",
+      "Isang elevator"
     ],
     "correctAnswer": "Ang iyong edad",
     "explanation": "Ang iyong edad ay tumataas lamang sa bawat dumadaan na taon."
@@ -149,8 +149,8 @@
     "options": [
       "Siya ay kalbo",
       "Siya ay mabilis tumakbo",
-      "May suot siyang hood",
-      "Uling o ulap ang ulan"
+      "Gabi na",
+      "Walang tao sa kalye"
     ],
     "correctAnswer": "Siya ay kalbo",
     "explanation": "Walang buhok sa kanyang ulo na mabasa."
@@ -161,8 +161,8 @@
     "question": "Ano ang may leeg ngunit walang ulo?",
     "options": [
       "Isang bote",
-      "Isang gitara",
-      "Isang damit na may kwelyo",
+      "Isang kabayo",
+      "Isang giraffe",
       "Isang ahas"
     ],
     "correctAnswer": "Isang bote",
@@ -174,9 +174,9 @@
     "question": "Ano ang may hinlalaki at apat na daliri, ngunit hindi buhay?",
     "options": [
       "Isang guwantes",
-      "Isang robot",
-      "Isang manika",
-      "Isang kalansay"
+      "Singsing na pangkasal",
+      "Isang relos sa pulso",
+      "Isang kaldero"
     ],
     "correctAnswer": "Isang guwantes",
     "explanation": "Ang guwantes ay may limang butas para sa daliri ngunit ito ay isang bagay na hindi buhay."
@@ -187,9 +187,9 @@
     "question": "Ano ang maraming ngipin, ngunit hindi makagat?",
     "options": [
       "Isang suklay",
-      "Isang lagari",
-      "Isang zipper",
-      "Isang gear"
+      "Isang pating",
+      "Isang aso",
+      "Isang beaver"
     ],
     "correctAnswer": "Isang suklay",
     "explanation": "Ang suklay ay may mga ngipin na idinisenyo para sa pag-aayos ng buhok, hindi sa pagnguya."
@@ -214,7 +214,7 @@
     "options": [
       "Isang salamin",
       "Isang kamera",
-      "Isang lawa",
+      "Isang kumot",
       "Isang anino"
     ],
     "correctAnswer": "Isang salamin",
@@ -226,9 +226,9 @@
     "question": "Ano ang may isang mata, ngunit hindi makakita ng kahit ano?",
     "options": [
       "Isang karayom sa pananahi",
-      "Isang bagyo",
-      "Isang patatas",
-      "Isang kamera"
+      "Isang kuwago",
+      "Isang goldfish",
+      "Isang aso"
     ],
     "correctAnswer": "Isang karayom sa pananahi",
     "explanation": "Ang mata ng karayom ay ang butas para sa sinulid."
@@ -254,7 +254,7 @@
       "Isang mesa",
       "Isang kabayo",
       "Isang sanggol",
-      "Isang upuan"
+      "Isang aso"
     ],
     "correctAnswer": "Isang mesa",
     "explanation": "Ang mga mesa ay may apat na paa mula sa kahoy o metal para sa suporta, ngunit hindi makalakad."
@@ -293,7 +293,7 @@
       "Apoy",
       "Espongha",
       "Isang halaman sa disyerto",
-      "Isang makina"
+      "Isang goldfish"
     ],
     "correctAnswer": "Apoy",
     "explanation": "Nilalamon ng pagsunog ang gasolina at oksiheno, pero pinapatay ng tubig ang apoy."
@@ -317,7 +317,7 @@
     "question": "Ano ang may itim at puting mga susi ngunit hindi makakapagbukas ng anumang kandado?",
     "options": [
       "Isang piano",
-      "Isang keyboard",
+      "Isang trompeta",
       "Isang mapa",
       "Isang safe"
     ],
@@ -358,7 +358,7 @@
       "Isang hagdan",
       "Isang elevator",
       "Isang duyan",
-      "Isang hagdanan"
+      "Isang eroplano"
     ],
     "correctAnswer": "Isang hagdan",
     "explanation": "Ang mga hagdan ay umaakyat at bumababa sa pagitan ng mga antas ng gusali habang nananatiling nakatigil."
@@ -369,7 +369,7 @@
     "question": "Ano ang lumilipad nang mataas nang walang pakpak at umiiyak nang walang mga mata?",
     "options": [
       "Isang ulap",
-      "Ang hangin",
+      "Isang saranggola",
       "Usok",
       "Isang eroplano"
     ],
@@ -384,7 +384,7 @@
       "Isang piraso ng sabon",
       "Isang espongha",
       "Isang tuwalya",
-      "Isang yelo"
+      "Isang kutsara ng sopas"
     ],
     "correctAnswer": "Isang piraso ng sabon",
     "explanation": "Ang sabon ay natutunaw sa bula habang ito ay ginagamit sa pagligo."
@@ -395,8 +395,8 @@
     "question": "Ano ang kayang punuin ang buong silid nang ganap nang hindi sumasakop ng anumang espasyo?",
     "options": [
       "Liwanag",
-      "Hangin",
-      "Tunog",
+      "Isang playing card",
+      "Isang kumot",
       "Muwebles"
     ],
     "correctAnswer": "Liwanag",
@@ -408,9 +408,9 @@
     "question": "Ano ang may mga sanga sa iba't ibang bayan, ngunit walang puno, dahon, o bunga?",
     "options": [
       "Isang bangko",
-      "Isang ilog",
+      "Isang parola",
       "Isang puno",
-      "Isang riles"
+      "Isang tulay"
     ],
     "correctAnswer": "Isang bangko",
     "explanation": "Ang mga institusyong pinansyal ay may mga sangay na opisina sa halip na mga dahon ng halaman."
@@ -434,7 +434,7 @@
     "question": "Aling gusali ang naglalaman ng pinakamataas na bilang ng mga kwento sa anumang lungsod?",
     "options": [
       "Isang pampublikong aklatan",
-      "Isang skyscraper",
+      "Isang parola",
       "Isang ospital",
       "Isang unibersidad"
     ],
@@ -472,12 +472,12 @@
     "difficulty": "easy",
     "question": "Aling salitang Ingles ang nagiging mas maikli kapag nagdagdag ka ng dalawang letra dito?",
     "options": [
-      "Maikli (Short)",
-      "Maliit (Small)",
-      "Munti (Tiny)",
-      "Pinaikli (Brief)"
+      "Short",
+      "Small",
+      "Tiny",
+      "Brief"
     ],
-    "correctAnswer": "Maikli (Short)",
+    "correctAnswer": "Short",
     "explanation": "Ang pagdagdag ng 'er' sa 'Short' ay bumubuo sa pang-uri na 'Shorter'."
   },
   {
@@ -499,7 +499,7 @@
     "question": "Anong gulay sa pagluluto ang may pusong hindi kailanman tumitibok?",
     "options": [
       "Artichoke",
-      "Repolyo",
+      "Butil ng bigas",
       "Pipino",
       "Labanos"
     ],
@@ -514,7 +514,7 @@
       "Katahimikan (Silence)",
       "Bula (A bubble)",
       "Pinong kristal (Fine crystal)",
-      "Lihim (A secret)"
+      "Isang sanga"
     ],
     "correctAnswer": "Katahimikan (Silence)",
     "explanation": "Ang pagbigkas ng anumang tunog ay nakakapagpahina ng tahimik na katahimikan."
@@ -566,7 +566,7 @@
       "Isang piano",
       "Isang akordion",
       "Isang harp",
-      "Isang harpsichord"
+      "Isang trompeta"
     ],
     "correctAnswer": "Isang piano",
     "explanation": "Ang modernong acoustic piano ay may 52 puting susi at 36 itim na susi."
@@ -683,7 +683,7 @@
       "Isang ipis",
       "Isang anay",
       "Isang salagubang",
-      "Isang anay"
+      "Isang paru-paro"
     ],
     "correctAnswer": "Isang ipis",
     "explanation": "Ang mga ipis ay may bukas na sirkulasyong sistema at humihinga sa pamamagitan ng mga butas sa tiyan."
@@ -721,8 +721,8 @@
     "options": [
       "Isang ostrich",
       "Isang agila",
-      "Isang kuwago",
-      "Isang uwak"
+      "Isang penguin",
+      "Isang kingfisher"
     ],
     "correctAnswer": "Isang ostrich",
     "explanation": "Ang isang ostrich ay may dalawang-pulgadang mga mata na bawat isa ay mas mabigat kaysa sa apatnapung-gramong utak nito."
@@ -733,7 +733,7 @@
     "question": "Aling semi-aquatic na mammal sa Australia ang nangingitlog ng mga balat-balat na itlog sa halip na manganak ng buhay na supling?",
     "options": [
       "Isang platypus",
-      "Isang echidna",
+      "Isang kangaroo",
       "Isang beaver",
       "Isang otter"
     ],
@@ -746,7 +746,7 @@
     "question": "Aling hayop na umaakyat sa puno ang may epidermal fingerprint ridges na halos kapareho ng mga fingerprint ng tao?",
     "options": [
       "Isang koala",
-      "Isang chimpanzee",
+      "Isang kangaroo",
       "Isang lemur",
       "Isang sloth"
     ],
@@ -759,9 +759,9 @@
     "question": "Aling mala-gelatin na hayop sa dagat ang namumuhay na may siyamnapu't limang porsyento ng tubig at walang sentralisadong utak?",
     "options": [
       "Isang kutyapi",
-      "Isang anemone sa dagat",
-      "Isang urchin sa dagat",
-      "Isang coral"
+      "Isang dolphin",
+      "Isang seal",
+      "Isang alimango"
     ],
     "correctAnswer": "Isang kutyapi",
     "explanation": "Ang kutyapi ay nagpapasayo ng pag-urong ng kalamnan sa pamamagitan ng isang radial nerve ring sa halip na utak."
@@ -787,7 +787,7 @@
       "Isang palaka",
       "Isang butiki",
       "Isang gecko",
-      "Isang salamander"
+      "Isang kuwago"
     ],
     "correctAnswer": "Isang palaka",
     "explanation": "Bihira uminom ng tubig ang mga palaka; sumisipsip sila ng tubig sa pamamagitan ng balat."
@@ -837,8 +837,8 @@
     "question": "Aling masisipag na insekto na nagpupulay ng polen ang may limang mata: dalawang malalaking compound eyes at tatlong dorsal ocelli?",
     "options": [
       "Isang pukyutan",
-      "Isang damong-paruparo",
-      "Isang langaw",
+      "Isang salagubang",
+      "Isang disyertong kuhol",
       "Isang paru-paro"
     ],
     "correctAnswer": "Isang pukyutan",
@@ -865,7 +865,7 @@
       "Puti",
       "Dilaw",
       "Asul ng langit",
-      "Pilak"
+      "Maputlang kahel"
     ],
     "correctAnswer": "Puti",
     "explanation": "Halos lahat ng nakikitang wavelength ay pinapakita ng purong puting ibabaw, kaya mataas ang kanilang albedo."
@@ -1383,7 +1383,7 @@
     "question": "Paano mo maihuhulog ang isang marupok na hilaw na itlog ng manok sa matibay na sahig na kongkreto mula sa taas na limang talampakan nang hindi ito nababasag?",
     "options": [
       "Ang mga sahig na kongkreto ay hindi nababasag mula sa nahulog na itlog",
-      "Ihulog ito sa isang espongha",
+      "Tunawin ang kalsada",
       "Pakuluan muna ang itlog",
       "Iyelo ang sahig"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Tatlong matandang kaibigan ang naglalakad sa isang kalye ng lungsod sa malakas na ulan sa ilalim ng isang maliit na payong, ngunit walang basang tao. Paano?",
     "options": [
       "Hindi umuulan noong panahong iyon",
-      "Nagsuot sila ng rain slicker",
-      "Pumasok sila sa isang taxi",
+      "Gabi na",
+      "Walang tao sa kalye",
       "Naglakad sila ng napakabilis"
     ],
     "correctAnswer": "Hindi umuulan noong panahong iyon",
@@ -1424,7 +1424,7 @@
       "Ang ina ng batang lalaki",
       "Ang kanyang lolo",
       "Ang kanyang tito",
-      "Isang step-parent"
+      "Isang sanggol"
     ],
     "correctAnswer": "Ang ina ng batang lalaki",
     "explanation": "Ang siruhano ay ang biyolohikal na ina ng bata."
@@ -1474,9 +1474,9 @@
     "question": "Isang pedestrian na nakasuot ng itim mula ulo hanggang paa ang naglalakad sa isang madilim na kalsada na may sirang mga streetlamp at walang liwanag ng buwan. Isang kotse na bumibilis na may patay na ilaw ang huminto sa tamang oras. Paano siya nakita ng drayber?",
     "options": [
       "Liwanag ng araw",
-      "Nagsuot ang drayber ng night goggles",
-      "Isang kidlat ang nagbigay liwanag sa kalsada",
-      "Nagsuot ang pedestrian ng reflector shoes"
+      "Siya ay kalbo",
+      "Siya ay mabilis tumakbo",
+      "Walang tao sa kalye"
     ],
     "correctAnswer": "Liwanag ng araw",
     "explanation": "Hindi binanggit sa bugtong ang buwan at sirang streetlamp, ngunit ito ay araw at ang sikat ng araw ang nagpapaliwanag sa lahat."
@@ -1643,9 +1643,9 @@
     "question": "Ano ang kasangkapang pambahay na nagwawalis ng alikabok sa sahig buong araw at nagpapahinga sa sulok tuwing gabi?",
     "options": [
       "Isang walis na gawa sa dayami",
-      "Isang vacuum cleaner",
+      "Isang martilyo",
       "Isang dustpan",
-      "Isang pamunas sa sahig"
+      "Isang hagdan"
     ],
     "correctAnswer": "Isang walis na gawa sa dayami",
     "explanation": "Ang walis ay naglilinis ng alikabok at tradisyonal na itinatabi nang patayo sa sulok ng silid."
@@ -1657,7 +1657,7 @@
     "options": [
       "Isang sobre",
       "Isang makina",
-      "Isang mata",
+      "Isang elepante",
       "Isang elite"
     ],
     "correctAnswer": "Isang sobre",
@@ -1697,7 +1697,7 @@
       "Isang pares ng gunting",
       "Isang palakol sa kahoy",
       "Isang kutsilyo ng chef",
-      "Isang panggupit ng bakod"
+      "Isang martilyo"
     ],
     "correctAnswer": "Isang pares ng gunting",
     "explanation": "Gumagamit ang gunting ng dalawang nagtatahong talim na umiikot sa isang gitnang turnilyo."
@@ -1736,7 +1736,7 @@
       "Isang kamera",
       "Isang teleskopyo",
       "Isang mikroskopyo",
-      "Isang binocular"
+      "Isang relos sa pulso"
     ],
     "correctAnswer": "Isang kamera",
     "explanation": "Pinagtutuunan ng kamera ang liwanag sa mga sensor o pelikula upang makuha ang mga kuha ng litrato."
@@ -1775,7 +1775,7 @@
       "Isang ceramic na plato",
       "Isang kaldero",
       "Isang kutsara ng sopas",
-      "Isang hapag-kainan"
+      "Isang kutsilyo sa mantikilya"
     ],
     "correctAnswer": "Isang ceramic na plato",
     "explanation": "Ang mga plato ay humahawak ng pagkain para sa pagkain ng tao nang hindi kumakain ng mga calorie mismo."
@@ -1814,7 +1814,7 @@
       "Isang hagdan",
       "Isang bakod",
       "Isang tulay",
-      "Isang hagdanan"
+      "Isang bentilador sa kisame"
     ],
     "correctAnswer": "Isang hagdan",
     "explanation": "Ang mga hagdan ay nagbibigay ng patayong access na hakbang sa pamamagitan ng mga magkakalayong baitang."
@@ -1840,7 +1840,7 @@
       "Isang kalendaryo",
       "Isang pahayagan",
       "Isang nobela",
-      "Isang diaryo"
+      "Isang globo"
     ],
     "correctAnswer": "Isang kalendaryo",
     "explanation": "Ang mga wall calendar ay sumusubaybay sa mga buwan at araw sa buong taon ng kalendaryong solar."
@@ -1866,7 +1866,7 @@
       "Isang wallet na gawa sa balat",
       "Isang backpack",
       "Isang maleta",
-      "Isang pitaka"
+      "Isang pamut-s ngipin"
     ],
     "correctAnswer": "Isang wallet na gawa sa balat",
     "explanation": "Inaayos ng mga wallet ang mga perang papel at mga dokumento ng pagkakakilanlan sa mga folio na kasya sa bulsa."
@@ -1890,9 +1890,9 @@
     "question": "Anong maliit na metal na bibig na humuhuni ng matulis sa isang palakasan kapag pinapahing ng isang referee?",
     "options": [
       "Isang pito",
-      "Isang plawta",
+      "Isang kamera",
       "Isang trompeta",
-      "Isang corno"
+      "Isang kutsara ng sopas"
     ],
     "correctAnswer": "Isang pito",
     "explanation": "Lumilikha ang mga pito ng matalim na acoustic standing waves kapag ang hangin ay umuuga sa loob ng kanilang silid."
@@ -1944,7 +1944,7 @@
       "Isang malambot na unan",
       "Isang kumot",
       "Isang punda ng kama",
-      "Isang banig"
+      "Isang hagdan"
     ],
     "correctAnswer": "Isang malambot na unan",
     "explanation": "Nagbibigay ang mga unan ng suporta sa cervikal sa ilalim ng bungo habang nakahiga sa pagtulog."

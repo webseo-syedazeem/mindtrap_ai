@@ -11029,13 +11029,13 @@ List<PuzzleLevel> buildMindTrapPuzzleBank() {
     ),
     const PuzzleLevel(
       question: 'What has to be broken before you can ever use it?',
-      options: ['An egg', 'A nut', 'A glowstick', 'A bottle'],
+      options: ['An egg', 'A spoon', 'A book', 'A bottle'],
       correctAnswer: 'An egg',
       explanation: 'An eggshell must be broken to cook or bake with it.',
     ),
     const PuzzleLevel(
       question: 'I am tall when I am young, and short when I am old. What am I?',
-      options: ['A candle', 'A pencil', 'A tree', 'A human'],
+      options: ['A candle', 'A building', 'A tree', 'A human'],
       correctAnswer: 'A candle',
       explanation: 'A candle melts down and gets shorter as it burns over time.',
     ),
@@ -15466,7 +15466,7 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
                       selectedAnswer: 'Time ran out',
                       correctAnswer: currentLevel.correctAnswer,
                       isExiting: isDismissingWrongAnswerPage,
-                      continueLabel: widget.isStageMode ? 'Try Again' : 'Continue',
+                      continueLabel: widget.isStageMode ? tr('try_again') : tr('continue'),
                       onContinue: dismissWrongAnswerPageThenAdvance,
                       onBackToHome: () {
                         Navigator.of(context).popUntil((route) => route.isFirst);
@@ -15478,7 +15478,7 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
                       correctAnswer: currentLevel.correctAnswer,
                       explanation: getCorrectAnswerExplanation(currentLevel),
                       isExiting: isDismissingWrongAnswerPage,
-                      continueLabel: widget.isStageMode ? 'Try Again' : 'Continue',
+                      continueLabel: widget.isStageMode ? tr('try_again') : tr('continue'),
                       onContinue: dismissWrongAnswerPageThenAdvance,
                       onBackToHome: () {
                         Navigator.of(context).popUntil((route) => route.isFirst);
@@ -19056,6 +19056,18 @@ class WrongScreenCoinPill extends StatelessWidget {
   }
 }
 
+/// Makes the answer card fill its half of the row. The default
+/// [AnimatedSwitcher] layout shrinks it to the width of its own text.
+Widget _fillAnswerCardSlot(
+  Widget? currentChild,
+  List<Widget> previousChildren,
+) {
+  return Stack(
+    fit: StackFit.expand,
+    children: [...previousChildren, ?currentChild],
+  );
+}
+
 class LockedAnswerChoiceCard extends StatelessWidget {
   const LockedAnswerChoiceCard({
     super.key,
@@ -19111,8 +19123,6 @@ class LockedAnswerChoiceCard extends StatelessWidget {
               const SizedBox(height: 6),
               Text(
                 label,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   color: Color(0xFFB45309),
@@ -19278,8 +19288,8 @@ class RevealAnswerCoinCard extends StatelessWidget {
                     Flexible(
                       child: Text(
                         tr('reveal_right_answer'),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
+                        maxLines: 2,
+                        textAlign: TextAlign.center,
                         style: const TextStyle(
                           fontSize: 15.5,
                           fontWeight: FontWeight.w900,
@@ -19482,6 +19492,7 @@ class _WrongAnswerScreenState extends State<WrongAnswerScreen> {
                                     duration: const Duration(milliseconds: 380),
                                     switchInCurve: Curves.easeOutBack,
                                     switchOutCurve: Curves.easeInCubic,
+                                    layoutBuilder: _fillAnswerCardSlot,
                                     child: _isAnswerRevealed
                                         ? WrongAnswerChoiceCard(
                                             key: const ValueKey('revealed'),
@@ -19761,6 +19772,7 @@ class _TimeOutScreenState extends State<TimeOutScreen> {
                                     duration: const Duration(milliseconds: 380),
                                     switchInCurve: Curves.easeOutBack,
                                     switchOutCurve: Curves.easeInCubic,
+                                    layoutBuilder: _fillAnswerCardSlot,
                                     child: _isAnswerRevealed
                                         ? WrongAnswerChoiceCard(
                                             key: const ValueKey('timeout_revealed'),
@@ -20073,8 +20085,6 @@ class WrongAnswerChoiceCard extends StatelessWidget {
           const SizedBox(height: 6),
           Text(
             label,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
             textAlign: TextAlign.center,
             style: TextStyle(
               color: accentColor,

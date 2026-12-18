@@ -96,8 +96,8 @@
     "question": "What is always in front of you but cannot be seen?",
     "options": [
       "The future",
-      "Air",
-      "Your nose",
+      "A mirror",
+      "Your coat",
       "Darkness"
     ],
     "correctAnswer": "The future",
@@ -136,8 +136,8 @@
     "options": [
       "Your age",
       "A kite",
-      "A balloon",
-      "Smoke"
+      "An airplane",
+      "An elevator"
     ],
     "correctAnswer": "Your age",
     "explanation": "Your age only increases with each passing year."
@@ -149,8 +149,8 @@
     "options": [
       "He was bald",
       "He ran fast",
-      "He wore a hood",
-      "It was mist"
+      "It was midnight",
+      "The street was deserted"
     ],
     "correctAnswer": "He was bald",
     "explanation": "He had no hair on his head to get wet."
@@ -161,8 +161,8 @@
     "question": "What has a neck but no head?",
     "options": [
       "A bottle",
-      "A guitar",
-      "A shirt",
+      "A horse",
+      "A giraffe",
       "A snake"
     ],
     "correctAnswer": "A bottle",
@@ -174,9 +174,9 @@
     "question": "What has a thumb and four fingers, but is not alive?",
     "options": [
       "A glove",
-      "A robot",
-      "A mannequin",
-      "A skeleton"
+      "A wedding ring",
+      "A wristwatch",
+      "A cooking pot"
     ],
     "correctAnswer": "A glove",
     "explanation": "A glove has five finger slots but is an inanimate clothing item."
@@ -187,9 +187,9 @@
     "question": "What has many teeth, but cannot bite?",
     "options": [
       "A comb",
-      "A saw",
-      "A zipper",
-      "A gear"
+      "A shark",
+      "A dog",
+      "A beaver"
     ],
     "correctAnswer": "A comb",
     "explanation": "A hair comb has teeth designed for styling, not biting."
@@ -214,7 +214,7 @@
     "options": [
       "A mirror",
       "A camera",
-      "A pond",
+      "A blanket",
       "A shadow"
     ],
     "correctAnswer": "A mirror",
@@ -226,9 +226,9 @@
     "question": "What has one eye, but cannot see anything?",
     "options": [
       "A sewing needle",
-      "A storm",
-      "A potato",
-      "A camera"
+      "An owl",
+      "A goldfish",
+      "A dog"
     ],
     "correctAnswer": "A sewing needle",
     "explanation": "The eye of a needle is the opening for threading."
@@ -254,7 +254,7 @@
       "A table",
       "A horse",
       "A baby",
-      "A chair"
+      "A dog"
     ],
     "correctAnswer": "A table",
     "explanation": "Tables have four wooden or metal legs for support, but cannot walk."
@@ -293,7 +293,7 @@
       "Fire",
       "A sponge",
       "A desert plant",
-      "An engine"
+      "A goldfish"
     ],
     "correctAnswer": "Fire",
     "explanation": "Combustion consumes fuel and oxygen, but water extinguishes the flame."
@@ -317,7 +317,7 @@
     "question": "What has black and white keys that cannot open any door locks?",
     "options": [
       "A piano",
-      "A keyboard",
+      "A trumpet",
       "A map",
       "A safe"
     ],
@@ -358,7 +358,7 @@
       "A flight of stairs",
       "An elevator",
       "A swing",
-      "A ladder"
+      "An airplane"
     ],
     "correctAnswer": "A flight of stairs",
     "explanation": "Stairs lead up and down between building levels while remaining stationary."
@@ -369,7 +369,7 @@
     "question": "What flies high without wings and cries without having eyes?",
     "options": [
       "A cloud",
-      "The wind",
+      "A kite",
       "Smoke",
       "An airplane"
     ],
@@ -384,7 +384,7 @@
       "A bar of soap",
       "A sponge",
       "A towel",
-      "An ice cube"
+      "A soup spoon"
     ],
     "correctAnswer": "A bar of soap",
     "explanation": "Soap dissolves into lather as it is used to wash."
@@ -395,8 +395,8 @@
     "question": "What can fill an entire room completely without taking up any space?",
     "options": [
       "Light",
-      "Air",
-      "Sound",
+      "A playing card",
+      "A blanket",
       "Furniture"
     ],
     "correctAnswer": "Light",
@@ -408,9 +408,9 @@
     "question": "What has branches across towns, but no trunk, leaves, or fruit?",
     "options": [
       "A bank",
-      "A river",
+      "A lighthouse",
       "A tree",
-      "A railway"
+      "A bridge"
     ],
     "correctAnswer": "A bank",
     "explanation": "Financial institutions have branch offices rather than plant foliage."
@@ -434,7 +434,7 @@
     "question": "What building contains the highest number of stories in any city?",
     "options": [
       "A public library",
-      "A skyscraper",
+      "A lighthouse",
       "A hospital",
       "A university"
     ],
@@ -499,7 +499,7 @@
     "question": "What culinary vegetable has a heart that never beats?",
     "options": [
       "An artichoke",
-      "A cabbage",
+      "Rice grain",
       "A cucumber",
       "A radish"
     ],
@@ -514,7 +514,7 @@
       "Silence",
       "A bubble",
       "Fine crystal",
-      "A secret"
+      "A twig"
     ],
     "correctAnswer": "Silence",
     "explanation": "Uttering any vocalization disrupts quiet silence."
@@ -566,7 +566,7 @@
       "A piano",
       "An accordion",
       "A harp",
-      "A harpsichord"
+      "A trumpet"
     ],
     "correctAnswer": "A piano",
     "explanation": "A modern acoustic piano has 52 white and 36 black keys."
@@ -683,7 +683,7 @@
       "A cockroach",
       "An ant",
       "A beetle",
-      "A termite"
+      "A butterfly"
     ],
     "correctAnswer": "A cockroach",
     "explanation": "Cockroaches have open circulatory systems and breathe through abdominal pores."
@@ -721,8 +721,8 @@
     "options": [
       "An ostrich",
       "An eagle",
-      "An owl",
-      "A vulture"
+      "A penguin",
+      "A kingfisher"
     ],
     "correctAnswer": "An ostrich",
     "explanation": "An ostrich has two-inch eyes that each weigh more than its forty-gram brain."
@@ -733,7 +733,7 @@
     "question": "Which semi-aquatic Australian mammal lays leathery eggs instead of giving live birth?",
     "options": [
       "A platypus",
-      "An echidna",
+      "A kangaroo",
       "A beaver",
       "An otter"
     ],
@@ -746,7 +746,7 @@
     "question": "Which tree-climbing mammal has epidermal fingerprint ridges that closely match human prints?",
     "options": [
       "A koala",
-      "A chimpanzee",
+      "A kangaroo",
       "A lemur",
       "A sloth"
     ],
@@ -759,9 +759,9 @@
     "question": "Which gelatinous sea creature thrives with ninety-five percent water and no centralized brain?",
     "options": [
       "A jellyfish",
-      "A sea anemone",
-      "A sea urchin",
-      "A coral"
+      "A dolphin",
+      "A seal",
+      "A crab"
     ],
     "correctAnswer": "A jellyfish",
     "explanation": "Jellyfish coordinate muscle contractions via a radial nerve ring rather than a brain."
@@ -787,7 +787,7 @@
       "A frog",
       "A lizard",
       "A gecko",
-      "A salamander"
+      "An owl"
     ],
     "correctAnswer": "A frog",
     "explanation": "Frogs rarely swallow drinking water; they absorb hydration cutaneously."
@@ -837,8 +837,8 @@
     "question": "Which industrious pollinating insect possesses five eyes: two large compound eyes and three dorsal ocelli?",
     "options": [
       "A honeybee",
-      "A dragonfly",
-      "A housefly",
+      "A beetle",
+      "A desert snail",
       "A butterfly"
     ],
     "correctAnswer": "A honeybee",
@@ -865,7 +865,7 @@
       "White",
       "Yellow",
       "Sky blue",
-      "Silver"
+      "Pale orange"
     ],
     "correctAnswer": "White",
     "explanation": "Pure white surfaces reflect nearly all visible wavelengths, giving them high albedo."
@@ -1383,7 +1383,7 @@
     "question": "How can you drop a fragile raw chicken egg onto a solid concrete floor from five feet up without cracking it?",
     "options": [
       "Concrete floors do not crack from a dropped egg",
-      "Drop it onto a sponge",
+      "Melt the pavement",
       "Boil the egg first",
       "Freeze the floor"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Three adult friends walk down a city street in torrential rain under a small single umbrella, yet none gets wet. How?",
     "options": [
       "It was not raining at the time",
-      "They wore rain slickers",
-      "They ran inside a taxi",
+      "It was midnight",
+      "The street was deserted",
       "They walked very fast"
     ],
     "correctAnswer": "It was not raining at the time",
@@ -1424,7 +1424,7 @@
       "The boy's mother",
       "His grandfather",
       "His uncle",
-      "A step-parent"
+      "A baby"
     ],
     "correctAnswer": "The boy's mother",
     "explanation": "The surgeon is the boy's biological mother."
@@ -1474,9 +1474,9 @@
     "question": "A pedestrian dressed entirely in black walks along a dark road with broken streetlamps and no moonlight. A car speeding with headlights off stops right in time. How did the driver see him?",
     "options": [
       "It was broad daylight",
-      "The driver wore night goggles",
-      "A lightning strike lit the road",
-      "The pedestrian wore reflector shoes"
+      "He was bald",
+      "He ran fast",
+      "The street was deserted"
     ],
     "correctAnswer": "It was broad daylight",
     "explanation": "The riddle mentions no moon and broken streetlamps, but it was daytime when sunlight illuminates everything."
@@ -1643,9 +1643,9 @@
     "question": "What household tool sweeps dust across floors all day and rests in the corner at night?",
     "options": [
       "A straw broom",
-      "A vacuum cleaner",
+      "A hammer",
       "A dustpan",
-      "A floor mop"
+      "A ladder"
     ],
     "correctAnswer": "A straw broom",
     "explanation": "A broom cleans dust and is traditionally stored upright in a room corner."
@@ -1657,7 +1657,7 @@
     "options": [
       "An envelope",
       "An engine",
-      "An eye",
+      "An elephant",
       "An elite"
     ],
     "correctAnswer": "An envelope",
@@ -1697,7 +1697,7 @@
       "A pair of scissors",
       "A wood axe",
       "A chef knife",
-      "A hedge clipper"
+      "A hammer"
     ],
     "correctAnswer": "A pair of scissors",
     "explanation": "Scissors use two crossing shear blades pivoting around a central screw."
@@ -1736,7 +1736,7 @@
       "A camera",
       "A telescope",
       "A microscope",
-      "A binoculars"
+      "A wristwatch"
     ],
     "correctAnswer": "A camera",
     "explanation": "Cameras focus light onto sensors or film to capture photographic still images."
@@ -1775,7 +1775,7 @@
       "A ceramic plate",
       "A cooking pot",
       "A soup spoon",
-      "A dinner table"
+      "A butter knife"
     ],
     "correctAnswer": "A ceramic plate",
     "explanation": "Plates hold food for human dining without consuming calories themselves."
@@ -1814,7 +1814,7 @@
       "A ladder",
       "A fence",
       "A bridge",
-      "A staircase"
+      "A ceiling fan"
     ],
     "correctAnswer": "A ladder",
     "explanation": "Ladders provide vertical step access across heights via spaced rungs."
@@ -1840,7 +1840,7 @@
       "A calendar",
       "A newspaper",
       "A novel",
-      "A diary"
+      "A globe"
     ],
     "correctAnswer": "A calendar",
     "explanation": "Wall calendars track months and days across the solar calendar year."
@@ -1866,7 +1866,7 @@
       "A leather wallet",
       "A backpack",
       "A suitcase",
-      "A purse"
+      "A toothpick"
     ],
     "correctAnswer": "A leather wallet",
     "explanation": "Wallets organize currency notes and identity credentials in pocket-sized folios."
@@ -1890,9 +1890,9 @@
     "question": "What small metal mouthpiece shrieks piercingly across a sports field when blown by a referee?",
     "options": [
       "A whistle",
-      "A flute",
+      "A camera",
       "A trumpet",
-      "A horn"
+      "A soup spoon"
     ],
     "correctAnswer": "A whistle",
     "explanation": "Whistles create sharp acoustic standing waves when air vibrates inside their chamber."
@@ -1944,7 +1944,7 @@
       "A soft pillow",
       "A blanket",
       "A bedsheet",
-      "A rug"
+      "A ladder"
     ],
     "correctAnswer": "A soft pillow",
     "explanation": "Pillows provide cervical support beneath the skull during recumbent sleep."

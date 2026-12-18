@@ -96,8 +96,8 @@
     "question": "Qu'est-ce qui est toujours devant vous mais que vous ne pouvez pas voir ?",
     "options": [
       "Le futur",
-      "L'air",
-      "Votre nez",
+      "Un miroir",
+      "Votre manteau",
       "Les ténèbres"
     ],
     "correctAnswer": "Le futur",
@@ -136,8 +136,8 @@
     "options": [
       "Votre âge",
       "Un cerf-volant",
-      "Un ballon",
-      "De la fumée"
+      "Un avion",
+      "Un ascenseur"
     ],
     "correctAnswer": "Votre âge",
     "explanation": "Votre âge ne fait qu'augmenter avec chaque année qui passe."
@@ -149,8 +149,8 @@
     "options": [
       "Il était chauve",
       "Il courait vite",
-      "Il portait une capuche",
-      "C'était de la brume"
+      "Il était minuit",
+      "La rue était déserte"
     ],
     "correctAnswer": "Il était chauve",
     "explanation": "Il n'avait pas de cheveux sur la tête pour se mouiller."
@@ -161,8 +161,8 @@
     "question": "Qu'est-ce qui a un cou mais pas de tête ?",
     "options": [
       "Une bouteille",
-      "Une guitare",
-      "Une chemise",
+      "Un cheval",
+      "Une girafe",
       "Un serpent"
     ],
     "correctAnswer": "Une bouteille",
@@ -174,9 +174,9 @@
     "question": "Qu'est-ce qui a un pouce et quatre doigts, mais n'est pas vivant ?",
     "options": [
       "Un gant",
-      "Un robot",
-      "Un mannequin",
-      "Un squelette"
+      "Une bague de mariage",
+      "Une montre-bracelet",
+      "Une casserole"
     ],
     "correctAnswer": "Un gant",
     "explanation": "Un gant a cinq emplacements pour les doigts mais est un vêtement inanimé."
@@ -187,9 +187,9 @@
     "question": "Qu'est-ce qui a beaucoup de dents, mais ne peut pas mordre ?",
     "options": [
       "Un peigne",
-      "Une scie",
-      "Une fermeture éclair",
-      "Un engrenage"
+      "Un requin",
+      "Un chien",
+      "Un castor"
     ],
     "correctAnswer": "Un peigne",
     "explanation": "Un peigne à cheveux a des dents conçues pour coiffer, pas pour mordre."
@@ -214,7 +214,7 @@
     "options": [
       "Un miroir",
       "Un appareil photo",
-      "Un étang",
+      "Une couverture",
       "Une ombre"
     ],
     "correctAnswer": "Un miroir",
@@ -226,9 +226,9 @@
     "question": "Qu'est-ce qui a un œil, mais ne peut rien voir ?",
     "options": [
       "Une aiguille à coudre",
-      "Une tempête",
-      "Une pomme de terre",
-      "Un appareil photo"
+      "Une chouette",
+      "Un poisson rouge",
+      "Un chien"
     ],
     "correctAnswer": "Une aiguille à coudre",
     "explanation": "Le chas d'une aiguille est l'ouverture pour enfiler."
@@ -254,7 +254,7 @@
       "Une table",
       "Un cheval",
       "Un bébé",
-      "Une chaise"
+      "Un chien"
     ],
     "correctAnswer": "Une table",
     "explanation": "Les tables ont quatre pieds en bois ou en métal pour le support, mais ne peuvent pas marcher."
@@ -293,7 +293,7 @@
       "Le feu",
       "Une éponge",
       "Une plante du désert",
-      "Un moteur"
+      "Un poisson rouge"
     ],
     "correctAnswer": "Le feu",
     "explanation": "La combustion consomme du carburant et de l'oxygène, mais l'eau éteint la flamme."
@@ -317,7 +317,7 @@
     "question": "Qu'est-ce qui a des touches noires et blanches mais ne peut ouvrir aucune serrure ?",
     "options": [
       "Un piano",
-      "Un clavier",
+      "Une trompette",
       "Une carte",
       "Un coffre-fort"
     ],
@@ -358,7 +358,7 @@
       "Un escalier",
       "Un ascenseur",
       "Une balançoire",
-      "Une échelle"
+      "Un avion"
     ],
     "correctAnswer": "Un escalier",
     "explanation": "Les escaliers montent et descendent entre les niveaux d'un bâtiment tout en restant immobiles."
@@ -369,7 +369,7 @@
     "question": "Qu'est-ce qui vole haut sans ailes et pleure sans avoir d'yeux ?",
     "options": [
       "Un nuage",
-      "Le vent",
+      "Un cerf-volant",
       "La fumée",
       "Un avion"
     ],
@@ -384,7 +384,7 @@
       "Un savon",
       "Une éponge",
       "Une serviette",
-      "Un glaçon"
+      "Une cuillère à soupe"
     ],
     "correctAnswer": "Un savon",
     "explanation": "Le savon se dissout en mousse lorsqu'il est utilisé pour se laver."
@@ -395,8 +395,8 @@
     "question": "Qu'est-ce qui peut remplir complètement une pièce sans prendre de place ?",
     "options": [
       "Lumière",
-      "Air",
-      "Son",
+      "Une carte à jouer",
+      "Une couverture",
       "Meubles"
     ],
     "correctAnswer": "Lumière",
@@ -408,9 +408,9 @@
     "question": "Qu'est-ce qui a des branches à travers les villes, mais pas de tronc, de feuilles ou de fruits ?",
     "options": [
       "Une banque",
-      "Une rivière",
+      "Un phare",
       "Un arbre",
-      "Un chemin de fer"
+      "Un pont"
     ],
     "correctAnswer": "Une banque",
     "explanation": "Les institutions financières ont des agences plutôt que du feuillage d'usine."
@@ -434,7 +434,7 @@
     "question": "Quel bâtiment contient le plus grand nombre d'étages dans n'importe quelle ville ?",
     "options": [
       "Une bibliothèque publique",
-      "Un gratte-ciel",
+      "Un phare",
       "Un hôpital",
       "Une université"
     ],
@@ -472,12 +472,12 @@
     "difficulty": "easy",
     "question": "Quel mot anglais devient plus court lorsque vous lui ajoutez deux lettres ?",
     "options": [
-      "Court",
-      "Petit",
-      "Minuscule",
-      "Bref"
+      "Short",
+      "Small",
+      "Tiny",
+      "Brief"
     ],
-    "correctAnswer": "Court",
+    "correctAnswer": "Short",
     "explanation": "Ajouter 'er' à 'Court' forme le mot comparatif 'Courter'."
   },
   {
@@ -499,7 +499,7 @@
     "question": "Quel légume culinaire a un cœur qui ne bat jamais ?",
     "options": [
       "Un artichaut",
-      "Un chou",
+      "Grain de riz",
       "Un concombre",
       "Un radis"
     ],
@@ -514,7 +514,7 @@
       "Le silence",
       "Une bulle",
       "Du cristal fin",
-      "Un secret"
+      "Une brindille"
     ],
     "correctAnswer": "Le silence",
     "explanation": "Prononcer n'importe quelle vocalisation perturbe le silence tranquille."
@@ -566,7 +566,7 @@
       "Un piano",
       "Un accordéon",
       "Une harpe",
-      "Un clavecin"
+      "Une trompette"
     ],
     "correctAnswer": "Un piano",
     "explanation": "Un piano acoustique moderne possède 52 touches blanches et 36 touches noires."
@@ -683,7 +683,7 @@
       "Un cafard",
       "Une fourmi",
       "Un scarabée",
-      "Une termite"
+      "Un papillon"
     ],
     "correctAnswer": "Un cafard",
     "explanation": "Les cafards ont des systèmes circulatoires ouverts et respirent par des pores abdominaux."
@@ -721,8 +721,8 @@
     "options": [
       "Une autruche",
       "Un aigle",
-      "Une chouette",
-      "Un vautour"
+      "Un pingouin",
+      "Un martin-pêcheur"
     ],
     "correctAnswer": "Une autruche",
     "explanation": "Une autruche a des yeux de cinq centimètres qui pèsent chacun plus que son cerveau de quarante grammes."
@@ -733,7 +733,7 @@
     "question": "Quel mammifère semi-aquatique australien pond des œufs coriaces au lieu de donner naissance à des petits vivants ?",
     "options": [
       "Un ornithorynque",
-      "Un échidné",
+      "Un kangourou",
       "Un castor",
       "Une loutre"
     ],
@@ -746,7 +746,7 @@
     "question": "Quel mammifère grimpeur d'arbres possède des crêtes épidermiques des empreintes digitales qui ressemblent étroitement à celles des humains ?",
     "options": [
       "Un koala",
-      "Un chimpanzé",
+      "Un kangourou",
       "Un lémurien",
       "Un paresseux"
     ],
@@ -759,9 +759,9 @@
     "question": "Quelle créature marine gélatineuse prospère avec quatre-vingt-quinze pour cent d'eau et sans cerveau centralisé ?",
     "options": [
       "Une méduse",
-      "Une anémone de mer",
-      "Un oursin",
-      "Un corail"
+      "Un dauphin",
+      "Un phoque",
+      "Un crabe"
     ],
     "correctAnswer": "Une méduse",
     "explanation": "Les méduses coordonnent les contractions musculaires via un anneau nerveux radial plutôt qu'un cerveau."
@@ -787,7 +787,7 @@
       "Une grenouille",
       "Un lézard",
       "Un gecko",
-      "Une salamandre"
+      "Une chouette"
     ],
     "correctAnswer": "Une grenouille",
     "explanation": "Les grenouilles avalent rarement l'eau potable ; elles absorbent l'hydratation par la peau."
@@ -837,8 +837,8 @@
     "question": "Quel insecte pollinisateur industrieux possède cinq yeux : deux grands yeux composés et trois ocelles dorsaux ?",
     "options": [
       "Une abeille",
-      "Une libellule",
-      "Une mouche domestique",
+      "Un scarabée",
+      "Un escargot du désert",
       "Un papillon"
     ],
     "correctAnswer": "Une abeille",
@@ -865,7 +865,7 @@
       "Blanc",
       "Jaune",
       "Bleu ciel",
-      "Argent"
+      "Orange pâle"
     ],
     "correctAnswer": "Blanc",
     "explanation": "Les surfaces blanc pur reflètent presque toutes les longueurs d'onde visibles, leur donnant un albédo élevé."
@@ -1383,7 +1383,7 @@
     "question": "Comment pouvez-vous laisser tomber un œuf de poule cru fragile sur un sol en béton solide depuis cinq pieds sans le casser ?",
     "options": [
       "Les sols en béton ne se cassent pas à cause d'un œuf tombé",
-      "Laissez-le tomber sur une éponge",
+      "Faire fondre le revêtement",
       "Faites bouillir l'œuf d'abord",
       "Congelez le sol"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Trois amis adultes marchent dans une rue de la ville sous une pluie torrentielle avec un petit parapluie unique, et pourtant aucun ne se mouille. Comment ?",
     "options": [
       "Il ne pleuvait pas à ce moment-là",
-      "Ils portaient des imperméables",
-      "Ils sont entrés rapidement dans un taxi",
+      "Il était minuit",
+      "La rue était déserte",
       "Ils marchaien't très vite"
     ],
     "correctAnswer": "Il ne pleuvait pas à ce moment-là",
@@ -1424,7 +1424,7 @@
       "La mère du garçon",
       "Son grand-père",
       "Son oncle",
-      "Un beau-parent"
+      "Un bébé"
     ],
     "correctAnswer": "La mère du garçon",
     "explanation": "Le chirurgien est la mère biologique du garçon."
@@ -1474,9 +1474,9 @@
     "question": "Un piéton vêtu entièrement de noir marche le long d'une route sombre avec des lampadaires cassés et sans lumière de lune. Une voiture roulant à grande vitesse sans phares s'arrête juste à temps. Comment le conducteur l'a-t-il vu ?",
     "options": [
       "C'était en plein jour",
-      "Le conducteur portait des lunettes de vision nocturne",
-      "Un éclair a illuminé la route",
-      "Le piéton portait des chaussures réfléchissantes"
+      "Il était chauve",
+      "Il courait vite",
+      "La rue était déserte"
     ],
     "correctAnswer": "C'était en plein jour",
     "explanation": "L'énigme ne mentionne pas de lune et de lampadaires cassés, mais c'était le jour quand la lumière du soleil éclaire tout."
@@ -1643,9 +1643,9 @@
     "question": "Quel outil ménager balaie la poussière sur les sols toute la journée et se repose dans le coin la nuit ?",
     "options": [
       "Un balai en paille",
-      "Un aspirateur",
+      "Un marteau",
       "Une pelle à poussière",
-      "Une serpillière"
+      "Une échelle"
     ],
     "correctAnswer": "Un balai en paille",
     "explanation": "Un balai nettoie la poussière et est traditionnellement rangé debout dans un coin de la pièce."
@@ -1657,7 +1657,7 @@
     "options": [
       "Une enveloppe",
       "Un moteur",
-      "Un œil",
+      "Un éléphant",
       "Une élite"
     ],
     "correctAnswer": "Une enveloppe",
@@ -1697,7 +1697,7 @@
       "Une paire de ciseaux",
       "Une hache en bois",
       "Un couteau de chef",
-      "Un taille-haie"
+      "Un marteau"
     ],
     "correctAnswer": "Une paire de ciseaux",
     "explanation": "Les ciseaux utilisent deux lames croisées pivotant autour d'une vis centrale."
@@ -1736,7 +1736,7 @@
       "Un appareil photo",
       "Un télescope",
       "Un microscope",
-      "Des jumelles"
+      "Une montre-bracelet"
     ],
     "correctAnswer": "Un appareil photo",
     "explanation": "Les appareils photo concentrent la lumière sur des capteurs ou du film pour capturer des images fixes photographiques."
@@ -1775,7 +1775,7 @@
       "Une assiette en céramique",
       "Une casserole",
       "Une cuillère à soupe",
-      "Une table à manger"
+      "Un couteau à beurre"
     ],
     "correctAnswer": "Une assiette en céramique",
     "explanation": "Les assiettes contiennent de la nourriture pour le repas des humains sans consommer elles-mêmes de calories."
@@ -1814,7 +1814,7 @@
       "Une échelle",
       "Une clôture",
       "Un pont",
-      "Un escalier"
+      "Un ventilateur de plafond"
     ],
     "correctAnswer": "Une échelle",
     "explanation": "Les échelles permettent un accès vertical aux hauteurs grâce à des échelons espacés."
@@ -1840,7 +1840,7 @@
       "Un calendrier",
       "Un journal",
       "Un roman",
-      "Un journal intime"
+      "Un globe"
     ],
     "correctAnswer": "Un calendrier",
     "explanation": "Les calendriers muraux suivent les mois et les jours tout au long de l'année solaire."
@@ -1866,7 +1866,7 @@
       "Un portefeuille en cuir",
       "Un sac à dos",
       "Une valise",
-      "Un sac à main"
+      "Un cure-dent"
     ],
     "correctAnswer": "Un portefeuille en cuir",
     "explanation": "Les portefeuilles organisent les billets de banque et les pièces d'identité dans des folios de taille poche."
@@ -1890,9 +1890,9 @@
     "question": "Quel petit embout métallique pousse un cri perçant à travers un terrain de sport lorsqu'il est soufflé par un arbitre ?",
     "options": [
       "Un sifflet",
-      "Une flûte",
+      "Un appareil photo",
       "Une trompette",
-      "Un cor"
+      "Une cuillère à soupe"
     ],
     "correctAnswer": "Un sifflet",
     "explanation": "Les sifflets créent des ondes stationnaires acoustiques aiguës lorsque l'air vibre à l'intérieur de leur chambre."
@@ -1944,7 +1944,7 @@
       "Un oreiller doux",
       "Une couverture",
       "Un drap",
-      "Un tapis"
+      "Une échelle"
     ],
     "correctAnswer": "Un oreiller doux",
     "explanation": "Les oreillers offrent un soutien cervical sous le crâne pendant le sommeil en position allongée."

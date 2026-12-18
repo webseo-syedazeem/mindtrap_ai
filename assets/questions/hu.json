@@ -96,8 +96,8 @@
     "question": "Mi van mindig előtted, de nem látható?",
     "options": [
       "A jövő",
-      "Levegő",
-      "Az orrod",
+      "Egy tükör",
+      "A kabátod",
       "A sötétség"
     ],
     "correctAnswer": "A jövő",
@@ -136,8 +136,8 @@
     "options": [
       "A te korod",
       "Egy papírsárkány",
-      "Egy léggömb",
-      "Füst"
+      "Egy repülőgép",
+      "Egy lift"
     ],
     "correctAnswer": "A te korod",
     "explanation": "A te korod minden évvel csak növekszik."
@@ -149,8 +149,8 @@
     "options": [
       "Ő kopasz volt",
       "Gyorsan futott",
-      "Kapucnit viselt",
-      "Köd volt"
+      "Éjfél volt",
+      "Az utca elhagyatott volt"
     ],
     "correctAnswer": "Ő kopasz volt",
     "explanation": "Nem volt haja a fején, hogy elázzon."
@@ -161,8 +161,8 @@
     "question": "Mi az, aminek nyaka van, de feje nincs?",
     "options": [
       "Egy üveg",
-      "Egy gitár",
-      "Egy ing",
+      "Egy ló",
+      "Egy zsiráf",
       "Egy kígyó"
     ],
     "correctAnswer": "Egy üveg",
@@ -174,9 +174,9 @@
     "question": "Mi az, aminek van hüvelykujja és négy ujja, de nem élő?",
     "options": [
       "Egy kesztyű",
-      "Egy robot",
-      "Egy bábu",
-      "Egy csontváz"
+      "Egy eljegyzési gyűrű",
+      "Csuklós óra",
+      "Egy főzőedény"
     ],
     "correctAnswer": "Egy kesztyű",
     "explanation": "A kesztyűnek öt ujjhelye van, de élettelen ruhadarab."
@@ -187,9 +187,9 @@
     "question": "Mi az, aminek sok foga van, de nem tud harapni?",
     "options": [
       "Egy fésű",
-      "Egy fűrész",
-      "Egy cipzár",
-      "Egy fogaskerék"
+      "Cápa",
+      "Egy kutya",
+      "Egy hód"
     ],
     "correctAnswer": "Egy fésű",
     "explanation": "A hajkefének vannak fogaik, amelyek a formázásra szolgálnak, nem harapásra."
@@ -214,7 +214,7 @@
     "options": [
       "Egy tükör",
       "Egy fényképezőgép",
-      "Egy tó",
+      "Egy takaró",
       "Egy árnyék"
     ],
     "correctAnswer": "Egy tükör",
@@ -226,9 +226,9 @@
     "question": "Mi az, aminek van egy szeme, de semmit sem lát?",
     "options": [
       "Egy varrótű",
-      "Egy vihar",
-      "Egy krumpli",
-      "Egy fényképezőgép"
+      "Bagoly",
+      "Aranyhal",
+      "Egy kutya"
     ],
     "correctAnswer": "Egy varrótű",
     "explanation": "A tű szeme a befűzéshez szükséges nyílás."
@@ -254,7 +254,7 @@
       "Egy asztal",
       "Egy ló",
       "Egy baba",
-      "Egy szék"
+      "Egy kutya"
     ],
     "correctAnswer": "Egy asztal",
     "explanation": "Az asztaloknak négy fa vagy fém lábuk van a támasztékhoz, de járni nem tudnak."
@@ -293,7 +293,7 @@
       "Tűz",
       "Egy szivacs",
       "Egy sivatagi növény",
-      "Egy motor"
+      "Aranyhal"
     ],
     "correctAnswer": "Tűz",
     "explanation": "Az égés üzemanyagot és oxigént fogyaszt, de a víz eloltja a lángot."
@@ -317,7 +317,7 @@
     "question": "Mi az, aminek fekete és fehér billentyűi vannak, de nem tudnak ajtózárakat nyitni?",
     "options": [
       "Egy zongora",
-      "Egy billentyűzet",
+      "Egy trombita",
       "Egy térkép",
       "Egy széf"
     ],
@@ -358,7 +358,7 @@
       "Egy lépcsősor",
       "Egy lift",
       "Egy hinta",
-      "Egy létra"
+      "Egy repülőgép"
     ],
     "correctAnswer": "Egy lépcsősor",
     "explanation": "A lépcsők az épületek szintjei között vezetnek fel és le, miközben mozdulatlanok maradnak."
@@ -369,7 +369,7 @@
     "question": "Mi repül magasan szárnyak nélkül és sír szemet nélkül?",
     "options": [
       "Egy felhő",
-      "A szél",
+      "Egy papírsárkány",
       "A füst",
       "Egy repülőgép"
     ],
@@ -384,7 +384,7 @@
       "Egy szappan",
       "Egy szivacs",
       "Egy törölköző",
-      "Egy jégkocka"
+      "Egy leveses kanál"
     ],
     "correctAnswer": "Egy szappan",
     "explanation": "A szappan habzás közben oldódik, miközben tisztálkodásra használják."
@@ -395,8 +395,8 @@
     "question": "Mi töltheti ki teljesen egy szobát anélkül, hogy bármennyi helyet foglalna?",
     "options": [
       "Fény",
-      "Levegő",
-      "Hang",
+      "Egy játékkártya",
+      "Egy takaró",
       "Bútor"
     ],
     "correctAnswer": "Fény",
@@ -408,9 +408,9 @@
     "question": "Mi rendelkezik ágakkal a városokban, de nincs törzse, levele vagy gyümölcse?",
     "options": [
       "Egy bank",
-      "Egy folyó",
+      "Egy világítótorony",
       "Egy fa",
-      "Egy vasút"
+      "Egy híd"
     ],
     "correctAnswer": "Egy bank",
     "explanation": "A pénzintézetek fiókirodákkal rendelkeznek, nem pedig növényi lombbal."
@@ -434,7 +434,7 @@
     "question": "Melyik épület tartalmazza a legtöbb emeletet bármely városban?",
     "options": [
       "Közkönyvtár",
-      "Felhőkarcoló",
+      "Egy világítótorony",
       "Kórház",
       "Egyetem"
     ],
@@ -499,7 +499,7 @@
     "question": "Melyik konyhai zöldségnek van olyan szíve, ami soha nem ver?",
     "options": [
       "Articsóka",
-      "Káposzta",
+      "Rizsszem",
       "Uborka",
       "Retek"
     ],
@@ -514,7 +514,7 @@
       "Csend",
       "Buborék",
       "Finom kristály",
-      "Titok"
+      "Egy ágat"
     ],
     "correctAnswer": "Csend",
     "explanation": "Bármilyen hangos kimondása megszakítja a csendet."
@@ -566,7 +566,7 @@
       "Egy zongora",
       "Egy harmonika",
       "Egy hárfa",
-      "Egy csembaló"
+      "Egy trombita"
     ],
     "correctAnswer": "Egy zongora",
     "explanation": "A modern akusztikus zongorának 52 fehér és 36 fekete billentyűje van."
@@ -683,7 +683,7 @@
       "Csótány",
       "Hangya",
       "Bogár",
-      "Termesz"
+      "Egy pillangó"
     ],
     "correctAnswer": "Csótány",
     "explanation": "A csótányok nyílt keringési rendszerűek és a hasi pórusokon keresztül lélegeznek."
@@ -721,8 +721,8 @@
     "options": [
       "Egy strucc",
       "Egy sas",
-      "Egy bagoly",
-      "Egy keselyű"
+      "Egy pingvin",
+      "Jégmadár"
     ],
     "correctAnswer": "Egy strucc",
     "explanation": "A struccnak két hüvelyk átmérőjű szemei vannak, amelyek egyenként nehezebbek, mint a 40 grammos agya."
@@ -733,7 +733,7 @@
     "question": "Melyik félig vízi ausztrál emlős bőrős tojásokat rak élve születés helyett?",
     "options": [
       "Kacsacsőrű emlős",
-      "Echidna",
+      "Egy kenguru",
       "Hód",
       "Vidra"
     ],
@@ -746,7 +746,7 @@
     "question": "Melyik fán mászó emlősnek vannak az emberéhez hasonló epidermális ujjlenyomat-vonala?",
     "options": [
       "Egy koala",
-      "Egy csimpánz",
+      "Egy kenguru",
       "Egy maki",
       "Egy lajhár"
     ],
@@ -759,9 +759,9 @@
     "question": "Melyik zselészerű tengeri élőlény virágzik 95%-ban vízből állva és központi agy nélkül?",
     "options": [
       "Egy medúza",
-      "Egy tengeri szivacs",
-      "Egy tengeri sün",
-      "Egy korall"
+      "Delfin",
+      "Fóka",
+      "Rák"
     ],
     "correctAnswer": "Egy medúza",
     "explanation": "A medúza az izom összehúzódásokat sugárirányú ideggyűrű segítségével koordinálja, nem pedig agy által."
@@ -787,7 +787,7 @@
       "A béka",
       "A gyík",
       "A gekkó",
-      "A szalamandra"
+      "Bagoly"
     ],
     "correctAnswer": "A béka",
     "explanation": "A békák ritkán nyelnek le ivóvizet; a hidratáltságot bőrön keresztül szívják fel."
@@ -837,8 +837,8 @@
     "question": "Melyik szorgalmas beporzó rovarnak van öt szeme: két nagy összetett szeme és három hátulsó csésze alakú szeme?",
     "options": [
       "Egy méh",
-      "Egy szitakötő",
-      "Egy házi légy",
+      "Bogár",
+      "Sivatagi csiga",
       "Egy pillangó"
     ],
     "correctAnswer": "Egy méh",
@@ -865,7 +865,7 @@
       "Fehér",
       "Sárga",
       "Égkék",
-      "Ezüst"
+      "Halvány narancs"
     ],
     "correctAnswer": "Fehér",
     "explanation": "A tiszta fehér felületek szinte az összes látható hullámhosszt visszaverik, így magas albedóval rendelkeznek."
@@ -1383,7 +1383,7 @@
     "question": "Hogyan tudsz egy törékeny nyers tyúktojást egy öt láb magasból betonpadlóra ejteni anélkül, hogy megrepedne?",
     "options": [
       "A betonpadlók nem repednek el egy leejtett tojástól",
-      "Ejtse egy szivacsra",
+      "Olvasztatom a járdát",
       "Először főzze meg a tojást",
       "Fagyassza le a padlót"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Három felnőtt barát sétál egy városi utcán zuhogó esőben egy kis esernyő alatt, mégsem áznak meg. Hogyan?",
     "options": [
       "Abban az időben nem esett az eső",
-      "Esőkabátot viseltek",
-      "Bekaptattak egy taxiba",
+      "Éjfél volt",
+      "Az utca elhagyatott volt",
       "Nagyon gyorsan sétáltak"
     ],
     "correctAnswer": "Abban az időben nem esett az eső",
@@ -1424,7 +1424,7 @@
       "A fiú anyja",
       "A nagyapja",
       "A nagybátyja",
-      "A mostoha szülő"
+      "Egy baba"
     ],
     "correctAnswer": "A fiú anyja",
     "explanation": "A sebész a fiú biológiai anyja."
@@ -1474,9 +1474,9 @@
     "question": "Egy teljesen feketében öltözött gyalogos egy sötét úton sétál, ahol a közvilágítás ki van kapcsolva és nincs holdfény. Egy autó, amely lekapcsolt fényszóróval száguld, épp időben megáll. Hogyan látta őt a sofőr?",
     "options": [
       "- Tiszta nappal volt",
-      "- A sofőr éjjellátó szemüveget viselt",
-      "- Egy villámcsapás megvilágította az utat",
-      "- A gyalogos fényvisszaverő cipőt viselt"
+      "Ő kopasz volt",
+      "Gyorsan futott",
+      "Az utca elhagyatott volt"
     ],
     "correctAnswer": "- Tiszta nappal volt",
     "explanation": "A rejtvény nem említi a holdat és a hibás utcai lámpákat, de nappal volt, amikor a napfény mindent megvilágít."
@@ -1643,9 +1643,9 @@
     "question": "Melyik háztartási eszköz söpri a port a padlón egész nap, és este a sarokban pihen?",
     "options": [
       "Egy szalmaseprű",
-      "Egy porszívó",
+      "Egy kalapács",
       "Egy szemeteslapát",
-      "Egy padlótörlő"
+      "Egy létra"
     ],
     "correctAnswer": "Egy szalmaseprű",
     "explanation": "A seprű port tisztít, és hagyományosan egy szoba sarkában függőlegesen tárolják."
@@ -1657,7 +1657,7 @@
     "options": [
       "Egy boríték",
       "Egy motor",
-      "Egy szem",
+      "Az elefánt",
       "Egy elit"
     ],
     "correctAnswer": "Egy boríték",
@@ -1697,7 +1697,7 @@
       "Egy olló",
       "Egy fejsze",
       "Egy szakácskés",
-      "Egy sövénynyíró"
+      "Egy kalapács"
     ],
     "correctAnswer": "Egy olló",
     "explanation": "Az olló két keresztben elhelyezkedő, egy központi csavar körül forgó vágópengét használ."
@@ -1736,7 +1736,7 @@
       "Egy fényképezőgép",
       "Egy teleszkóp",
       "Egy mikroszkóp",
-      "Egy távcső"
+      "Csuklós óra"
     ],
     "correctAnswer": "Egy fényképezőgép",
     "explanation": "A fényképezőgépek a fényt érzékelőkre vagy filmre fókuszálják, hogy fényképszerű állóképeket rögzítsenek."
@@ -1775,7 +1775,7 @@
       "Egy kerámia tányér",
       "Egy főzőedény",
       "Egy leveses kanál",
-      "Egy étkezőasztal"
+      "Egy vajkés"
     ],
     "correctAnswer": "Egy kerámia tányér",
     "explanation": "A tányérok élelmet tartanak az emberi étkezéshez anélkül, hogy maguk kalóriát fogyasztanának."
@@ -1814,7 +1814,7 @@
       "Egy létra",
       "Egy kerítés",
       "Egy híd",
-      "Egy lépcső"
+      "Egy mennyezeti ventilátor"
     ],
     "correctAnswer": "Egy létra",
     "explanation": "A létrák függőleges lépési hozzáférést biztosítanak különálló fokokon keresztül magas helyekre."
@@ -1840,7 +1840,7 @@
       "Egy naptár",
       "Egy újság",
       "Egy regény",
-      "Egy napló"
+      "Egy földgömb"
     ],
     "correctAnswer": "Egy naptár",
     "explanation": "A falinaptárak nyomon követik a hónapokat és a napokat a napévre vonatkozóan."
@@ -1866,7 +1866,7 @@
       "Egy bőr pénztárca",
       "Egy hátizsák",
       "Egy bőrönd",
-      "Egy kézitáska"
+      "Egy fogpiszkáló"
     ],
     "correctAnswer": "Egy bőr pénztárca",
     "explanation": "A pénztárcák rendszerezik a pénzjegyeket és a személyazonosító okmányokat zsebméretű füzetekben."
@@ -1890,9 +1890,9 @@
     "question": "Melyik kis fém szájrész visít éles hangon a sportpályán, amikor egy bíró fúj bele?",
     "options": [
       "Egy síp",
-      "Egy fuvola",
+      "Egy fényképezőgép",
       "Egy trombita",
-      "Egy kürt"
+      "Egy leveses kanál"
     ],
     "correctAnswer": "Egy síp",
     "explanation": "A sípok éles akusztikus állóhullámokat hoznak létre, amikor a levegő rezeg a kamrájukban."
@@ -1944,7 +1944,7 @@
       "Egy puha párna",
       "Egy takaró",
       "Egy ágynemű",
-      "Egy szőnyeg"
+      "Egy létra"
     ],
     "correctAnswer": "Egy puha párna",
     "explanation": "A párnák nyaki támaszt biztosítanak a koponya alatt fekvő alvás közben."

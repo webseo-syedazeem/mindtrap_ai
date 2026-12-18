@@ -96,8 +96,8 @@
     "question": "O que está sempre à sua frente, mas não pode ser visto?",
     "options": [
       "O futuro",
-      "Ar",
-      "Seu nariz",
+      "Um espelho",
+      "Seu casaco",
       "Escuridão"
     ],
     "correctAnswer": "O futuro",
@@ -136,8 +136,8 @@
     "options": [
       "Sua idade",
       "Uma pipa",
-      "Um balão",
-      "Fumaça"
+      "Um avião",
+      "Um elevador"
     ],
     "correctAnswer": "Sua idade",
     "explanation": "Sua idade só aumenta a cada ano que passa."
@@ -149,8 +149,8 @@
     "options": [
       "Ele era careca",
       "Ele correu rápido",
-      "Ele usava um capuz",
-      "Era neblina"
+      "Era meia-noite",
+      "A rua estava deserta"
     ],
     "correctAnswer": "Ele era careca",
     "explanation": "Ele não tinha cabelo na cabeça para se molhar."
@@ -161,8 +161,8 @@
     "question": "O que tem pescoço, mas não tem cabeça?",
     "options": [
       "Uma garrafa",
-      "Um violão",
-      "Uma camisa",
+      "Um cavalo",
+      "Uma girafa",
       "Uma cobra"
     ],
     "correctAnswer": "Uma garrafa",
@@ -174,9 +174,9 @@
     "question": "O que tem um polegar e quatro dedos, mas não está vivo?",
     "options": [
       "Uma luva",
-      "Um robô",
-      "Um manequim",
-      "Um esqueleto"
+      "Um anel de casamento",
+      "Um relógio de pulso",
+      "Uma panela"
     ],
     "correctAnswer": "Uma luva",
     "explanation": "Uma luva tem cinco espaços para os dedos, mas é uma peça de roupa inanimada."
@@ -187,9 +187,9 @@
     "question": "O que tem muitos dentes, mas não pode morder?",
     "options": [
       "Um pente",
-      "Uma serra",
-      "Um zíper",
-      "Uma engrenagem"
+      "Um tubarão",
+      "Um cachorro",
+      "Um castor"
     ],
     "correctAnswer": "Um pente",
     "explanation": "Um pente de cabelo tem dentes feitos para pentear, não para morder."
@@ -214,7 +214,7 @@
     "options": [
       "Um espelho",
       "Uma câmera",
-      "Um lago",
+      "Um cobertor",
       "Uma sombra"
     ],
     "correctAnswer": "Um espelho",
@@ -226,9 +226,9 @@
     "question": "O que tem um olho, mas não pode ver nada?",
     "options": [
       "Uma agulha de costura",
-      "Uma tempestade",
-      "Uma batata",
-      "Uma câmera"
+      "Uma coruja",
+      "Um peixinho-dourado",
+      "Um cachorro"
     ],
     "correctAnswer": "Uma agulha de costura",
     "explanation": "O olho de uma agulha é a abertura para enfiar a linha."
@@ -254,7 +254,7 @@
       "Uma mesa",
       "Um cavalo",
       "Um bebê",
-      "Uma cadeira"
+      "Um cachorro"
     ],
     "correctAnswer": "Uma mesa",
     "explanation": "Mesas têm quatro pernas de madeira ou metal para suporte, mas não podem caminhar."
@@ -293,7 +293,7 @@
       "Fogo",
       "Uma esponja",
       "Uma planta do deserto",
-      "Um motor"
+      "Um peixinho-dourado"
     ],
     "correctAnswer": "Fogo",
     "explanation": "A combustão consome combustível e oxigênio, mas a água apaga a chama."
@@ -317,7 +317,7 @@
     "question": "O que tem teclas pretas e brancas que não podem abrir nenhuma fechadura?",
     "options": [
       "Um piano",
-      "Um teclado",
+      "Um trompete",
       "Um mapa",
       "Um cofre"
     ],
@@ -358,7 +358,7 @@
       "Um lance de escadas",
       "Um elevador",
       "Um balanço",
-      "Uma escada"
+      "Um avião"
     ],
     "correctAnswer": "Um lance de escadas",
     "explanation": "Escadas levam de um nível a outro de um prédio enquanto permanecem estacionárias."
@@ -369,7 +369,7 @@
     "question": "O que voa alto sem asas e chora sem ter olhos?",
     "options": [
       "Uma nuvem",
-      "O vento",
+      "Uma pipa",
       "Fumaça",
       "Um avião"
     ],
@@ -384,7 +384,7 @@
       "Um pedaço de sabão",
       "Uma esponja",
       "Uma toalha",
-      "Um cubo de gelo"
+      "Uma colher de sopa"
     ],
     "correctAnswer": "Um pedaço de sabão",
     "explanation": "O sabão se dissolve em espuma enquanto é usado para lavar."
@@ -395,8 +395,8 @@
     "question": "O que pode preencher completamente uma sala inteira sem ocupar espaço algum?",
     "options": [
       "Luz",
-      "Ar",
-      "Som",
+      "Um cartão de jogar",
+      "Um cobertor",
       "Móveis"
     ],
     "correctAnswer": "Luz",
@@ -408,9 +408,9 @@
     "question": "O que tem ramificações por várias cidades, mas não tem tronco, folhas ou frutos?",
     "options": [
       "Um banco",
-      "Um rio",
+      "Um farol",
       "Uma árvore",
-      "Uma ferrovia"
+      "Uma ponte"
     ],
     "correctAnswer": "Um banco",
     "explanation": "Instituições financeiras têm agências em vez de folhagem."
@@ -434,7 +434,7 @@
     "question": "Que edifício contém o maior número de andares em qualquer cidade?",
     "options": [
       "Uma biblioteca pública",
-      "Um arranha-céu",
+      "Um farol",
       "Um hospital",
       "Uma universidade"
     ],
@@ -499,7 +499,7 @@
     "question": "Qual vegetal culinário tem um coração que nunca bate?",
     "options": [
       "Uma alcachofra",
-      "Um repolho",
+      "Grão de arroz",
       "Um pepino",
       "Um rabanete"
     ],
@@ -514,7 +514,7 @@
       "Silêncio",
       "Uma bolha",
       "Cristal fino",
-      "Um segredo"
+      "Um galho"
     ],
     "correctAnswer": "Silêncio",
     "explanation": "Proferir qualquer vocalização interrompe o silêncio quieto."
@@ -566,7 +566,7 @@
       "Um piano",
       "Uma sanfona",
       "Uma harpa",
-      "Um cravo"
+      "Um trompete"
     ],
     "correctAnswer": "Um piano",
     "explanation": "Um piano acústico moderno possui 52 teclas brancas e 36 teclas pretas."
@@ -683,7 +683,7 @@
       "Uma barata",
       "Uma formiga",
       "Um besouro",
-      "Uma térmite"
+      "Uma borboleta"
     ],
     "correctAnswer": "Uma barata",
     "explanation": "Baratas têm sistemas circulatórios abertos e respiram através de poros abdominais."
@@ -721,8 +721,8 @@
     "options": [
       "Uma avestruz",
       "Uma águia",
-      "Uma coruja",
-      "Um urubu"
+      "Um pinguim",
+      "Um martim-pescador"
     ],
     "correctAnswer": "Uma avestruz",
     "explanation": "Uma avestruz tem olhos de cinco centímetros que pesam mais do que seu cérebro de quarenta gramas."
@@ -733,7 +733,7 @@
     "question": "Qual mamífero australiano semi-aquático põe ovos coriáceos em vez de dar à luz filhotes vivos?",
     "options": [
       "Um ornitorrinco",
-      "Um equidna",
+      "Um canguru",
       "Um castor",
       "Uma lontra"
     ],
@@ -746,7 +746,7 @@
     "question": "Qual mamífero que sobe em árvores possui cristas epidérmicas nas impressões digitais que correspondem de perto às humanas?",
     "options": [
       "Um coala",
-      "Um chimpanzé",
+      "Um canguru",
       "Um lêmure",
       "Um bicho-preguiça"
     ],
@@ -759,9 +759,9 @@
     "question": "Qual criatura marinha gelatinosa prospera com noventa e cinco por cento de água e sem cérebro centralizado?",
     "options": [
       "Uma água-viva",
-      "Uma anêmona-do-mar",
-      "Um ouriço-do-mar",
-      "Um coral"
+      "Um golfinho",
+      "Uma foca",
+      "Um caranguejo"
     ],
     "correctAnswer": "Uma água-viva",
     "explanation": "A água-viva coordena as contrações musculares através de um anel nervoso radial em vez de um cérebro."
@@ -787,7 +787,7 @@
       "Um sapo",
       "Um lagarto",
       "Um gecó",
-      "Uma salamandra"
+      "Uma coruja"
     ],
     "correctAnswer": "Um sapo",
     "explanation": "Os sapos raramente engolem água para beber; eles absorvem a hidratação cutaneamente."
@@ -837,8 +837,8 @@
     "question": "Qual inseto polinizador industrioso possui cinco olhos: dois grandes olhos compostos e três ocelos dorsais?",
     "options": [
       "Uma abelha",
-      "Uma libélula",
-      "Uma mosca doméstica",
+      "Um besouro",
+      "Um caramujo do deserto",
       "Uma borboleta"
     ],
     "correctAnswer": "Uma abelha",
@@ -865,7 +865,7 @@
       "Branco",
       "Amarelo",
       "Azul celeste",
-      "Prata"
+      "Laranja pálido"
     ],
     "correctAnswer": "Branco",
     "explanation": "Superfícies de branco puro refletem quase todos os comprimentos de onda visíveis, proporcionando-lhes alto albedo."
@@ -1383,7 +1383,7 @@
     "question": "Como você pode deixar cair um ovo de galinha cru e frágil em um chão de concreto sólido a cinco pés de altura sem quebrá-lo?",
     "options": [
       "Chão de concreto não quebra com um ovo caindo",
-      "Deixe cair em uma esponja",
+      "Derreter o pavimento",
       "Ferva o ovo primeiro",
       "Congele o chão"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Três amigos adultos caminham por uma rua da cidade sob uma chuva torrencial com um pequeno guarda-chuva, mas nenhum se molha. Como?",
     "options": [
       "Não estava chovendo naquele momento",
-      "Eles vestiam capas de chuva",
-      "Eles correram para dentro de um táxi",
+      "Era meia-noite",
+      "A rua estava deserta",
       "Eles caminharam muito rápido"
     ],
     "correctAnswer": "Não estava chovendo naquele momento",
@@ -1424,7 +1424,7 @@
       "A mãe do menino",
       "Seu avô",
       "Seu tio",
-      "Um padrasto"
+      "Um bebê"
     ],
     "correctAnswer": "A mãe do menino",
     "explanation": "O cirurgião é a mãe biológica do menino."
@@ -1474,9 +1474,9 @@
     "question": "Um pedestre vestido inteiramente de preto caminha por uma estrada escura com postes de luz quebrados e sem luz da lua. Um carro em alta velocidade, com os faróis apagados, para justamente a tempo. Como o motorista o viu?",
     "options": [
       "Era pleno dia",
-      "O motorista usava óculos noturnos",
-      "Um raio iluminou a estrada",
-      "O pedestre usava sapatos refletivos"
+      "Ele era careca",
+      "Ele correu rápido",
+      "A rua estava deserta"
     ],
     "correctAnswer": "Era pleno dia",
     "explanation": "O enigma não menciona a lua e os postes de luz quebrados, mas era dia quando a luz do sol ilumina tudo."
@@ -1643,9 +1643,9 @@
     "question": "Qual ferramenta doméstica varre a poeira pelo chão o dia todo e descansa no canto à noite?",
     "options": [
       "Uma vassoura de palha",
-      "Um aspirador de pó",
+      "Um martelo",
       "Uma pá de lixo",
-      "Um esfregão"
+      "Uma escada"
     ],
     "correctAnswer": "Uma vassoura de palha",
     "explanation": "Uma vassoura limpa a poeira e é tradicionalmente armazenada em pé no canto de um cômodo."
@@ -1657,7 +1657,7 @@
     "options": [
       "Um envelope",
       "Um motor",
-      "Um olho",
+      "Um elefante",
       "Uma elite"
     ],
     "correctAnswer": "Um envelope",
@@ -1697,7 +1697,7 @@
       "Um par de tesouras",
       "Um machado de madeira",
       "Uma faca de chef",
-      "Um aparador de sebes"
+      "Um martelo"
     ],
     "correctAnswer": "Um par de tesouras",
     "explanation": "Tesouras usam duas lâminas de corte cruzadas girando em torno de um parafuso central."
@@ -1736,7 +1736,7 @@
       "Uma câmera",
       "Um telescópio",
       "Um microscópio",
-      "Um binóculo"
+      "Um relógio de pulso"
     ],
     "correctAnswer": "Uma câmera",
     "explanation": "As câmeras focam a luz em sensores ou filme para capturar imagens fotográficas estáticas."
@@ -1775,7 +1775,7 @@
       "Um prato de cerâmica",
       "Uma panela",
       "Uma colher de sopa",
-      "Uma mesa de jantar"
+      "Uma faca de manteiga"
     ],
     "correctAnswer": "Um prato de cerâmica",
     "explanation": "Os pratos seguram comida para a refeição humana sem consumir calorias por si mesmos."
@@ -1814,7 +1814,7 @@
       "Uma escada",
       "Uma cerca",
       "Uma ponte",
-      "Uma escada"
+      "Um ventilador de teto"
     ],
     "correctAnswer": "Uma escada",
     "explanation": "Escadas fornecem acesso vertical a diferentes alturas por meio de degraus espaçados."
@@ -1840,7 +1840,7 @@
       "Um calendário",
       "Um jornal",
       "Um romance",
-      "Um diário"
+      "Um globo"
     ],
     "correctAnswer": "Um calendário",
     "explanation": "Os calendários de parede acompanham meses e dias ao longo do ano solar."
@@ -1866,7 +1866,7 @@
       "Uma carteira de couro",
       "Uma mochila",
       "Uma mala",
-      "Uma bolsa"
+      "Um palito de dente"
     ],
     "correctAnswer": "Uma carteira de couro",
     "explanation": "As carteiras organizam cédulas de dinheiro e documentos de identidade em pastas do tamanho de um bolso."
@@ -1890,9 +1890,9 @@
     "question": "Qual pequeno bocal de metal estrila de forma penetrante em um campo esportivo quando soprado por um árbitro?",
     "options": [
       "Um apito",
-      "Uma flauta",
+      "Uma câmera",
       "Um trompete",
-      "Uma buzina"
+      "Uma colher de sopa"
     ],
     "correctAnswer": "Um apito",
     "explanation": "Apitos criam ondas acústicas estacionárias agudas quando o ar vibra dentro de sua câmara."
@@ -1944,7 +1944,7 @@
       "Uma almofada macia",
       "Um cobertor",
       "Um lençol",
-      "Um tapete"
+      "Uma escada"
     ],
     "correctAnswer": "Uma almofada macia",
     "explanation": "As almofadas fornecem suporte cervical sob o crânio durante o sono em decúbito."

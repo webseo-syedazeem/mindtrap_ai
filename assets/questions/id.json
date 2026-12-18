@@ -96,8 +96,8 @@
     "question": "Apa yang selalu ada di depanmu tapi tidak bisa dilihat?",
     "options": [
       "Masa depan",
-      "Udara",
-      "Hidungmu",
+      "Sebuah cermin",
+      "Jas Anda",
       "Kegelapan"
     ],
     "correctAnswer": "Masa depan",
@@ -136,8 +136,8 @@
     "options": [
       "Usia Anda",
       "Layangan",
-      "Balon",
-      "Asap"
+      "Pesawat terbang",
+      "Lift"
     ],
     "correctAnswer": "Usia Anda",
     "explanation": "Usia Anda hanya bertambah setiap tahun yang berlalu."
@@ -149,8 +149,8 @@
     "options": [
       "Dia botak",
       "Dia berlari cepat",
-      "Dia memakai tudung",
-      "Itu kabut"
+      "Waktu tengah malam",
+      "Jalannya sepi"
     ],
     "correctAnswer": "Dia botak",
     "explanation": "Dia tidak memiliki rambut di kepalanya yang bisa basah."
@@ -161,8 +161,8 @@
     "question": "Apa yang memiliki leher tetapi tidak memiliki kepala?",
     "options": [
       "Botol",
-      "Gitar",
-      "Kemeja",
+      "Seekor kuda",
+      "Jerapah",
       "Ular"
     ],
     "correctAnswer": "Botol",
@@ -174,9 +174,9 @@
     "question": "Apa yang memiliki ibu jari dan empat jari, tetapi tidak hidup?",
     "options": [
       "Sarung tangan",
-      "Robot",
-      "Manekin",
-      "Kerangka"
+      "Cincin kawin",
+      "Jam tangan",
+      "Panci masak"
     ],
     "correctAnswer": "Sarung tangan",
     "explanation": "Sarung tangan memiliki lima slot jari tetapi merupakan benda pakaian mati."
@@ -187,9 +187,9 @@
     "question": "Apa yang memiliki banyak gigi, tetapi tidak bisa menggigit?",
     "options": [
       "Sisir",
-      "Gergaji",
-      "Resleting",
-      "Roda gigi"
+      "Seekor hiu",
+      "Anjing",
+      "Berang-berang"
     ],
     "correctAnswer": "Sisir",
     "explanation": "Sisir rambut memiliki gigi yang dirancang untuk menata rambut, bukan untuk menggigit."
@@ -214,7 +214,7 @@
     "options": [
       "Sebuah cermin",
       "Sebuah kamera",
-      "Sebuah kolam",
+      "Selimut",
       "Sebuah bayangan"
     ],
     "correctAnswer": "Sebuah cermin",
@@ -226,9 +226,9 @@
     "question": "Apa yang memiliki satu mata, tetapi tidak dapat melihat apa pun?",
     "options": [
       "Sebuah jarum jahit",
-      "Sebuah badai",
-      "Sebuah kentang",
-      "Sebuah kamera"
+      "Seekor burung hantu",
+      "Seekor ikan mas",
+      "Anjing"
     ],
     "correctAnswer": "Sebuah jarum jahit",
     "explanation": "Mata jarum adalah lubang untuk memasukkan benang."
@@ -254,7 +254,7 @@
       "Sebuah meja",
       "Seekor kuda",
       "Seorang bayi",
-      "Sebuah kursi"
+      "Anjing"
     ],
     "correctAnswer": "Sebuah meja",
     "explanation": "Meja memiliki empat kaki kayu atau logam untuk penopang, tetapi tidak bisa berjalan."
@@ -293,7 +293,7 @@
       "Api",
       "Spons",
       "Tanaman gurun",
-      "Mesin"
+      "Seekor ikan mas"
     ],
     "correctAnswer": "Api",
     "explanation": "Pembakaran menghabiskan bahan bakar dan oksigen, tetapi air memadamkan api."
@@ -317,7 +317,7 @@
     "question": "Apa yang memiliki tuts hitam dan putih yang tidak bisa membuka kunci pintu?",
     "options": [
       "Piano",
-      "Papan ketik",
+      "Terompet",
       "Peta",
       "Brankas"
     ],
@@ -358,7 +358,7 @@
       "Tangga",
       "Lift",
       "Ayunan",
-      "Tangga lipat"
+      "Pesawat terbang"
     ],
     "correctAnswer": "Tangga",
     "explanation": "Tangga naik dan turun di antara tingkat bangunan sambil tetap diam."
@@ -369,7 +369,7 @@
     "question": "Apa yang terbang tinggi tanpa sayap dan menangis tanpa memiliki mata?",
     "options": [
       "Awan",
-      "Angin",
+      "Layangan",
       "Asap",
       "Pesawat terbang"
     ],
@@ -384,7 +384,7 @@
       "Batang sabun",
       "Spons",
       "Handuk",
-      "Es batu"
+      "Sendok sup"
     ],
     "correctAnswer": "Batang sabun",
     "explanation": "Sabun larut menjadi busa saat digunakan untuk mencuci."
@@ -395,8 +395,8 @@
     "question": "Apa yang bisa memenuhi seluruh ruangan sepenuhnya tanpa memakan ruang?",
     "options": [
       "Cahaya",
-      "Udara",
-      "Suara",
+      "Kartu bermain",
+      "Selimut",
       "Perabot"
     ],
     "correctAnswer": "Cahaya",
@@ -408,9 +408,9 @@
     "question": "Apa yang memiliki cabang di berbagai kota, tetapi tidak memiliki batang, daun, atau buah?",
     "options": [
       "Bank",
-      "Sungai",
+      "Sebuah mercusuar",
       "Pohon",
-      "Jalur kereta api"
+      "Sebuah jembatan"
     ],
     "correctAnswer": "Bank",
     "explanation": "Lembaga keuangan memiliki kantor cabang, bukan dedaunan tanaman."
@@ -434,7 +434,7 @@
     "question": "Gedung apa yang memiliki jumlah cerita tertinggi di kota manapun?",
     "options": [
       "Perpustakaan umum",
-      "Gedung pencakar langit",
+      "Sebuah mercusuar",
       "Rumah sakit",
       "Universitas"
     ],
@@ -499,7 +499,7 @@
     "question": "Sayuran kuliner apa yang memiliki hati yang tidak pernah berdetak?",
     "options": [
       "An artichoke",
-      "A cabbage",
+      "Beras",
       "A cucumber",
       "A radish"
     ],
@@ -514,7 +514,7 @@
       "Silence",
       "A bubble",
       "Fine crystal",
-      "A secret"
+      "Ranting"
     ],
     "correctAnswer": "Silence",
     "explanation": "Mengucapkan suara apa pun mengganggu keheningan yang tenang."
@@ -566,7 +566,7 @@
       "Piano",
       "Akordeon",
       "Harp",
-      "Klavesin"
+      "Terompet"
     ],
     "correctAnswer": "Piano",
     "explanation": "Piano akustik modern memiliki 52 tuts putih dan 36 tuts hitam."
@@ -683,7 +683,7 @@
       "Seekor kecoa",
       "Seekor semut",
       "Seekor kumbang",
-      "Seekor rayap"
+      "Kupu-kupu"
     ],
     "correctAnswer": "Seekor kecoa",
     "explanation": "Kecoak memiliki sistem peredaran darah terbuka dan bernapas melalui pori-pori di perut."
@@ -721,8 +721,8 @@
     "options": [
       "Seekor burung unta",
       "Seekor elang",
-      "Seekor burung hantu",
-      "Seekor burung bangkai"
+      "Seekor penguin",
+      "Seekor burung raja udang"
     ],
     "correctAnswer": "Seekor burung unta",
     "explanation": "Seekor burung unta memiliki mata sepanjang dua inci yang masing-masing beratnya lebih dari otaknya yang seberat empat puluh gram."
@@ -733,7 +733,7 @@
     "question": "Mamalia semi-akuatik asal Australia mana yang bertelur dengan kulit seperti kulit daripada melahirkan secara hidup-hidup?",
     "options": [
       "Seekor platipus",
-      "Seekor landak berduri",
+      "A kanguru",
       "Seekor berang-berang",
       "Seekor berang-berang laut"
     ],
@@ -746,7 +746,7 @@
     "question": "Mamalia pemanjat pohon mana yang memiliki alur sidik jari epidermis yang sangat mirip dengan sidik jari manusia?",
     "options": [
       "Seekor koala",
-      "Seekor simpanse",
+      "A kanguru",
       "Seekor lemur",
       "Seekor kukang"
     ],
@@ -759,9 +759,9 @@
     "question": "Makhluk laut bergelembung mana yang hidup dengan kandungan air sembilan puluh lima persen dan tidak memiliki otak terpusat?",
     "options": [
       "Sebuah ubur-ubur",
-      "Sebuah anemon laut",
-      "Sebuah landak laut",
-      "Sebuah karang"
+      "Seekor lumba-lumba",
+      "Seekor anjing laut",
+      "Seekor kepiting"
     ],
     "correctAnswer": "Sebuah ubur-ubur",
     "explanation": "Ubur-ubur mengoordinasikan kontraksi otot melalui cincin saraf radial daripada otak."
@@ -787,7 +787,7 @@
       "Seekor katak",
       "Seekor kadal",
       "Seekor tokek",
-      "Seekor salamander"
+      "Seekor burung hantu"
     ],
     "correctAnswer": "Seekor katak",
     "explanation": "Katak jarang menelan air minum; mereka menyerap hidrasi melalui kulit."
@@ -837,8 +837,8 @@
     "question": "Serangga penyerbuk rajin mana yang memiliki lima mata: dua mata majemuk besar dan tiga ocelli dorsal?",
     "options": [
       "Lebah madu",
-      "Capung",
-      "Lalat rumah",
+      "Seekor kumbang",
+      "Seekor keong gurun",
       "Kupu-kupu"
     ],
     "correctAnswer": "Lebah madu",
@@ -865,7 +865,7 @@
       "Putih",
       "Kuning",
       "Biru langit",
-      "Perak"
+      "Oranye pucat"
     ],
     "correctAnswer": "Putih",
     "explanation": "Permukaan putih murni memantulkan hampir semua panjang gelombang cahaya yang terlihat, sehingga memberikan albedo yang tinggi."
@@ -1383,7 +1383,7 @@
     "question": "Bagaimana Anda bisa menjatuhkan telur ayam mentah yang rapuh ke lantai beton yang padat dari ketinggian lima kaki tanpa membuatnya retak?",
     "options": [
       "Lantai beton tidak akan retak dari telur yang dijatuhkan",
-      "Jatuhkan ke atas spons",
+      "Melelehkan jalan",
       "Rebus telur dulu",
       "Bekukan lantainya"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Tiga teman dewasa berjalan di jalan kota saat hujan deras di bawah satu payung kecil, namun tidak ada yang basah. Bagaimana?",
     "options": [
       "Saat itu sedang tidak hujan",
-      "Mereka mengenakan jas hujan",
-      "Mereka berlari masuk ke taksi",
+      "Waktu tengah malam",
+      "Jalannya sepi",
       "Mereka berjalan sangat cepat"
     ],
     "correctAnswer": "Saat itu sedang tidak hujan",
@@ -1424,7 +1424,7 @@
       "Ibu anak laki-laki",
       "Kakeknya",
       "Pamannya",
-      "Orang tua tiri"
+      "Seorang bayi"
     ],
     "correctAnswer": "Ibu anak laki-laki",
     "explanation": "Ahli bedah itu adalah ibu biologis anak laki-laki tersebut."
@@ -1474,9 +1474,9 @@
     "question": "Seorang pejalan kaki yang berpakaian serba hitam berjalan di jalan gelap dengan lampu jalan yang rusak dan tanpa cahaya bulan. Sebuah mobil yang melaju dengan lampu depan mati berhenti tepat pada waktunya. Bagaimana pengemudi melihatnya?",
     "options": [
       "Sore itu terang benderang",
-      "Pengemudi memakai kacamata malam",
-      "Sambar petir menerangi jalan",
-      "Pejalan kaki memakai sepatu reflektor"
+      "Dia botak",
+      "Dia berlari cepat",
+      "Jalannya sepi"
     ],
     "correctAnswer": "Sore itu terang benderang",
     "explanation": "Teka-teki ini menyebutkan tidak ada bulan dan lampu jalan yang rusak, tetapi pada siang hari ketika sinar matahari menerangi segalanya."
@@ -1643,9 +1643,9 @@
     "question": "Alat rumah tangga apa yang menyapu debu di seluruh lantai sepanjang hari dan beristirahat di sudut saat malam tiba?",
     "options": [
       "Sapu jerami",
-      "Penyedot debu",
+      "Palu",
       "Pengki",
-      "Pel lantai"
+      "Sebuah tangga"
     ],
     "correctAnswer": "Sapu jerami",
     "explanation": "Sapu membersihkan debu dan secara tradisional disimpan tegak di sudut ruangan."
@@ -1657,7 +1657,7 @@
     "options": [
       "Amplop",
       "Mesin",
-      "Mata",
+      "Seekor gajah",
       "Elit"
     ],
     "correctAnswer": "Amplop",
@@ -1697,7 +1697,7 @@
       "Sepasang gunting",
       "Kapak kayu",
       "Pisau koki",
-      "Pemangkas pagar"
+      "Palu"
     ],
     "correctAnswer": "Sepasang gunting",
     "explanation": "Gunting menggunakan dua bilah geser yang saling bersilangan berputar di sekitar sekrup tengah."
@@ -1736,7 +1736,7 @@
       "Kamera",
       "Teleskop",
       "Mikroskop",
-      "Teropong"
+      "Jam tangan"
     ],
     "correctAnswer": "Kamera",
     "explanation": "Kamera memfokuskan cahaya ke sensor atau film untuk menangkap gambar diam fotografi."
@@ -1775,7 +1775,7 @@
       "Piring keramik",
       "Panci masak",
       "Sendok sup",
-      "Meja makan"
+      "Pisau mentega"
     ],
     "correctAnswer": "Piring keramik",
     "explanation": "Piring menahan makanan untuk makan manusia tanpa mengonsumsi kalori itu sendiri."
@@ -1814,7 +1814,7 @@
       "Sebuah tangga",
       "Sebuah pagar",
       "Sebuah jembatan",
-      "Sebuah tangga (staircase)"
+      "Kipas angin langit-langit"
     ],
     "correctAnswer": "Sebuah tangga",
     "explanation": "Tangga menyediakan akses langkah vertikal melintasi ketinggian melalui anak tangga yang berjarak."
@@ -1840,7 +1840,7 @@
       "Sebuah kalender",
       "Sebuah koran",
       "Sebuah novel",
-      "Sebuah buku harian"
+      "Globe"
     ],
     "correctAnswer": "Sebuah kalender",
     "explanation": "Kalender dinding melacak bulan dan hari sepanjang tahun kalender matahari."
@@ -1866,7 +1866,7 @@
       "Dompet kulit",
       "Ransel",
       "Koper",
-      "Tas tangan"
+      "Tusuk gigi"
     ],
     "correctAnswer": "Dompet kulit",
     "explanation": "Dompet mengatur uang kertas dan identitas dalam folio berukuran saku."
@@ -1890,9 +1890,9 @@
     "question": "Apa corong logam kecil yang berteriak nyaring melintasi lapangan olahraga ketika ditiup oleh wasit?",
     "options": [
       "Peluit",
-      "Seruling",
+      "Kamera",
       "Terompet",
-      "Tanduk"
+      "Sendok sup"
     ],
     "correctAnswer": "Peluit",
     "explanation": "Peluit menghasilkan gelombang berdiri akustik tajam ketika udara bergetar di dalam ruangnya."
@@ -1944,7 +1944,7 @@
       "Bantal lembut",
       "Selimut",
       "Seprai",
-      "Karpet"
+      "Sebuah tangga"
     ],
     "correctAnswer": "Bantal lembut",
     "explanation": "Bantal memberikan dukungan serviks di bawah tengkorak saat tidur terlentang."

@@ -96,8 +96,8 @@
     "question": "Hvad er altid foran dig, men kan ikke ses?",
     "options": [
       "Fremtiden",
-      "Luft",
-      "Din næse",
+      "Et spejl",
+      "Din frakke",
       "Mørke"
     ],
     "correctAnswer": "Fremtiden",
@@ -136,8 +136,8 @@
     "options": [
       "Din alder",
       "En drage",
-      "En ballon",
-      "Røg"
+      "Et fly",
+      "En elevator"
     ],
     "correctAnswer": "Din alder",
     "explanation": "Din alder stiger kun med hvert år, der går."
@@ -149,8 +149,8 @@
     "options": [
       "Han var skaldet",
       "Han løb hurtigt",
-      "Han havde en hætte på",
-      "Det var tåge"
+      "Det var midnat",
+      "Gaden var øde"
     ],
     "correctAnswer": "Han var skaldet",
     "explanation": "Han havde ingen hår på hovedet, der kunne blive våde."
@@ -161,8 +161,8 @@
     "question": "Hvad har en hals, men intet hoved?",
     "options": [
       "En flaske",
-      "En guitar",
-      "En skjorte",
+      "En hest",
+      "En giraf",
       "En slange"
     ],
     "correctAnswer": "En flaske",
@@ -174,9 +174,9 @@
     "question": "Hvad har en tommelfinger og fire fingre, men er ikke levende?",
     "options": [
       "En handske",
-      "En robot",
-      "En mannequin",
-      "Et skelet"
+      "En vielsesring",
+      "Et armbåndsur",
+      "En gryde"
     ],
     "correctAnswer": "En handske",
     "explanation": "En handske har fem fingerlommer, men er et livløst tøjstykke."
@@ -187,9 +187,9 @@
     "question": "Hvad har mange tænder, men kan ikke bide?",
     "options": [
       "En kam",
-      "En sav",
-      "En lynlås",
-      "Et gear"
+      "En haj",
+      "En hund",
+      "En bæver"
     ],
     "correctAnswer": "En kam",
     "explanation": "En hårkam har tænder designet til styling, ikke at bide."
@@ -214,7 +214,7 @@
     "options": [
       "Et spejl",
       "Et kamera",
-      "En dam",
+      "Et tæppe",
       "En skygge"
     ],
     "correctAnswer": "Et spejl",
@@ -226,9 +226,9 @@
     "question": "Hvad har ét øje, men kan ikke se noget?",
     "options": [
       "En synål",
-      "Et stormvejr",
-      "En kartoffel",
-      "Et kamera"
+      "En ugle",
+      "En guldfisk",
+      "En hund"
     ],
     "correctAnswer": "En synål",
     "explanation": "Nålens øje er åbningen til at træ tråden igennem."
@@ -254,7 +254,7 @@
       "Et bord",
       "En hest",
       "En baby",
-      "En stol"
+      "En hund"
     ],
     "correctAnswer": "Et bord",
     "explanation": "Borde har fire træ- eller metalben til støtte, men kan ikke gå."
@@ -293,7 +293,7 @@
       "Ild",
       "En svamp",
       "En ørkenplante",
-      "En motor"
+      "En guldfisk"
     ],
     "correctAnswer": "Ild",
     "explanation": "Forbrænding bruger brændstof og ilt, men vand slukker flammen."
@@ -317,7 +317,7 @@
     "question": "Hvad har sorte og hvide tangenter, som ikke kan åbne nogen dørlåse?",
     "options": [
       "Et klaver",
-      "Et tastatur",
+      "En trompet",
       "Et kort",
       "Et pengeskab"
     ],
@@ -358,7 +358,7 @@
       "En trappe",
       "En elevator",
       "En gynge",
-      "En stige"
+      "Et fly"
     ],
     "correctAnswer": "En trappe",
     "explanation": "Trapper går op og ned mellem bygningsniveauer, mens de forbliver stationære."
@@ -369,7 +369,7 @@
     "question": "Hvad flyver højt uden vinger og græder uden at have øjne?",
     "options": [
       "En sky",
-      "Vinden",
+      "En drage",
       "Røg",
       "Et fly"
     ],
@@ -384,7 +384,7 @@
       "Et stykke sæbe",
       "En svamp",
       "Et håndklæde",
-      "En isterning"
+      "En suppeske"
     ],
     "correctAnswer": "Et stykke sæbe",
     "explanation": "Sæbe opløses til skum, når den bruges til at vaske."
@@ -395,8 +395,8 @@
     "question": "Hvad kan fylde et helt rum fuldstændigt uden at optage plads?",
     "options": [
       "Lys",
-      "Luft",
-      "Lyd",
+      "Et spillekort",
+      "Et tæppe",
       "Møbler"
     ],
     "correctAnswer": "Lys",
@@ -408,9 +408,9 @@
     "question": "Hvad har grene på tværs af byer, men ingen stamme, blade eller frugt?",
     "options": [
       "En bank",
-      "En flod",
+      "Et fyrtårn",
       "Et træ",
-      "En jernbane"
+      "En bro"
     ],
     "correctAnswer": "En bank",
     "explanation": "Finansielle institutioner har filialkontorer i stedet for planteblade."
@@ -434,7 +434,7 @@
     "question": "Hvilken bygning indeholder det højeste antal etager i enhver by?",
     "options": [
       "Et folkebibliotek",
-      "En skyskraber",
+      "Et fyrtårn",
       "Et hospital",
       "Et universitet"
     ],
@@ -499,7 +499,7 @@
     "question": "Hvilket kulinarisk grøntsag har et hjerte, der aldrig slår?",
     "options": [
       "En artiskok",
-      "Et kål",
+      "Riskorn",
       "En agurk",
       "En radise"
     ],
@@ -514,7 +514,7 @@
       "Stilhed",
       "En boble",
       "Fint krystal",
-      "En hemmelighed"
+      "En kvist"
     ],
     "correctAnswer": "Stilhed",
     "explanation": "At udtale enhver lyd forstyrrer stille stilhed."
@@ -566,7 +566,7 @@
       "Et klaver",
       "Et harmonika",
       "En harpe",
-      "Et cembalo"
+      "En trompet"
     ],
     "correctAnswer": "Et klaver",
     "explanation": "Et moderne akustisk klaver har 52 hvide og 36 sorte tangenter."
@@ -683,7 +683,7 @@
       "En kakerlak",
       "En myre",
       "En bille",
-      "En termit"
+      "En sommerfugl"
     ],
     "correctAnswer": "En kakerlak",
     "explanation": "Kakerlakker har åbne kredsløbssystemer og ånder gennem bughulesporer."
@@ -721,8 +721,8 @@
     "options": [
       "En struds",
       "En ørn",
-      "En ugle",
-      "En grib"
+      "En pingvin",
+      "En isfugl"
     ],
     "correctAnswer": "En struds",
     "explanation": "En struds har to-tommer øjne, som hver vejer mere end dens fyrre-grams hjerne."
@@ -733,7 +733,7 @@
     "question": "Hvilket semi-akvatisk australsk pattedyr lægger læderagtige æg i stedet for at føde levende unger?",
     "options": [
       "En næbdyr",
-      "En myrepindsvin",
+      "En kænguru",
       "En bæver",
       "En odder"
     ],
@@ -746,7 +746,7 @@
     "question": "Hvilket træklatrende pattedyr har epidermale fingeraftryksriller, der ligner menneskers aftryk tæt?",
     "options": [
       "En koala",
-      "En chimpanse",
+      "En kænguru",
       "En lemur",
       "En dovendyr"
     ],
@@ -759,9 +759,9 @@
     "question": "Hvilket geléagtigt havdyr trives med femoghalvfems procent vand og ingen centraliseret hjerne?",
     "options": [
       "En vandmand",
-      "En søanemone",
-      "En søpindsvin",
-      "Et koral"
+      "En delfin",
+      "En sæl",
+      "En krabbe"
     ],
     "correctAnswer": "En vandmand",
     "explanation": "Vandmænd koordinerer muskelkontraktioner via en radial nerverring i stedet for en hjerne."
@@ -787,7 +787,7 @@
       "En frø",
       "En firben",
       "En gekko",
-      "En salamander"
+      "En ugle"
     ],
     "correctAnswer": "En frø",
     "explanation": "Frøer sluger sjældent drikkevand; de absorberer væske gennem huden."
@@ -837,8 +837,8 @@
     "question": "Hvilket arbejdsomt bestøvende insekt har fem øjne: to store sammensatte øjne og tre dorsale oceller?",
     "options": [
       "En honningbi",
-      "En guldsmed",
-      "En husflue",
+      "En bille",
+      "En ørkensnegl",
       "En sommerfugl"
     ],
     "correctAnswer": "En honningbi",
@@ -865,7 +865,7 @@
       "Hvid",
       "Gul",
       "Himmelblå",
-      "Sølv"
+      "Bleg orange"
     ],
     "correctAnswer": "Hvid",
     "explanation": "Helt hvide overflader reflekterer næsten alle synlige bølgelængder, hvilket giver dem høj albedo."
@@ -1383,7 +1383,7 @@
     "question": "Hvordan kan du tabe et skrøbeligt råt kyllingæg på et solidt beton gulv fra en højde på fem fod uden at knække det?",
     "options": [
       "Betongulve knækker ikke af et faldet æg",
-      "Tab det på en svamp",
+      "Smelt asfalten",
       "Kog først ægget",
       "Frys gulvet"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Tre voksne venner går ned ad en bygade i silende regn under en lille enkelt paraply, men ingen bliver våde. Hvordan?",
     "options": [
       "Det regnede ikke på det tidspunkt",
-      "De havde regnfrakker på",
-      "De løb ind i en taxa",
+      "Det var midnat",
+      "Gaden var øde",
       "De gik meget hurtigt"
     ],
     "correctAnswer": "Det regnede ikke på det tidspunkt",
@@ -1424,7 +1424,7 @@
       "Drengens mor",
       "Hans bedstefar",
       "Hans onkel",
-      "En stedforælder"
+      "En baby"
     ],
     "correctAnswer": "Drengens mor",
     "explanation": "Kirurgen er drengens biologiske mor."
@@ -1474,9 +1474,9 @@
     "question": "En fodgænger klædt helt i sort går langs en mørk vej med ødelagte gadelygter og uden måneskin. En bil, der kører hurtigt med lygterne slukkede, stopper lige i tide. Hvordan så føreren ham?",
     "options": [
       "Det var højlys dag",
-      "Føreren havde natbriller på",
-      "Et lynnedslag oplyste vejen",
-      "Fodgængeren havde reflekssko på"
+      "Han var skaldet",
+      "Han løb hurtigt",
+      "Gaden var øde"
     ],
     "correctAnswer": "Det var højlys dag",
     "explanation": "Gåde nævner ingen måne og ødelagte gadelygter, men det var dagtimerne, hvor sollys oplyser alt."
@@ -1643,9 +1643,9 @@
     "question": "Hvilket husholdningsredskab fejer støv over gulve hele dagen og hviler i hjørnet om natten?",
     "options": [
       "En halmbørste",
-      "En støvsuger",
+      "En hammer",
       "En skovl",
-      "En gulvmoppe"
+      "En stige"
     ],
     "correctAnswer": "En halmbørste",
     "explanation": "En kost renser støv og opbevares traditionelt oprejst i et hjørne af rummet."
@@ -1657,7 +1657,7 @@
     "options": [
       "En konvolut",
       "En motor",
-      "Et øje",
+      "En elefant",
       "En elite"
     ],
     "correctAnswer": "En konvolut",
@@ -1697,7 +1697,7 @@
       "Et par sakse",
       "En træøkse",
       "En kokkekniv",
-      "En hækkeklipper"
+      "En hammer"
     ],
     "correctAnswer": "Et par sakse",
     "explanation": "Sakse bruger to krydsende skærende blade, der drejer omkring en central skrue."
@@ -1736,7 +1736,7 @@
       "Et kamera",
       "Et teleskop",
       "Et mikroskop",
-      "Kikkerter"
+      "Et armbåndsur"
     ],
     "correctAnswer": "Et kamera",
     "explanation": "Kameraer fokuserer lys på sensorer eller film for at fange fotografiske stillbilleder."
@@ -1775,7 +1775,7 @@
       "En keramisk tallerken",
       "En gryde",
       "En suppeske",
-      "Et spisebord"
+      "En smørkniv"
     ],
     "correctAnswer": "En keramisk tallerken",
     "explanation": "Tallerkener holder mad til menneskelig spisning uden selv at forbruge kalorier."
@@ -1814,7 +1814,7 @@
       "En stige",
       "Et hegn",
       "En bro",
-      "En trappe"
+      "En loftventilator"
     ],
     "correctAnswer": "En stige",
     "explanation": "Stiger giver vertikal adgang over højder via placerede trin."
@@ -1840,7 +1840,7 @@
       "En kalender",
       "En avis",
       "En roman",
-      "En dagbog"
+      "En globus"
     ],
     "correctAnswer": "En kalender",
     "explanation": "Væggkalendere følger måneder og dage gennem solåret."
@@ -1866,7 +1866,7 @@
       "En læderpung",
       "En rygsæk",
       "En kuffert",
-      "En håndtaske"
+      "En tandstik"
     ],
     "correctAnswer": "En læderpung",
     "explanation": "Punge organiserer pengesedler og identitetsoplysninger i lommevenlige folier."
@@ -1890,9 +1890,9 @@
     "question": "Hvilket lille metalmundstykke skriger skingrende over en sportsbane, når det blæses af en dommer?",
     "options": [
       "Et fløjte",
-      "En fløjte",
+      "Et kamera",
       "En trompet",
-      "Et horn"
+      "En suppeske"
     ],
     "correctAnswer": "Et fløjte",
     "explanation": "Fløjter skaber skarpe akustiske stående bølger, når luft vibrerer inde i deres kammer."
@@ -1944,7 +1944,7 @@
       "En blød pude",
       "Et tæppe",
       "Et lagen",
-      "Et tæppe"
+      "En stige"
     ],
     "correctAnswer": "En blød pude",
     "explanation": "Puder giver nakkestøtte under kraniet under liggende søvn."

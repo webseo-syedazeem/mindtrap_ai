@@ -82,12 +82,12 @@
     "difficulty": "easy",
     "question": "Ni swali gani usioweza kamwe kujibu 'ndio' kwa uaminifu?",
     "options": [
-      "Je, umeamka?",
+      "Je, umelala?",
       "Je, umeamka?",
       "Je, una njaa?",
       "Je, uko tayari?"
     ],
-    "correctAnswer": "Je, umeamka?",
+    "correctAnswer": "Je, umelala?",
     "explanation": "Ikiwa kweli umelala, huwezi kujibu swali hilo kwa makusudi."
   },
   {
@@ -96,8 +96,8 @@
     "question": "Kipi kila wakati kiko mbele yako lakini hakiwezi kuonekana?",
     "options": [
       "Baadaye",
-      "Hewa",
-      "Pua yako",
+      "Kioo",
+      "Jaketi yako",
       "Giza"
     ],
     "correctAnswer": "Baadaye",
@@ -136,8 +136,8 @@
     "options": [
       "Umri wako",
       "Shida",
-      "Putika",
-      "Unga wa moshi"
+      "Ndege",
+      "Lifti"
     ],
     "correctAnswer": "Umri wako",
     "explanation": "Umri wako huongezeka tu kila mwaka unaopita."
@@ -149,8 +149,8 @@
     "options": [
       "Hakuwa na nywele",
       "Alikimbia haraka",
-      "Aliivaa kilemba",
-      "Ilikuwa mwingi wa mvua"
+      "Ilikuwa saa sita usiku",
+      "Barabara ilikuwa tupu"
     ],
     "correctAnswer": "Hakuwa na nywele",
     "explanation": "Hakuwa na nywele kichwani kwake ili kuota unyevunyevu."
@@ -161,8 +161,8 @@
     "question": "Nini kina shingo lakini hakina kichwa?",
     "options": [
       "Chupa",
-      "Gitaa",
-      "Shati",
+      "Farasi",
+      "Twiga",
       "Nyoka"
     ],
     "correctAnswer": "Chupa",
@@ -174,9 +174,9 @@
     "question": "Nini kina kidole gumba na vidole vinne, lakini hakicho hai?",
     "options": [
       "Kikombe cha mikono",
-      "Roboti",
-      "Picha ya maonyesho",
-      "Mfupa"
+      "Pete ya harusi",
+      "Saa ya mkononi",
+      "Sufuria ya kupikia"
     ],
     "correctAnswer": "Kikombe cha mikono",
     "explanation": "Kikombe cha mikono kina nafasi za vidole vitano lakini ni kipande cha nguo kisicho hai."
@@ -187,9 +187,9 @@
     "question": "Nini kina meno mengi, lakini hakiwezi kung'ata?",
     "options": [
       "Kiini cha nywele",
-      "Kisu",
-      "Zipper",
-      "Geari"
+      "Papa",
+      "Mbwa",
+      "Mbweha"
     ],
     "correctAnswer": "Kiini cha nywele",
     "explanation": "Kiini cha nywele kina meno yaliyoundwa kwa ajili ya kupamba nywele, siyo kung'ata."
@@ -214,7 +214,7 @@
     "options": [
       "Kioo",
       "Kamera",
-      "Bwawa",
+      "Blanketi",
       "Kivuli"
     ],
     "correctAnswer": "Kioo",
@@ -226,9 +226,9 @@
     "question": "Kipi kina jicho moja, lakini hakiwezi kuona kitu chochote?",
     "options": [
       "Sindano ya kushona",
-      "Kimbunga",
-      "Viazi",
-      "Kamera"
+      "Bundi",
+      "Samaki wa dhahabu",
+      "Mbwa"
     ],
     "correctAnswer": "Sindano ya kushona",
     "explanation": "Jicho la sindano ndilo ufunguzi wa kuingiza ufundi wa kushona."
@@ -254,7 +254,7 @@
       "Meza",
       "Farasi",
       "Mtoto",
-      "Kiti"
+      "Mbwa"
     ],
     "correctAnswer": "Meza",
     "explanation": "Meza zina miguu minne ya mbao au chuma kwa msaada, lakini hakiwezi kutembea."
@@ -293,7 +293,7 @@
       "Moto",
       "Suponge",
       "Mimea ya jangwa",
-      "Injini"
+      "Samaki wa dhahabu"
     ],
     "correctAnswer": "Moto",
     "explanation": "Mchomaji hutumia mafuta na oksijeni, lakini maji huzimisha moto."
@@ -317,7 +317,7 @@
     "question": "Nini kina funguo nyeusi na nyeupe ambazo haiwezi kufungua chochote?",
     "options": [
       "Piano",
-      "Keyboard",
+      "Korosho",
       "Ramani",
       "Safe"
     ],
@@ -358,7 +358,7 @@
       "Ngazi",
       "Lifti",
       "Tukio la kucheza",
-      "Jumla ya ngazi"
+      "Ndege"
     ],
     "correctAnswer": "Ngazi",
     "explanation": "Ngazi zinaongoza juu na chini kati ya viwango vya jengo huku zikiwa hapo hapo."
@@ -369,7 +369,7 @@
     "question": "Nini kinachoruka juu bila mabawa na kulia bila macho?",
     "options": [
       "Wingu",
-      "Upepo",
+      "Shida",
       "Unga wa moshi",
       "Ndege"
     ],
@@ -384,7 +384,7 @@
       "Sabuni",
       "Sponge",
       "Taulo",
-      "Kibao cha barafu"
+      "Kijiko cha supu"
     ],
     "correctAnswer": "Sabuni",
     "explanation": "Sabuni hupungua kuwa povu unapotumika kuosha."
@@ -395,8 +395,8 @@
     "question": "Ni nini kinaweza kujaza chumba kizima bila kuchukua nafasi yoyote?",
     "options": [
       "Nuru",
-      "Hewa",
-      "Sauti",
+      "Kadi ya kuchezea",
+      "Blanketi",
       "Samani"
     ],
     "correctAnswer": "Nuru",
@@ -408,9 +408,9 @@
     "question": "Ni nini kina matawi katika miji, lakini haina shina, majani, au matunda?",
     "options": [
       "Benki",
-      "Mto",
+      "Mnara wa taa",
       "Mti",
-      "Reli"
+      "Daraja"
     ],
     "correctAnswer": "Benki",
     "explanation": "Taasisi za kifedha zina ofisi za matawi badala ya majani ya mimea."
@@ -434,7 +434,7 @@
     "question": "Ni jengo gani lina idadi kubwa zaidi ya hadithi katika mji wowote?",
     "options": [
       "Maktaba ya umma",
-      "Jengo refu",
+      "Mnara wa taa",
       "Hospitali",
       "Chuo kikuu"
     ],
@@ -472,12 +472,12 @@
     "difficulty": "easy",
     "question": "Neno gani la Kiingereza linapopfanywa kuwa mafupi kwa kuongeza herufi mbili?",
     "options": [
-      "Fupi",
-      "Ndogo",
-      "Ndogo sana",
-      "Fupi sana"
+      "Short",
+      "Small",
+      "Tiny",
+      "Brief"
     ],
-    "correctAnswer": "Fupi",
+    "correctAnswer": "Short",
     "explanation": "Kuongeza 'er' kwenye 'Fupi' kunaunda neno la kulinganisha 'Fupier'."
   },
   {
@@ -499,7 +499,7 @@
     "question": "Mboga gani ya jikoni ina moyo ambao haupigi?",
     "options": [
       "Artichoke",
-      "Kabeji",
+      "Mpishi wa mchele",
       "Kikumbini",
       "Radish"
     ],
@@ -514,7 +514,7 @@
       "Kimya",
       "Bubbles",
       "Kristali nzuri",
-      "Siri"
+      "Tawi"
     ],
     "correctAnswer": "Kimya",
     "explanation": "Kusema sauti yoyote kunaingilia kimya kimya."
@@ -566,7 +566,7 @@
       "Piano",
       "Akkordion",
       "Nyundo",
-      "Harpsichord"
+      "Korosho"
     ],
     "correctAnswer": "Piano",
     "explanation": "Piano ya kisasa ya sauti ina vitufe 52 vyeupe na 36 vyeusi."
@@ -683,7 +683,7 @@
       "Kanga",
       "Sichembe",
       "Mende",
-      "Tii"
+      "Kipepeo"
     ],
     "correctAnswer": "Kanga",
     "explanation": "Kanga wana mifumo ya mzunguko wa damu iliyo wazi na wanapumua kupitia visambazo vya tumbo."
@@ -721,8 +721,8 @@
     "options": [
       "Twiga",
       "Tai",
-      "Bundi",
-      "Dume wa ndege"
+      "Pinguini",
+      "Kingfisher"
     ],
     "correctAnswer": "Twiga",
     "explanation": "Twiga ana macho yenye inchi mbili ambayo kila moja inazidi uzito wa ubongo wake wa gramu arobaini."
@@ -733,7 +733,7 @@
     "question": "Ni mnyama gani wa nusu-maji wa Australia anayelaga mayai yenye ngozi badala ya kuzalia wakiwa hai?",
     "options": [
       "Platypus",
-      "Echidna",
+      "Kangaroo",
       "Beaver",
       "Otter"
     ],
@@ -746,7 +746,7 @@
     "question": "Ni mnyama gani anaye panda miti ambaye ana alama za kirahisi za vidole zinazofanana sana na za binadamu?",
     "options": [
       "Koala",
-      "Chimponzi",
+      "Kangaroo",
       "Lemur",
       "Sloth"
     ],
@@ -759,9 +759,9 @@
     "question": "Ni kiumbe gani cha baharini chenye mwangwi kinachokua kwa asilimia tisini na tano ya maji na hakina ubongo ulio katikati?",
     "options": [
       "Kachasi",
-      "Moyo wa bahari",
-      "Pweza wa baharini",
-      "Koral"
+      "Dolphin",
+      "Seli",
+      "Kaa"
     ],
     "correctAnswer": "Kachasi",
     "explanation": "Kachasi huandaa mikazo ya misuli kupitia pete ya neva ya mduara badala ya ubongo."
@@ -787,7 +787,7 @@
       "Chura",
       "Mchunguzi",
       "Gecko",
-      "Salamanda"
+      "Bundi"
     ],
     "correctAnswer": "Chura",
     "explanation": "Chura mara nyingi hushindwa kunywa maji; hunyonya maji kupitia ngozi."
@@ -837,8 +837,8 @@
     "question": "Ni mdudu gani mwenye bidii anayechangia uchavushaji wa maua ana macho matano: macho mawili makubwa ya mchanganyiko na oceli tatu za juu?",
     "options": [
       "Nyuki",
-      "Nzi wa majimaji",
-      "Nzi wa nyumba",
+      "Mende",
+      "Snail wa jangwa",
       "Kipepeo"
     ],
     "correctAnswer": "Nyuki",
@@ -865,7 +865,7 @@
       "Nzuri nyeupe",
       "Njano",
       "Bluu ya anga",
-      "Fedha"
+      "Machungwa hafifu"
     ],
     "correctAnswer": "Nzuri nyeupe",
     "explanation": "Uso wenye nyeupe safi hurudisha karibu wavuote wa urefu wa mawimbi unaoonekana, ukipatia albedo ya juu."
@@ -1383,7 +1383,7 @@
     "question": "Unawezaje kuangusha yai hoho ghafi la kuku juu ya sakafu thabiti ya zege kutoka urefu wa miguu mitano bila kuliharibu?",
     "options": [
       "Sakafu za zege hazivunjiki kutokana na yai lililoangushwa",
-      "Liangushe kwenye sufu",
+      "Lulsua lami",
       "Paka yai moto kwanza",
       "Gandamiza sakafu"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Marafiki watatu wa wazima wanatembea kwenye barabara ya jiji mvua inyesha kwa ukali chini ya mwavuli mdogo mmoja, lakini hakuna yeyote anayemwagika. Namna gani?",
     "options": [
       "Haikuwa mvua kwa wakati huo",
-      "Walivaa koti za mvua",
-      "Walikimbia ndani ya teksi",
+      "Ilikuwa saa sita usiku",
+      "Barabara ilikuwa tupu",
       "Walitembea haraka sana"
     ],
     "correctAnswer": "Haikuwa mvua kwa wakati huo",
@@ -1424,7 +1424,7 @@
       "Mama wa mvulana",
       "Babu yake",
       "Mjomba wake",
-      "Mzazi wa kambo"
+      "Mtoto"
     ],
     "correctAnswer": "Mama wa mvulana",
     "explanation": "Daktari ni mama halisi wa mvulana."
@@ -1474,9 +1474,9 @@
     "question": "Mtembea miguu aliyevaa vazi zima la rangi nyeusi anatembea kando ya barabara yenye giza yenye taa za barabara zilizovunjika na hakuna mwangaza wa mwezi. Gari linalokimbia bila taa za mbele linasimama kwa wakati sahihi. Driya alimwona vipi?",
     "options": [
       "Ilikuwa mchana",
-      "Driya alivalia miwani ya usiku",
-      "Mlashi wa radi kuwasha barabara",
-      "Mtembea miguu aliva viatu vya kioo"
+      "Hakuwa na nywele",
+      "Alikimbia haraka",
+      "Barabara ilikuwa tupu"
     ],
     "correctAnswer": "Ilikuwa mchana",
     "explanation": "Kitendawili hakitaja mwezi na taa za barabara zilizovunjika, lakini ilikuwa mchana wakati mwangaza wa jua unaangaza kila kitu."
@@ -1643,9 +1643,9 @@
     "question": "Ni chombo gani cha nyumbani kinachofagia vumbi sakafuni siku nzima na kisha kukaa kona usiku?",
     "options": [
       "Bashireta ya nyasi",
-      "Mashine ya kusafisha vumbi",
+      "Mrema",
       "Kisafisha vumbi",
-      "Mop ya sakafu"
+      "Ngazi"
     ],
     "correctAnswer": "Bashireta ya nyasi",
     "explanation": "Bashireta inasafisha vumbi na kawaida huhifadhiwa wima katika kona ya chumba."
@@ -1657,7 +1657,7 @@
     "options": [
       "Barua",
       "Motor",
-      "Jicho",
+      "Tembo",
       "Kiwango cha juu"
     ],
     "correctAnswer": "Barua",
@@ -1697,7 +1697,7 @@
       "Jozi ya makasi",
       "Rungu la kuni",
       "Kisu cha mpishi",
-      "Kipande cha ua"
+      "Mrema"
     ],
     "correctAnswer": "Jozi ya makasi",
     "explanation": "Makasi hutumia nyundo mbili zinazopishana zinazozunguka kwenye koti katikati."
@@ -1736,7 +1736,7 @@
       "Kamera",
       "Darubini ya anga",
       "Kikokotoo cha madarubini",
-      "Darubini ya macho"
+      "Saa ya mkononi"
     ],
     "correctAnswer": "Kamera",
     "explanation": "Kamera zinalenga mwanga kwenye sensa au filamu ili kukamata picha za picha zisizo na mwendo."
@@ -1775,7 +1775,7 @@
       "Sahani ya udongo",
       "Sufuria ya kupikia",
       "Kijiko cha supu",
-      "Meza ya chakula cha jioni"
+      "Kisu cha siagi"
     ],
     "correctAnswer": "Sahani ya udongo",
     "explanation": "Sahani zinashikilia chakula kwa ajili ya wateja bila kula kalori wenyewe."
@@ -1814,7 +1814,7 @@
       "Ngazi",
       "Ukingo",
       "Daraja",
-      "Ngazi ya jengo"
+      "Feni ya paa"
     ],
     "correctAnswer": "Ngazi",
     "explanation": "Ngazi hutoa njia ya hatua wima kupita juu kupitia ngazi zilizowekwa mbali."
@@ -1840,7 +1840,7 @@
       "Kalendar",
       "Gazeti",
       "Riwaya",
-      "Daftari"
+      "Dunia ya duara"
     ],
     "correctAnswer": "Kalendar",
     "explanation": "Kalenda za ukutani hufuata miezi na siku katika mwaka wa kalenda ya jua."
@@ -1866,7 +1866,7 @@
       "Mfuko wa ngozi",
       "Begie",
       "Kifaa cha kubebea mizigo",
-      "Mfuko wa mkono"
+      "Kipande cha meno"
     ],
     "correctAnswer": "Mfuko wa ngozi",
     "explanation": "Mifuko ya kubebea fedha huandaa noti za fedha na vyeti vya utambulisho katika folio ndogo zinazoweza kubebwa kwenye mfuko."
@@ -1890,9 +1890,9 @@
     "question": "Ni kipande kidogo cha chuma cha kinywa kinachopiga kelele kali kwenye uwanja wa michezo wakati kinapopulizwa na mwamuzi?",
     "options": [
       "Kipulizi",
-      "Filimbi",
+      "Kamera",
       "Korosho",
-      "Tarumbeta"
+      "Kijiko cha supu"
     ],
     "correctAnswer": "Kipulizi",
     "explanation": "Vibulizi huunda mawimbi makali ya sauti yanayoshikilia wakati hewa inatetemeka ndani ya chumba chao."
@@ -1944,7 +1944,7 @@
       "Pillow laini",
       "Blanketi",
       "Shuka la kitanda",
-      "Zulia"
+      "Ngazi"
     ],
     "correctAnswer": "Pillow laini",
     "explanation": "Pillows hutoa msaada wa shingo chini ya fuvu wakati wa kulala wima."

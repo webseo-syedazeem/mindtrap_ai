@@ -96,8 +96,8 @@
     "question": "Hva er alltid foran deg, men kan ikke sees?",
     "options": [
       "Fremtiden",
-      "Luft",
-      "Nesen din",
+      "Et speil",
+      "Frakken din",
       "Mørke"
     ],
     "correctAnswer": "Fremtiden",
@@ -136,8 +136,8 @@
     "options": [
       "Din alder",
       "En drage",
-      "En ballong",
-      "Røyk"
+      "Et fly",
+      "En heis"
     ],
     "correctAnswer": "Din alder",
     "explanation": "Din alder øker bare for hvert år som går."
@@ -149,8 +149,8 @@
     "options": [
       "Han var skallet",
       "Han løp fort",
-      "Han hadde hette på",
-      "Det var tåke"
+      "Det var midnatt",
+      "Gaten var øde"
     ],
     "correctAnswer": "Han var skallet",
     "explanation": "Han hadde ingen hår på hodet som kunne bli våt."
@@ -161,8 +161,8 @@
     "question": "Hva har en nakke, men ikke noe hode?",
     "options": [
       "En flaske",
-      "En gitar",
-      "En skjorte",
+      "En hest",
+      "En giraff",
       "En slange"
     ],
     "correctAnswer": "En flaske",
@@ -174,9 +174,9 @@
     "question": "Hva har en tommel og fire fingre, men er ikke levende?",
     "options": [
       "En hanske",
-      "En robot",
-      "En dukke",
-      "Et skjelett"
+      "En giftering",
+      "En armbåndsur",
+      "En gryte"
     ],
     "correctAnswer": "En hanske",
     "explanation": "En hanske har fem fingerlommer, men er et livløst klesplagg."
@@ -187,9 +187,9 @@
     "question": "Hva har mange tenner, men kan ikke bite?",
     "options": [
       "En kam",
-      "En sag",
-      "En glidelås",
-      "Et tannhjul"
+      "En hai",
+      "En hund",
+      "En bever"
     ],
     "correctAnswer": "En kam",
     "explanation": "En hårkam har tenner laget for styling, ikke for å bite."
@@ -214,7 +214,7 @@
     "options": [
       "Et speil",
       "Et kamera",
-      "En dam",
+      "Et teppe",
       "En skygge"
     ],
     "correctAnswer": "Et speil",
@@ -226,9 +226,9 @@
     "question": "Hva har ett øye, men kan ikke se noe?",
     "options": [
       "En sy-nål",
-      "En storm",
-      "En potet",
-      "Et kamera"
+      "En ugle",
+      "En gullfisk",
+      "En hund"
     ],
     "correctAnswer": "En sy-nål",
     "explanation": "Øyet på en nål er åpningen for tråd."
@@ -254,7 +254,7 @@
       "Et bord",
       "En hest",
       "En baby",
-      "En stol"
+      "En hund"
     ],
     "correctAnswer": "Et bord",
     "explanation": "Bord har fire tre- eller metallben for støtte, men kan ikke gå."
@@ -293,7 +293,7 @@
       "Brann",
       "En svamp",
       "En ørkenplante",
-      "En motor"
+      "En gullfisk"
     ],
     "correctAnswer": "Brann",
     "explanation": "Forbrenning bruker drivstoff og oksygen, men vann slukker flammen."
@@ -317,7 +317,7 @@
     "question": "Hva har svarte og hvite nøkler som ikke kan åpne noen dørlåser?",
     "options": [
       "Et piano",
-      "Et tastatur",
+      "En trompet",
       "Et kart",
       "Et pengeskap"
     ],
@@ -358,7 +358,7 @@
       "En trapp",
       "En heis",
       "En huske",
-      "En stige"
+      "Et fly"
     ],
     "correctAnswer": "En trapp",
     "explanation": "Trapper leder opp og ned mellom bygningens nivåer mens de forblir stasjonære."
@@ -369,7 +369,7 @@
     "question": "Hva flyr høyt uten vinger og gråter uten å ha øyne?",
     "options": [
       "En sky",
-      "Vinden",
+      "En drage",
       "Røyk",
       "Et fly"
     ],
@@ -384,7 +384,7 @@
       "Et såpestykke",
       "En svamp",
       "Et håndkle",
-      "En isbit"
+      "En suppeskje"
     ],
     "correctAnswer": "Et såpestykke",
     "explanation": "Såpe løses opp i skum når den brukes til å vaske."
@@ -395,8 +395,8 @@
     "question": "Hva kan fylle et helt rom fullstendig uten å ta opp noe plass?",
     "options": [
       "Lys",
-      "Luft",
-      "Lyd",
+      "Et spillekort",
+      "Et teppe",
       "Møbler"
     ],
     "correctAnswer": "Lys",
@@ -408,9 +408,9 @@
     "question": "Hva har grener overbygd, men ingen stamme, blader eller frukt?",
     "options": [
       "En bank",
-      "En elv",
+      "Et fyrtårn",
       "Et tre",
-      "Et jernbanespor"
+      "En bro"
     ],
     "correctAnswer": "En bank",
     "explanation": "Finansinstitusjoner har filialer, ikke planteblader."
@@ -434,7 +434,7 @@
     "question": "Hvilken bygning inneholder flest etasjer i en hvilken som helst by?",
     "options": [
       "Et offentlig bibliotek",
-      "En skyskraper",
+      "Et fyrtårn",
       "Et sykehus",
       "Et universitet"
     ],
@@ -499,7 +499,7 @@
     "question": "Hvilken kulinarisk grønnsak har et hjerte som aldri slår?",
     "options": [
       "En artisjokk",
-      "En kål",
+      "Riskorn",
       "En agurk",
       "En reddik"
     ],
@@ -514,7 +514,7 @@
       "Stillhet",
       "En boble",
       "Fin krystall",
-      "En hemmelighet"
+      "En kvist"
     ],
     "correctAnswer": "Stillhet",
     "explanation": "Å uttale hvilken som helst lyd forstyrrer stille stillhet."
@@ -566,7 +566,7 @@
       "Et piano",
       "Et trekkspill",
       "En harpe",
-      "Et cembalo"
+      "En trompet"
     ],
     "correctAnswer": "Et piano",
     "explanation": "Et moderne akustisk piano har 52 hvite og 36 svarte tangenter."
@@ -683,7 +683,7 @@
       "En kakerlakk",
       "En maur",
       "En bille",
-      "En termitt"
+      "En sommerfugl"
     ],
     "correctAnswer": "En kakerlakk",
     "explanation": "Kakerlakker har åpne sirkulasjonssystemer og puster gjennom bukporer."
@@ -721,8 +721,8 @@
     "options": [
       "En struts",
       "En ørn",
-      "En ugle",
-      "En gribb"
+      "En pingvin",
+      "En isfugl"
     ],
     "correctAnswer": "En struts",
     "explanation": "En struts har øyne på to tommer som hver veier mer enn dens førti gram tunge hjerne."
@@ -733,7 +733,7 @@
     "question": "Hvilket semi-akvatisk australsk pattedyr legger læraktige egg i stedet for å føde levende unger?",
     "options": [
       "En nebbdyr",
-      "En ekornnål (echidna)",
+      "En kenguru",
       "En bever",
       "En oter"
     ],
@@ -746,7 +746,7 @@
     "question": "Hvilket treklatrende pattedyr har epidermale fingeravtrykkfurer som ligner sterkt på menneskers?",
     "options": [
       "En koala",
-      "En sjimpanse",
+      "En kenguru",
       "En lemur",
       "En dovendyr"
     ],
@@ -759,9 +759,9 @@
     "question": "Hvilket geleaktig sjødyr trives med nittifem prosent vann og uten sentralisert hjerne?",
     "options": [
       "En manet",
-      "En sjøanemone",
-      "En sjøpiggsvin",
-      "En korall"
+      "En delfin",
+      "En sel",
+      "En krabbe"
     ],
     "correctAnswer": "En manet",
     "explanation": "Maneter koordinerer muskelkontraksjoner via en radial nerve-ring i stedet for en hjerne."
@@ -787,7 +787,7 @@
       "En frosk",
       "En øgle",
       "En gekko",
-      "En salamander"
+      "En ugle"
     ],
     "correctAnswer": "En frosk",
     "explanation": "Frosker svelger sjelden drikkevann; de absorberer væske gjennom huden."
@@ -837,8 +837,8 @@
     "question": "Hvilket arbeidsomt pollinerende insekt har fem øyne: to store fasettøyne og tre dorsale ocelli?",
     "options": [
       "En honningbie",
-      "En øyenstikker",
-      "En husflue",
+      "En bille",
+      "En ørkensnegle",
       "En sommerfugl"
     ],
     "correctAnswer": "En honningbie",
@@ -865,7 +865,7 @@
       "Hvit",
       "Gul",
       "Himmelblå",
-      "Sølv"
+      "Blekguloransje"
     ],
     "correctAnswer": "Hvit",
     "explanation": "Helt hvite overflater reflekterer nesten alle synlige bølgelengder, noe som gir dem høy albedo."
@@ -1383,7 +1383,7 @@
     "question": "Hvordan kan du slippe et skjørt rått kyllingegg på et solid betonggulv fra fem fot høyde uten å knuse det?",
     "options": [
       "Betonggulv sprekker ikke fra et egg som faller",
-      "Slipp det på en svamp",
+      "Smelt asfalten",
       "Kok egget først",
       "Frys gulvet"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Tre voksne venner går ned en bygate i styrtregn under en liten enkelt paraply, men ingen blir våt. Hvordan?",
     "options": [
       "Det regnet ikke på det tidspunktet",
-      "De hadde på seg regnfrakker",
-      "De løp inn i en taxi",
+      "Det var midnatt",
+      "Gaten var øde",
       "De gikk veldig raskt"
     ],
     "correctAnswer": "Det regnet ikke på det tidspunktet",
@@ -1424,7 +1424,7 @@
       "Guttens mor",
       "Hans bestefar",
       "Hans onkel",
-      "En steforelder"
+      "En baby"
     ],
     "correctAnswer": "Guttens mor",
     "explanation": "Kirurgen er guttens biologiske mor."
@@ -1474,9 +1474,9 @@
     "question": "En fotgjenger kledd helt i svart går langs en mørk vei med ødelagte gatelys og uten måneskinn. En bil som kjører i høy hastighet med frontlysene av, stopper akkurat i tide. Hvordan så sjåføren ham?",
     "options": [
       "Det var dagslys",
-      "Sjåføren hadde på seg nattsynsbriller",
-      "Et lynnedslag belyste veien",
-      "Fotgjengeren hadde refleks-sko"
+      "Han var skallet",
+      "Han løp fort",
+      "Gaten var øde"
     ],
     "correctAnswer": "Det var dagslys",
     "explanation": "Gåten nevner ingen måne og ødelagte gatelys, men det var dagtid da sollyset lyste opp alt."
@@ -1643,9 +1643,9 @@
     "question": "Hvilket husholdningsverktøy feier støv over gulv hele dagen og hviler i hjørnet om natten?",
     "options": [
       "En halmbørste",
-      "En støvsuger",
+      "En hammer",
       "En støvskyffel",
-      "En gulvmopp"
+      "En stige"
     ],
     "correctAnswer": "En halmbørste",
     "explanation": "En kost renser støv og blir tradisjonelt oppbevart oppreist i et hjørne av rommet."
@@ -1657,7 +1657,7 @@
     "options": [
       "Et konvolutt",
       "En motor",
-      "Et øye",
+      "En elefant",
       "En elite"
     ],
     "correctAnswer": "Et konvolutt",
@@ -1697,7 +1697,7 @@
       "Et par sakser",
       "En øks",
       "En kokkekniv",
-      "En hekkesaks"
+      "En hammer"
     ],
     "correctAnswer": "Et par sakser",
     "explanation": "Sakser bruker to kryssende skjæreblader som dreier rundt en sentral skrue."
@@ -1736,7 +1736,7 @@
       "Et kamera",
       "Et teleskop",
       "Et mikroskop",
-      "Kikkert"
+      "En armbåndsur"
     ],
     "correctAnswer": "Et kamera",
     "explanation": "Kameraer fokuserer lys på sensorer eller film for å ta fotografiske stillbilder."
@@ -1775,7 +1775,7 @@
       "En keramisk tallerken",
       "En gryte",
       "En suppeskje",
-      "Et spisebord"
+      "En smørkniv"
     ],
     "correctAnswer": "En keramisk tallerken",
     "explanation": "Tallerkener holder mat for menneskelig spising uten å selv konsumere kalorier."
@@ -1814,7 +1814,7 @@
       "En stige",
       "Et gjerde",
       "En bro",
-      "En trapp"
+      "En takvifte"
     ],
     "correctAnswer": "En stige",
     "explanation": "Stiger gir vertikal tilgang over høyder via avstandsstilte trinn."
@@ -1840,7 +1840,7 @@
       "En kalender",
       "En avis",
       "En roman",
-      "En dagbok"
+      "En globus"
     ],
     "correctAnswer": "En kalender",
     "explanation": "Veggkalendere følger måneder og dager gjennom det solare kalenderåret."
@@ -1866,7 +1866,7 @@
       "En skinnlommebok",
       "En ryggsekk",
       "En koffert",
-      "En veske"
+      "En tannpirker"
     ],
     "correctAnswer": "En skinnlommebok",
     "explanation": "Lommebøker organiserer pengesedler og identitetsdokumenter i lommestrørrelse mappe."
@@ -1890,9 +1890,9 @@
     "question": "Hvilket lite metallmunnstykke skjærer gjennom en idrettsbane med skingrende lyd når det blåses av en dommer?",
     "options": [
       "Et fløyte",
-      "En fløyte",
+      "Et kamera",
       "En trompet",
-      "Et horn"
+      "En suppeskje"
     ],
     "correctAnswer": "Et fløyte",
     "explanation": "Fløyter skaper skarpe akustiske stående bølger når luft vibrerer inne i kammeret deres."
@@ -1944,7 +1944,7 @@
       "En myk pute",
       "Et teppe",
       "Et laken",
-      "Et teppe (rug)"
+      "En stige"
     ],
     "correctAnswer": "En myk pute",
     "explanation": "Puter gir cervikal støtte under skallen under liggende søvn."

@@ -96,8 +96,8 @@
     "question": "Mikä on aina edessäsi mutta ei näy?",
     "options": [
       "Tulevaisuus",
-      "Ilma",
-      "Nenäsi",
+      "Peili",
+      "Takkisi",
       "Pimeys"
     ],
     "correctAnswer": "Tulevaisuus",
@@ -136,8 +136,8 @@
     "options": [
       "Ikäsi",
       "Leija",
-      "Ilmapallo",
-      "Savua"
+      "Lentokone",
+      "Hissi"
     ],
     "correctAnswer": "Ikäsi",
     "explanation": "Ikäsi vain kasvaa jokaisen kuluvan vuoden myötä."
@@ -149,8 +149,8 @@
     "options": [
       "Hän oli kalju",
       "Hän juoksi nopeasti",
-      "Hänellä oli huppu",
-      "Se oli sumua"
+      "Kello oli keskiyö",
+      "Katu oli autio"
     ],
     "correctAnswer": "Hän oli kalju",
     "explanation": "Hänellä ei ollut hiuksia päässään, jotka olisivat voineet kastua."
@@ -161,8 +161,8 @@
     "question": "Mikäellä on kaula, mutta ei päätä?",
     "options": [
       "Pullo",
-      "Kitara",
-      "Paita",
+      "Hevonen",
+      "Kirahvi",
       "Käärme"
     ],
     "correctAnswer": "Pullo",
@@ -174,9 +174,9 @@
     "question": "Mikäellä on peukalo ja neljä sormea, mutta ei ole elävä?",
     "options": [
       "Käsine",
-      "Robotti",
-      "Mannekiini",
-      "Luuranko"
+      "Vihkisormus",
+      "Rannekello",
+      "Keittoastia"
     ],
     "correctAnswer": "Käsine",
     "explanation": "Käsineessä on viisi sormikoloa, mutta se on eloton vaatekappale."
@@ -187,9 +187,9 @@
     "question": "Mikäellä on monta hammasta, mutta ei voi purra?",
     "options": [
       "Kampa",
-      "Saha",
-      "Vetoketju",
-      "Vaihteisto"
+      "Hai",
+      "Koira",
+      "Majava"
     ],
     "correctAnswer": "Kampa",
     "explanation": "Hiuskammassa on hampaat, jotka on suunniteltu muotoiluun, ei puremiseen."
@@ -214,7 +214,7 @@
     "options": [
       "Peili",
       "Kamera",
-      "Lampare",
+      "Peitto",
       "Varjo"
     ],
     "correctAnswer": "Peili",
@@ -226,9 +226,9 @@
     "question": "Mikä on yhdellä silmällä, mutta ei näe mitään?",
     "options": [
       "Ompelu neula",
-      "Myrsky",
-      "Peruna",
-      "Kamera"
+      "Pöllö",
+      "Kulta- tai karppikala",
+      "Koira"
     ],
     "correctAnswer": "Ompelu neula",
     "explanation": "Neulan silmä on langan pujotusaukko."
@@ -254,7 +254,7 @@
       "Pöytä",
       "Hevonen",
       "Vauva",
-      "Tuoli"
+      "Koira"
     ],
     "correctAnswer": "Pöytä",
     "explanation": "Pöydillä on neljä puu- tai metallijalkaa tukena, mutta ne eivät voi kävellä."
@@ -293,7 +293,7 @@
       "Tuli",
       "Sieni",
       "Aavikkokasvi",
-      "Moottori"
+      "Kulta- tai karppikala"
     ],
     "correctAnswer": "Tuli",
     "explanation": "Palaminen kuluttaa polttoainetta ja happea, mutta vesi sammuttaa liekin."
@@ -317,7 +317,7 @@
     "question": "Mikäellä on mustia ja valkoisia koskettimia, jotka eivät voi avata mitään ovilukkoja?",
     "options": [
       "Piano",
-      "Näppäimistö",
+      "Trumpetti",
       "Kartta",
       "Säilytyslokero"
     ],
@@ -358,7 +358,7 @@
       "Portaat",
       "Hissi",
       "Keinu",
-      "Tikkaat"
+      "Lentokone"
     ],
     "correctAnswer": "Portaat",
     "explanation": "Portaat johtavat ylös ja alas rakennuksen kerrosten välillä pysyen paikallaan."
@@ -369,7 +369,7 @@
     "question": "Mikä lentää korkealla ilman siipiä ja itkee ilman silmiä?",
     "options": [
       "Pilvi",
-      "Tuuli",
+      "Leija",
       "Savu",
       "Lentokone"
     ],
@@ -384,7 +384,7 @@
       "Saippuapala",
       "Sieni",
       "Pyyhe",
-      "Jääkuutio"
+      "Keittolusikka"
     ],
     "correctAnswer": "Saippuapala",
     "explanation": "Saippua liukenee vaahtoon käytettäessä pesuun."
@@ -395,8 +395,8 @@
     "question": "Mikä voi täyttää koko huoneen täysin ottamatta tilaa?",
     "options": [
       "Valo",
-      "Ilma",
-      "Ääni",
+      "Pelikortti",
+      "Peitto",
       "Huonekalut"
     ],
     "correctAnswer": "Valo",
@@ -408,9 +408,9 @@
     "question": "Mikä on haarautunut kaupungeissa, mutta jolla ei ole runkoa, lehtiä tai hedelmiä?",
     "options": [
       "Pankki",
-      "Joki",
+      "Majakka",
       "Puu",
-      "Rautatie"
+      "Silta"
     ],
     "correctAnswer": "Pankki",
     "explanation": "Rahoituslaitoksilla on konttoreita eikä kasvien lehtimäistä osaa."
@@ -434,7 +434,7 @@
     "question": "Mikä rakennus sisältää suurimman määrän kerroksia missä tahansa kaupungissa?",
     "options": [
       "Julkinen kirjasto",
-      "Pilvenpiirtäjä",
+      "Majakka",
       "Sairaala",
       "Yliopisto"
     ],
@@ -499,7 +499,7 @@
     "question": "Millä kulinaarisella kasviksella on sydän, joka ei koskaan lyö?",
     "options": [
       "Artisokka",
-      "Kaali",
+      "Riisinjyvä",
       "Kurkku",
       "Retikka"
     ],
@@ -514,7 +514,7 @@
       "Hiljaisuus",
       "Kupla",
       "Hieno kristalli",
-      "Salaisuus"
+      "Oksa"
     ],
     "correctAnswer": "Hiljaisuus",
     "explanation": "Mikä tahansa ääneen lausuttu sana häiritsee hiljaista hiljaisuutta."
@@ -566,7 +566,7 @@
       "Piano",
       "Harmonik",
       "Harppu",
-      "Cembalo"
+      "Trumpetti"
     ],
     "correctAnswer": "Piano",
     "explanation": "Modernissa akustisessa pianossa on 52 valkoista ja 36 mustaa kosketinta."
@@ -683,7 +683,7 @@
       "Torakka",
       "Muurahainen",
       "Kärpänen",
-      "Termiitti"
+      "Perhonen"
     ],
     "correctAnswer": "Torakka",
     "explanation": "Torakoilla on avoin verenkierto ja ne hengittävät vatsanporesien kautta."
@@ -721,8 +721,8 @@
     "options": [
       "Strutsi",
       "Kotka",
-      "Pöllö",
-      "Korppikotka"
+      "Pingviini",
+      "Pikkutikka"
     ],
     "correctAnswer": "Strutsi",
     "explanation": "Strutsilla on kaksi tuuman silmät, jotka kumpikin painavat enemmän kuin sen neljänkymmenen gramman aivot."
@@ -733,7 +733,7 @@
     "question": "Mikä puolivesieläin kotoisin Australiasta munii nahkamaisia munia sen sijaan, että synnyttäisi eläviä poikasia?",
     "options": [
       "Saukko",
-      "Myrkkykarhu",
+      "Kenguru",
       "Majava",
       "Saukkot"
     ],
@@ -746,7 +746,7 @@
     "question": "Mikä puissa kiipeilevä nisäkäs omaa epidermikset sormenjälkirivit, jotka lähes täsmäävät ihmisen jälkien kanssa?",
     "options": [
       "Koala",
-      "Simpanssi",
+      "Kenguru",
       "Lemuri",
       "Laiskiainen"
     ],
@@ -759,9 +759,9 @@
     "question": "Mikä hyytelömäinen merieläin menestyy 95 prosenttia vedestä koostuen eikä sillä ole keskitettyä aivoa?",
     "options": [
       "Meduusa",
-      "Merianemoni",
-      "Merisiili",
-      "Koralli"
+      "Delfiini",
+      "Hylje",
+      "Rapua"
     ],
     "correctAnswer": "Meduusa",
     "explanation": "Meduusat koordinoivat lihasten supistumista säteittäisen hermoringin avulla eivätkä aivojen kautta."
@@ -787,7 +787,7 @@
       "Sammakko",
       "Lisko",
       "Gecko",
-      "Salamanderi"
+      "Pöllö"
     ],
     "correctAnswer": "Sammakko",
     "explanation": "Sammakot harvoin nielevät juomavettä; ne imevät nestettä ihon kautta."
@@ -837,8 +837,8 @@
     "question": "Mikä ahkera pölyttävä hyönteinen omistaa viisi silmää: kaksi suurta monisilmää ja kolme selän okelia?",
     "options": [
       "Mehiläinen",
-      "Sudenkorento",
-      "Hyttynen",
+      "Kärpänen",
+      "Aavikkokotilo",
       "Perhonen"
     ],
     "correctAnswer": "Mehiläinen",
@@ -865,7 +865,7 @@
       "Valkoinen",
       "Keltainen",
       "Taivaansininen",
-      "Hopea"
+      "Vaalean oranssi"
     ],
     "correctAnswer": "Valkoinen",
     "explanation": "Puhdas valkoinen pinta heijastaa lähes kaikki näkyvät aallonpituudet, mikä antaa sille korkean albedon."
@@ -1383,7 +1383,7 @@
     "question": "Miten voit pudottaa hauraan raakan kananmunan viiden jalan korkeudesta kiinteälle betonilattialle rikkoutumatta?",
     "options": [
       "Betonilattiat eivät halkea pudotetusta munasta",
-      "Pudota se sienen päälle",
+      "Sulata tie",
       "Keitä muna ensin",
       "Jäädytä lattia"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Kolme aikuista ystävää kävelee kaupungin katua pitkin kaatosateessa pienen yksittäisen sateenvarjon alla, mutta kukaan ei kastu. Kuinka?",
     "options": [
       "Sillä satoi ei sillä hetkellä",
-      "Heillä oli sadetakit",
-      "He juoksivat taksiin",
+      "Kello oli keskiyö",
+      "Katu oli autio",
       "He kävelivät hyvin nopeasti"
     ],
     "correctAnswer": "Sillä satoi ei sillä hetkellä",
@@ -1424,7 +1424,7 @@
       "Pojan äiti",
       "Hänen isoisänsä",
       "Hänen setänsä",
-      "Sijaishuoltaja"
+      "Vauva"
     ],
     "correctAnswer": "Pojan äiti",
     "explanation": "Kirurgi on pojan biologinen äiti."
@@ -1474,9 +1474,9 @@
     "question": "Jalankulkija, joka on pukeutunut kokonaan mustaan, kävelee pimeää tietä pitkin, jolla on rikkoutuneita katuvaloja eikä kuunvaloa. Auto, joka nopeuttaa ilman ajovaloja, pysähtyy juuri ajoissa. Miten kuljettaja näki hänet?",
     "options": [
       "Oli kirkkaita päivä",
-      "Kuljettajalla oli yölliset kiikarit",
-      "Salamanisku valaisi tien",
-      "Jalankulkijalla oli heijastavia kenkiä"
+      "Hän oli kalju",
+      "Hän juoksi nopeasti",
+      "Katu oli autio"
     ],
     "correctAnswer": "Oli kirkkaita päivä",
     "explanation": "Arvoituksessa mainitaan ei kuuta ja rikkoutuneita katuvaloja, mutta oli päivä, jolloin auringonvalo valaisee kaiken."
@@ -1643,9 +1643,9 @@
     "question": "Mikä kotityökalu lakaisee pölyä lattioilla koko päivän ja lepää nurkassa yöllä?",
     "options": [
       "Orapääluuta",
-      "Imuri",
+      "Vasara",
       "Pölyluuta",
-      "Lattiamoppi"
+      "Tikkaat"
     ],
     "correctAnswer": "Orapääluuta",
     "explanation": "Luuta puhdistaa pölyä ja säilytetään perinteisesti pystyasennossa huoneen nurkassa."
@@ -1657,7 +1657,7 @@
     "options": [
       "Kirjekuori",
       "Moottori",
-      "Silm",
+      "Elefantti",
       "Eliitti"
     ],
     "correctAnswer": "Kirjekuori",
@@ -1697,7 +1697,7 @@
       "Sakset",
       "Kirves",
       "Kokiveitsi",
-      "Sakset pensasaitojen leikkaamiseen"
+      "Vasara"
     ],
     "correctAnswer": "Sakset",
     "explanation": "Sakset käyttävät kahta ristikkäistä leikkausterää, jotka kiertyvät keskusruuvin ympäri."
@@ -1736,7 +1736,7 @@
       "Kamera",
       "Teleskooppi",
       "Mikroskooppi",
-      "Kiikarit"
+      "Rannekello"
     ],
     "correctAnswer": "Kamera",
     "explanation": "Kamerat kohdistavat valon sensoreihin tai filmiin tallentaakseen valokuvia staattisina kuviksi."
@@ -1775,7 +1775,7 @@
       "Keramiikkalautanen",
       "Keittoastia",
       "Keittolusikka",
-      "Ruokapöytä"
+      "Voiveitsi"
     ],
     "correctAnswer": "Keramiikkalautanen",
     "explanation": "Lautaset pitävät ruokaa ihmisten syötäväksi kuluttamatta itse kaloreita."
@@ -1814,7 +1814,7 @@
       "Tikkaat",
       "Aita",
       "Silta",
-      "Portaat"
+      "Kattotuulettimet"
     ],
     "correctAnswer": "Tikkaat",
     "explanation": "Tikkaat tarjoavat pystysuoraa askelmaa korkeuksiin tasaisin välein sijoitettujen askelmien avulla."
@@ -1840,7 +1840,7 @@
       "Kalenteri",
       "Sanomalehti",
       "Romaani",
-      "Päiväkirja"
+      "Maapallo"
     ],
     "correctAnswer": "Kalenteri",
     "explanation": "Seinäkalenterit seuraavat kuukausia ja päiviä aurinkokalenterivuoden aikana."
@@ -1866,7 +1866,7 @@
       "Nahkalompakko",
       "Reppu",
       "Matkalaukku",
-      "Laukku"
+      "Hammastikku"
     ],
     "correctAnswer": "Nahkalompakko",
     "explanation": "Lompakot järjestävät valuuttasetelit ja henkilöllisyystodistukset taskukokoisiin kansioihin."
@@ -1890,9 +1890,9 @@
     "question": "Mikä pieni metallinen suukappale kirkuu läpitunkevasti urheilukentällä, kun erotuomari puhaltaa siihen?",
     "options": [
       "Villi",
-      "Huilu",
+      "Kamera",
       "Trumpetti",
-      "Torvi"
+      "Keittolusikka"
     ],
     "correctAnswer": "Villi",
     "explanation": "Vihellykset luovat teräviä akustisia seisovia aaltoja, kun ilma värähtelee niiden kammiossa."
@@ -1944,7 +1944,7 @@
       "Pehmeä tyyny",
       "Peitto",
       "Lakana",
-      "Matto"
+      "Tikkaat"
     ],
     "correctAnswer": "Pehmeä tyyny",
     "explanation": "Tyynyt tarjoavat kaularangan tukea kallon alla makuuasennossa nukkuessa."

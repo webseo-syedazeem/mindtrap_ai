@@ -96,8 +96,8 @@
     "question": "Vad är alltid framför dig men kan inte ses?",
     "options": [
       "Framtiden",
-      "Luft",
-      "Din näsa",
+      "En spegel",
+      "Din jacka",
       "Mörker"
     ],
     "correctAnswer": "Framtiden",
@@ -136,8 +136,8 @@
     "options": [
       "Din ålder",
       "En drake",
-      "En ballong",
-      "Rök"
+      "Ett flygplan",
+      "En hiss"
     ],
     "correctAnswer": "Din ålder",
     "explanation": "Din ålder ökar bara med varje år som går."
@@ -149,8 +149,8 @@
     "options": [
       "Han var flintskallig",
       "Han sprang snabbt",
-      "Han hade huva",
-      "Det var dimma"
+      "Det var midnatt",
+      "Gatan var öde"
     ],
     "correctAnswer": "Han var flintskallig",
     "explanation": "Han hade inget hår på huvudet som kunde bli blött."
@@ -161,8 +161,8 @@
     "question": "Vad har en hals men inget huvud?",
     "options": [
       "En flaska",
-      "En gitarr",
-      "En skjorta",
+      "En häst",
+      "En giraff",
       "En orm"
     ],
     "correctAnswer": "En flaska",
@@ -174,9 +174,9 @@
     "question": "Vad har ett tumme och fyra fingrar, men är inte levande?",
     "options": [
       "En handske",
-      "En robot",
-      "En skyltdocka",
-      "Ett skelett"
+      "En vigselring",
+      "Ett armbandsur",
+      "En kastrull"
     ],
     "correctAnswer": "En handske",
     "explanation": "En handske har fem fingerplatser men är ett livlöst klädesplagg."
@@ -187,9 +187,9 @@
     "question": "Vad har många tänder, men kan inte bita?",
     "options": [
       "En kam",
-      "En såg",
-      "En dragkedja",
-      "Ett kugghjul"
+      "En haj",
+      "En hund",
+      "En bäver"
     ],
     "correctAnswer": "En kam",
     "explanation": "En hårkam har tänder som är avsedda för att styla hår, inte för att bita."
@@ -214,7 +214,7 @@
     "options": [
       "En spegel",
       "En kamera",
-      "En damm",
+      "En filt",
       "En skugga"
     ],
     "correctAnswer": "En spegel",
@@ -226,9 +226,9 @@
     "question": "Vad har ett öga, men kan inte se något?",
     "options": [
       "En sy-nål",
-      "En storm",
-      "En potatis",
-      "En kamera"
+      "En uggla",
+      "En guldfisk",
+      "En hund"
     ],
     "correctAnswer": "En sy-nål",
     "explanation": "Nålets öga är öppningen för tråden."
@@ -254,7 +254,7 @@
       "Ett bord",
       "En häst",
       "Ett barn",
-      "En stol"
+      "En hund"
     ],
     "correctAnswer": "Ett bord",
     "explanation": "Bord har fyra trä- eller metallben som stöd, men kan inte gå."
@@ -293,7 +293,7 @@
       "Eld",
       "En svamp",
       "En ökenväxt",
-      "En motor"
+      "En guldfisk"
     ],
     "correctAnswer": "Eld",
     "explanation": "Förbränning förbrukar bränsle och syre, men vatten släcker elden."
@@ -317,7 +317,7 @@
     "question": "Vad har svarta och vita tangenter som inte kan öppna några dörrlås?",
     "options": [
       "Ett piano",
-      "Ett tangentbord",
+      "En trumpet",
       "En karta",
       "Ett kassaskåp"
     ],
@@ -358,7 +358,7 @@
       "En trappa",
       "En hiss",
       "En gunga",
-      "En stege"
+      "Ett flygplan"
     ],
     "correctAnswer": "En trappa",
     "explanation": "Trappor leder upp och ner mellan byggnadens våningar samtidigt som de förblir stilla."
@@ -369,7 +369,7 @@
     "question": "Vad flyger högt utan vingar och gråter utan att ha ögon?",
     "options": [
       "Ett moln",
-      "Vinden",
+      "En drake",
       "Rök",
       "Ett flygplan"
     ],
@@ -384,7 +384,7 @@
       "En tvålkaka",
       "En svamp",
       "En handduk",
-      "En isbit"
+      "En soppsked"
     ],
     "correctAnswer": "En tvålkaka",
     "explanation": "Tvål löser upp sig i skum när den används för att tvätta."
@@ -395,8 +395,8 @@
     "question": "Vad kan fylla ett helt rum helt utan att ta upp något utrymme?",
     "options": [
       "Ljus",
-      "Luft",
-      "Ljud",
+      "Ett spelkort",
+      "En filt",
       "Möbler"
     ],
     "correctAnswer": "Ljus",
@@ -408,9 +408,9 @@
     "question": "Vad har grenar över städer, men ingen stam, blad eller frukt?",
     "options": [
       "En bank",
-      "En flod",
+      "En fyr",
       "Ett träd",
-      "Ett järnvägsspår"
+      "En bro"
     ],
     "correctAnswer": "En bank",
     "explanation": "Finansiella institutioner har filialkontor snarare än växtblad."
@@ -434,7 +434,7 @@
     "question": "Vilken byggnad innehåller det största antalet våningar i någon stad?",
     "options": [
       "Ett offentligt bibliotek",
-      "En skyskrapa",
+      "En fyr",
       "Ett sjukhus",
       "Ett universitet"
     ],
@@ -499,7 +499,7 @@
     "question": "Vilken kulinarisk grönsak har ett hjärta som aldrig slår?",
     "options": [
       "En kronärtskocka",
-      "En kål",
+      "Riskorn",
       "En gurka",
       "En rädisa"
     ],
@@ -514,7 +514,7 @@
       "Tystnad",
       "En bubbla",
       "Fint kristall",
-      "En hemlighet"
+      "En kvist"
     ],
     "correctAnswer": "Tystnad",
     "explanation": "Att uttala något ljud stör tystnaden."
@@ -566,7 +566,7 @@
       "Ett piano",
       "Ett dragspel",
       "En harpa",
-      "En cembalo"
+      "En trumpet"
     ],
     "correctAnswer": "Ett piano",
     "explanation": "Ett modernt akustiskt piano har 52 vita och 36 svarta tangenter."
@@ -683,7 +683,7 @@
       "En kackerlacka",
       "En myra",
       "En skalbagge",
-      "En termit"
+      "Fjäril"
     ],
     "correctAnswer": "En kackerlacka",
     "explanation": "Kackerlackor har öppna cirkulationssystem och andas genom bukporer."
@@ -721,8 +721,8 @@
     "options": [
       "En struts",
       "En örn",
-      "En uggla",
-      "En gam"
+      "En pingvin",
+      "En isfågel"
     ],
     "correctAnswer": "En struts",
     "explanation": "En struts har tvåtumsögon som vardera väger mer än dess fyrtio grams hjärna."
@@ -733,7 +733,7 @@
     "question": "Vilket halvvattenlevande australiskt däggdjur lägger läderartade ägg istället för att föda levande ungar?",
     "options": [
       "En näbbdjur",
-      "En myrpiggsvin",
+      "En känguru",
       "En bäver",
       "En utter"
     ],
@@ -746,7 +746,7 @@
     "question": "Vilket trädklättrande däggdjur har epidermala fingeravtrycksränder som liknar mänskliga avtryck?",
     "options": [
       "En koala",
-      "En schimpans",
+      "En känguru",
       "En lemur",
       "En sengångare"
     ],
@@ -759,9 +759,9 @@
     "question": "Vilken gelatinös havslevande varelse trivs med nittionio procent vatten och inget centraliserat hjärna?",
     "options": [
       "En manet",
-      "En havsanemon",
-      "Ett sjöborrar",
-      "Ett korall"
+      "En delfin",
+      "En säl",
+      "En krabba"
     ],
     "correctAnswer": "En manet",
     "explanation": "Maneter koordinerar muskelkontraktioner via en radiell nervring snarare än en hjärna."
@@ -787,7 +787,7 @@
       "En groda",
       "En ödla",
       "En gekko",
-      "En salamander"
+      "En uggla"
     ],
     "correctAnswer": "En groda",
     "explanation": "Grodor sväljer sällan dricksvatten; de absorberar vätska genom huden."
@@ -837,8 +837,8 @@
     "question": "Vilket flitigt pollinerande insektsdjur har fem ögon: två stora fasettögon och tre dorsala ocelli?",
     "options": [
       "Ett honungsbi",
-      "En trollslända",
-      "En husfluga",
+      "En skalbagge",
+      "En öken-snigel",
       "Fjäril"
     ],
     "correctAnswer": "Ett honungsbi",
@@ -865,7 +865,7 @@
       "Vit",
       "Gul",
       "Himmelblå",
-      "Silver"
+      "Ljus orange"
     ],
     "correctAnswer": "Vit",
     "explanation": "Renvita ytor reflekterar nästan alla synliga våglängder, vilket ger dem hög albedo."
@@ -1383,7 +1383,7 @@
     "question": "Hur kan du släppa ett ömtåligt rått kycklingägg på en hård betonggolv från en höjd av fem fot utan att spricka det?",
     "options": [
       "Betonggolv spricker inte av ett nedslaget ägg",
-      "Släpp det på en svamp",
+      "Smält asfalten",
       "Koka ägget först",
       "Frys golvet"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Tre vuxna vänner går nerför en stadsgata i ösregn under ett litet, enskilt paraply, men ingen blir blöt. Hur?",
     "options": [
       "Det regnade inte vid det tillfället",
-      "De bar regnrockar",
-      "De sprang in i en taxi",
+      "Det var midnatt",
+      "Gatan var öde",
       "De gick väldigt snabbt"
     ],
     "correctAnswer": "Det regnade inte vid det tillfället",
@@ -1424,7 +1424,7 @@
       "Pojkens mamma",
       "Hans farfar",
       "Hans farbror",
-      "En styvförälder"
+      "Ett barn"
     ],
     "correctAnswer": "Pojkens mamma",
     "explanation": "Kirurgen är pojkens biologiska mamma."
@@ -1474,9 +1474,9 @@
     "question": "En fotgängare klädd helt i svart går längs en mörk väg med söndriga gatlyktor och utan månsken. En bil som körde för fort med avstängda strålkastare stannar precis i tid. Hur såg föraren honom?",
     "options": [
       "Det var mitt på dagen",
-      "Föraren hade nattglasögon",
-      "Ett blixtnedslag lyste upp vägen",
-      "Fotgängaren hade reflexskor"
+      "Han var flintskallig",
+      "Han sprang snabbt",
+      "Gatan var öde"
     ],
     "correctAnswer": "Det var mitt på dagen",
     "explanation": "Gåtan nämner ingen måne och söndriga gatlyktor, men det var dagtid när solljuset lyser upp allt."
@@ -1643,9 +1643,9 @@
     "question": "Vilket hushållsverktyg sopar damm över golv hela dagen och vilar i hörnet på natten?",
     "options": [
       "En halmborste",
-      "En dammsugare",
+      "En hammare",
       "En sopskyffel",
-      "En golvmopp"
+      "En stege"
     ],
     "correctAnswer": "En halmborste",
     "explanation": "En borste rengör damm och förvaras traditionellt upprätt i ett hörn av rummet."
@@ -1657,7 +1657,7 @@
     "options": [
       "Ett kuvert",
       "En motor",
-      "Ett öga",
+      "En elefant",
       "En elit"
     ],
     "correctAnswer": "Ett kuvert",
@@ -1697,7 +1697,7 @@
       "Ett par saxar",
       "En yxa för trä",
       "En kockkniv",
-      "En häckklippare"
+      "En hammare"
     ],
     "correctAnswer": "Ett par saxar",
     "explanation": "Saxar använder två korsande skärblad som vrider runt en central skruv."
@@ -1736,7 +1736,7 @@
       "En kamera",
       "Ett teleskop",
       "Ett mikroskop",
-      "En kikare"
+      "Ett armbandsur"
     ],
     "correctAnswer": "En kamera",
     "explanation": "Kameror fokuserar ljus på sensorer eller film för att fånga fotografiska stillbilder."
@@ -1775,7 +1775,7 @@
       "En keramiktallrik",
       "En kastrull",
       "En soppsked",
-      "Ett matbord"
+      "En smörkniv"
     ],
     "correctAnswer": "En keramiktallrik",
     "explanation": "Tallrikar håller mat för mänsklig måltid utan att själva förbruka kalorier."
@@ -1814,7 +1814,7 @@
       "En stege",
       "Ett staket",
       "En bro",
-      "En trappa"
+      "En takfläkt"
     ],
     "correctAnswer": "En stege",
     "explanation": "Stegar ger vertikal tillgång över höjder via avståndsbelagda steg."
@@ -1840,7 +1840,7 @@
       "En kalender",
       "En tidning",
       "En roman",
-      "En dagbok"
+      "En glob"
     ],
     "correctAnswer": "En kalender",
     "explanation": "Väggkalendrar följer månader och dagar under solåret."
@@ -1866,7 +1866,7 @@
       "Ett läderplånbok",
       "En ryggsäck",
       "En resväska",
-      "En väska"
+      "En tandpetare"
     ],
     "correctAnswer": "Ett läderplånbok",
     "explanation": "Plånböcker organiserar sedlar och identitetshandlingar i fickstorlekar."
@@ -1890,9 +1890,9 @@
     "question": "Vilket litet metallmunstycke tjuter genomträngande över en sportplan när det blåses av en domare?",
     "options": [
       "En visselpipa",
-      "En flöjt",
+      "En kamera",
       "En trumpet",
-      "Ett horn"
+      "En soppsked"
     ],
     "correctAnswer": "En visselpipa",
     "explanation": "Visselpipor skapar skarpa akustiska stående vågor när luft vibrerar inne i deras kammare."
@@ -1944,7 +1944,7 @@
       "En mjuk kudde",
       "En filt",
       "Ett påslakan",
-      "En matta"
+      "En stege"
     ],
     "correctAnswer": "En mjuk kudde",
     "explanation": "Kuddar ger cervikalt stöd under skallen vid liggande sömn."

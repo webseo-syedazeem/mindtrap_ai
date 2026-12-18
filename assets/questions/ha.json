@@ -96,8 +96,8 @@
     "question": "Menene koyaushe a gaban ku amma ba za ku iya gani ba?",
     "options": [
       "Nan gaba",
-      "Iska",
-      "Hancinka",
+      "Madubi",
+      "Riga ka",
       "Duhu"
     ],
     "correctAnswer": "Nan gaba",
@@ -136,8 +136,8 @@
     "options": [
       "Shekarunka",
       "Wani sake",
-      "Balun",
-      "Hanci"
+      "Jirgin sama",
+      "Lif"
     ],
     "correctAnswer": "Shekarunka",
     "explanation": "Shekarunka kawai suna ƙaruwa da kowace shekara da ta wuce."
@@ -149,8 +149,8 @@
     "options": [
       "Yana da ƙaramar gashi",
       "Ya yi sauri sosai",
-      "Ya sanya hular hoodie",
-      "Gajimare ne"
+      "Lokacin yana tsakar dare ne",
+      "Titın ya yi ƙaura"
     ],
     "correctAnswer": "Yana da ƙaramar gashi",
     "explanation": "Bai da gashi a kansa da zai yi ruwa."
@@ -161,8 +161,8 @@
     "question": "Me ke da wuya amma ba shi da kai?",
     "options": [
       "Tulu",
-      "Gita",
-      "Riga",
+      "Doki",
+      "Giraffe",
       "Maciji"
     ],
     "correctAnswer": "Tulu",
@@ -174,9 +174,9 @@
     "question": "Me ke da yatsu sama da hanu hudu, amma ba rai?",
     "options": [
       "Safar hannu",
-      "Roboti",
-      "Mannequin",
-      "Kashi"
+      "Zoben aure",
+      "Agogon hannu",
+      "Tukunyar girki"
     ],
     "correctAnswer": "Safar hannu",
     "explanation": "Safar hannu tana da wuraren yatsu biyar amma kayan sawa ne mara rai."
@@ -187,9 +187,9 @@
     "question": "Me ke da hakora da yawa, amma baya cizo?",
     "options": [
       "Gundi",
-      "Gura",
-      "Zip",
-      "Giyar"
+      "Kifi shark",
+      "Kare",
+      "Beaver"
     ],
     "correctAnswer": "Gundi",
     "explanation": "Gundin gashi yana da hakora da aka ƙera don gyara gashi, ba don cizo ba."
@@ -214,7 +214,7 @@
     "options": [
       "Madubi",
       "Kyamara",
-      "Tanki",
+      "Bargo",
       "Inuwa"
     ],
     "correctAnswer": "Madubi",
@@ -226,9 +226,9 @@
     "question": "Menene ke da ido guda, amma ba zai iya gani komai ba?",
     "options": [
       "Allurar dinki",
-      "Guguwa",
-      "Dankalin turawa",
-      "Kyamara"
+      "Owl",
+      "Goldfish",
+      "Kare"
     ],
     "correctAnswer": "Allurar dinki",
     "explanation": "Idon allura shi ne bakin da ake saka zaren."
@@ -254,7 +254,7 @@
       "Teɓulu",
       "Doki",
       "Jariri",
-      "Kujera"
+      "Kare"
     ],
     "correctAnswer": "Teɓulu",
     "explanation": "Teɓuloli suna da ƙafafu huɗu na itace ko ƙarfe don goyon baya, amma ba za su iya tafiya ba."
@@ -293,7 +293,7 @@
       "Wuta",
       "Sponge (Sifon)",
       "Tsiron hamada",
-      "Injin"
+      "Goldfish"
     ],
     "correctAnswer": "Wuta",
     "explanation": "Konewa na cin man fetur da iska, amma ruwa yana kashe wuta."
@@ -317,7 +317,7 @@
     "question": "Me ke da makullin baki da fari amma ba zai iya bude ko wani kofa ba?",
     "options": [
       "Piyano",
-      "Keyboard",
+      "Tirampit",
       "Taswira",
       "Ajiye kudi (Safe)"
     ],
@@ -358,7 +358,7 @@
       "Matakan bene",
       "Lif",
       "Zabega",
-      "Matsakaici"
+      "Jirgin sama"
     ],
     "correctAnswer": "Matakan bene",
     "explanation": "Matake suna hawa sama da ƙasa tsakanin matakan gini yayin da suke tsaye a wuri ɗaya."
@@ -369,7 +369,7 @@
     "question": "Menene yake tashi sama ba tare da ƙafafu ba kuma yana kuka ba tare da idanun ba?",
     "options": [
       "Gajimare",
-      "Iska",
+      "Wani sake",
       "Hayaki",
       "Jirgin sama"
     ],
@@ -384,7 +384,7 @@
       "Sabulu",
       "Dankali",
       "Tawo",
-      "Kankara"
+      "Spoon na miya"
     ],
     "correctAnswer": "Sabulu",
     "explanation": "Sabulu yana narke cikin kumfa yayin amfani da shi don wanka."
@@ -395,8 +395,8 @@
     "question": "Menene zai iya cika dukan ɗaki gaba ɗaya ba tare da ɗaukar wani sarari ba?",
     "options": [
       "Haske",
-      "Iska",
-      "Sauti",
+      "Katin wasa",
+      "Bargo",
       "Kayan daki"
     ],
     "correctAnswer": "Haske",
@@ -408,9 +408,9 @@
     "question": "Menene ke da rassan a garuruwa amma ba shi da jiki, ganyaye, ko 'ya'ya?",
     "options": [
       "Banki",
-      "Kogi",
+      "Fitilar teku",
       "Itace",
-      "Hanyar jirgin ƙasa"
+      "Gada"
     ],
     "correctAnswer": "Banki",
     "explanation": "Hukumomin kuɗi suna da rassan ofisoshi maimakon ganye."
@@ -434,7 +434,7 @@
     "question": "Wane gini ke ɗauke da mafi yawan labarai a kowace birni?",
     "options": [
       "Dakin karatu na jama'a",
-      "Gini mai tsayi",
+      "Fitilar teku",
       "Asibiti",
       "Jami'a"
     ],
@@ -472,12 +472,12 @@
     "difficulty": "easy",
     "question": "Wanne kalmar Turanci ke zama gajere idan ka kara haruffa biyu a kanta?",
     "options": [
-      "Gajere",
-      "Kankani",
-      "Karami",
-      "Taƙaitacce"
+      "Short",
+      "Small",
+      "Tiny",
+      "Brief"
     ],
-    "correctAnswer": "Gajere",
+    "correctAnswer": "Short",
     "explanation": "Kara 'er' zuwa 'Short' yana samar da kalmar kwatanta 'Shorter'."
   },
   {
@@ -499,7 +499,7 @@
     "question": "Wacce kayan lambu na girki ke da zuciya wacce ba ta buga?",
     "options": [
       "Artichoke",
-      "Kabiji",
+      "Hatsi shinkafa",
       "Kukumba",
       "Raddishi"
     ],
@@ -514,7 +514,7 @@
       "Shiru",
       "Bulo (bubble)",
       "Crystal mai kyau",
-      "Sirr"
+      "Wani reshe"
     ],
     "correctAnswer": "Shiru",
     "explanation": "Fadin kowace magana yana katse shiru na kwarai."
@@ -566,7 +566,7 @@
       "Piyano",
       "Akkordiyon",
       "Kirkira (Harp)",
-      "Harpsichord"
+      "Tirampit"
     ],
     "correctAnswer": "Piyano",
     "explanation": "Piyano na zamani yana da maballan fari 52 da baki 36."
@@ -683,7 +683,7 @@
       "Kwakwa",
       "Tsutsa",
       "Kananan kwari",
-      "Kwari mai gida"
+      "Furre"
     ],
     "correctAnswer": "Kwakwa",
     "explanation": "Kwakwai suna da tsarin jini mai budewa kuma suna numfashi ta ramuka a cikin ciki."
@@ -721,8 +721,8 @@
     "options": [
       "Straw",
       "Zaki",
-      "Buhu",
-      "Jakar kashe biri"
+      "Penguin",
+      "Kingfisher"
     ],
     "correctAnswer": "Straw",
     "explanation": "Straw yana da idanu masu inci biyu wadanda kowanne nauyinsu ya fi kwakwalwar sa mai gram 40."
@@ -733,7 +733,7 @@
     "question": "Wane dabbobi na ruwa da ƙasa na Australiya ke ƙwace ƙwai masu fata maimakon haifar da haihuwa da rai?",
     "options": [
       "Platypus",
-      "Echidna",
+      "Kangaruu",
       "Beaver",
       "Otter"
     ],
@@ -746,7 +746,7 @@
     "question": "Wane namun daji mai hawa itatuwa ne ke da layukan yatsu na fata da suka yi kama da na mutane sosai?",
     "options": [
       "Koala",
-      "Chimpanzee",
+      "Kangaruu",
       "Lemur",
       "Sloth"
     ],
@@ -759,9 +759,9 @@
     "question": "Wacce halittar teku mai laushi wadda ke rayuwa da kashi casa'in da biyar cikin dari na ruwa kuma ba ta da kwakwalwa ta tsakiya?",
     "options": [
       "Jellifish",
-      "Anemone na teku",
-      "Urcin na teku",
-      "Koral"
+      "Dolphin",
+      "Seal",
+      "Crab"
     ],
     "correctAnswer": "Jellifish",
     "explanation": "Jellifish suna tsara matsin tsoka ta hanyar zobe na jijiyoyi madatsar mai maimakon kwakwalwa."
@@ -787,7 +787,7 @@
       "Ƙwarin",
       "Saurayin kifi",
       "Gecko",
-      "Salamander"
+      "Owl"
     ],
     "correctAnswer": "Ƙwarin",
     "explanation": "Ƙwarin ba sa yawanci shan ruwa; suna shakar ruwa ta fatar su."
@@ -837,8 +837,8 @@
     "question": "Wane kwari mai aiki tukuru na shuka na da idanu biyar: manyan idanu biyu da kuma ocelli uku na sama?",
     "options": [
       "Zuma",
-      "Gizo-gizo",
-      "Sauro",
+      "Kananan kwari",
+      "Desert snail",
       "Furre"
     ],
     "correctAnswer": "Zuma",
@@ -865,7 +865,7 @@
       "Fari",
       "Rawaya",
       "Shudi na sama",
-      "Azurfa"
+      "Orange mai haske"
     ],
     "correctAnswer": "Fari",
     "explanation": "Saman fari na gaske suna mayar da kusan dukkan tsawon igiyoyi masu gani, suna ba su babban albedo."
@@ -1383,7 +1383,7 @@
     "question": "Ta yaya za ka iya zubar da ƙwai ɗin kaza mai laushi a kan ƙasa mai sanyi daga tsayin ƙafa biyar ba tare da ta fashe ba?",
     "options": [
       "Kasar siminti ba ta fashewa saboda ƙwai da aka zubar",
-      "Zubar da shi a kan kumfa",
+      "Narke tayal",
       "Da farko a tafasa ƙwai",
       "A daskare ƙasan"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Abokai manya uku suna tafiya a kan titin birni a cikin ruwan sama mai karfi a ƙarƙashin ƙaramin ruwan sama guda ɗaya, amma babu wanda ya ji tsami. Yaya?",
     "options": [
       "Ba a yi ruwan sama a lokacin ba",
-      "Suka sa rigunan ruwan sama",
-      "Suka shiga cikin taksi cikin sauri",
+      "Lokacin yana tsakar dare ne",
+      "Titın ya yi ƙaura",
       "Suka yi tafiya da sauri sosai"
     ],
     "correctAnswer": "Ba a yi ruwan sama a lokacin ba",
@@ -1424,7 +1424,7 @@
       "Mahaifiyar yaron",
       "Kakansa",
       "Kakan yayan sa",
-      "Iyaye-mata na biyu"
+      "Jariri"
     ],
     "correctAnswer": "Mahaifiyar yaron",
     "explanation": "Likitan ita ce mahaifiyar yaron ta haihuwa."
@@ -1474,9 +1474,9 @@
     "question": "Wani mutum a ƙasa da aka sa shi baki gaba ɗaya yana tafiya a kan hanya mai duhu tare da fitilun titi da suka karya kuma babu hasken wata. Wani mota da ke gudu ba tare da fitilun gaba ba ta tsaya a daidai lokacin. Ta yaya direban ya gan shi?",
     "options": [
       "Yana da rana sosai",
-      "Direban ya sa gilashin dare",
-      "Wani walƙiya ta haskaka hanya",
-      "Mutumin a ƙasa ya sa takalma masu haske"
+      "Yana da ƙaramar gashi",
+      "Ya yi sauri sosai",
+      "Titın ya yi ƙaura"
     ],
     "correctAnswer": "Yana da rana sosai",
     "explanation": "Ƙunƙarar ba ta ambaci wata ba da fitilun titi da suka karya, amma yana rana lokacin da hasken rana ke haskaka komai."
@@ -1643,9 +1643,9 @@
     "question": "Wane kayan aikin gida ke share ƙura a fadin bene duk rana sannan ya huta a kusurwa dare?",
     "options": [
       "Burushi na straw",
-      "Injin tsabtace ƙasa",
+      "Guduma",
       "Tukunya mai ƙura",
-      "Mop na bene"
+      "Tsani"
     ],
     "correctAnswer": "Burushi na straw",
     "explanation": "Burushi yana share ƙura kuma a al'ada ana ajiyewa tsaye a kusurwa cikin ɗaki."
@@ -1657,7 +1657,7 @@
     "options": [
       "Envelope",
       "Injin",
-      "Ido",
+      "Giwaye",
       "Elite"
     ],
     "correctAnswer": "Envelope",
@@ -1697,7 +1697,7 @@
       "Wukar gyara gashi",
       "Ganga itace",
       "Wukar chef",
-      "Wukar yankan shuki"
+      "Guduma"
     ],
     "correctAnswer": "Wukar gyara gashi",
     "explanation": "Wukar gyara gashi tana amfani da faifan wuka biyu masu haduwa da juna suna juyawa a kan dunƙule na tsakiya."
@@ -1736,7 +1736,7 @@
       "Kamara",
       "Telescope",
       "Mikroskop",
-      "Binokula"
+      "Agogon hannu"
     ],
     "correctAnswer": "Kamara",
     "explanation": "Kamarori suna mayar da haske zuwa ga na'urorin auna ko fim don ɗaukar hotunan tsayen hoto."
@@ -1775,7 +1775,7 @@
       "Faranti na yumbu",
       "Tukunyar girki",
       "Spoon na miya",
-      "Teburin cin abinci"
+      "Wuka mai shafa man shanu"
     ],
     "correctAnswer": "Faranti na yumbu",
     "explanation": "Faranti suna riƙe da abinci don ɗanɗano na ɗan adam ba tare da cin kuzinsa ba."
@@ -1814,7 +1814,7 @@
       "Tsani",
       "Shinge",
       "Gada",
-      "Matakala"
+      "Fan ɗin rufi"
     ],
     "correctAnswer": "Tsani",
     "explanation": "Tsanin suna bada damar hawa tsaye ta hanyar matakai da aka ware domin isa wurare masu tsawo."
@@ -1840,7 +1840,7 @@
       "Kalanda",
       "Jarida",
       "Littafi",
-      "Rijistar rubutu"
+      "Dunia"
     ],
     "correctAnswer": "Kalanda",
     "explanation": "Kalandar bangon gida tana bin watanni da kwanaki a cikin shekarar kalandar rana."
@@ -1866,7 +1866,7 @@
       "Aljihun fata",
       "Jakunkuna",
       "Jakunkunan tafiya",
-      "Jaka"
+      "Sandar hakori"
     ],
     "correctAnswer": "Aljihun fata",
     "explanation": "Aljihuna suna tsara takardun kudi da takardun shaidar mutum a cikin fayiloli masu girman aljihu."
@@ -1890,9 +1890,9 @@
     "question": "Wane ƙaramin bakin ƙarfe ne ke yin ƙara mai tsanani a fadin filin wasa lokacin da alkalin wasa ya busa shi?",
     "options": [
       "Wisti",
-      "Fula",
+      "Kamara",
       "Tirampit",
-      "Karna"
+      "Spoon na miya"
     ],
     "correctAnswer": "Wisti",
     "explanation": "Wistoci suna haifar da tsayayyun igiyoyin sauti masu kaifi lokacin da iska ke girgiza a cikin ɗakinsu."
@@ -1944,7 +1944,7 @@
       "Pillow mai laushi",
       "Bargo",
       "Zane na gado",
-      "Tabarma"
+      "Tsani"
     ],
     "correctAnswer": "Pillow mai laushi",
     "explanation": "Matashin kai yana bayar da goyon bayan wuya a ƙarƙashin ƙwayar kai yayin bacci a kwance."

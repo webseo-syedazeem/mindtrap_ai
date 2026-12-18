@@ -96,8 +96,8 @@
     "question": "Ce este întotdeauna în fața ta, dar nu poate fi văzut?",
     "options": [
       "Viitorul",
-      "Aerul",
-      "Nasul tău",
+      "O oglindă",
+      "Haina ta",
       "Întunericul"
     ],
     "correctAnswer": "Viitorul",
@@ -136,8 +136,8 @@
     "options": [
       "Vârsta ta",
       "Un zmeu",
-      "Un balon",
-      "Fum"
+      "Un avion",
+      "Un lift"
     ],
     "correctAnswer": "Vârsta ta",
     "explanation": "Vârsta ta crește doar cu fiecare an care trece."
@@ -149,8 +149,8 @@
     "options": [
       "Era chel",
       "A alergat repede",
-      "Purtase o glugă",
-      "Era ceață"
+      "Era miezul nopții",
+      "Strada era pustie"
     ],
     "correctAnswer": "Era chel",
     "explanation": "Nu avea păr pe cap pentru a se uda."
@@ -161,8 +161,8 @@
     "question": "Ce are gât, dar nu are cap?",
     "options": [
       "O sticlă",
-      "O chitară",
-      "O cămașă",
+      "Un cal",
+      "O girafă",
       "Un șarpe"
     ],
     "correctAnswer": "O sticlă",
@@ -174,9 +174,9 @@
     "question": "Ce are un deget mare și patru degete, dar nu este viu?",
     "options": [
       "O mănușă",
-      "Un robot",
-      "Un manechin",
-      "Un schelet"
+      "Un inel de logodnă",
+      "Un ceas de mână",
+      "O oală de gătit"
     ],
     "correctAnswer": "O mănușă",
     "explanation": "O mănușă are cinci spații pentru degete, dar este un obiect vestimentar neînsuflețit."
@@ -187,9 +187,9 @@
     "question": "Ce are mulți dinți, dar nu poate mușca?",
     "options": [
       "Un pieptene",
-      "Un ferăstrău",
-      "Un fermoar",
-      "O roată dințată"
+      "Rechin",
+      "Un câine",
+      "Un castor"
     ],
     "correctAnswer": "Un pieptene",
     "explanation": "Un pieptene are dinți concepuți pentru coafat, nu pentru a mușca."
@@ -214,7 +214,7 @@
     "options": [
       "O oglindă",
       "O cameră",
-      "Un iaz",
+      "O pătură",
       "O umbră"
     ],
     "correctAnswer": "O oglindă",
@@ -226,9 +226,9 @@
     "question": "Ce are un ochi, dar nu poate vedea nimic?",
     "options": [
       "Un ac de cusut",
-      "O furtună",
-      "Un cartof",
-      "O cameră"
+      "O bufniță",
+      "Un pește auriu",
+      "Un câine"
     ],
     "correctAnswer": "Un ac de cusut",
     "explanation": "Ochii acului sunt deschizătura pentru a introduce ața."
@@ -254,7 +254,7 @@
       "O masă",
       "Un cal",
       "Un bebeluș",
-      "Un scaun"
+      "Un câine"
     ],
     "correctAnswer": "O masă",
     "explanation": "Mesele au patru picioare din lemn sau metal pentru suport, dar nu pot merge."
@@ -293,7 +293,7 @@
       "Foc",
       "Un burete",
       "O plantă de deșert",
-      "Un motor"
+      "Un pește auriu"
     ],
     "correctAnswer": "Foc",
     "explanation": "Combustia consumă combustibil și oxigen, dar apa stinge flacăra."
@@ -317,7 +317,7 @@
     "question": "Ce are clape alb-negru care nu pot deschide niciun lacăt?",
     "options": [
       "Un pian",
-      "O tastatură",
+      "O trompetă",
       "O hartă",
       "Un seif"
     ],
@@ -358,7 +358,7 @@
       "O scară",
       "Un lift",
       "Un leagăn",
-      "O scară portabilă"
+      "Un avion"
     ],
     "correctAnswer": "O scară",
     "explanation": "Scările duc în sus și în jos între nivelurile clădirii, rămânând stationare."
@@ -369,7 +369,7 @@
     "question": "Ce zboară sus fără aripi și plânge fără să aibă ochi?",
     "options": [
       "Un nor",
-      "Vântul",
+      "Un zmeu",
       "Fumul",
       "Un avion"
     ],
@@ -384,7 +384,7 @@
       "Un săpun",
       "Un burete",
       "Un prosop",
-      "Un cub de gheață"
+      "O lingură de supă"
     ],
     "correctAnswer": "Un săpun",
     "explanation": "Sapunul se dizolvă în spumă pe măsură ce este folosit pentru spălare."
@@ -395,8 +395,8 @@
     "question": "Ce poate umple o cameră întreagă complet fără să ocupe vreun spațiu?",
     "options": [
       "Lumină",
-      "Aer",
-      "Sunet",
+      "Un card de joc",
+      "O pătură",
       "Mobilier"
     ],
     "correctAnswer": "Lumină",
@@ -408,9 +408,9 @@
     "question": "Ce are ramuri în orașe, dar nu are trunchi, frunze sau fructe?",
     "options": [
       "O bancă",
-      "Un râu",
+      "Un far",
       "Un copac",
-      "O cale ferată"
+      "Un pod"
     ],
     "correctAnswer": "O bancă",
     "explanation": "Instituțiile financiare au sucursale, nu frunziș."
@@ -434,7 +434,7 @@
     "question": "Ce clădire conține cel mai mare număr de etaje într-un oraș?",
     "options": [
       "O bibliotecă publică",
-      "Un zgârie-nori",
+      "Un far",
       "Un spital",
       "O universitate"
     ],
@@ -499,7 +499,7 @@
     "question": "Ce legumă culinară are o inimă care nu bate niciodată?",
     "options": [
       "Anghinare",
-      "Varză",
+      "Bob de orez",
       "Castravete",
       "Ridiche"
     ],
@@ -514,7 +514,7 @@
       "Liniște",
       "Baloane",
       "Cristal fin",
-      "Secret"
+      "O creangă"
     ],
     "correctAnswer": "Liniște",
     "explanation": "Roșirea oricărei vocalizări perturbă liniștea."
@@ -566,7 +566,7 @@
       "Un pian",
       "Acordeon",
       "O harpă",
-      "Un clavecin"
+      "O trompetă"
     ],
     "correctAnswer": "Un pian",
     "explanation": "Un pian acustic modern are 52 de clape albe și 36 de clape negre."
@@ -683,7 +683,7 @@
       "O gândac",
       "O furnică",
       "Un gândac de Colorado",
-      "O termite"
+      "Un fluture"
     ],
     "correctAnswer": "O gândac",
     "explanation": "Gândacii au sisteme circulatorii deschise și respiră prin pori abdominali."
@@ -721,8 +721,8 @@
     "options": [
       "Un struț",
       "Un vultur",
-      "O bufniță",
-      "Un vultur de pădure"
+      "Un pinguin",
+      "Un pescăruș"
     ],
     "correctAnswer": "Un struț",
     "explanation": "Un struț are ochi de două inch-uri care cântăresc fiecare mai mult decât creierul său de patruzeci de grame."
@@ -733,7 +733,7 @@
     "question": "Care mamifer semi-acvatic australian depune ouă cu cochilie în loc să nască pui vii?",
     "options": [
       "Un ornitorinc",
-      "O echidnă",
+      "Un cangur",
       "Un castor",
       "O vidră"
     ],
@@ -746,7 +746,7 @@
     "question": "Care mamifer care se cațără în copaci are creste epidermice ale amprentelor care se potrivesc foarte bine cu amprentele umane?",
     "options": [
       "Un koala",
-      "Un cimpanzeu",
+      "Un cangur",
       "Un lemur",
       "Un leneș"
     ],
@@ -759,9 +759,9 @@
     "question": "Ce creatură marină gelatinoasă supraviețuiește cu nouăzeci și cinci la sută apă și fără creier centralizat?",
     "options": [
       "O meduză",
-      "O anemonă de mare",
-      "Un arici de mare",
-      "Un coral"
+      "Un delfin",
+      "Un sigiliu",
+      "Un crab"
     ],
     "correctAnswer": "O meduză",
     "explanation": "Meduzele coordonează contracțiile musculare printr-un inel nervos radial mai degrabă decât printr-un creier."
@@ -787,7 +787,7 @@
       "Un broască",
       "O șopârlă",
       "Un gecko",
-      "O salamandră"
+      "O bufniță"
     ],
     "correctAnswer": "Un broască",
     "explanation": "Broaștele rareori înghit apă; ele absorb hidratarea prin piele."
@@ -837,8 +837,8 @@
     "question": "Care insect polenizator harnic posedă cinci ochi: două ochi compuși mari și trei oceli dorsali?",
     "options": [
       "Un albină",
-      "O libelulă",
-      "O muscă de casă",
+      "Un gândac de Colorado",
+      "Un melc de deșert",
       "Un fluture"
     ],
     "correctAnswer": "Un albină",
@@ -865,7 +865,7 @@
       "Alb",
       "Galben",
       "Albastru cer",
-      "Argintiu"
+      "Portocaliu pal"
     ],
     "correctAnswer": "Alb",
     "explanation": "Suprafețele pure albe reflectă aproape toate lungimile de undă vizibile, oferindu-le un albedo ridicat."
@@ -1383,7 +1383,7 @@
     "question": "Cum poți scăpa un ou crud de pui fragil pe o podea solidă de beton de la o înălțime de cinci picioare fără să se spargă?",
     "options": [
       "Podelele de beton nu se sparg de la un ou scăpat",
-      "Scapă-l pe o burete",
+      "Topiți asfaltul",
       "Fierbe mai întâi oul",
       "Îngheață podeaua"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Trei prieteni adulți merg pe o stradă din oraș în ploaie torențială sub o umbrelă mică, dar niciunul nu se udă. Cum?",
     "options": [
       "Nu ploua la acel moment",
-      "Puratau pelerine de ploaie",
-      "Au intrat într-un taxi",
+      "Era miezul nopții",
+      "Strada era pustie",
       "Au mers foarte repede"
     ],
     "correctAnswer": "Nu ploua la acel moment",
@@ -1424,7 +1424,7 @@
       "Mama băiatului",
       "Bunicul său",
       "Unchiul său",
-      "Un părinte vitreg"
+      "Un bebeluș"
     ],
     "correctAnswer": "Mama băiatului",
     "explanation": "Chirurgul este mama biologică a băiatului."
@@ -1474,9 +1474,9 @@
     "question": "Un pieton îmbrăcat complet în negru merge pe un drum întunecat cu felinare stradale sparte și fără lumina lunii. O mașină care gonea cu farurile stinse se oprește la timp. Cum l-a văzut șoferul?",
     "options": [
       "Era zi luminată",
-      "Șoferul purta ochelari de noapte",
-      "Un fulger a iluminat drumul",
-      "Pietonul purta pantofi reflectorizanți"
+      "Era chel",
+      "A alergat repede",
+      "Strada era pustie"
     ],
     "correctAnswer": "Era zi luminată",
     "explanation": "Ghiciul menționează lipsa lunii și felinare stradale sparte, dar era zi când lumina soarelui iluminează totul."
@@ -1643,9 +1643,9 @@
     "question": "Ce unealtă de uz casnic matură praful de pe podele toată ziua și se odihnește în colț noaptea?",
     "options": [
       "O mătură de paie",
-      "Un aspirator",
+      "Un ciocan",
       "O lopățică pentru praf",
-      "Un mop de podea"
+      "O scară"
     ],
     "correctAnswer": "O mătură de paie",
     "explanation": "O mătură curăță praful și este ținută tradițional vertical într-un colț al camerei."
@@ -1657,7 +1657,7 @@
     "options": [
       "Un plic",
       "Un motor",
-      "Un ochi",
+      "Un elefant",
       "O elită"
     ],
     "correctAnswer": "Un plic",
@@ -1697,7 +1697,7 @@
       "O foarfecă",
       "Un topor de lemn",
       "Un cuțit de bucătar",
-      "O foarfecă pentru gard viu"
+      "Un ciocan"
     ],
     "correctAnswer": "O foarfecă",
     "explanation": "Foarfecile folosesc două lame care se încrucișează și se învârt în jurul unui șurub central."
@@ -1736,7 +1736,7 @@
       "Un aparat foto",
       "Un telescop",
       "Un microscop",
-      "Un binoclu"
+      "Un ceas de mână"
     ],
     "correctAnswer": "Un aparat foto",
     "explanation": "Aparatele foto concentrează lumina pe senzori sau pe film pentru a captura imagini fotografice statice."
@@ -1775,7 +1775,7 @@
       "O farfurie ceramică",
       "O oală de gătit",
       "O lingură de supă",
-      "O masă de cină"
+      "Un cuțit de unt"
     ],
     "correctAnswer": "O farfurie ceramică",
     "explanation": "Farfurile țin mâncarea pentru mesele oamenilor fără să consume ele însele calorii."
@@ -1814,7 +1814,7 @@
       "O scară",
       "Un gard",
       "Un pod",
-      "O scară interioară"
+      "Un ventilator de tavan"
     ],
     "correctAnswer": "O scară",
     "explanation": "Scările oferă acces vertical prin trepte distanțate pentru a atinge înălțimi."
@@ -1840,7 +1840,7 @@
       "Un calendar",
       "Un ziar",
       "Un roman",
-      "Un jurnal"
+      "Un glob"
     ],
     "correctAnswer": "Un calendar",
     "explanation": "Calendarele de perete urmăresc lunile și zilele pe parcursul anului solar."
@@ -1866,7 +1866,7 @@
       "Un portofel din piele",
       "Un rucsac",
       "O valiză",
-      "O poșetă"
+      "Un scobitor"
     ],
     "correctAnswer": "Un portofel din piele",
     "explanation": "Portofelele organizează bancnotele și documentele de identitate în folii de dimensiunea buzunarului."
@@ -1890,9 +1890,9 @@
     "question": "Ce mic dispozitiv metalic în formă de gură scârțâie ascuțit pe un teren de sport când este suflat de un arbitru?",
     "options": [
       "Un fluier",
-      "O flaut",
+      "Un aparat foto",
       "O trompetă",
-      "Un corn"
+      "O lingură de supă"
     ],
     "correctAnswer": "Un fluier",
     "explanation": "Fluierele creează unde acustice stationare ascuțite atunci când aerul vibrează în interiorul camerei lor."
@@ -1944,7 +1944,7 @@
       "O pernă moale",
       "O pătură",
       "O cearceaf",
-      "Un covor"
+      "O scară"
     ],
     "correctAnswer": "O pernă moale",
     "explanation": "Pernele oferă suport cervical sub craniu în timpul somnului culcat."

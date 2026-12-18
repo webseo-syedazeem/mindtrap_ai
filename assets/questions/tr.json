@@ -96,8 +96,8 @@
     "question": "Her zaman önünüzde olan ama görülemeyen şey nedir?",
     "options": [
       "Gelecek",
-      "Hava",
-      "Burnunuz",
+      "Bir ayna",
+      "Ceket",
       "Karanlık"
     ],
     "correctAnswer": "Gelecek",
@@ -136,8 +136,8 @@
     "options": [
       "Yaşınız",
       "Bir uçurtma",
-      "Bir balon",
-      "Duman"
+      "Bir uçak",
+      "Bir asansör"
     ],
     "correctAnswer": "Yaşınız",
     "explanation": "Yaşınız her geçen yıl sadece artar."
@@ -149,8 +149,8 @@
     "options": [
       "O keldi",
       "Hızlı koştu",
-      "Kapüşon giyiyordu",
-      "Sis vardı"
+      "Gece yarısıydı",
+      "Cadde boştu"
     ],
     "correctAnswer": "O keldi",
     "explanation": "Başında ıslanacak saç yoktu."
@@ -161,8 +161,8 @@
     "question": "Başsız ama boynu olan şey nedir?",
     "options": [
       "Bir şişe",
-      "Bir gitar",
-      "Bir gömlek",
+      "Bir at",
+      "Bir zürafa",
       "Bir yılan"
     ],
     "correctAnswer": "Bir şişe",
@@ -174,9 +174,9 @@
     "question": "Başparmak ve dört parmağı olan, ama canlı olmayan şey nedir?",
     "options": [
       "Bir eldiven",
-      "Bir robot",
-      "Bir manken",
-      "Bir iskelet"
+      "Bir alyans",
+      "Bir kol saati",
+      "Bir tencere"
     ],
     "correctAnswer": "Bir eldiven",
     "explanation": "Bir eldivenin beş parmak yuvası vardır ama cansız bir giysi eşyasıdır."
@@ -187,9 +187,9 @@
     "question": "Birçok dişi olan ama ısırmayan şey nedir?",
     "options": [
       "Bir tarak",
-      "Bir testere",
-      "Bir fermuar",
-      "Bir dişli"
+      "Bir köpekbalığı",
+      "Bir köpek",
+      "Bir kunduz"
     ],
     "correctAnswer": "Bir tarak",
     "explanation": "Bir saç tarağı, dişleri şekillendirme amaçlıdır, ısırma amaçlı değildir."
@@ -214,7 +214,7 @@
     "options": [
       "Bir ayna",
       "Bir kamera",
-      "Bir gölet",
+      "Bir battaniye",
       "Bir gölge"
     ],
     "correctAnswer": "Bir ayna",
@@ -226,9 +226,9 @@
     "question": "Bir gözü olan ama hiçbir şey göremeyen nedir?",
     "options": [
       "Dikiş iğnesi",
-      "Bir fırtına",
-      "Bir patates",
-      "Bir kamera"
+      "Bir baykuş",
+      "Bir Japon balığı",
+      "Bir köpek"
     ],
     "correctAnswer": "Dikiş iğnesi",
     "explanation": "İğnenin gözü, iplik geçirmek için açılan deliktir."
@@ -254,7 +254,7 @@
       "Bir masa",
       "Bir at",
       "Bir bebek",
-      "Bir sandalye"
+      "Bir köpek"
     ],
     "correctAnswer": "Bir masa",
     "explanation": "Masalar destek için dört ahşap veya metal bacağı olan ama yürüyemeyen eşyalardır."
@@ -293,7 +293,7 @@
       "Ateş",
       "Bir sünger",
       "Çöl bitkisi",
-      "Bir motor"
+      "Bir Japon balığı"
     ],
     "correctAnswer": "Ateş",
     "explanation": "Yanma, yakıt ve oksijeni tüketir, ama su alevi söndürür."
@@ -317,7 +317,7 @@
     "question": "Hiçbir kapı kilidini açamayan siyah ve beyaz tuşlara sahip olan nedir?",
     "options": [
       "Bir piyano",
-      "Bir klavye",
+      "Bir trompet",
       "Bir harita",
       "Bir kasa"
     ],
@@ -358,7 +358,7 @@
       "Bir merdiven",
       "Bir asansör",
       "Bir salıncak",
-      "Bir merdiven"
+      "Bir uçak"
     ],
     "correctAnswer": "Bir merdiven",
     "explanation": "Merdivenler, bina katları arasında yukarı ve aşağı giderken sabit kalır."
@@ -369,7 +369,7 @@
     "question": "Kanatsız uçan ve gözleri olmadan ağlayan nedir?",
     "options": [
       "Bir bulut",
-      "Rüzgar",
+      "Bir uçurtma",
       "Duman",
       "Bir uçak"
     ],
@@ -384,7 +384,7 @@
       "Bir sabun parçası",
       "Bir sünger",
       "Bir havlu",
-      "Bir buz küpü"
+      "Bir çorba kaşığı"
     ],
     "correctAnswer": "Bir sabun parçası",
     "explanation": "Sabun, yıkanmak için kullanıldığında köpüğe dönüşerek çözülür."
@@ -395,8 +395,8 @@
     "question": "Tamamen bir odayı doldurabilecek, ancak hiçbir alan işgal etmeyen şey nedir?",
     "options": [
       "Işık",
-      "Hava",
-      "Ses",
+      "Bir oyun kartı",
+      "Bir battaniye",
       "Mobilya"
     ],
     "correctAnswer": "Işık",
@@ -408,9 +408,9 @@
     "question": "Kasabaların üzerinden dalları geçen, fakat gövdesi, yaprakları veya meyveleri olmayan şey nedir?",
     "options": [
       "Banka",
-      "Nehir",
+      "Bir deniz feneri",
       "Ağaç",
-      "Demiryolu"
+      "Bir köprü"
     ],
     "correctAnswer": "Banka",
     "explanation": "Finansal kurumların yaprakları değil, şube ofisleri vardır."
@@ -434,7 +434,7 @@
     "question": "Hangi bina herhangi bir şehirde en fazla hikâyeye sahiptir?",
     "options": [
       "Halk kütüphanesi",
-      "Gökdelen",
+      "Bir deniz feneri",
       "Hastane",
       "Üniversite"
     ],
@@ -499,7 +499,7 @@
     "question": "Kalbi hiç atmamış olan hangi mutfak sebzesidir?",
     "options": [
       "Enginar",
-      "Lahana",
+      "Pirinç tanesi",
       "Salatalık",
       "Turp"
     ],
@@ -514,7 +514,7 @@
       "Sessizlik",
       "Balon",
       "İnce kristal",
-      "Sır"
+      "Bir dal"
     ],
     "correctAnswer": "Sessizlik",
     "explanation": "Herhangi bir sesli ifade sessizliği bozar."
@@ -566,7 +566,7 @@
       "Bir piyano",
       "Bir akordeon",
       "Bir arp",
-      "Bir klavsen"
+      "Bir trompet"
     ],
     "correctAnswer": "Bir piyano",
     "explanation": "Modern akustik piyanolar 52 beyaz ve 36 siyah tuşa sahiptir."
@@ -683,7 +683,7 @@
       "Bir hamam böceği",
       "Bir karınca",
       "Bir böcek",
-      "Bir termit"
+      "Bir kelebek"
     ],
     "correctAnswer": "Bir hamam böceği",
     "explanation": "Hamam böceklerinin açık dolaşım sistemleri vardır ve karın gözenekleri aracılığıyla nefes alırlar."
@@ -721,8 +721,8 @@
     "options": [
       "Bir devekuşu",
       "Bir kartal",
-      "Bir baykuş",
-      "Bir akbaba"
+      "Bir penguen",
+      "Bir buz ördeği"
     ],
     "correctAnswer": "Bir devekuşu",
     "explanation": "Bir devekuşunun her biri kırık iki inç olan gözleri vardır ve her biri kırk gramlık beyninden daha ağırdır."
@@ -733,7 +733,7 @@
     "question": "Hangi yarı-sulu Avustralya memelisi canlı doğum yapmak yerine derimsi yumurtalar bırakır?",
     "options": [
       "Bir platipus",
-      "Bir ekidna",
+      "Bir kanguru",
       "Bir kunduz",
       "Bir su samuru"
     ],
@@ -746,7 +746,7 @@
     "question": "Hangi ağaç tırmanan memelinin epidermal parmak izi çıkıntıları insan izleriyle yakından eşleşir?",
     "options": [
       "Bir koala",
-      "Bir şempanze",
+      "Bir kanguru",
       "Bir lemur",
       "Bir tembel hayvan"
     ],
@@ -759,9 +759,9 @@
     "question": "Yüzde doksan beş su ve merkezi beyni olmayan hangi jel benzeri deniz canlısı gelişir?",
     "options": [
       "Bir denizanası",
-      "Bir deniz anemonu",
-      "Bir deniz kestanesi",
-      "Bir mercan"
+      "Bir yunus",
+      "Bir fok",
+      "Bir yengeç"
     ],
     "correctAnswer": "Bir denizanası",
     "explanation": "Denizanası, kas kasılmalarını beyin yerine radyal sinir halkası aracılığıyla koordine eder."
@@ -787,7 +787,7 @@
       "Bir kurbağa",
       "Bir kertenkele",
       "Bir gekko",
-      "Bir semender"
+      "Bir baykuş"
     ],
     "correctAnswer": "Bir kurbağa",
     "explanation": "Kurbağalar nadiren içme suyunu yutar; hidrasyonu deriden emerler."
@@ -837,8 +837,8 @@
     "question": "Hangi çalışkan tozlayıcı böcek beş göze sahiptir: iki büyük bileşik göz ve üç dorsal oceli?",
     "options": [
       "Bir bal arısı",
-      "Bir yusufçuk",
-      "Bir ev sineği",
+      "Bir böcek",
+      "Bir çöl salyangozu",
       "Bir kelebek"
     ],
     "correctAnswer": "Bir bal arısı",
@@ -865,7 +865,7 @@
       "Beyaz",
       "Sarı",
       "Gökyüzü mavisi",
-      "Gümüş"
+      "Soluk turuncu"
     ],
     "correctAnswer": "Beyaz",
     "explanation": "Saf beyaz yüzeyler, neredeyse tüm görünür dalga boylarını yansıtarak yüksek albedo sağlar."
@@ -1383,7 +1383,7 @@
     "question": "Beş feet yükseklikten kırılmadan kırılgan bir çiğ tavuk yumurtasını beton bir zemine nasıl düşürebilirsiniz?",
     "options": [
       "Beton zeminler düşen bir yumurtadan kırılmaz",
-      "Sünger üzerine bırakın",
+      "Yolu eritmek",
       "Önce yumurtayı haşlayın",
       "Zemini dondurun"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Üç yetişkin arkadaş, küçük tek bir şemsiye altında şehir caddesinde sağanak yağmurda yürüyor, ama hiçbiri ıslanmıyor. Nasıl?",
     "options": [
       "O sırada yağmur yağmıyordu",
-      "Yağmurluk giydiler",
-      "Bir taksiye koştular",
+      "Gece yarısıydı",
+      "Cadde boştu",
       "Çok hızlı yürüdüler"
     ],
     "correctAnswer": "O sırada yağmur yağmıyordu",
@@ -1424,7 +1424,7 @@
       "Çocuğun annesi",
       "Büyükbabası",
       "Amcası",
-      "Üvey ebeveyn"
+      "Bir bebek"
     ],
     "correctAnswer": "Çocuğun annesi",
     "explanation": "Cerrah çocuğun biyolojik annesidir."
@@ -1474,9 +1474,9 @@
     "question": "Tamamen siyah giyinmiş bir yaya, kırık sokak lambaları olan ve ay ışığı olmayan karanlık bir yolda yürüyor. Farları kapalı bir araba tam zamanında duruyor. Sürücü onu nasıl gördü?",
     "options": [
       "Gündüz vaktiydi",
-      "Sürücü gece gözlüğü takıyordu",
-      "Bir yıldırım düşüşü yolu aydınlattı",
-      "Yaya reflektörlü ayakkabı giyiyordu"
+      "O keldi",
+      "Hızlı koştu",
+      "Cadde boştu"
     ],
     "correctAnswer": "Gündüz vaktiydi",
     "explanation": "Bilmecede ay ve kırık sokak lambalarından bahsediliyor, ancak güneş ışığı her şeyi aydınlattığında gündüz vaktiydi."
@@ -1643,9 +1643,9 @@
     "question": "Hangi ev aleti bütün gün tozu süpürüp geceleri köşede dinlenir?",
     "options": [
       "Bir saman süpürgesi",
-      "Bir elektrikli süpürge",
+      "Bir çekiç",
       "Bir faraş",
-      "Bir paspas"
+      "Bir merdiven"
     ],
     "correctAnswer": "Bir saman süpürgesi",
     "explanation": "Bir süpürge tozu temizler ve geleneksel olarak bir oda köşesinde dik olarak saklanır."
@@ -1657,7 +1657,7 @@
     "options": [
       "Bir zarf",
       "Bir motor",
-      "Bir göz",
+      "Bir fil",
       "Bir elit"
     ],
     "correctAnswer": "Bir zarf",
@@ -1697,7 +1697,7 @@
       "Bir makas",
       "Bir odun baltası",
       "Bir şef bıçağı",
-      "Bir çit makası"
+      "Bir çekiç"
     ],
     "correctAnswer": "Bir makas",
     "explanation": "Makaslar, ortadaki bir vida etrafında dönen iki kesişen makas bıçağı kullanır."
@@ -1736,7 +1736,7 @@
       "Bir fotoğraf makinesi",
       "Bir teleskop",
       "Bir mikroskop",
-      "Bir dürbün"
+      "Bir kol saati"
     ],
     "correctAnswer": "Bir fotoğraf makinesi",
     "explanation": "Fotoğraf makineleri, fotoğrafik durağan görüntüleri yakalamak için ışığı sensörlere veya filme odaklar."
@@ -1775,7 +1775,7 @@
       "Bir seramik tabak",
       "Bir tencere",
       "Bir çorba kaşığı",
-      "Bir yemek masası"
+      "Bir tereyağı bıçağı"
     ],
     "correctAnswer": "Bir seramik tabak",
     "explanation": "Tabaklar, kendileri kalori tüketmeden insanların yemek yemesi için yiyecek tutar."
@@ -1814,7 +1814,7 @@
       "Bir merdiven",
       "Bir çit",
       "Bir köprü",
-      "Bir merdiven"
+      "Tavan vantilatörü"
     ],
     "correctAnswer": "Bir merdiven",
     "explanation": "Merdivenler, aralıklı basamaklar sayesinde yükseklik boyunca dikey adım erişimi sağlar."
@@ -1840,7 +1840,7 @@
       "Bir takvim",
       "Bir gazete",
       "Bir roman",
-      "Bir günlük"
+      "Bir küre"
     ],
     "correctAnswer": "Bir takvim",
     "explanation": "Duvar takvimleri, ayları ve günleri güneş takvimi yılı boyunca takip eder."
@@ -1866,7 +1866,7 @@
       "Bir deri cüzdan",
       "Bir sırt çantası",
       "Bir valiz",
-      "Bir el çantası"
+      "Bir kürdan"
     ],
     "correctAnswer": "Bir deri cüzdan",
     "explanation": "Cüzdanlar, para birimlerini ve kimlik bilgilerini cep boyutunda dosyalarda düzenler."
@@ -1890,9 +1890,9 @@
     "question": "Küçük metal ağızlık, bir hakem tarafından üflendiğinde spor sahasında keskin bir şekilde ciyaklayan nedir?",
     "options": [
       "Bir düdük",
-      "Bir flüt",
+      "Bir fotoğraf makinesi",
       "Bir trompet",
-      "Bir korna"
+      "Bir çorba kaşığı"
     ],
     "correctAnswer": "Bir düdük",
     "explanation": "Düdükler, içlerindeki hava titreştiğinde keskin akustik durağan dalgalar oluşturur."
@@ -1944,7 +1944,7 @@
       "Yumuşak bir yastık",
       "Bir battaniye",
       "Bir çarşaf",
-      "Bir halı"
+      "Bir merdiven"
     ],
     "correctAnswer": "Yumuşak bir yastık",
     "explanation": "Yastıklar, uzanırken kafatasının altında boyun desteği sağlar."

@@ -96,8 +96,8 @@
     "question": "Co je vždy před vámi, ale nelze to vidět?",
     "options": [
       "Budoucnost",
-      "Vzduch",
-      "Váš nos",
+      "Zrcadlo",
+      "Tvůj kabát",
       "Tma"
     ],
     "correctAnswer": "Budoucnost",
@@ -136,8 +136,8 @@
     "options": [
       "Váš věk",
       "Drak",
-      "Balónek",
-      "Kouř"
+      "Letadlo",
+      "Výtah"
     ],
     "correctAnswer": "Váš věk",
     "explanation": "Váš věk se s každým uplynulým rokem jen zvyšuje."
@@ -149,8 +149,8 @@
     "options": [
       "Byl plešatý",
       "Běžel rychle",
-      "Měl kapuci",
-      "Byla mlha"
+      "Byla půlnoc",
+      "Ulice byla opuštěná"
     ],
     "correctAnswer": "Byl plešatý",
     "explanation": "Neměl žádné vlasy na hlavě, aby navlhly."
@@ -161,8 +161,8 @@
     "question": "Co má krk, ale hlavu nemá?",
     "options": [
       "Láhev",
-      "Kytara",
-      "Košile",
+      "Kůň",
+      "Žirafa",
       "Had"
     ],
     "correctAnswer": "Láhev",
@@ -174,9 +174,9 @@
     "question": "Co má palec a čtyři prsty, ale není živé?",
     "options": [
       "Rukavice",
-      "Robot",
-      "Manekýn",
-      "Kostra"
+      "Snubní prsten",
+      "Hodinky",
+      "Hrnec"
     ],
     "correctAnswer": "Rukavice",
     "explanation": "Rukavice má pět slotů na prsty, ale je to neživý oděv."
@@ -187,9 +187,9 @@
     "question": "Co má mnoho zubů, ale nemůže kousat?",
     "options": [
       "Hřeben",
-      "Pila",
-      "Zip",
-      "Ozubené kolo"
+      "Žralok",
+      "Pes",
+      "Bobr"
     ],
     "correctAnswer": "Hřeben",
     "explanation": "Hřeben má zuby určené pro úpravu vlasů, nikoli pro kousání."
@@ -214,7 +214,7 @@
     "options": [
       "Zrcadlo",
       "Fotoaparát",
-      "Rybník",
+      "Přikrývka",
       "Stín"
     ],
     "correctAnswer": "Zrcadlo",
@@ -226,9 +226,9 @@
     "question": "Co má jedno oko, ale nic nevidí?",
     "options": [
       "Šicí jehla",
-      "Bouře",
-      "Brambora",
-      "Fotoaparát"
+      "Veverka létající",
+      "Zlatá rybka",
+      "Pes"
     ],
     "correctAnswer": "Šicí jehla",
     "explanation": "Oko jehly je otvor pro navlékání nitě."
@@ -254,7 +254,7 @@
       "Stůl",
       "Kůň",
       "Dítě",
-      "Židle"
+      "Pes"
     ],
     "correctAnswer": "Stůl",
     "explanation": "Stoly mají čtyři dřevěné nebo kovové nohy pro podporu, ale nemohou chodit."
@@ -293,7 +293,7 @@
       "Oheň",
       "Houba",
       "Pouštní rostlina",
-      "Motor"
+      "Zlatá rybka"
     ],
     "correctAnswer": "Oheň",
     "explanation": "Spalování spotřebovává palivo a kyslík, ale voda plamen uhasí."
@@ -317,7 +317,7 @@
     "question": "Co má černé a bílé klávesy, které nemohou otevřít žádný zámek?",
     "options": [
       "Piano",
-      "Klávesnice",
+      "Trubka",
       "Mapa",
       "Trezor"
     ],
@@ -358,7 +358,7 @@
       "Schodiště",
       "Výtah",
       "Houpačka",
-      "Žebřík"
+      "Letadlo"
     ],
     "correctAnswer": "Schodiště",
     "explanation": "Schody vedou nahoru a dolů mezi úrovněmi budovy a přitom zůstávají na místě."
@@ -369,7 +369,7 @@
     "question": "Co létá vysoko bez křídel a pláče, aniž by mělo oči?",
     "options": [
       "Mrak",
-      "Vítr",
+      "Drak",
       "Kouř",
       "Letadlo"
     ],
@@ -384,7 +384,7 @@
       "Kousek mýdla",
       "Houba",
       "Ručník",
-      "Kostka ledu"
+      "Polévková lžíce"
     ],
     "correctAnswer": "Kousek mýdla",
     "explanation": "Mýdlo se rozpouští do pěny při mytí."
@@ -395,8 +395,8 @@
     "question": "Co může naplnit celou místnost, aniž by zabíralo nějaký prostor?",
     "options": [
       "Světlo",
-      "Vzduch",
-      "Zvuk",
+      "Hrací karta",
+      "Přikrývka",
       "Nábytek"
     ],
     "correctAnswer": "Světlo",
@@ -408,9 +408,9 @@
     "question": "Co má větve po městech, ale žádný kmen, listy ani plody?",
     "options": [
       "Banka",
-      "Řeka",
+      "Maják",
       "Strom",
-      "Železnice"
+      "Most"
     ],
     "correctAnswer": "Banka",
     "explanation": "Finanční instituce mají pobočky spíše než rostlinnou zeleň."
@@ -434,7 +434,7 @@
     "question": "Která budova obsahuje největší počet pater v jakémkoli městě?",
     "options": [
       "Veřejná knihovna",
-      "Mrakodrap",
+      "Maják",
       "Nemocnice",
       "Univerzita"
     ],
@@ -499,7 +499,7 @@
     "question": "Která kulinářská zelenina má srdce, které nikdy nebije?",
     "options": [
       "Artyčok",
-      "Kapusta",
+      "Rýžové zrno",
       "Okurka",
       "Ředkvička"
     ],
@@ -514,7 +514,7 @@
       "Ticho",
       "Bublina",
       "Jemný krystal",
-      "Tajemství"
+      "Větvička"
     ],
     "correctAnswer": "Ticho",
     "explanation": "Vyslovení jakéhokoli zvuku naruší tiché ticho."
@@ -566,7 +566,7 @@
       "Piano",
       "Akordeon",
       "Harfa",
-      "Cembalo"
+      "Trubka"
     ],
     "correctAnswer": "Piano",
     "explanation": "Moderní akustické piano má 52 bílých a 36 černých kláves."
@@ -683,7 +683,7 @@
       "Šváb",
       "Mravenec",
       "Chrobák",
-      "Termit"
+      "Motýl"
     ],
     "correctAnswer": "Šváb",
     "explanation": "Švábi mají otevřený oběhový systém a dýchají skrze břišní póry."
@@ -721,8 +721,8 @@
     "options": [
       "Pštros",
       "Orel",
-      "Sova",
-      "Havran"
+      "Tučňák",
+      "Ledňáček"
     ],
     "correctAnswer": "Pštros",
     "explanation": "Pštros má oči veliké dva palce, z nichž každé váží více než jeho čtyřicetigramový mozek."
@@ -733,7 +733,7 @@
     "question": "Který polo-vodní australský savec klade kožovité vejce místo toho, aby rodil živá mláďata?",
     "options": [
       "Ptakopysk",
-      "Echidna",
+      "C) Klokan",
       "Bobr",
       "Vydra"
     ],
@@ -746,7 +746,7 @@
     "question": "Který stromový savec má epidermální otisky prstů, které se velmi podobají lidským otiskům?",
     "options": [
       "Koala",
-      "Šimpanz",
+      "C) Klokan",
       "Lemur",
       "Lenochod"
     ],
@@ -759,9 +759,9 @@
     "question": "Který želatinový mořský živočich prospívá s devadesáti pěti procenty vody a bez centrálního mozku?",
     "options": [
       "Medúza",
-      "sasanka",
-      "ježovka",
-      "korál"
+      "Chobotnice",
+      "Delfín",
+      "Krab"
     ],
     "correctAnswer": "Medúza",
     "explanation": "Medúzy koordinují svalové kontrakce pomocí radiálního nervového kruhu místo mozku."
@@ -787,7 +787,7 @@
       "Žába",
       "Jazvec",
       "Gekon",
-      "Mlok"
+      "Veverka létající"
     ],
     "correctAnswer": "Žába",
     "explanation": "Žáby málokdy polykají pitnou vodu; hydrataci vstřebávají kůží."
@@ -837,8 +837,8 @@
     "question": "Který pracovité opylující hmyz má pět očí: dvě velká složená oči a tři hřbetní ocelly?",
     "options": [
       "Včela medonosná",
-      "Vážka",
-      "Moucha domácí",
+      "Chrobák",
+      "Který tvor dokáže uzavřít svůj krunýř a spát až tři roky během sucha?\\nPouštní šnek",
       "Motýl"
     ],
     "correctAnswer": "Včela medonosná",
@@ -865,7 +865,7 @@
       "Bílá",
       "Žlutá",
       "Nebesky modrá",
-      "Stříbrná"
+      "Bledě oranžová"
     ],
     "correctAnswer": "Bílá",
     "explanation": "Čistě bílé povrchy odrážejí téměř všechny viditelné vlnové délky, takže mají vysokou albedu."
@@ -1383,7 +1383,7 @@
     "question": "Jak můžete pustit na pevnou betonovou podlahu z výšky pěti stop křehké syrové kuřecí vejce, aniž by se rozbilo?",
     "options": [
       "Betonové podlahy se při dopadu vejce nerozbíjejí.",
-      "Pusťte ho na houbičku.",
+      "Roztavit vozovku",
       "Nejdříve vejce uvařte.",
       "Zmrazte podlahu."
     ],
@@ -1396,8 +1396,8 @@
     "question": "Tři dospělí přátelé kráčejí po městské ulici v průtrži deště pod malým jediným deštníkem, přesto se nikdo nezmokne. Jak je to možné?",
     "options": [
       "V té době nepršelo",
-      "Měli na sobě nepromokavé pláště",
-      "Vběhli do taxíku",
+      "Byla půlnoc",
+      "Ulice byla opuštěná",
       "Šli velmi rychle"
     ],
     "correctAnswer": "V té době nepršelo",
@@ -1424,7 +1424,7 @@
       "Matka chlapce",
       "Jeho dědeček",
       "Jeho strýc",
-      "Pěstoun"
+      "Dítě"
     ],
     "correctAnswer": "Matka chlapce",
     "explanation": "Chirurg je biologická matka chlapce."
@@ -1474,9 +1474,9 @@
     "question": "Chodec oblečený celý v černém kráčí po tmavé silnici s rozbitými lampami a bez měsíčního světla. Auto jedoucí vysokou rychlostí bez zapnutých světel zastaví právě včas. Jak řidič chodce uviděl?",
     "options": [
       "Bylo široké denní světlo",
-      "Řidič měl noční brýle",
-      "Úder blesku osvětlil silnici",
-      "Chodec měl reflexní boty"
+      "Byl plešatý",
+      "Běžel rychle",
+      "Ulice byla opuštěná"
     ],
     "correctAnswer": "Bylo široké denní světlo",
     "explanation": "Riddel uvádí, že není měsíc a lampy jsou rozbité, ale byla denní doba, kdy sluneční světlo všechno osvětluje."
@@ -1643,9 +1643,9 @@
     "question": "Jaký domácí nástroj celý den zametá prach po podlaze a večer odpočívá v rohu?",
     "options": [
       "Slámový koště",
-      "Vysavač",
+      "Kladivo",
       "Lopatka na smetí",
-      "Mop na podlahu"
+      "Žebřík"
     ],
     "correctAnswer": "Slámový koště",
     "explanation": "Koště čistí prach a tradičně se ukládá vzpřímeně v rohu místnosti."
@@ -1657,7 +1657,7 @@
     "options": [
       "Obálka",
       "Motor",
-      "Oko",
+      "Slon",
       "Elita"
     ],
     "correctAnswer": "Obálka",
@@ -1697,7 +1697,7 @@
       "Pár nůžek",
       "Sekera na dřevo",
       "Kuchařský nůž",
-      "Živý plot nůžky"
+      "Kladivo"
     ],
     "correctAnswer": "Pár nůžek",
     "explanation": "Nůžky používají dvě křížové střižné čepele otáčející se kolem centrálního šroubu."
@@ -1736,7 +1736,7 @@
       "Fotoaparát",
       "Dalekohled",
       "Mikroskop",
-      "Dalekohledy"
+      "Hodinky"
     ],
     "correctAnswer": "Fotoaparát",
     "explanation": "Fotoaparáty soustřeďují světlo na senzory nebo film, aby zachytily fotografické statické snímky."
@@ -1775,7 +1775,7 @@
       "Keramický talíř",
       "Hrnec",
       "Polévková lžíce",
-      "Jídelní stůl"
+      "Máslový nůž"
     ],
     "correctAnswer": "Keramický talíř",
     "explanation": "Talíře drží jídlo pro lidské stolování, aniž by samy spotřebovaly kalorie."
@@ -1814,7 +1814,7 @@
       "Žebřík",
       "Plot",
       "Most",
-      "Schodiště"
+      "Stropní ventilátor"
     ],
     "correctAnswer": "Žebřík",
     "explanation": "Žebříky poskytují vertikální přístup přes výšky prostřednictvím rozestavených příček."
@@ -1840,7 +1840,7 @@
       "Kalendář",
       "Noviny",
       "Román",
-      "Deník"
+      "Glóbus"
     ],
     "correctAnswer": "Kalendář",
     "explanation": "Nástěnné kalendáře sledují měsíce a dny v průběhu slunečního kalendářního roku."
@@ -1866,7 +1866,7 @@
       "Kožená peněženka",
       "Batoh",
       "Kufr",
-      "Kapsička"
+      "Zubní kartáček"
     ],
     "correctAnswer": "Kožená peněženka",
     "explanation": "Peněženky organizují bankovky a doklady totožnosti v kapesních složkách."
@@ -1890,9 +1890,9 @@
     "question": "Jaký malý kovový náustek pronikavě křičí přes sportovní hřiště, když ho fouká rozhodčí?",
     "options": [
       "Píšťalka",
-      "Flétna",
+      "Fotoaparát",
       "Trubka",
-      "Roh"
+      "Polévková lžíce"
     ],
     "correctAnswer": "Píšťalka",
     "explanation": "Píšťalky vytvářejí ostré akustické stojaté vlny, když vzduch uvnitř jejich komory vibruje."
@@ -1944,7 +1944,7 @@
       "Měkký polštář",
       "Přikrývka",
       "Prostěradlo",
-      "Koberec"
+      "Žebřík"
     ],
     "correctAnswer": "Měkký polštář",
     "explanation": "Polštáře poskytují krční podporu pod lebkou během ležícího spánku."

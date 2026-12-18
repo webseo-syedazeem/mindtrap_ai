@@ -96,8 +96,8 @@
     "question": "Co zawsze jest przed tobą, ale nie można tego zobaczyć?",
     "options": [
       "Przyszłość",
-      "Powietrze",
-      "Twój nos",
+      "Lustro",
+      "Twój płaszcz",
       "Ciemność"
     ],
     "correctAnswer": "Przyszłość",
@@ -136,8 +136,8 @@
     "options": [
       "Twój wiek",
       "Latawiec",
-      "Balon",
-      "Dym"
+      "Samolot",
+      "Winda"
     ],
     "correctAnswer": "Twój wiek",
     "explanation": "Twój wiek rośnie tylko z każdym mijającym rokiem."
@@ -149,8 +149,8 @@
     "options": [
       "Był łysy",
       "Biegł szybko",
-      "Miał kaptur",
-      "Była mgła"
+      "Była północ",
+      "Ulica była opustoszała"
     ],
     "correctAnswer": "Był łysy",
     "explanation": "Nie miał włosów na głowie, żeby się zmoczyły."
@@ -161,8 +161,8 @@
     "question": "Co ma szyję, ale nie ma głowy?",
     "options": [
       "Butelka",
-      "Gitara",
-      "Koszula",
+      "Koń",
+      "Żyrafa",
       "Wąż"
     ],
     "correctAnswer": "Butelka",
@@ -174,9 +174,9 @@
     "question": "Co ma kciuk i cztery palce, ale nie jest żywe?",
     "options": [
       "Rękawiczka",
-      "Robot",
-      "Manekin",
-      "Szkielet"
+      "Pierścionek zaręczynowy",
+      "Zegarek na rękę",
+      "Garnek"
     ],
     "correctAnswer": "Rękawiczka",
     "explanation": "Rękawiczka ma pięć otworów na palce, ale jest nieożywionym elementem odzieży."
@@ -187,9 +187,9 @@
     "question": "Co ma wiele zębów, ale nie może ugryźć?",
     "options": [
       "Grzebień",
-      "Piła",
-      "Zamek błyskawiczny",
-      "Koło zębate"
+      "Rekin",
+      "Pies",
+      "Bóbr"
     ],
     "correctAnswer": "Grzebień",
     "explanation": "Grzebień do włosów ma zęby przeznaczone do stylizacji, a nie do gryzienia."
@@ -214,7 +214,7 @@
     "options": [
       "Lustro",
       "Aparat",
-      "Staw",
+      "Koc",
       "Cień"
     ],
     "correctAnswer": "Lustro",
@@ -226,9 +226,9 @@
     "question": "Co ma jedno oko, ale nic nie widzi?",
     "options": [
       "Igła do szycia",
-      "Burza",
-      "Ziemniak",
-      "Aparat"
+      "Sowa",
+      "Złota rybka",
+      "Pies"
     ],
     "correctAnswer": "Igła do szycia",
     "explanation": "Oko igły to otwór do nawlekania nici."
@@ -254,7 +254,7 @@
       "Stół",
       "Koń",
       "Dziecko",
-      "Krzesło"
+      "Pies"
     ],
     "correctAnswer": "Stół",
     "explanation": "Stoły mają cztery drewniane lub metalowe nogi dla podparcia, ale nie mogą chodzić."
@@ -293,7 +293,7 @@
       "Ogień",
       "Gąbka",
       "Roślina pustynna",
-      "Silnik"
+      "Złota rybka"
     ],
     "correctAnswer": "Ogień",
     "explanation": "Spalanie zużywa paliwo i tlen, ale woda gasi płomień."
@@ -317,7 +317,7 @@
     "question": "Co ma czarne i białe klawisze, które nie mogą otwierać żadnych zamków?",
     "options": [
       "Fortepian",
-      "Klawiatura",
+      "Trąbka",
       "Mapa",
       "Sejf"
     ],
@@ -358,7 +358,7 @@
       "Schody",
       "Winda",
       "Huśtawka",
-      "Drabina"
+      "Samolot"
     ],
     "correctAnswer": "Schody",
     "explanation": "Schody prowadzą w górę i w dół między poziomami budynku, pozostając w miejscu."
@@ -369,7 +369,7 @@
     "question": "Co lata wysoko bez skrzydeł i płacze bez oczu?",
     "options": [
       "Chmura",
-      "Wiatr",
+      "Latawiec",
       "Dym",
       "Samolot"
     ],
@@ -384,7 +384,7 @@
       "Kostka mydła",
       "Gąbka",
       "Ręcznik",
-      "Lodowy kostka"
+      "Łyżka do zupy"
     ],
     "correctAnswer": "Kostka mydła",
     "explanation": "Mydło rozpuszcza się w pianę podczas używania do mycia."
@@ -395,8 +395,8 @@
     "question": "Co może całkowicie wypełnić cały pokój, nie zajmując przy tym żadnej przestrzeni?",
     "options": [
       "Światło",
-      "Powietrze",
-      "Dźwięk",
+      "Karta do gry",
+      "Koc",
       "Meble"
     ],
     "correctAnswer": "Światło",
@@ -408,9 +408,9 @@
     "question": "Co ma gałęzie w miastach, ale nie ma pnia, liści ani owoców?",
     "options": [
       "Bank",
-      "Rzeka",
+      "Latarnia morska",
       "Drzewo",
-      "Kolej"
+      "Most"
     ],
     "correctAnswer": "Bank",
     "explanation": "Instytucje finansowe mają oddziały, a nie roślinne liście."
@@ -434,7 +434,7 @@
     "question": "Który budynek zawiera największą liczbę pięter w każdym mieście?",
     "options": [
       "Biblioteka publiczna",
-      "Drapacz chmur",
+      "Latarnia morska",
       "Szpital",
       "Uniwersytet"
     ],
@@ -499,7 +499,7 @@
     "question": "Która kulinarna warzywo ma serce, które nigdy nie bije?",
     "options": [
       "Karczoch",
-      "Kapusta",
+      "Ziarno ryżu",
       "Ogórek",
       "Rzodkiewka"
     ],
@@ -514,7 +514,7 @@
       "Milczenie",
       "Bańka",
       "Drobny kryształ",
-      "Tajemnica"
+      "Gałązka"
     ],
     "correctAnswer": "Milczenie",
     "explanation": "Wypowiedzenie jakiejkolwiek dźwięcznej formy zaburza spokojną ciszę."
@@ -566,7 +566,7 @@
       "Fortepian",
       "Akordeon",
       "Harfa",
-      "Klawesyn"
+      "Trąbka"
     ],
     "correctAnswer": "Fortepian",
     "explanation": "Nowoczesny fortepian akustyczny ma 52 białe i 36 czarnych klawiszy."
@@ -683,7 +683,7 @@
       "Karaluch",
       "Mrówka",
       "Chrząszcz",
-      "Termit"
+      "Motyl"
     ],
     "correctAnswer": "Karaluch",
     "explanation": "Karaluchy mają otwarty układ krwionośny i oddychają przez otwory w odwłoku."
@@ -721,8 +721,8 @@
     "options": [
       "Struś",
       "Orzeł",
-      "Sowa",
-      "Sęp"
+      "Pingwin",
+      "Zimorodek"
     ],
     "correctAnswer": "Struś",
     "explanation": "Struś ma dwu-calowe oczy, z których każde waży więcej niż jego czterdziestogramowy mózg."
@@ -733,7 +733,7 @@
     "question": "Który półwodny ssak australijski składa skórzaste jaja zamiast rodzić żywe młode?",
     "options": [
       "Dziobak",
-      "Kolczatka",
+      "- Kangur",
       "Bóbr",
       "Wydra"
     ],
@@ -746,7 +746,7 @@
     "question": "Który ssak wspinający się na drzewa ma naskórkowe linie papilarne, które bardzo przypominają odciski palców człowieka?",
     "options": [
       "Koala",
-      "Szympans",
+      "- Kangur",
       "Lemur",
       "Leniwiec"
     ],
@@ -759,9 +759,9 @@
     "question": "Które galaretowate stworzenie morskie żyje dzięki dziewięćdziesięciu pięciu procentom wody i nie ma centralnego mózgu?",
     "options": [
       "Meduza",
-      "Parzydełnica",
-      "Jeżowiec",
-      "Koral"
+      "Delfin",
+      "Pieczęć",
+      "Krab"
     ],
     "correctAnswer": "Meduza",
     "explanation": "Meduzy koordynują skurcze mięśni za pomocą pierścienia nerwowego promieniowego zamiast mózgu."
@@ -787,7 +787,7 @@
       "Żaba",
       "Jaszczurka",
       "Gekon",
-      "Salamandra"
+      "Sowa"
     ],
     "correctAnswer": "Żaba",
     "explanation": "Żaby rzadko połykają wodę do picia; nawadniają się poprzez skórę."
@@ -837,8 +837,8 @@
     "question": "Który pracowity owad zapylający posiada pięć oczu: dwa duże oczy złożone i trzy oczka grzbietowe?",
     "options": [
       "Pszczoła miodna",
-      "Ważka",
-      "Mucha domowa",
+      "Chrząszcz",
+      "Ślimak pustynny",
       "Motyl"
     ],
     "correctAnswer": "Pszczoła miodna",
@@ -865,7 +865,7 @@
       "Biały",
       "Żółty",
       "Błękit nieba",
-      "Srebrny"
+      "Blady pomarańcz"
     ],
     "correctAnswer": "Biały",
     "explanation": "Czyste białe powierzchnie odbijają prawie wszystkie widzialne długości fal, nadając im wysokie albedo."
@@ -1383,7 +1383,7 @@
     "question": "Jak możesz upuścić delikatne surowe jajko kurze na twardą betonową podłogę z wysokości pięciu stóp, nie pękając go?",
     "options": [
       "Podłogi betonowe nie pękają od upuszczonego jajka",
-      "Upuść je na gąbkę",
+      "Stopić nawierzchnię",
       "Najpierw ugotuj jajko",
       "Zamroź podłogę"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Troje dorosłych przyjaciół idzie ulicą miasta w ulewnym deszczu pod małą pojedynczą parasolką, a jednak nikt nie jest mokry. Jak to możliwe?",
     "options": [
       "Wtedy nie padało",
-      "Mieli na sobie płaszcze przeciwdeszczowe",
-      "Wskoczyli do taksówki",
+      "Była północ",
+      "Ulica była opustoszała",
       "Szli bardzo szybko"
     ],
     "correctAnswer": "Wtedy nie padało",
@@ -1424,7 +1424,7 @@
       "Matka chłopca",
       "Jego dziadek",
       "Jego wujek",
-      "Rodzic zastępczy"
+      "Dziecko"
     ],
     "correctAnswer": "Matka chłopca",
     "explanation": "Chirurg jest biologiczną matką chłopca."
@@ -1474,9 +1474,9 @@
     "question": "Pieszy ubrany całkowicie na czarno idzie ciemną drogą z zepsutymi latarniami i bez światła księżyca. Samochód pędzący z wyłączonymi światłami zatrzymuje się w samą porę. Jak kierowca go zobaczył?",
     "options": [
       "Było pełne światło dzienne",
-      "Kierowca miał na sobie okulary nocne",
-      "Uderzenie pioruna oświetliło drogę",
-      "Pieszy miał odblaskowe buty"
+      "Był łysy",
+      "Biegł szybko",
+      "Ulica była opustoszała"
     ],
     "correctAnswer": "Było pełne światło dzienne",
     "explanation": "Zagadki nie wspominają o księżycu ani o zepsutych latarniach, ale to był dzień, gdy słońce oświetlało wszystko."
@@ -1643,9 +1643,9 @@
     "question": "Jakie narzędzie domowe zamiata kurz z podłogi przez cały dzień, a nocą stoi w rogu?",
     "options": [
       "Miotła ze słomy",
-      "Odkurzacz",
+      "Młotek",
       "Szufelka",
-      "Mop do podłogi"
+      "Drabina"
     ],
     "correctAnswer": "Miotła ze słomy",
     "explanation": "Miotła czyści kurz i tradycyjnie przechowywana jest w pionie w rogu pokoju."
@@ -1657,7 +1657,7 @@
     "options": [
       "Koperta",
       "Silnik",
-      "Oko",
+      "Słoń",
       "Elita"
     ],
     "correctAnswer": "Koperta",
@@ -1697,7 +1697,7 @@
       "Para nożyczek",
       "Siekiera do drewna",
       "Nóż szefa kuchni",
-      "Nożyce do żywopłotu"
+      "Młotek"
     ],
     "correctAnswer": "Para nożyczek",
     "explanation": "Nożyczki używają dwóch krzyżujących się ostrzy ścinających, obracających się wokół centralnej śruby."
@@ -1736,7 +1736,7 @@
       "Aparat fotograficzny",
       "Teleskop",
       "Mikroskop",
-      "Lornetka"
+      "Zegarek na rękę"
     ],
     "correctAnswer": "Aparat fotograficzny",
     "explanation": "Aparaty skupiają światło na sensorach lub na filmie, aby uchwycić nieruchome obrazy fotograficzne."
@@ -1775,7 +1775,7 @@
       "Ceramiczny talerz",
       "Garnek",
       "Łyżka do zupy",
-      "Stół obiadowy"
+      "Nóż do masła"
     ],
     "correctAnswer": "Ceramiczny talerz",
     "explanation": "Talerze utrzymują jedzenie do spożycia przez ludzi, nie dostarczając kalorii samodzielnie."
@@ -1814,7 +1814,7 @@
       "Drabina",
       "Płot",
       "Most",
-      "Schody"
+      "Wentylator sufitowy"
     ],
     "correctAnswer": "Drabina",
     "explanation": "Drabiny zapewniają pionowy dostęp do wyższych poziomów za pomocą rozmieszczonych szczebli."
@@ -1840,7 +1840,7 @@
       "Kalendarz",
       "Gazeta",
       "Powieść",
-      "Dziennik"
+      "Globus"
     ],
     "correctAnswer": "Kalendarz",
     "explanation": "Kalendarze ścienne śledzą miesiące i dni w całym roku słonecznym."
@@ -1866,7 +1866,7 @@
       "Portfel skórzany",
       "Plecak",
       "Walizka",
-      "Torebka"
+      "Wykałaczka"
     ],
     "correctAnswer": "Portfel skórzany",
     "explanation": "Portfele organizują banknoty i dokumenty tożsamości w kieszonkowych kieszonkach."
@@ -1890,9 +1890,9 @@
     "question": "Jaki mały metalowy ustnik wydaje przenikliwy, głośny dźwięk na boisku sportowym, gdy dmucha w niego sędzia?",
     "options": [
       "Gwizdek",
-      "Flet",
+      "Aparat fotograficzny",
       "Trąbka",
-      "Róg"
+      "Łyżka do zupy"
     ],
     "correctAnswer": "Gwizdek",
     "explanation": "Gwizdki wytwarzają ostre stojące fale akustyczne, gdy powietrze wibruje wewnątrz ich komory."
@@ -1944,7 +1944,7 @@
       "Miękka poduszka",
       "Koc",
       "Prześcieradło",
-      "Dywan"
+      "Drabina"
     ],
     "correctAnswer": "Miękka poduszka",
     "explanation": "Poduszki zapewniają wsparcie szyi pod czaszką podczas leżenia i snu."

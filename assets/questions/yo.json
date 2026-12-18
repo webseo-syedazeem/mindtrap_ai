@@ -96,8 +96,8 @@
     "question": "Kini o wa niwaju rẹ nigbagbogbo ṣugbọn a ko le rii?",
     "options": [
       "Ojo iwaju",
-      "Afẹfẹ",
-      "Imu rẹ",
+      "Digi kan",
+      "Aṣọ rẹ",
       "Òkunkun"
     ],
     "correctAnswer": "Ojo iwaju",
@@ -136,8 +136,8 @@
     "options": [
       "Ọjọ-ori rẹ",
       "A kite",
-      "Balloon kan",
-      "Ẹfin"
+      "Ọkọ ofurufu kan",
+      "Ategun kan"
     ],
     "correctAnswer": "Ọjọ-ori rẹ",
     "explanation": "Ọjọ-ori rẹ n pọ si nikan pẹlu ọdun kọọkan."
@@ -149,8 +149,8 @@
     "options": [
       "O jẹ bald",
       "O sare ni kiakia",
-      "O wọ aṣọ kan",
-      "O jẹ owusu"
+      "O jẹ ọganjọ alẹ",
+      "Opopona naa ti ṣofintoto."
     ],
     "correctAnswer": "O jẹ bald",
     "explanation": "Ko ni irun ori rẹ lati tutu."
@@ -161,8 +161,8 @@
     "question": "Kini o ni ọrun ṣugbọn ko si ori?",
     "options": [
       "Igo kan",
-      "Gita kan",
-      "Seeti kan",
+      "Ẹṣin kan",
+      "Giraffe kan",
       "Ejò kan"
     ],
     "correctAnswer": "Igo kan",
@@ -174,9 +174,9 @@
     "question": "Kini o ni ika ọwọ ati awọn ika ọwọ mẹrin, ṣugbọn ko si laaye?",
     "options": [
       "Ibọwọ kan",
-      "Robot kan",
-      "Mannequin kan",
-      "Egungun kan"
+      "Oruka igbeyawo kan",
+      "Aago ọwọ kan",
+      "Ikoko sise"
     ],
     "correctAnswer": "Ibọwọ kan",
     "explanation": "Ibọwọ kan ni awọn ika ọwọ marun, ṣugbọn o jẹ ohun elo ti ko ni ẹtọ."
@@ -187,9 +187,9 @@
     "question": "Kí ni ó ní eyín púpọ̀, ṣùgbọ́n tí kò lè gé jẹ́?",
     "options": [
       "A comb",
-      "A ri",
-      "Idalẹnu kan",
-      "A jia"
+      "Yanyan kan",
+      "Ajá kan",
+      "Beaver kan"
     ],
     "correctAnswer": "A comb",
     "explanation": "A irun comb ni o ni eyin apẹrẹ fun styling, ko biting."
@@ -214,7 +214,7 @@
     "options": [
       "Digi kan",
       "Kamẹra kan",
-      "Adagun kan",
+      "Aṣọ ibora kan",
       "Ojiji kan"
     ],
     "correctAnswer": "Digi kan",
@@ -226,9 +226,9 @@
     "question": "Kí ni ojú kan, ṣùgbọ́n kò rí nǹkankan?",
     "options": [
       "Abẹ́rẹ́ ìránṣọ́",
-      "Ìjì kan",
-      "Ọdunkun kan",
-      "Kamẹra kan"
+      "Owiwi kan",
+      "Ẹja goolu kan",
+      "Ajá kan"
     ],
     "correctAnswer": "Abẹ́rẹ́ ìránṣọ́",
     "explanation": "Oju ti abẹrẹ jẹ ṣiṣi fun ṣiṣi."
@@ -254,7 +254,7 @@
       "Tabili kan",
       "Ẹṣin kan",
       "Ọmọ kan",
-      "Alaga kan"
+      "Ajá kan"
     ],
     "correctAnswer": "Tabili kan",
     "explanation": "Awọn tabili ni awọn ẹsẹ igi mẹrin tabi irin fun atilẹyin, ṣugbọn ko le rin."
@@ -293,7 +293,7 @@
       "Iná",
       "A kanrinkan",
       "Ohun ọgbin aginju kan",
-      "Ẹrọ kan"
+      "Ẹja goolu kan"
     ],
     "correctAnswer": "Iná",
     "explanation": "Ijona n jẹ epo ati atẹgun, ṣugbọn omi n pa ina naa."
@@ -317,7 +317,7 @@
     "question": "Kini awọn bọtini dudu ati funfun ti ko le ṣii eyikeyi titiipa ilẹkun?",
     "options": [
       "Duru kan",
-      "Bọtini itẹwe kan",
+      "Ipè kan",
       "Maapu kan",
       "A ailewu"
     ],
@@ -358,7 +358,7 @@
       "A flight of stairs",
       "Ategun kan",
       "A golifu",
-      "Akaba kan"
+      "Ọkọ ofurufu kan"
     ],
     "correctAnswer": "A flight of stairs",
     "explanation": "Awọn pẹtẹẹsì nyorisi oke ati isalẹ laarin awọn ipele ile lakoko ti o duro duro."
@@ -369,7 +369,7 @@
     "question": "Kí ló ń fò gíga láìsí ìyẹ́ apá tí ó sì ń kígbe láìní ojú?",
     "options": [
       "Awọsanma kan",
-      "Afẹfẹ afẹfẹ",
+      "A kite",
       "Ẹfin",
       "Ọkọ ofurufu kan"
     ],
@@ -384,7 +384,7 @@
       "Bar ti sofa",
       "A kanrinkan",
       "Toweli kan",
-      "Ice cube kan"
+      "A soup spoon"
     ],
     "correctAnswer": "Bar ti sofa",
     "explanation": "Ọṣẹ tituka sinu lather bi o ti lo lati wẹ."
@@ -395,8 +395,8 @@
     "question": "Kí ló lè kún gbogbo yàrá pátápátá láì gba ààyè kankan?",
     "options": [
       "Imọlẹ",
-      "Afẹfẹ",
-      "Ohùn",
+      "Kaadi ere kan",
+      "Aṣọ ibora kan",
       "Awọn ohun ọṣọ"
     ],
     "correctAnswer": "Imọlẹ",
@@ -408,9 +408,9 @@
     "question": "Kini o ni awọn ẹka kọja awọn ilu, ṣugbọn ko si mọto, leaves, tabi eso?",
     "options": [
       "Ile-ifowopamọ kan",
-      "Odò kan",
+      "Ile ina kan",
       "Igi kan",
-      "Reluwe kan"
+      "Afara kan"
     ],
     "correctAnswer": "Ile-ifowopamọ kan",
     "explanation": "Awọn ile-iṣẹ iṣuna ni awọn ọfiisi ẹka dipo awọn foliage ọgbin."
@@ -434,7 +434,7 @@
     "question": "Kini ile ti o ni awọn itan ti o ga julọ ni eyikeyi ilu?",
     "options": [
       "Library Library",
-      "Ile-iṣọ giga kan",
+      "Ile ina kan",
       "Ile-iwosan kan",
       "Ile-ẹkọ giga kan"
     ],
@@ -472,12 +472,12 @@
     "difficulty": "easy",
     "question": "Kini ọrọ Gẹẹsi ti o kuru nigbati o ba ṣafikun awọn lẹta meji si rẹ?",
     "options": [
-      "Kukuru",
-      "Kekere",
-      "Kekere",
-      "Ṣoki"
+      "Short",
+      "Small",
+      "Tiny",
+      "Brief"
     ],
-    "correctAnswer": "Kukuru",
+    "correctAnswer": "Short",
     "explanation": "Fifi 'er' si 'Kukuru' ṣe agbekalẹ ọrọ afiwera 'Kukuru'."
   },
   {
@@ -499,7 +499,7 @@
     "question": "Kini ẹfọ ounjẹ ti o ni ọkan ti ko lu?",
     "options": [
       "Artichoke kan",
-      "Eso kabeeji kan",
+      "Iresi ọkà",
       "A kukumba",
       "A radish"
     ],
@@ -514,7 +514,7 @@
       "Ipalọlọ",
       "A ti nkuta",
       "Itanran gara",
-      "Aṣiri kan"
+      "Ẹka kan"
     ],
     "correctAnswer": "Ipalọlọ",
     "explanation": "Sisọ eyikeyi ohùn dabaru idakẹjẹ."
@@ -565,8 +565,8 @@
     "options": [
       "Duru kan",
       "Accordion kan",
-      "Duru kan",
-      "A harpsichord"
+      "Hammer kan",
+      "Ipè kan"
     ],
     "correctAnswer": "Duru kan",
     "explanation": "Duru akositiki igbalode ni awọn bọtini funfun 52 ati awọn bọtini dudu 36."
@@ -683,7 +683,7 @@
       "Akukọ kan",
       "Èròjà kan",
       "Beetle kan",
-      "Termite kan"
+      "Labalaba kan"
     ],
     "correctAnswer": "Akukọ kan",
     "explanation": "Awọn akukọ ni awọn eto iṣan ṣiṣi ati simi nipasẹ awọn pores ikun."
@@ -721,8 +721,8 @@
     "options": [
       "Ostrich kan",
       "Idì kan",
-      "Owiwi kan",
-      "Igún kan"
+      "Penguin kan",
+      "A kingfisher"
     ],
     "correctAnswer": "Ostrich kan",
     "explanation": "Ostrich ni awọn oju meji ti ọkọọkan wọn ju ọpọlọ ogoji giramu rẹ lọ."
@@ -733,7 +733,7 @@
     "question": "Kini ẹranko ologbele-omi ti ilu Ọstrelia ti o dubulẹ awọn ẹyin alawọ dipo fifun ibimọ laaye?",
     "options": [
       "A platypus",
-      "An echidna",
+      "Kangaroo kan",
       "Beaver kan",
       "Otter kan"
     ],
@@ -746,7 +746,7 @@
     "question": "Kini ẹranko ti o ngun igi ti o ni awọn ika ọwọ awọ ti o jọra pẹkipẹki awọn titẹ eniyan?",
     "options": [
       "- Koala kan",
-      "- Chimpanzee kan",
+      "Kangaroo kan",
       "- A lemur",
       "- A sloth"
     ],
@@ -759,9 +759,9 @@
     "question": "Ewo ni ẹda okun gelatinous ti o ni ilọsiwaju pẹlu omi mẹẹdogun ati pe ko si ọpọlọ aarin?",
     "options": [
       "Jellyfish kan",
-      "Anemone òkun kan",
-      "Okun Okun",
-      "A coral"
+      "Dolphin kan",
+      "Igbẹhin kan",
+      "Crab kan"
     ],
     "correctAnswer": "Jellyfish kan",
     "explanation": "Jellyfish ṣe ipoidojuko awọn isan iṣan nipasẹ oruka iṣan radial dipo ọpọlọ."
@@ -787,7 +787,7 @@
       "Ọpọlọ kan",
       "Alágbágbá kan",
       "Gecko kan",
-      "Salamander kan"
+      "Owiwi kan"
     ],
     "correctAnswer": "Ọpọlọ kan",
     "explanation": "Awọn ọpọlọ ṣọwọn gbe omi mimu mì; wọn gba hydration nipasẹ awọ ara wọn."
@@ -837,8 +837,8 @@
     "question": "Kini kokoro pollinating ti o ni oju marun: awọn oju nla meji ati ocelli dorsal mẹta?",
     "options": [
       "Oyin oyin kan",
-      "Dragonfly kan",
-      "A housefly",
+      "Beetle kan",
+      "Ìgbín aginjù kan",
       "Labalaba kan"
     ],
     "correctAnswer": "Oyin oyin kan",
@@ -865,7 +865,7 @@
       "Funfun",
       "Ofeefee",
       "Bulu ọrun",
-      "Fadaka"
+      "Awọ osan"
     ],
     "correctAnswer": "Funfun",
     "explanation": "Awọn funfun funfun funfun ṣe afihan fere gbogbo awọn igbi ina ti o han, fifun wọn ni albedo giga."
@@ -1383,7 +1383,7 @@
     "question": "Bawo ni o ṣe le ju ẹyin adie ẹlẹgẹ silẹ lori ilẹ nja ti o lagbara lati ẹsẹ marun soke laisi fifọ rẹ?",
     "options": [
       "Awọn ilẹ ipakà ko fọ lati ẹyin ti o ṣubu",
-      "Fi silẹ lori kanrinkan kan",
+      "Yo awọn pavement",
       "Ṣe ẹyin akọkọ",
       "Firiji ilẹ naa"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Awọn ọrẹ agbalagba mẹta rin ni opopona ilu kan ni ojo nla labẹ agboorun kekere kan, ṣugbọn ko si ẹnikan ti o tutu. Bawo ni?",
     "options": [
       "Òjò kò rọ̀ ní àsìkò náà.",
-      "Wọn wọ awọn aṣọ ojo",
-      "Wọ́n wọ inú takisi kan.",
+      "O jẹ ọganjọ alẹ",
+      "Opopona naa ti ṣofintoto.",
       "Wọn rin ni iyara pupọ"
     ],
     "correctAnswer": "Òjò kò rọ̀ ní àsìkò náà.",
@@ -1424,7 +1424,7 @@
       "Iya ti ọmọkunrin naa",
       "Bàbá bàbá rẹ̀",
       "Arakunrin arakunrin rẹ",
-      "Obinrin Obinrin"
+      "Ọmọ kan"
     ],
     "correctAnswer": "Iya ti ọmọkunrin naa",
     "explanation": "Dókítà náà jẹ́ ìyá ìbílẹ̀ ọmọkùnrin náà."
@@ -1474,9 +1474,9 @@
     "question": "Ẹlẹsẹ kan ti o wọ aṣọ dudu ti o ni igbọkanle nrin ni opopona dudu pẹlu awọn atupa opopona ti o fọ ati pe ko si imọlẹ oṣupa. Ọkọ ayọkẹlẹ ti o yara pẹlu awọn imọlẹ ti o wa ni pipa duro ni akoko. Bawo ni awakọ naa ṣe ri i?",
     "options": [
       "O jẹ ọsan nla",
-      "Awakọ naa wọ awọn gilaasi alẹ",
-      "Imọlẹ ina tan imọlẹ ni opopona",
-      "Awọn ẹlẹsẹ wọ awọn bata ti o ni afihan"
+      "O jẹ bald",
+      "O sare ni kiakia",
+      "Opopona naa ti ṣofintoto."
     ],
     "correctAnswer": "O jẹ ọsan nla",
     "explanation": "Riddle naa ko mẹnuba oṣupa ati awọn atupa opopona ti o fọ, ṣugbọn o jẹ ọsan nigbati oorun tan imọlẹ ohun gbogbo."
@@ -1643,9 +1643,9 @@
     "question": "Ohun elo ile wo ni o n ṣan eruku kọja awọn ilẹ ni gbogbo ọjọ ati isinmi ni igun ni alẹ?",
     "options": [
       "A koriko broom",
-      "A igbale regede",
+      "Hammer kan",
       "Eruku kan",
-      "Ilẹ ilẹ kan"
+      "Akaba kan"
     ],
     "correctAnswer": "A koriko broom",
     "explanation": "Broom máa ń fọ eruku tí wọ́n sì máa ń tọ́jú ní ìdúróṣinṣin ní igun yàrá kan."
@@ -1657,7 +1657,7 @@
     "options": [
       "Apoowe kan",
       "Ẹrọ kan",
-      "Oju kan",
+      "Erin kan",
       "Olokiki kan"
     ],
     "correctAnswer": "Apoowe kan",
@@ -1697,7 +1697,7 @@
       "Diẹ ninu awọn scissors",
       "A igi ãke",
       "Ọbẹ ti Oluwa",
-      "A hedge clipper"
+      "Hammer kan"
     ],
     "correctAnswer": "Diẹ ninu awọn scissors",
     "explanation": "Scissors lo meji irekọja rirẹ-abẹfẹlẹ pivoting ni ayika a aringbungbun dabaru."
@@ -1736,7 +1736,7 @@
       "Kamẹra kan",
       "Ẹrọ imutobi kan",
       "Maikirosikopu kan",
-      "Awọn binoculars"
+      "Aago ọwọ kan"
     ],
     "correctAnswer": "Kamẹra kan",
     "explanation": "Awọn kamẹra fojusi ina lori awọn sensosi tabi fiimu lati ya awọn aworan sibẹ."
@@ -1775,7 +1775,7 @@
       "Awo seramiki kan",
       "Ikoko sise",
       "A soup spoon",
-      "Tabili ale kan"
+      "Ọbẹ bota kan"
     ],
     "correctAnswer": "Awo seramiki kan",
     "explanation": "Awọn awo mu ounjẹ fun ounjẹ eniyan laisi jijẹ awọn kalori funrararẹ."
@@ -1800,8 +1800,8 @@
     "options": [
       "A aja àìpẹ",
       "Ọkọ ofurufu kan",
-      "Afẹfẹ afẹfẹ kan",
-      "Ọkọ ofurufu kan"
+      "Hammer kan",
+      "Akaba kan"
     ],
     "correctAnswer": "A aja àìpẹ",
     "explanation": "Aja egeb kaakiri yara air nipasẹ angled yiyi aerodynamic abẹfẹlẹ."
@@ -1814,7 +1814,7 @@
       "Akaba kan",
       "Odi kan",
       "Afara kan",
-      "Pẹtẹẹsì kan"
+      "A aja àìpẹ"
     ],
     "correctAnswer": "Akaba kan",
     "explanation": "Ladders pese inaro igbesẹ wiwọle kọja awọn giga nipasẹ spaced rungs."
@@ -1840,7 +1840,7 @@
       "Kalẹnda kan",
       "Iwe irohin kan",
       "Iwe-akọọlẹ kan",
-      "Iwe-akọọlẹ kan"
+      "Agbaiye kan"
     ],
     "correctAnswer": "Kalẹnda kan",
     "explanation": "Awọn kalẹnda odi tọpinpin awọn oṣu ati awọn ọjọ kọja ọdun kalẹnda oorun."
@@ -1852,7 +1852,7 @@
     "options": [
       "Oruka igbeyawo kan",
       "Ẹgba kan",
-      "Ẹgba kan",
+      "Agbaiye kan",
       "Eti eti kan"
     ],
     "correctAnswer": "Oruka igbeyawo kan",
@@ -1866,7 +1866,7 @@
       "Apamọwọ alawọ kan",
       "Apoeyin kan",
       "Àpótí kan",
-      "Apamọwọ kan"
+      "A toothpick"
     ],
     "correctAnswer": "Apamọwọ alawọ kan",
     "explanation": "Awọn apamọwọ ṣeto awọn akọsilẹ owo ati awọn iwe-ẹri idanimọ ni awọn folios ti o ni apo."
@@ -1890,9 +1890,9 @@
     "question": "Kini ẹnu irin kekere ti n pariwo lilu kọja aaye ere idaraya nigbati o ba fọ nipasẹ onidajọ kan?",
     "options": [
       "A fèrè",
-      "A fèrè",
+      "Kamẹra kan",
       "Ipè kan",
-      "Ìwo kan"
+      "A soup spoon"
     ],
     "correctAnswer": "A fèrè",
     "explanation": "Whistles ṣẹda didasilẹ akositiki duro igbi nigba ti air gbọn inu wọn iyẹwu."
@@ -1944,7 +1944,7 @@
       "Irọri ti o rọ",
       "Aṣọ ibora kan",
       "Aṣọ ibusun kan",
-      "A rug"
+      "Akaba kan"
     ],
     "correctAnswer": "Irọri ti o rọ",
     "explanation": "Awọn irọri pese atilẹyin cervical labẹ agbọn lakoko oorun recumbent."
@@ -6948,7 +6948,7 @@
     "options": [
       "Owurọ Ọjọ Tuesday (tabi Ọjọ aarọ)",
       "Owurọ Ọjọbọ",
-      "Owurọ Ọjọbọ",
+      "Owurọ Ọjọ Satide",
       "Owurọ Ọjọ Jimọ"
     ],
     "correctAnswer": "Owurọ Ọjọ Tuesday (tabi Ọjọ aarọ)",

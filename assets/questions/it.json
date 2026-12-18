@@ -96,8 +96,8 @@
     "question": "Cosa è sempre davanti a te ma non può essere visto?",
     "options": [
       "Il futuro",
-      "L'aria",
-      "Il tuo naso",
+      "Uno specchio",
+      "Il tuo cappotto",
       "L'oscurità"
     ],
     "correctAnswer": "Il futuro",
@@ -136,8 +136,8 @@
     "options": [
       "La tua età",
       "Un aquilone",
-      "Un palloncino",
-      "Fumo"
+      "Un aereo",
+      "Un ascensore"
     ],
     "correctAnswer": "La tua età",
     "explanation": "La tua età aumenta solo con ogni anno che passa."
@@ -149,8 +149,8 @@
     "options": [
       "Era calvo",
       "Corse veloce",
-      "Indossava un cappuccio",
-      "Era nebbia"
+      "Era mezzanotte",
+      "La strada era deserta"
     ],
     "correctAnswer": "Era calvo",
     "explanation": "Non aveva capelli sulla testa da bagnare."
@@ -161,8 +161,8 @@
     "question": "Cosa ha un collo ma non una testa?",
     "options": [
       "Una bottiglia",
-      "Una chitarra",
-      "Una camicia",
+      "Un cavallo",
+      "Una giraffa",
       "Un serpente"
     ],
     "correctAnswer": "Una bottiglia",
@@ -174,9 +174,9 @@
     "question": "Cosa ha un pollice e quattro dita, ma non è vivo?",
     "options": [
       "Un guanto",
-      "Un robot",
-      "Un manichino",
-      "Uno scheletro"
+      "Una fede nuziale",
+      "Un orologio da polso",
+      "Una pentola"
     ],
     "correctAnswer": "Un guanto",
     "explanation": "Un guanto ha cinque slot per le dita ma è un indumento inanimato."
@@ -187,9 +187,9 @@
     "question": "Cosa ha molti denti, ma non può mordere?",
     "options": [
       "Un pettine",
-      "Una sega",
-      "Una cerniera",
-      "Un ingranaggio"
+      "Uno squalo",
+      "Un cane",
+      "Un castoro"
     ],
     "correctAnswer": "Un pettine",
     "explanation": "Un pettine ha denti progettati per lo styling, non per mordere."
@@ -214,7 +214,7 @@
     "options": [
       "Uno specchio",
       "Una macchina fotografica",
-      "Uno stagno",
+      "Una coperta",
       "Un'ombra"
     ],
     "correctAnswer": "Uno specchio",
@@ -226,9 +226,9 @@
     "question": "Che cosa ha un occhio, ma non può vedere nulla?",
     "options": [
       "Un ago da cucito",
-      "Una tempesta",
-      "Una patata",
-      "Una macchina fotografica"
+      "Un gufo",
+      "Un pesce rosso",
+      "Un cane"
     ],
     "correctAnswer": "Un ago da cucito",
     "explanation": "L'occhio di un ago è l'apertura per infilare il filo."
@@ -254,7 +254,7 @@
       "Un tavolo",
       "Un cavallo",
       "Un bambino",
-      "Una sedia"
+      "Un cane"
     ],
     "correctAnswer": "Un tavolo",
     "explanation": "I tavoli hanno quattro gambe di legno o metallo per il supporto, ma non possono camminare."
@@ -293,7 +293,7 @@
       "Fuoco",
       "Una spugna",
       "Una pianta del deserto",
-      "Un motore"
+      "Un pesce rosso"
     ],
     "correctAnswer": "Fuoco",
     "explanation": "La combustione consuma carburante e ossigeno, ma l'acqua spegne la fiamma."
@@ -317,7 +317,7 @@
     "question": "Cosa ha tasti neri e bianchi che non possono aprire alcuna serratura?",
     "options": [
       "Un pianoforte",
-      "Una tastiera",
+      "Una tromba",
       "Una mappa",
       "Una cassaforte"
     ],
@@ -358,7 +358,7 @@
       "Una rampa di scale",
       "Un ascensore",
       "Un'altalena",
-      "Una scala"
+      "Un aereo"
     ],
     "correctAnswer": "Una rampa di scale",
     "explanation": "Le scale conducono su e giù tra i livelli di un edificio rimanendo fisse."
@@ -369,7 +369,7 @@
     "question": "Cosa vola in alto senza ali e piange senza avere occhi?",
     "options": [
       "Una nuvola",
-      "Il vento",
+      "Un aquilone",
       "Fumo",
       "Un aereo"
     ],
@@ -384,7 +384,7 @@
       "Un pezzo di sapone",
       "Una spugna",
       "un asciugamano",
-      "Un cubetto di ghiaccio"
+      "Un cucchiaio da zuppa"
     ],
     "correctAnswer": "Un pezzo di sapone",
     "explanation": "Il sapone si dissolva in schiuma mentre viene usato per lavarsi."
@@ -395,8 +395,8 @@
     "question": "Cosa può riempire completamente una stanza senza occupare spazio?",
     "options": [
       "Luce",
-      "Aria",
-      "Suono",
+      "Una carta da gioco",
+      "Una coperta",
       "Mobili"
     ],
     "correctAnswer": "Luce",
@@ -408,9 +408,9 @@
     "question": "Cosa ha rami che si estendono attraverso le città, ma nessun tronco, foglie o frutti?",
     "options": [
       "Una banca",
-      "Un fiume",
+      "Un faro",
       "Un albero",
-      "Una ferrovia"
+      "Un ponte"
     ],
     "correctAnswer": "Una banca",
     "explanation": "Le istituzioni finanziarie hanno filiali invece di fogliame delle piante."
@@ -434,7 +434,7 @@
     "question": "Quale edificio contiene il maggior numero di piani in qualsiasi città?",
     "options": [
       "Una biblioteca pubblica",
-      "Un grattacielo",
+      "Un faro",
       "Un ospedale",
       "Un'università"
     ],
@@ -499,7 +499,7 @@
     "question": "Quale verdura culinaria ha un cuore che non batte mai?",
     "options": [
       "Un carciofo",
-      "Un cavolo",
+      "Chicco di riso",
       "Un cetriolo",
       "Un ravanello"
     ],
@@ -514,7 +514,7 @@
       "Il silenzio",
       "Una bolla",
       "Cristallo fine",
-      "Un segreto"
+      "Un ramo"
     ],
     "correctAnswer": "Il silenzio",
     "explanation": "Pronunciare qualsiasi vocalizzazione interrompe il silenzio tranquillo."
@@ -566,7 +566,7 @@
       "Un pianoforte",
       "Una fisarmonica",
       "Un'arpa",
-      "Un clavicembalo"
+      "Una tromba"
     ],
     "correctAnswer": "Un pianoforte",
     "explanation": "Un pianoforte acustico moderno ha 52 tasti bianchi e 36 tasti neri."
@@ -683,7 +683,7 @@
       "Una blatta",
       "Una formica",
       "Un coleottero",
-      "Una termite"
+      "Una farfalla"
     ],
     "correctAnswer": "Una blatta",
     "explanation": "Le blatte hanno sistemi circolatori aperti e respirano attraverso i pori addominali."
@@ -721,8 +721,8 @@
     "options": [
       "Un'istrice",
       "Un'aquila",
-      "Un gufo",
-      "Un avvoltoio"
+      "un pinguino",
+      "Un martin pescatore"
     ],
     "correctAnswer": "Un'istrice",
     "explanation": "Un'istrice ha occhi di cinque centimetri ciascuno che pesano più del suo cervello di quaranta grammi."
@@ -733,7 +733,7 @@
     "question": "Quale mammifero australiano semi-acquatico depone uova coriacee invece di partorire piccoli vivi?",
     "options": [
       "Un ornitorinco",
-      "Un echidna",
+      "Un canguro",
       "Un castoro",
       "Una lontra"
     ],
@@ -746,7 +746,7 @@
     "question": "Quale mammifero arboricolo ha striature epidermiche delle impronte digitali che corrispondono strettamente a quelle umane?",
     "options": [
       "Un koala",
-      "Uno scimpanzé",
+      "Un canguro",
       "Un lemure",
       "Un bradipo"
     ],
@@ -759,9 +759,9 @@
     "question": "Quale creatura marina gelatinosa prospera con il novantacinque percento d'acqua e senza un cervello centralizzato?",
     "options": [
       "Una medusa",
-      "Un'anemone di mare",
-      "Un riccio di mare",
-      "Un corallo"
+      "Un delfino",
+      "Una foca",
+      "Un granchio"
     ],
     "correctAnswer": "Una medusa",
     "explanation": "Le meduse coordinano le contrazioni muscolari tramite un anello nervoso radiale invece che con un cervello."
@@ -787,7 +787,7 @@
       "Una rana",
       "Una lucertola",
       "Un geco",
-      "Una salamandra"
+      "Un gufo"
     ],
     "correctAnswer": "Una rana",
     "explanation": "Le rane raramente bevono acqua; assorbono l'idratazione per via cutanea."
@@ -837,8 +837,8 @@
     "question": "Quale insetto impollinatore laborioso possiede cinque occhi: due grandi occhi composti e tre ocelli dorsali?",
     "options": [
       "Un'ape",
-      "Una libellula",
-      "Una mosca domestica",
+      "Un coleottero",
+      "Una lumaca del deserto",
       "Una farfalla"
     ],
     "correctAnswer": "Un'ape",
@@ -865,7 +865,7 @@
       "Bianco",
       "Giallo",
       "Azzurro cielo",
-      "Argento"
+      "Arancione pallido"
     ],
     "correctAnswer": "Bianco",
     "explanation": "Le superfici bianche pure riflettono quasi tutte le lunghezze d'onda visibili, conferendo loro un alto albedo."
@@ -1383,7 +1383,7 @@
     "question": "Come puoi far cadere un uovo di pollo crudo fragile su un pavimento di cemento solido da cinque piedi di altezza senza romperlo?",
     "options": [
       "I pavimenti in cemento non si rompono a causa di un uovo caduto",
-      "Fallo cadere su una spugna",
+      "Fondere l'asfalto",
       "Bollire prima l'uovo",
       "Congelare il pavimento"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Tre amici adulti camminano per una strada cittadina sotto una pioggia torrenziale con un piccolo ombrello singolo, eppure nessuno si bagna. Come?",
     "options": [
       "Non stava piovendo in quel momento",
-      "Indossavano impermeabili",
-      "Sono entrati di corsa in un taxi",
+      "Era mezzanotte",
+      "La strada era deserta",
       "Camminavano molto velocemente"
     ],
     "correctAnswer": "Non stava piovendo in quel momento",
@@ -1424,7 +1424,7 @@
       "La madre del ragazzo",
       "Suo nonno",
       "Suo zio",
-      "Un genitore acquisito"
+      "Un bambino"
     ],
     "correctAnswer": "La madre del ragazzo",
     "explanation": "Il chirurgo è la madre biologica del ragazzo."
@@ -1474,9 +1474,9 @@
     "question": "Un pedone vestito completamente di nero cammina lungo una strada buia con lampioni rotti e senza luce lunare. Un'auto che corre a tutta velocità con i fari spenti si ferma proprio in tempo. Come ha fatto l'autista a vederlo?",
     "options": [
       "Era pieno giorno",
-      "L'autista indossava occhiali notturni",
-      "Un fulmine illuminava la strada",
-      "Il pedone indossava scarpe riflettenti"
+      "Era calvo",
+      "Corse veloce",
+      "La strada era deserta"
     ],
     "correctAnswer": "Era pieno giorno",
     "explanation": "L'enigma non menziona la luna e i lampioni rotti, ma era giorno quando la luce del sole illumina tutto."
@@ -1643,9 +1643,9 @@
     "question": "Quale strumento domestico spazza polvere dai pavimenti tutto il giorno e si riposa nell'angolo di notte?",
     "options": [
       "Scopa di paglia",
-      "Aspirapolvere",
+      "Un martello",
       "Paletta",
-      "Mocio per pavimenti"
+      "Una scala"
     ],
     "correctAnswer": "Scopa di paglia",
     "explanation": "Una scopa pulisce la polvere ed è tradizionalmente conservata in piedi in un angolo della stanza."
@@ -1657,7 +1657,7 @@
     "options": [
       "Una busta",
       "Un motore",
-      "Un occhio",
+      "Un elefante",
       "Un'élite"
     ],
     "correctAnswer": "Una busta",
@@ -1697,7 +1697,7 @@
       "Un paio di forbici",
       "Un'ascia",
       "Un coltello da chef",
-      "Un tagliasiepi"
+      "Un martello"
     ],
     "correctAnswer": "Un paio di forbici",
     "explanation": "Le forbici usano due lame a forbice che si incrociano pivotando intorno a una vite centrale."
@@ -1736,7 +1736,7 @@
       "Una macchina fotografica",
       "Un telescopio",
       "Un microscopio",
-      "Un binocolo"
+      "Un orologio da polso"
     ],
     "correctAnswer": "Una macchina fotografica",
     "explanation": "Le fotocamere focalizzano la luce su sensori o pellicole per catturare immagini fotografiche statiche."
@@ -1775,7 +1775,7 @@
       "Un piatto di ceramica",
       "Una pentola",
       "Un cucchiaio da zuppa",
-      "Un tavolo da pranzo"
+      "Un coltello da burro"
     ],
     "correctAnswer": "Un piatto di ceramica",
     "explanation": "I piatti contengono il cibo per il pasto umano senza consumare calorie da soli."
@@ -1814,7 +1814,7 @@
       "Una scala",
       "Una recinzione",
       "Un ponte",
-      "Una scala a chiocciola"
+      "Un ventilatore a soffitto"
     ],
     "correctAnswer": "Una scala",
     "explanation": "Le scale forniscono accesso verticale attraverso altezze tramite pioli distanziati."
@@ -1840,7 +1840,7 @@
       "Un calendario",
       "Un giornale",
       "Un romanzo",
-      "Un diario"
+      "Un globo"
     ],
     "correctAnswer": "Un calendario",
     "explanation": "I calendari da parete tracciano mesi e giorni nel corso dell'anno solare."
@@ -1866,7 +1866,7 @@
       "Un portafoglio di pelle",
       "Uno zaino",
       "Una valigia",
-      "Una borsa"
+      "Uno stuzzicadenti"
     ],
     "correctAnswer": "Un portafoglio di pelle",
     "explanation": "I portafogli organizzano le banconote e i documenti d'identità in fogli di dimensioni da tasca."
@@ -1890,9 +1890,9 @@
     "question": "Quale piccolo bocchino di metallo fischia stridendo attraverso un campo sportivo quando viene soffiato da un arbitro?",
     "options": [
       "Un fischietto",
-      "Un flauto",
+      "Una macchina fotografica",
       "Una tromba",
-      "Un corno"
+      "Un cucchiaio da zuppa"
     ],
     "correctAnswer": "Un fischietto",
     "explanation": "I fischietti creano onde stazionarie acustiche acute quando l'aria vibra all'interno della loro camera."
@@ -1944,7 +1944,7 @@
       "Un cuscino morbido",
       "Una coperta",
       "Un lenzuolo",
-      "Un tappeto"
+      "Una scala"
     ],
     "correctAnswer": "Un cuscino morbido",
     "explanation": "I cuscini forniscono supporto cervicale sotto il cranio durante il sonno sdraiato."

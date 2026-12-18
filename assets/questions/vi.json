@@ -96,8 +96,8 @@
     "question": "Cái gì luôn ở trước mặt bạn nhưng không thể nhìn thấy?",
     "options": [
       "Tương lai",
-      "Không khí",
-      "Cái mũi của bạn",
+      "Một tấm gương",
+      "Áo khoác của bạn",
       "Bóng tối"
     ],
     "correctAnswer": "Tương lai",
@@ -136,8 +136,8 @@
     "options": [
       "Tuổi của bạn",
       "Một con diều",
-      "Một quả bóng bay",
-      "Khói"
+      "Máy bay",
+      "Thang máy"
     ],
     "correctAnswer": "Tuổi của bạn",
     "explanation": "Tuổi của bạn chỉ tăng lên theo từng năm trôi qua."
@@ -149,8 +149,8 @@
     "options": [
       "Anh ta bị hói",
       "Anh ta chạy nhanh",
-      "Anh ta đội mũ trùm đầu",
-      "Đó là sương mù"
+      "Lúc đó là nửa đêm",
+      "Đường phố vắng người"
     ],
     "correctAnswer": "Anh ta bị hói",
     "explanation": "Anh ta không có tóc trên đầu để bị ướt."
@@ -161,8 +161,8 @@
     "question": "Cái gì có cổ nhưng không có đầu?",
     "options": [
       "Một chai",
-      "Một cây đàn guitar",
-      "Một cái áo sơ mi",
+      "Một con ngựa",
+      "Một con hươu cao cổ",
       "Một con rắn"
     ],
     "correctAnswer": "Một chai",
@@ -174,9 +174,9 @@
     "question": "Cái gì có ngón cái và bốn ngón còn lại nhưng không sống?",
     "options": [
       "Một chiếc găng tay",
-      "Một con rô-bốt",
-      "Một mô hình người",
-      "Một bộ xương"
+      "Nhẫn cưới",
+      "Một chiếc đồng hồ đeo tay",
+      "Một cái nồi nấu ăn"
     ],
     "correctAnswer": "Một chiếc găng tay",
     "explanation": "Một chiếc găng tay có năm khe ngón tay nhưng là vật vô tri vô giác."
@@ -187,9 +187,9 @@
     "question": "Cái gì có nhiều răng nhưng không thể cắn?",
     "options": [
       "Một chiếc lược",
-      "Một cái cưa",
-      "Một chiếc kéo khóa",
-      "Một bánh răng"
+      "Một con cá mập",
+      "Con chó",
+      "Một con hải ly"
     ],
     "correctAnswer": "Một chiếc lược",
     "explanation": "Một chiếc lược có răng để tạo kiểu tóc, không phải để cắn."
@@ -214,7 +214,7 @@
     "options": [
       "Một tấm gương",
       "Một máy ảnh",
-      "Một cái ao",
+      "Một chiếc chăn",
       "Một cái bóng"
     ],
     "correctAnswer": "Một tấm gương",
@@ -226,9 +226,9 @@
     "question": "Cái gì có một mắt, nhưng không thể thấy gì?",
     "options": [
       "Một kim may",
-      "Một cơn bão",
-      "Một củ khoai tây",
-      "Một máy ảnh"
+      "Một con cú",
+      "Một con cá vàng",
+      "Con chó"
     ],
     "correctAnswer": "Một kim may",
     "explanation": "Mắt của kim là lỗ để xỏ chỉ."
@@ -254,7 +254,7 @@
       "Một cái bàn",
       "Một con ngựa",
       "Một em bé",
-      "Một cái ghế"
+      "Con chó"
     ],
     "correctAnswer": "Một cái bàn",
     "explanation": "Bàn có bốn chân bằng gỗ hoặc kim loại để nâng đỡ, nhưng không thể đi lại."
@@ -293,7 +293,7 @@
       "Lửa",
       "Một miếng bọt biển",
       "Một cây sa mạc",
-      "Một động cơ"
+      "Một con cá vàng"
     ],
     "correctAnswer": "Lửa",
     "explanation": "Sự cháy tiêu thụ nhiên liệu và oxy, nhưng nước dập tắt ngọn lửa."
@@ -317,7 +317,7 @@
     "question": "Cái gì có phím đen và trắng mà không thể mở bất kỳ khóa cửa nào?",
     "options": [
       "Một cây đàn piano",
-      "Một bàn phím",
+      "Một cây kèn trumpet",
       "Một bản đồ",
       "Một két sắt"
     ],
@@ -358,7 +358,7 @@
       "Cầu thang",
       "Thang máy",
       "Xích đu",
-      "Thang"
+      "Máy bay"
     ],
     "correctAnswer": "Cầu thang",
     "explanation": "Cầu thang dẫn lên và xuống giữa các tầng của tòa nhà trong khi vẫn đứng yên."
@@ -369,7 +369,7 @@
     "question": "Cái gì bay cao mà không có cánh và khóc mà không có mắt?",
     "options": [
       "Mây",
-      "Gió",
+      "Một con diều",
       "Khói",
       "Máy bay"
     ],
@@ -384,7 +384,7 @@
       "Một bánh xà phòng",
       "Một miếng bọt biển",
       "Một chiếc khăn",
-      "Một viên đá lạnh"
+      "Một chiếc thìa canh"
     ],
     "correctAnswer": "Một bánh xà phòng",
     "explanation": "Xà phòng tan thành bọt khi được sử dụng để rửa."
@@ -395,8 +395,8 @@
     "question": "Điều gì có thể lấp đầy toàn bộ căn phòng mà không chiếm bất kỳ không gian nào?",
     "options": [
       "Ánh sáng",
-      "Không khí",
-      "Âm thanh",
+      "Một lá bài",
+      "Một chiếc chăn",
       "Đồ nội thất"
     ],
     "correctAnswer": "Ánh sáng",
@@ -408,9 +408,9 @@
     "question": "Điều gì có các chi nhánh trải khắp các thị trấn nhưng không có thân cây, lá hoặc quả?",
     "options": [
       "Ngân hàng",
-      "Một con sông",
+      "Một ngọn hải đăng",
       "Cây",
-      "Đường sắt"
+      "Một cây cầu"
     ],
     "correctAnswer": "Ngân hàng",
     "explanation": "Các tổ chức tài chính có các chi nhánh thay vì tán lá."
@@ -434,7 +434,7 @@
     "question": "Tòa nhà nào chứa số lượng câu chuyện nhiều nhất trong bất kỳ thành phố nào?",
     "options": [
       "Thư viện công",
-      "Chung cư cao tầng/nhà chọc trời",
+      "Một ngọn hải đăng",
       "Bệnh viện",
       "Đại học"
     ],
@@ -499,7 +499,7 @@
     "question": "Loại rau nào trong ẩm thực có trái tim mà không bao giờ đập?",
     "options": [
       "Artichoke (bông Atisô)",
-      "Cabbage (bắp cải)",
+      "Hạt gạo",
       "Cucumber (dưa chuột)",
       "Radish (củ cải)"
     ],
@@ -514,7 +514,7 @@
       "Im lặng",
       "Bong bóng",
       "Pha lê mảnh",
-      "Bí mật"
+      "Một cành cây"
     ],
     "correctAnswer": "Im lặng",
     "explanation": "Phát ra bất kỳ âm thanh nào sẽ phá vỡ sự im lặng."
@@ -566,7 +566,7 @@
       "Một cây đàn piano",
       "Một đàn accordion",
       "Một cây đàn hạc",
-      "Một đàn harpsichord"
+      "Một cây kèn trumpet"
     ],
     "correctAnswer": "Một cây đàn piano",
     "explanation": "Đàn piano cơ hiện đại có 52 phím trắng và 36 phím đen."
@@ -683,7 +683,7 @@
       "Một con gián",
       "Một con kiến",
       "Một con bọ",
-      "Một con mối"
+      "Một con bướm"
     ],
     "correctAnswer": "Một con gián",
     "explanation": "Gián có hệ tuần hoàn mở và hô hấp qua các lỗ ở bụng."
@@ -721,8 +721,8 @@
     "options": [
       "Một con đà điểu",
       "Một con đại bàng",
-      "Một con cú",
-      "Một con kền kền"
+      "Một con chim cánh cụt",
+      "Một con chim bói cá"
     ],
     "correctAnswer": "Một con đà điểu",
     "explanation": "Một con đà điểu có mắt dài khoảng hai inch, mỗi mắt nặng hơn não bốn mươi gam của nó."
@@ -733,7 +733,7 @@
     "question": "Loài thú bán thủy sinh nào của Úc đẻ trứng có vỏ sần thay vì sinh con sống?",
     "options": [
       "Một con vịt lông thú",
-      "Một con thú mỏ nhọn",
+      "Một con kangaroo",
       "Một con hải ly",
       "Một con rái cá"
     ],
@@ -746,7 +746,7 @@
     "question": "Loài động vật có vú leo cây nào có các rãnh dấu vân trên da giống gần như với dấu vân tay của con người?",
     "options": [
       "Một con gấu túi koala",
-      "Một con tinh tinh",
+      "Một con kangaroo",
       "Một con vượn cáo",
       "Một con lười"
     ],
@@ -759,9 +759,9 @@
     "question": "Sinh vật biển dạng thạch nào phát triển nhờ chứa chín mươi lăm phần trăm nước và không có não tập trung?",
     "options": [
       "Một con sứa",
-      "Một con hải quỳ",
-      "Một con nhím biển",
-      "Một rặng san hô"
+      "Một con cá heo",
+      "Một con hải cẩu",
+      "Một con cua"
     ],
     "correctAnswer": "Một con sứa",
     "explanation": "Sứa điều phối sự co cơ thông qua một vòng thần kinh xuyên tâm thay vì sử dụng não."
@@ -787,7 +787,7 @@
       "Một con ếch",
       "Một con thằn lằn",
       "Một con tắc kè",
-      "Một con kỳ giông"
+      "Một con cú"
     ],
     "correctAnswer": "Một con ếch",
     "explanation": "Ếch hiếm khi nuốt nước uống; chúng hấp thụ nước qua da."
@@ -837,8 +837,8 @@
     "question": "Loài côn trùng thụ phấn chăm chỉ nào có năm con mắt: hai mắt kép lớn và ba mắt trên lưng?",
     "options": [
       "Một con ong mật",
-      "Một con chuồn chuồn",
-      "Một con ruồi nhà",
+      "Một con bọ",
+      "Một con ốc sa mạc",
       "Một con bướm"
     ],
     "correctAnswer": "Một con ong mật",
@@ -865,7 +865,7 @@
       "Trắng",
       "Vàng",
       "Xanh da trời",
-      "Bạc"
+      "Cam nhạt"
     ],
     "correctAnswer": "Trắng",
     "explanation": "Bề mặt trắng tinh phản xạ hầu hết các bước sóng nhìn thấy được, khiến chúng có độ phản xạ ánh sáng (albedo) cao."
@@ -1383,7 +1383,7 @@
     "question": "Làm thế nào bạn có thể thả một quả trứng gà sống dễ vỡ xuống sàn bê tông cứng từ độ cao năm feet mà không làm nó nứt?",
     "options": [
       "Sàn bê tông sẽ không nứt chỉ vì một quả trứng rơi xuống",
-      "Thả nó lên một miếng bọt biển",
+      "Làm tan chảy mặt đường",
       "Luộc trứng trước",
       "Đông lạnh sàn"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Ba người bạn trưởng thành đi bộ trên phố trong cơn mưa xối xả dưới một chiếc ô nhỏ duy nhất, nhưng không ai bị ướt. Là sao?",
     "options": [
       "Lúc đó trời không mưa",
-      "Họ mặc áo mưa",
-      "Họ chạy vào trong taxi",
+      "Lúc đó là nửa đêm",
+      "Đường phố vắng người",
       "Họ đi bộ rất nhanh"
     ],
     "correctAnswer": "Lúc đó trời không mưa",
@@ -1424,7 +1424,7 @@
       "Mẹ của cậu bé",
       "Ông của cậu bé",
       "Chú của cậu bé",
-      "Cha mẹ kế"
+      "Một em bé"
     ],
     "correctAnswer": "Mẹ của cậu bé",
     "explanation": "Bác sĩ là mẹ đẻ của cậu bé."
@@ -1474,9 +1474,9 @@
     "question": "Một người đi bộ mặc toàn bộ đồ đen đi dọc theo một con đường tối với các đèn đường hỏng và không có ánh trăng. Một chiếc ô tô chạy nước rút với đèn pha tắt dừng lại đúng lúc. Làm thế nào tài xế nhìn thấy anh ta?",
     "options": [
       "Đó là ban ngày",
-      "Tài xế đeo kính nhìn ban đêm",
-      "Một tia chớp chiếu sáng con đường",
-      "Người đi bộ mang giày phản quang"
+      "Anh ta bị hói",
+      "Anh ta chạy nhanh",
+      "Đường phố vắng người"
     ],
     "correctAnswer": "Đó là ban ngày",
     "explanation": "Câu đố không nhắc đến trăng và đèn đường hỏng, nhưng đó là ban ngày khi ánh sáng mặt trời chiếu sáng mọi thứ."
@@ -1643,9 +1643,9 @@
     "question": "Công cụ gia dụng nào quét bụi trên sàn cả ngày và nghỉ ở góc nhà vào ban đêm?",
     "options": [
       "Chổi rơm",
-      "Máy hút bụi",
+      "Búa",
       "Hộp hốt rác",
-      "Cây lau sàn"
+      "Một cái thang"
     ],
     "correctAnswer": "Chổi rơm",
     "explanation": "Chổi quét bụi và truyền thống được cất thẳng đứng ở góc phòng."
@@ -1657,7 +1657,7 @@
     "options": [
       "Phong bì",
       "Động cơ",
-      "Mắt",
+      "Một con voi",
       "Tinh túy"
     ],
     "correctAnswer": "Phong bì",
@@ -1697,7 +1697,7 @@
       "Một cái kéo",
       "Một cái rìu gỗ",
       "Một con dao đầu bếp",
-      "Một cái kéo tỉa hàng rào"
+      "Búa"
     ],
     "correctAnswer": "Một cái kéo",
     "explanation": "Kéo sử dụng hai lưỡi dao cắt chéo quay quanh một con ốc trung tâm."
@@ -1736,7 +1736,7 @@
       "Một chiếc máy ảnh",
       "Một kính thiên văn",
       "Một kính hiển vi",
-      "Một chiếc ống nhòm"
+      "Một chiếc đồng hồ đeo tay"
     ],
     "correctAnswer": "Một chiếc máy ảnh",
     "explanation": "Máy ảnh tập trung ánh sáng lên cảm biến hoặc phim để ghi lại hình ảnh tĩnh."
@@ -1775,7 +1775,7 @@
       "Một chiếc đĩa sứ",
       "Một cái nồi nấu ăn",
       "Một chiếc thìa canh",
-      "Một chiếc bàn ăn"
+      "Một con dao bơ"
     ],
     "correctAnswer": "Một chiếc đĩa sứ",
     "explanation": "Đĩa giữ thức ăn cho con người ăn mà không tự tiêu thụ calo."
@@ -1814,7 +1814,7 @@
       "Một cái thang",
       "Một hàng rào",
       "Một cây cầu",
-      "Một cầu thang"
+      "Một quạt trần"
     ],
     "correctAnswer": "Một cái thang",
     "explanation": "Thang cung cấp lối đi theo chiều dọc qua các bậc thang phân khoảng để vượt qua độ cao."
@@ -1840,7 +1840,7 @@
       "Một tờ lịch",
       "Một tờ báo",
       "Một cuốn tiểu thuyết",
-      "Một cuốn nhật ký"
+      "Một quả địa cầu"
     ],
     "correctAnswer": "Một tờ lịch",
     "explanation": "Lịch treo tường theo dõi các tháng và ngày trong suốt năm theo lịch dương."
@@ -1866,7 +1866,7 @@
       "Một chiếc ví da",
       "Một ba lô",
       "Một chiếc vali",
-      "Một chiếc túi xách"
+      "Một chiếc tăm"
     ],
     "correctAnswer": "Một chiếc ví da",
     "explanation": "Ví sắp xếp tiền giấy và giấy tờ tùy thân trong các tập hồ sơ kích thước bỏ túi."
@@ -1890,9 +1890,9 @@
     "question": "Cái miệng bằng kim loại nhỏ nào phát ra tiếng kêu chói tai trên một sân thể thao khi được thổi bởi trọng tài?",
     "options": [
       "Một cái còi",
-      "Một cây sáo",
+      "Một chiếc máy ảnh",
       "Một cây kèn trumpet",
-      "Một cái kèn"
+      "Một chiếc thìa canh"
     ],
     "correctAnswer": "Một cái còi",
     "explanation": "Còi tạo ra sóng âm học đứng sắc nét khi không khí dao động bên trong buồng của chúng."
@@ -1944,7 +1944,7 @@
       "Một chiếc gối mềm",
       "Một chiếc chăn",
       "Một tấm ga trải giường",
-      "Một tấm thảm"
+      "Một cái thang"
     ],
     "correctAnswer": "Một chiếc gối mềm",
     "explanation": "Gối cung cấp sự hỗ trợ cổ dưới hộp sọ khi ngủ nằm."

@@ -96,8 +96,8 @@
     "question": "Was ist immer vor dir, kann aber nicht gesehen werden?",
     "options": [
       "Die Zukunft",
-      "Luft",
-      "Deine Nase",
+      "Ein Spiegel",
+      "Dein Mantel",
       "Dunkelheit"
     ],
     "correctAnswer": "Die Zukunft",
@@ -136,8 +136,8 @@
     "options": [
       "Dein Alter",
       "Ein Drachen",
-      "Ein Ballon",
-      "Rauch"
+      "Ein Flugzeug",
+      "Ein Aufzug"
     ],
     "correctAnswer": "Dein Alter",
     "explanation": "Dein Alter nimmt mit jedem Jahr nur zu."
@@ -149,8 +149,8 @@
     "options": [
       "Er war kahl",
       "Er rannte schnell",
-      "Er trug eine Kapuze",
-      "Es war Nebel"
+      "Es war Mitternacht",
+      "Die Straße war menschenleer"
     ],
     "correctAnswer": "Er war kahl",
     "explanation": "Er hatte keine Haare auf dem Kopf, die nass werden konnten."
@@ -161,8 +161,8 @@
     "question": "Was hat einen Hals, aber keinen Kopf?",
     "options": [
       "Eine Flasche",
-      "Eine Gitarre",
-      "Ein Hemd",
+      "Ein Pferd",
+      "Eine Giraffe",
       "Eine Schlange"
     ],
     "correctAnswer": "Eine Flasche",
@@ -174,9 +174,9 @@
     "question": "Was hat einen Daumen und vier Finger, ist aber nicht lebendig?",
     "options": [
       "Ein Handschuh",
-      "Ein Roboter",
-      "Eine Schaufensterpuppe",
-      "Ein Skelett"
+      "Ein Ehering",
+      "Eine Armbanduhr",
+      "Ein Kochtopf"
     ],
     "correctAnswer": "Ein Handschuh",
     "explanation": "Ein Handschuh hat fünf Fingerfächer, ist aber ein unbelebtes Kleidungsstück."
@@ -187,9 +187,9 @@
     "question": "Was hat viele Zähne, kann aber nicht beißen?",
     "options": [
       "Ein Kamm",
-      "Eine Säge",
-      "Ein Reißverschluss",
-      "Ein Zahnrad"
+      "Ein Hai",
+      "Ein Hund",
+      "Ein Biber"
     ],
     "correctAnswer": "Ein Kamm",
     "explanation": "Ein Haarkamm hat Zähne zum Stylen, nicht zum Beißen."
@@ -214,7 +214,7 @@
     "options": [
       "Ein Spiegel",
       "Eine Kamera",
-      "Ein Teich",
+      "Eine Decke",
       "Ein Schatten"
     ],
     "correctAnswer": "Ein Spiegel",
@@ -226,9 +226,9 @@
     "question": "Was hat ein Auge, kann aber nichts sehen?",
     "options": [
       "Eine Nähnadel",
-      "Ein Sturm",
-      "Eine Kartoffel",
-      "Eine Kamera"
+      "Eine Eule",
+      "Ein Goldfisch",
+      "Ein Hund"
     ],
     "correctAnswer": "Eine Nähnadel",
     "explanation": "Das Auge einer Nadel ist die Öffnung zum Einfädeln."
@@ -254,7 +254,7 @@
       "Ein Tisch",
       "Ein Pferd",
       "Ein Baby",
-      "Ein Stuhl"
+      "Ein Hund"
     ],
     "correctAnswer": "Ein Tisch",
     "explanation": "Tische haben vier Holz- oder Metallbeine zur Unterstützung, können aber nicht gehen."
@@ -293,7 +293,7 @@
       "Feuer",
       "Ein Schwamm",
       "Eine Wüstenpflanze",
-      "Ein Motor"
+      "Ein Goldfisch"
     ],
     "correctAnswer": "Feuer",
     "explanation": "Verbrennung verbraucht Brennstoff und Sauerstoff, aber Wasser löscht die Flamme."
@@ -317,7 +317,7 @@
     "question": "Was hat schwarze und weiße Tasten, die keine Türschlösser öffnen können?",
     "options": [
       "Ein Klavier",
-      "Eine Tastatur",
+      "Eine Trompete",
       "Eine Karte",
       "Ein Safe"
     ],
@@ -358,7 +358,7 @@
       "Eine Treppe",
       "Ein Aufzug",
       "Eine Schaukel",
-      "Eine Leiter"
+      "Ein Flugzeug"
     ],
     "correctAnswer": "Eine Treppe",
     "explanation": "Treppen führen zwischen Gebäudeebenen auf und ab, während sie stationär bleiben."
@@ -369,7 +369,7 @@
     "question": "Was fliegt hoch ohne Flügel und weint, ohne Augen zu haben?",
     "options": [
       "Eine Wolke",
-      "Der Wind",
+      "Ein Drachen",
       "Rauch",
       "Ein Flugzeug"
     ],
@@ -384,7 +384,7 @@
       "Ein Stück Seife",
       "Ein Schwamm",
       "Ein Handtuch",
-      "Ein Eiswürfel"
+      "Ein Suppenlöffel"
     ],
     "correctAnswer": "Ein Stück Seife",
     "explanation": "Seife löst sich beim Waschen zu Schaum auf."
@@ -395,8 +395,8 @@
     "question": "Was kann einen ganzen Raum vollständig füllen, ohne dabei Platz einzunehmen?",
     "options": [
       "Licht",
-      "Luft",
-      "Schall",
+      "Eine Spielkarte",
+      "Eine Decke",
       "Möbel"
     ],
     "correctAnswer": "Licht",
@@ -408,9 +408,9 @@
     "question": "Was hat Zweige in ganzen Städten, aber keinen Stamm, keine Blätter und keine Früchte?",
     "options": [
       "Eine Bank",
-      "Ein Fluss",
+      "Ein Leuchtturm",
       "Ein Baum",
-      "Eine Eisenbahn"
+      "Eine Brücke"
     ],
     "correctAnswer": "Eine Bank",
     "explanation": "Finanzinstitute haben Filialen statt pflanzlicher Blätter."
@@ -434,7 +434,7 @@
     "question": "Welches Gebäude enthält die größte Anzahl von Stockwerken in einer Stadt?",
     "options": [
       "Eine öffentliche Bibliothek",
-      "Ein Wolkenkratzer",
+      "Ein Leuchtturm",
       "Ein Krankenhaus",
       "Eine Universität"
     ],
@@ -499,7 +499,7 @@
     "question": "Welches kulinarische Gemüse hat ein Herz, das niemals schlägt?",
     "options": [
       "Eine Artischocke",
-      "Ein Kohl",
+      "Reiskorn",
       "Eine Gurke",
       "Ein Rettich"
     ],
@@ -514,7 +514,7 @@
       "Stille",
       "Eine Blase",
       "Feines Kristall",
-      "Ein Geheimnis"
+      "Ein Zweig"
     ],
     "correctAnswer": "Stille",
     "explanation": "Jede Lautäußerung stört die ruhige Stille."
@@ -566,7 +566,7 @@
       "Ein Klavier",
       "Ein Akkordeon",
       "Eine Harfe",
-      "Ein Cembalo"
+      "Eine Trompete"
     ],
     "correctAnswer": "Ein Klavier",
     "explanation": "Ein modernes akustisches Klavier hat 52 weiße und 36 schwarze Tasten."
@@ -683,7 +683,7 @@
       "Eine Kakerlake",
       "Eine Ameise",
       "Ein Käfer",
-      "Eine Termite"
+      "Ein Schmetterling"
     ],
     "correctAnswer": "Eine Kakerlake",
     "explanation": "Kakerlaken haben offene Kreislaufsysteme und atmen durch Bauchporen."
@@ -721,8 +721,8 @@
     "options": [
       "Ein Strauß",
       "Ein Adler",
-      "Eine Eule",
-      "Ein Geier"
+      "Ein Pinguin",
+      "Ein Eisvogel"
     ],
     "correctAnswer": "Ein Strauß",
     "explanation": "Ein Strauß hat zwei Zoll große Augen, die jeweils mehr wiegen als sein 40-Gramm-Gehirn."
@@ -733,7 +733,7 @@
     "question": "Welches halbaquatische australische Säugetier legt lederartige Eier, anstatt lebend zu gebären?",
     "options": [
       "Ein Schnabeltier",
-      "Ein Ameisenigel",
+      "Ein Känguru",
       "Ein Biber",
       "Ein Otter"
     ],
@@ -746,7 +746,7 @@
     "question": "Welches baumkletternde Säugetier hat epidermale Fingerabdruckrillen, die den menschlichen Drucken sehr ähneln?",
     "options": [
       "Ein Koala",
-      "Ein Schimpanse",
+      "Ein Känguru",
       "Ein Lemur",
       "Ein Faultier"
     ],
@@ -759,9 +759,9 @@
     "question": "Welches gallertartige Meereswesen gedeiht mit fünfundneunzig Prozent Wasser und keinem zentralen Gehirn?",
     "options": [
       "Eine Qualle",
-      "Eine Seeanemone",
-      "Ein Seeigel",
-      "Ein Korallenpolyp"
+      "Ein Delfin",
+      "Eine Robbe",
+      "Eine Krabbe"
     ],
     "correctAnswer": "Eine Qualle",
     "explanation": "Quallen koordinieren Muskelkontraktionen über einen radialen Nervring statt über ein Gehirn."
@@ -787,7 +787,7 @@
       "Ein Frosch",
       "Eine Eidechse",
       "Ein Gecko",
-      "Ein Salamander"
+      "Eine Eule"
     ],
     "correctAnswer": "Ein Frosch",
     "explanation": "Frösche schlucken selten Trinkwasser; sie nehmen Flüssigkeit über die Haut auf."
@@ -837,8 +837,8 @@
     "question": "Welches fleißige bestäubende Insekt besitzt fünf Augen: zwei große Facettenaugen und drei dorsale Ocelli?",
     "options": [
       "Eine Honigbiene",
-      "Eine Libelle",
-      "Eine Stubenfliege",
+      "Ein Käfer",
+      "Eine Wüstenschnecke",
       "Ein Schmetterling"
     ],
     "correctAnswer": "Eine Honigbiene",
@@ -865,7 +865,7 @@
       "Weiß",
       "Gelb",
       "Himmelblau",
-      "Silber"
+      "Blassorange"
     ],
     "correctAnswer": "Weiß",
     "explanation": "Reine weiße Oberflächen reflektieren fast alle sichtbaren Wellenlängen und haben somit ein hohes Albedo."
@@ -1383,7 +1383,7 @@
     "question": "Wie kann man ein zerbrechliches rohes Hühnerei aus fünf Fuß Höhe auf einen festen Betonboden fallen lassen, ohne dass es zerbricht?",
     "options": [
       "Betonböden zerbrechen nicht, wenn ein Ei darauf fällt.",
-      "Lass es auf einen Schwamm fallen.",
+      "Den Asphalt schmelzen",
       "Koche das Ei zuerst.",
       "Friere den Boden ein."
     ],
@@ -1396,8 +1396,8 @@
     "question": "Drei erwachsene Freunde gehen bei sintflutartigem Regen unter einem kleinen einzelnen Regenschirm eine Stadtstraße entlang, doch keiner wird nass. Wie?",
     "options": [
       "Es regnete zu diesem Zeitpunkt nicht",
-      "Sie trugen Regenmäntel",
-      "Sie rannten in ein Taxi",
+      "Es war Mitternacht",
+      "Die Straße war menschenleer",
       "Sie gingen sehr schnell"
     ],
     "correctAnswer": "Es regnete zu diesem Zeitpunkt nicht",
@@ -1424,7 +1424,7 @@
       "Die Mutter des Jungen",
       "Sein Großvater",
       "Sein Onkel",
-      "Ein Stiefelternteil"
+      "Ein Baby"
     ],
     "correctAnswer": "Die Mutter des Jungen",
     "explanation": "Der Chirurg ist die leibliche Mutter des Jungen."
@@ -1474,9 +1474,9 @@
     "question": "Ein Fußgänger, der völlig in Schwarz gekleidet ist, geht eine dunkle Straße entlang mit kaputten Straßenlaternen und ohne Mondlicht. Ein Auto, das mit ausgeschaltetem Scheinwerfer schnell fährt, hält genau rechtzeitig an. Wie hat der Fahrer ihn gesehen?",
     "options": [
       "Es war hellicher Tag",
-      "Der Fahrer trug Nachtsichtgeräte",
-      "Ein Blitz erhellte die Straße",
-      "Der Fußgänger trug reflektierende Schuhe"
+      "Er war kahl",
+      "Er rannte schnell",
+      "Die Straße war menschenleer"
     ],
     "correctAnswer": "Es war hellicher Tag",
     "explanation": "Das Rätsel erwähnt keinen Mond und kaputte Straßenlaternen, aber es war Tag, als Sonnenlicht alles erleuchtet."
@@ -1643,9 +1643,9 @@
     "question": "Welches Haushaltsgerät kehrt den ganzen Tag Staub über den Boden und steht nachts in der Ecke?",
     "options": [
       "Ein Strohbesen",
-      "Ein Staubsauger",
+      "Ein Hammer",
       "Ein Kehrblech",
-      "Ein Bodenwischer"
+      "Eine Leiter"
     ],
     "correctAnswer": "Ein Strohbesen",
     "explanation": "Ein Besen entfernt Staub und wird traditionell aufrecht in einer Raumecke aufbewahrt."
@@ -1657,7 +1657,7 @@
     "options": [
       "Ein Umschlag",
       "Ein Motor",
-      "Ein Auge",
+      "Ein Elefant",
       "Eine Elite"
     ],
     "correctAnswer": "Ein Umschlag",
@@ -1697,7 +1697,7 @@
       "Eine Schere",
       "Eine Axt",
       "Ein Küchenmesser",
-      "Eine Heckenschere"
+      "Ein Hammer"
     ],
     "correctAnswer": "Eine Schere",
     "explanation": "Scheren verwenden zwei sich kreuzende Schneidklingen, die um eine zentrale Schraube schwingen."
@@ -1736,7 +1736,7 @@
       "Eine Kamera",
       "Ein Teleskop",
       "Ein Mikroskop",
-      "Ein Fernglas"
+      "Eine Armbanduhr"
     ],
     "correctAnswer": "Eine Kamera",
     "explanation": "Kameras fokussieren Licht auf Sensoren oder Film, um fotografische Standbilder aufzunehmen."
@@ -1775,7 +1775,7 @@
       "Ein Keramikteller",
       "Ein Kochtopf",
       "Ein Suppenlöffel",
-      "Ein Esstisch"
+      "Ein Buttermesser"
     ],
     "correctAnswer": "Ein Keramikteller",
     "explanation": "Teller halten Essen für menschliches Essen, ohne selbst Kalorien zu verbrauchen."
@@ -1814,7 +1814,7 @@
       "Eine Leiter",
       "Ein Zaun",
       "Eine Brücke",
-      "Eine Treppe"
+      "Ein Deckenventilator"
     ],
     "correctAnswer": "Eine Leiter",
     "explanation": "Leitern bieten vertikalen Zugang über Höhen durch angeordnete Sprossen."
@@ -1840,7 +1840,7 @@
       "Ein Kalender",
       "Eine Zeitung",
       "Ein Roman",
-      "Ein Tagebuch"
+      "Ein Globus"
     ],
     "correctAnswer": "Ein Kalender",
     "explanation": "Wandkalender verfolgen Monate und Tage über das Sonnenkalenderjahr hinweg."
@@ -1866,7 +1866,7 @@
       "Eine Lederbörse",
       "Ein Rucksack",
       "Ein Koffer",
-      "Eine Handtasche"
+      "Ein Zahnstocher"
     ],
     "correctAnswer": "Eine Lederbörse",
     "explanation": "Börsen organisieren Banknoten und Identitätsnachweise in taschengroßen Faltmappen."
@@ -1890,9 +1890,9 @@
     "question": "Welches kleine Metallmundstück kreischt durchdringend über ein Sportfeld, wenn es von einem Schiedsrichter geblasen wird?",
     "options": [
       "Eine Pfeife",
-      "Eine Flöte",
+      "Eine Kamera",
       "Eine Trompete",
-      "Ein Horn"
+      "Ein Suppenlöffel"
     ],
     "correctAnswer": "Eine Pfeife",
     "explanation": "Pfeifen erzeugen scharfe akustische stehende Wellen, wenn Luft in ihrer Kammer vibriert."
@@ -1944,7 +1944,7 @@
       "Ein weiches Kissen",
       "Eine Decke",
       "Ein Bettlaken",
-      "Ein Teppich"
+      "Eine Leiter"
     ],
     "correctAnswer": "Ein weiches Kissen",
     "explanation": "Kissen bieten während des liegenden Schlafs zervikale Unterstützung unter dem Schädel."

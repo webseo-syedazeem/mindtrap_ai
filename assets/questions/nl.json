@@ -96,8 +96,8 @@
     "question": "Wat is altijd voor je maar kan niet worden gezien?",
     "options": [
       "De toekomst",
-      "Lucht",
-      "Je neus",
+      "Een spiegel",
+      "Je jas",
       "Duisternis"
     ],
     "correctAnswer": "De toekomst",
@@ -136,8 +136,8 @@
     "options": [
       "Je leeftijd",
       "Een vlieger",
-      "Een ballon",
-      "Rook"
+      "Een vliegtuig",
+      "Een lift"
     ],
     "correctAnswer": "Je leeftijd",
     "explanation": "Je leeftijd neemt alleen maar toe met elk voorbijgaand jaar."
@@ -149,8 +149,8 @@
     "options": [
       "Hij was kaal",
       "Hij rende snel",
-      "Hij droeg een capuchon",
-      "Het was mist"
+      "Het was middernacht",
+      "De straat was verlaten"
     ],
     "correctAnswer": "Hij was kaal",
     "explanation": "Hij had geen haar op zijn hoofd om nat te worden."
@@ -161,8 +161,8 @@
     "question": "Wat heeft een nek maar geen hoofd?",
     "options": [
       "Een fles",
-      "Een gitaar",
-      "Een shirt",
+      "Een paard",
+      "Een giraf",
       "Een slang"
     ],
     "correctAnswer": "Een fles",
@@ -174,9 +174,9 @@
     "question": "Wat heeft een duim en vier vingers, maar is niet levend?",
     "options": [
       "Een handschoen",
-      "Een robot",
-      "Een etalagepop",
-      "Een skelet"
+      "Een trouwring",
+      "Een polshorloge",
+      "Een kookpot"
     ],
     "correctAnswer": "Een handschoen",
     "explanation": "Een handschoen heeft vijf vingersloten maar is een levenloos kledingstuk."
@@ -187,9 +187,9 @@
     "question": "Wat heeft veel tanden, maar kan niet bijten?",
     "options": [
       "Een kam",
-      "Een zaag",
-      "Een rits",
-      "Een tandwiel"
+      "Een haai",
+      "Een hond",
+      "Een bever"
     ],
     "correctAnswer": "Een kam",
     "explanation": "Een haar kam heeft tanden die ontworpen zijn voor het stylen, niet om te bijten."
@@ -214,7 +214,7 @@
     "options": [
       "Een spiegel",
       "Een camera",
-      "Een vijver",
+      "Een deken",
       "Een schaduw"
     ],
     "correctAnswer": "Een spiegel",
@@ -226,9 +226,9 @@
     "question": "Wat heeft één oog, maar kan niets zien?",
     "options": [
       "Een naald",
-      "Een storm",
-      "Een aardappel",
-      "Een camera"
+      "Een uil",
+      "Een goudvis",
+      "Een hond"
     ],
     "correctAnswer": "Een naald",
     "explanation": "Het oog van een naald is de opening om draad doorheen te halen."
@@ -254,7 +254,7 @@
       "Een tafel",
       "Een paard",
       "Een baby",
-      "Een stoel"
+      "Een hond"
     ],
     "correctAnswer": "Een tafel",
     "explanation": "Tafels hebben vier houten of metalen poten ter ondersteuning, maar kunnen niet lopen."
@@ -293,7 +293,7 @@
       "Vuur",
       "Een spons",
       "Een woestijnplant",
-      "Een motor"
+      "Een goudvis"
     ],
     "correctAnswer": "Vuur",
     "explanation": "Verbranding verbruikt brandstof en zuurstof, maar water dooft de vlam."
@@ -317,7 +317,7 @@
     "question": "Wat heeft zwarte en witte toetsen die geen enkele deur kunnen openen?",
     "options": [
       "Een piano",
-      "Een toetsenbord",
+      "Een trompet",
       "Een kaart",
       "Een kluis"
     ],
@@ -358,7 +358,7 @@
       "Een trap",
       "Een lift",
       "Een schommel",
-      "Een ladder"
+      "Een vliegtuig"
     ],
     "correctAnswer": "Een trap",
     "explanation": "Trappen leiden op en neer tussen verdiepingen van een gebouw terwijl ze stil blijven staan."
@@ -369,7 +369,7 @@
     "question": "Wat vliegt hoog zonder vleugels en huilt zonder ogen te hebben?",
     "options": [
       "Een wolk",
-      "De wind",
+      "Een vlieger",
       "Rook",
       "Een vliegtuig"
     ],
@@ -384,7 +384,7 @@
       "Een stuk zeep",
       "Een spons",
       "Een handdoek",
-      "Een ijsblokje"
+      "Een soeplepel"
     ],
     "correctAnswer": "Een stuk zeep",
     "explanation": "Zeep lost op in schuim terwijl het wordt gebruikt om te wassen."
@@ -395,8 +395,8 @@
     "question": "Wat kan een hele kamer volledig vullen zonder ruimte in te nemen?",
     "options": [
       "Licht",
-      "Lucht",
-      "Geluid",
+      "Een speelkaart",
+      "Een deken",
       "Meubels"
     ],
     "correctAnswer": "Licht",
@@ -408,9 +408,9 @@
     "question": "Wat heeft takken over steden heen, maar geen stam, bladeren of fruit?",
     "options": [
       "Een bank",
-      "Een rivier",
+      "Een vuurtoren",
       "Een boom",
-      "Een spoorlijn"
+      "Een brug"
     ],
     "correctAnswer": "Een bank",
     "explanation": "Financiële instellingen hebben filialen in plaats van plantengev foliage."
@@ -434,7 +434,7 @@
     "question": "Welk gebouw bevat het hoogste aantal verdiepingen in een stad?",
     "options": [
       "Een openbare bibliotheek",
-      "Een wolkenkrabber",
+      "Een vuurtoren",
       "Een ziekenhuis",
       "Een universiteit"
     ],
@@ -499,7 +499,7 @@
     "question": "Welke culinaire groente heeft een hart dat nooit klopt?",
     "options": [
       "Een artisjok",
-      "Een kool",
+      "Rijste korrel",
       "Een komkommer",
       "Een radijs"
     ],
@@ -514,7 +514,7 @@
       "Stilte",
       "Een zeepbel",
       "Fijn kristal",
-      "Een geheim"
+      "Een tak"
     ],
     "correctAnswer": "Stilte",
     "explanation": "Het uitspreken van enige klank verstoort de rustige stilte."
@@ -566,7 +566,7 @@
       "Een piano",
       "Een accordeon",
       "Een harp",
-      "Een klavecimbel"
+      "Een trompet"
     ],
     "correctAnswer": "Een piano",
     "explanation": "Een moderne akoestische piano heeft 52 witte en 36 zwarte toetsen."
@@ -683,7 +683,7 @@
       "Een kakkerlak",
       "Een mier",
       "Een kever",
-      "Een termiet"
+      "Een vlinder"
     ],
     "correctAnswer": "Een kakkerlak",
     "explanation": "Kakkerlakken hebben open bloedsomloopssystemen en ademen via poriën in de buik."
@@ -721,8 +721,8 @@
     "options": [
       "Een struisvogel",
       "Een adelaar",
-      "Een uil",
-      "Een gier"
+      "Een pinguïn",
+      "Een ijsvogel"
     ],
     "correctAnswer": "Een struisvogel",
     "explanation": "Een struisvogel heeft ogen van vijf centimeter die elk zwaarder zijn dan zijn hersenen van veertig gram."
@@ -733,7 +733,7 @@
     "question": "Welk halfwaterig Australisch zoogdier legt leerachtige eieren in plaats van levend jong te baren?",
     "options": [
       "Een vogelbekdier",
-      "Een echidna",
+      "Een kangoeroe",
       "Een bever",
       "Een otter"
     ],
@@ -746,7 +746,7 @@
     "question": "Welke boomklimmende zoogdier heeft epidermale vingerafdrukribbels die sterk overeenkomen met menselijke afdrukken?",
     "options": [
       "Een koala",
-      "Een chimpansee",
+      "Een kangoeroe",
       "Een lemur",
       "Een luiaard"
     ],
@@ -759,9 +759,9 @@
     "question": "Welke gelei-achtige zeedier gedijt met vijfennegentig procent water en geen gecentraliseerd brein?",
     "options": [
       "Een kwal",
-      "Een zeeanemoon",
-      "Een zee-egel",
-      "Een koraal"
+      "Een dolfijn",
+      "Een zeehond",
+      "Een krab"
     ],
     "correctAnswer": "Een kwal",
     "explanation": "Kwallen coördineren spiercontracties via een radiale zenuwring in plaats van een brein."
@@ -787,7 +787,7 @@
       "Een kikker",
       "Een hagedis",
       "Een gekko",
-      "Een salamander"
+      "Een uil"
     ],
     "correctAnswer": "Een kikker",
     "explanation": "Kikkers slikken zelden drinkwater; ze nemen vocht op via de huid."
@@ -837,8 +837,8 @@
     "question": "Welk ijverig bestuivend insect heeft vijf ogen: twee grote samengestelde ogen en drie dorsale ocelli?",
     "options": [
       "Een honingbij",
-      "Een libel",
-      "Een huisvlieg",
+      "Een kever",
+      "Een woestijnslak",
       "Een vlinder"
     ],
     "correctAnswer": "Een honingbij",
@@ -865,7 +865,7 @@
       "Wit",
       "Geel",
       "Hemelblauw",
-      "Zilver"
+      "Bleek oranje"
     ],
     "correctAnswer": "Wit",
     "explanation": "Zuiver witte oppervlakken weerkaatsen bijna alle zichtbare golflengten, waardoor ze een hoge albedo hebben."
@@ -1383,7 +1383,7 @@
     "question": "Hoe kun je een fragiel rauw kippenei vanaf anderhalve meter hoog op een betonnen vloer laten vallen zonder dat het breekt?",
     "options": [
       "Betonnen vloeren breken niet door een gevallen ei",
-      "Laat het op een spons vallen",
+      "Smelt het wegdek",
       "Kook het ei eerst",
       "Vries de vloer"
     ],
@@ -1396,8 +1396,8 @@
     "question": "Drie volwassen vrienden lopen over een stadsstraat in stortregen onder een kleine enkele paraplu, maar niemand wordt nat. Hoe?",
     "options": [
       "Het regende op dat moment niet",
-      "Ze droegen regenjassen",
-      "Ze renden een taxi binnen",
+      "Het was middernacht",
+      "De straat was verlaten",
       "Ze liepen erg snel"
     ],
     "correctAnswer": "Het regende op dat moment niet",
@@ -1424,7 +1424,7 @@
       "De moeder van de jongen",
       "Zijn grootvader",
       "Zijn oom",
-      "Een stiefouder"
+      "Een baby"
     ],
     "correctAnswer": "De moeder van de jongen",
     "explanation": "De chirurg is de biologische moeder van de jongen."
@@ -1474,9 +1474,9 @@
     "question": "Een voetganger volledig in het zwart gekleed loopt langs een donkere weg met kapotte lantaarns en zonder maanlicht. Een auto die te hard rijdt met gedoofde koplampen stopt precies op tijd. Hoe zag de bestuurder hem?",
     "options": [
       "Het was overdag",
-      "De bestuurder droeg nachtzichtbril",
-      "Een blikseminslag verlichtte de weg",
-      "De voetganger droeg reflecterende schoenen"
+      "Hij was kaal",
+      "Hij rende snel",
+      "De straat was verlaten"
     ],
     "correctAnswer": "Het was overdag",
     "explanation": "De raadsels vermelden geen maan en kapotte lantaarns, maar het was overdag toen zonlicht alles verlichtte."
@@ -1643,9 +1643,9 @@
     "question": "Welk huishoudelijk hulpmiddel veegt de hele dag stof over vloeren en staat 's nachts in de hoek?",
     "options": [
       "Een strooibezem",
-      "Een stofzuiger",
+      "Een hamer",
       "Een blikje",
-      "Een vloerwisser"
+      "Een ladder"
     ],
     "correctAnswer": "Een strooibezem",
     "explanation": "Een bezem veegt stof weg en wordt traditioneel rechtop in een hoek van een kamer opgeslagen."
@@ -1657,7 +1657,7 @@
     "options": [
       "Een envelop",
       "Een motor",
-      "Een oog",
+      "Een olifant",
       "Een elite"
     ],
     "correctAnswer": "Een envelop",
@@ -1697,7 +1697,7 @@
       "Een schaar",
       "Een bijl",
       "Een koksmes",
-      "Een heggenschaar"
+      "Een hamer"
     ],
     "correctAnswer": "Een schaar",
     "explanation": "Scharen gebruiken twee kruisende schaarbladen die draaien rond een centrale schroef."
@@ -1736,7 +1736,7 @@
       "Een camera",
       "Een telescoop",
       "Een microscoop",
-      "Een verrekijker"
+      "Een polshorloge"
     ],
     "correctAnswer": "Een camera",
     "explanation": "Camera's richten licht op sensoren of film om fotografische stilstaande beelden vast te leggen."
@@ -1775,7 +1775,7 @@
       "Een keramische plaat",
       "Een kookpot",
       "Een soeplepel",
-      "Een eettafel"
+      "Een botermes"
     ],
     "correctAnswer": "Een keramische plaat",
     "explanation": "Platen houden voedsel vast voor menselijke maaltijden zonder zelf calorieën te verbruiken."
@@ -1814,7 +1814,7 @@
       "Een ladder",
       "Een hek",
       "Een brug",
-      "Een trap"
+      "Een plafondventilator"
     ],
     "correctAnswer": "Een ladder",
     "explanation": "Ladders bieden verticale toegang tot hoogtes via geplaatste sporten."
@@ -1840,7 +1840,7 @@
       "Een kalender",
       "Een krant",
       "Een roman",
-      "Een dagboek"
+      "Een globe"
     ],
     "correctAnswer": "Een kalender",
     "explanation": "Muurkalenders volgen maanden en dagen gedurende het zonnejaar."
@@ -1866,7 +1866,7 @@
       "Een leren portemonnee",
       "Een rugzak",
       "Een koffer",
-      "Een handtas"
+      "Een tandenstoker"
     ],
     "correctAnswer": "Een leren portemonnee",
     "explanation": "Portemonnees organiseren geldbiljetten en identiteitsbewijzen in portiefformaat folio's."
@@ -1890,9 +1890,9 @@
     "question": "Welk klein metalen mondstuk krijst doordringend over een sportveld wanneer het door een scheidsrechter wordt geblazen?",
     "options": [
       "Een fluitje",
-      "Een dwarsfluit",
+      "Een camera",
       "Een trompet",
-      "Een hoorn"
+      "Een soeplepel"
     ],
     "correctAnswer": "Een fluitje",
     "explanation": "Fluitjes creëren scherpe akoestische staande golven wanneer lucht in hun kamer trilt."
@@ -1944,7 +1944,7 @@
       "Een zacht kussen",
       "Een deken",
       "Een laken",
-      "Een tapijt"
+      "Een ladder"
     ],
     "correctAnswer": "Een zacht kussen",
     "explanation": "Kussens bieden cervicale ondersteuning onder de schedel tijdens het liggen en slapen."

@@ -509,13 +509,9 @@ class _MapYourMindScreenState extends State<MapYourMindScreen> {
       iconBgColor: const Color(0xFFF97316),
       title: tr('your_goal'),
       subtitle: tr('your_goal_sub'),
-      child: LayoutBuilder(
-        builder: (context, box) {
-          final itemWidth = (box.maxWidth - 10) / 2;
-          return Wrap(
-            spacing: 10,
-            runSpacing: 10,
-            children: _goalOptions.map((g) {
+      child: Builder(
+        builder: (context) {
+          final cards = _goalOptions.map<Widget>((g) {
               final id = g['id'] as String;
               final localizedTitle = id == 'Improve Focus'
                   ? tr('improve_focus')
@@ -536,18 +532,37 @@ class _MapYourMindScreenState extends State<MapYourMindScreen> {
                   AudioService.instance.playClick();
                   setState(() => _selectedGoal = id);
                 },
-                child: SizedBox(
-                  width: itemWidth,
-                  child: _buildGoalCard(
-                    title: localizedTitle,
-                    subtitle: localizedSubtitle,
-                    icon: g['icon'] as IconData,
-                    iconColor: g['color'] as Color,
-                    isSelected: _selectedGoal == id,
-                  ),
+                child: _buildGoalCard(
+                  title: localizedTitle,
+                  subtitle: localizedSubtitle,
+                  icon: g['icon'] as IconData,
+                  iconColor: g['color'] as Color,
+                  isSelected: _selectedGoal == id,
                 ),
               );
-            }).toList(),
+          }).toList();
+
+          // Long titles wrap, so both cards in a row share the taller height.
+          return Column(
+            children: [
+              for (var i = 0; i < cards.length; i += 2) ...[
+                if (i > 0) const SizedBox(height: 10),
+                IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Expanded(child: cards[i]),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: i + 1 < cards.length
+                            ? cards[i + 1]
+                            : const SizedBox.shrink(),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ],
           );
         },
       ),
@@ -1159,8 +1174,6 @@ class _MapYourMindScreenState extends State<MapYourMindScreen> {
           const SizedBox(height: 8),
           Text(
             title,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
             style: const TextStyle(
               color: Color(0xFF0F172A),
               fontWeight: FontWeight.w800,
@@ -1170,8 +1183,6 @@ class _MapYourMindScreenState extends State<MapYourMindScreen> {
           const SizedBox(height: 2),
           Text(
             subtitle,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
             style: TextStyle(
               color: isSelected ? const Color(0xFF2563EB) : const Color(0xFF64748B),
               fontSize: 11,
