@@ -347,6 +347,7 @@ class GameStorage {
   static const comebackWinsKey = 'challenge_comeback_wins';
   static const completedChallengesKey = 'challenge_completed_challenges';
   static const stageLevelStarsKey = 'stage_level_stars';
+  static const levelResumePointsKey = 'level_resume_points';
   static const storeLoginDatesKey = 'store_login_dates';
   static const dailyRewardClaimedDateKey = 'daily_reward_claimed_date';
   static const coinBalanceKey = 'store_coin_balance';
@@ -430,6 +431,9 @@ class GameStorage {
   static int comebackWins = 0;
   static int completedChallenges = 0;
   static Map<String, int> stageLevelStars = {};
+
+  /// Question each unfinished level was left at, so it reopens on that one.
+  static Map<String, int> levelResumePoints = {};
   static Set<String> storeLoginDates = {};
   static String dailyRewardClaimedDate = '';
   static String selectedLanguageCode = '';
@@ -573,6 +577,32 @@ class GameStorage {
 
   static String stageLevelKey(int stageIndex, int levelIndex) {
     return '${stageIndex + 1}-${levelIndex + 1}';
+  }
+
+  static String _levelResumeKey(int stageIndex, int levelIndex) =>
+      '${LanguageController.instance.currentCode}:'
+      '${stageLevelKey(stageIndex, levelIndex)}';
+
+  static int resumeQuestionFor(int stageIndex, int levelIndex) =>
+      levelResumePoints[_levelResumeKey(stageIndex, levelIndex)] ?? 0;
+
+  /// Remembers [questionIndex] for the level; 0 starts it from the beginning.
+  static Future<void> saveResumeQuestion(
+    int stageIndex,
+    int levelIndex,
+    int questionIndex,
+  ) async {
+    final key = _levelResumeKey(stageIndex, levelIndex);
+    if (questionIndex > 0) {
+      levelResumePoints[key] = questionIndex;
+    } else if (levelResumePoints.remove(key) == null) {
+      return;
+    }
+    final storage = await prefs;
+    await storage.setString(
+      levelResumePointsKey,
+      jsonEncode(levelResumePoints),
+    );
   }
 
   static int starsForStageLevel(int stageIndex, int levelIndex) {
@@ -823,6 +853,9 @@ class GameStorage {
       }
     }
     stageLevelStars = decodeStageLevelStars(savedStarsJson ?? '');
+    levelResumePoints = decodeStageLevelStars(
+      savedString(storage, levelResumePointsKey),
+    );
     soundEnabled = savedBool(storage, soundKey);
     musicEnabled = savedBool(storage, musicKey);
     vibrationEnabled = savedBool(storage, vibrationKey);
@@ -1332,6 +1365,7 @@ class GameStorage {
     comebackWins = 0;
     completedChallenges = 0;
     stageLevelStars = {};
+    levelResumePoints = {};
     coinBalance = 0;
     gemBalance = 0;
     hintBalance = 0;
@@ -1354,6 +1388,7 @@ class GameStorage {
         .where((key) => key.startsWith('achievement_') || key == 'achievements_claimed_ids')
         .toList(growable: false);
     await Future.wait(achievementKeys.map(storage.remove));
+    await storage.remove(levelResumePointsKey);
     await _saveAll(notifyAchievementUnlocks: false);
   }
 
@@ -14793,6 +14828,13 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
           stars: max(1, correctAnswers),
         ),
       );
+      unawaited(
+        GameStorage.saveResumeQuestion(
+          widget.stageIndex!,
+          widget.levelIndex!,
+          0,
+        ),
+      );
     }
   }
 
@@ -15073,11 +15115,18 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
         sessionLevels = sessionLevels.take(5).toList();
       }
     }
-    currentLevelIndex = 0;
+    // An unfinished level continues on the question it was left at; the ones
+    // before it were already answered correctly.
+    currentLevelIndex = widget.isStageMode
+        ? GameStorage.resumeQuestionFor(
+            widget.stageIndex!,
+            widget.levelIndex!,
+          ).clamp(0, sessionLevels.length - 1)
+        : 0;
     score = GameStorage.runningScore;
     lives = 3;
-    correctAnswers = 0;
-    totalAnswers = 0;
+    correctAnswers = currentLevelIndex;
+    totalAnswers = currentLevelIndex;
     isShowingFeedback = false;
     isShowingResultOverlay = false;
     isShowingLevelCompletePage = false;
@@ -15297,6 +15346,15 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
         triggerSuccessFeedback();
       } else {
         currentLevelIndex++;
+        if (widget.isStageMode) {
+          unawaited(
+            GameStorage.saveResumeQuestion(
+              widget.stageIndex!,
+              widget.levelIndex!,
+              currentLevelIndex,
+            ),
+          );
+        }
       }
 
       final shouldKeepCompleteOverlay = didFinish && widget.isStageMode;
@@ -19535,41 +19593,46 @@ class _WrongAnswerScreenState extends State<WrongAnswerScreen> {
                           const SizedBox(height: 14),
                           const WrongAnswerPracticeCard(),
                           const SizedBox(height: 18),
-                          SizedBox(
-                            height: 64,
-                            child: ElevatedButton.icon(
-                              onPressed: withButtonFeedback(
-                                widget.isExiting ? null : widget.onContinue,
-                              ),
-                              icon: const Icon(
-                                Icons.arrow_forward_rounded,
-                                color: Colors.white,
-                                size: 28,
-                              ),
-                              label: Text(
-                                widget.continueLabel,
-                                style: const TextStyle(
-                                  fontSize: 22,
-                                  fontWeight: FontWeight.w900,
+                          // Without paying for the answer the game stops here: only
+                          // "back to home" is offered, so retrying cannot be used to
+                          // find the answer for free.
+                          if (_isAnswerRevealed) ...[
+                            SizedBox(
+                              height: 64,
+                              child: ElevatedButton.icon(
+                                onPressed: withButtonFeedback(
+                                  widget.isExiting ? null : widget.onContinue,
+                                ),
+                                icon: const Icon(
+                                  Icons.arrow_forward_rounded,
                                   color: Colors.white,
+                                  size: 28,
                                 ),
-                              ),
-                              style: ElevatedButton.styleFrom(
-                                elevation: 12,
-                                shadowColor: const Color(0x55F5314F),
-                                backgroundColor: const Color(0xFFF5314F),
-                                foregroundColor: Colors.white,
-                                disabledForegroundColor: Colors.white,
-                                disabledBackgroundColor: const Color(
-                                  0xFFF5314F,
+                                label: Text(
+                                  widget.continueLabel,
+                                  style: const TextStyle(
+                                    fontSize: 22,
+                                    fontWeight: FontWeight.w900,
+                                    color: Colors.white,
+                                  ),
                                 ),
-                                shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(24),
+                                style: ElevatedButton.styleFrom(
+                                  elevation: 12,
+                                  shadowColor: const Color(0x55F5314F),
+                                  backgroundColor: const Color(0xFFF5314F),
+                                  foregroundColor: Colors.white,
+                                  disabledForegroundColor: Colors.white,
+                                  disabledBackgroundColor: const Color(
+                                    0xFFF5314F,
+                                  ),
+                                  shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(24),
+                                  ),
                                 ),
                               ),
                             ),
-                          ),
-                          const SizedBox(height: 16),
+                            const SizedBox(height: 16),
+                          ],
                           SizedBox(
                             height: 56,
                             child: ElevatedButton.icon(
@@ -19816,41 +19879,46 @@ class _TimeOutScreenState extends State<TimeOutScreen> {
                                 'Try to read the question carefully and answer faster next time!',
                           ),
                           const SizedBox(height: 18),
-                          SizedBox(
-                            height: 64,
-                            child: ElevatedButton.icon(
-                              onPressed: withButtonFeedback(
-                                widget.isExiting ? null : widget.onContinue,
-                              ),
-                              icon: const Icon(
-                                Icons.arrow_forward_rounded,
-                                color: Colors.white,
-                                size: 28,
-                              ),
-                              label: Text(
-                                widget.continueLabel,
-                                style: const TextStyle(
-                                  fontSize: 22,
-                                  fontWeight: FontWeight.w900,
+                          // Without paying for the answer the game stops here: only
+                          // "back to home" is offered, so retrying cannot be used to
+                          // find the answer for free.
+                          if (_isAnswerRevealed) ...[
+                            SizedBox(
+                              height: 64,
+                              child: ElevatedButton.icon(
+                                onPressed: withButtonFeedback(
+                                  widget.isExiting ? null : widget.onContinue,
+                                ),
+                                icon: const Icon(
+                                  Icons.arrow_forward_rounded,
                                   color: Colors.white,
+                                  size: 28,
                                 ),
-                              ),
-                              style: ElevatedButton.styleFrom(
-                                elevation: 12,
-                                shadowColor: const Color(0x55F5314F),
-                                backgroundColor: const Color(0xFFF5314F),
-                                foregroundColor: Colors.white,
-                                disabledForegroundColor: Colors.white,
-                                disabledBackgroundColor: const Color(
-                                  0xFFF5314F,
+                                label: Text(
+                                  widget.continueLabel,
+                                  style: const TextStyle(
+                                    fontSize: 22,
+                                    fontWeight: FontWeight.w900,
+                                    color: Colors.white,
+                                  ),
                                 ),
-                                shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(24),
+                                style: ElevatedButton.styleFrom(
+                                  elevation: 12,
+                                  shadowColor: const Color(0x55F5314F),
+                                  backgroundColor: const Color(0xFFF5314F),
+                                  foregroundColor: Colors.white,
+                                  disabledForegroundColor: Colors.white,
+                                  disabledBackgroundColor: const Color(
+                                    0xFFF5314F,
+                                  ),
+                                  shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(24),
+                                  ),
                                 ),
                               ),
                             ),
-                          ),
-                          const SizedBox(height: 16),
+                            const SizedBox(height: 16),
+                          ],
                           SizedBox(
                             height: 56,
                             child: ElevatedButton.icon(
