@@ -63,6 +63,36 @@ class LanguageQuestionService {
   static final LanguageQuestionService instance = LanguageQuestionService._();
 
   final Map<String, List<NativePuzzle>> _cachedBanks = {};
+
+  /// Questions that ask, in other words, what an earlier question in the bank
+  /// already asks and so have the same answer. Ids match in every language.
+  static const Set<int> repeatedQuestionIds = {
+    44, 61, 73, 140, 145, 277, 385, 391, 392, 393, 394, 395,
+    396, 397, 398, 399, 400, 401, 402, 403, 404, 419, 428, 434,
+    435, 447, 450, 452, 455, 458, 459, 466, 467, 479, 482, 501,
+    508, 514, 521, 524, 526, 572, 586, 587, 598, 602, 613, 614,
+    624, 634, 640, 641, 645, 655, 663, 676, 704, 720, 721, 749,
+    786, 815, 833, 834, 835, 837, 839, 842, 844, 845, 865, 868,
+    869, 870, 871, 874, 875, 955, 960, 989,
+  };
+
+  static String _answerKey(String answer) => answer
+      .replaceAll(RegExp(r'\([^)]*\)'), '')
+      .replaceAll(RegExp(r'[\s.]+'), ' ')
+      .trim()
+      .toLowerCase();
+
+  /// Drops the repeated questions, and any whose answer reads exactly like an
+  /// earlier one (a translation can give two things the same word).
+  static List<NativePuzzle> withoutRepeats(List<NativePuzzle> puzzles) {
+    final seenAnswers = <String>{};
+    return [
+      for (final puzzle in puzzles)
+        if (!repeatedQuestionIds.contains(puzzle.id) &&
+            seenAnswers.add(_answerKey(puzzle.correctAnswer)))
+          puzzle,
+    ];
+  }
   bool _isInitialized = false;
 
   /// Initializes and preloads active language questions
@@ -94,10 +124,12 @@ class LanguageQuestionService {
     try {
       final jsonString = await rootBundle.loadString('assets/questions/$code.json');
       final List<dynamic> list = jsonDecode(jsonString) as List<dynamic>;
-      final puzzles = list
-          .map((item) => NativePuzzle.fromJson(item as Map<String, dynamic>))
-          .where((p) => p.question.isNotEmpty && p.options.length == 4)
-          .toList();
+      final puzzles = withoutRepeats(
+        list
+            .map((item) => NativePuzzle.fromJson(item as Map<String, dynamic>))
+            .where((p) => p.question.isNotEmpty && p.options.length == 4)
+            .toList(),
+      );
 
       if (puzzles.isNotEmpty) {
         _cachedBanks[code] = puzzles;
@@ -113,11 +145,10 @@ class LanguageQuestionService {
     return fallback;
   }
 
-  /// Returns strictly non-repeating questions for a given global level (0 - 999).
-  /// Progression Guarantee:
-  /// - Global Levels 0 - 249:   EASY (Intuitive logic, nature & everyday common-sense)
-  /// - Global Levels 250 - 649: NORMAL (Deductions, patterns & clever scenarios)
-  /// - Global Levels 650 - 999: TRICKY (Mind-bending paradoxes & lateral traps)
+  /// Returns the questions of a global level (0 - 999), always the same ones.
+  /// Levels walk through the whole bank, easy questions first, then normal,
+  /// then tricky, so nothing comes back until every question has been asked
+  /// (after about 300 levels). Then the walk starts over.
   List<PuzzleLevel> getQuestionsForLevel({
     required int globalLevel,
     required String langCode,
@@ -136,33 +167,15 @@ class LanguageQuestionService {
       return [];
     }
 
-    // Split bank into difficulty tiers
-    final easy = bank.where((p) => p.difficulty == QuestionDifficulty.easy).toList();
-    final normal = bank.where((p) => p.difficulty == QuestionDifficulty.normal).toList();
-    final tricky = bank.where((p) => p.difficulty == QuestionDifficulty.tricky).toList();
+    final ordered = [
+      for (final tier in QuestionDifficulty.values)
+        ...bank.where((p) => p.difficulty == tier),
+    ];
 
-    List<NativePuzzle> targetTier;
-    int tierOffset;
-
-    if (globalLevel < 250) {
-      targetTier = easy.isNotEmpty ? easy : bank;
-      tierOffset = globalLevel;
-    } else if (globalLevel < 650) {
-      targetTier = normal.isNotEmpty ? normal : bank;
-      tierOffset = globalLevel - 250;
-    } else {
-      targetTier = tricky.isNotEmpty ? tricky : bank;
-      tierOffset = globalLevel - 650;
-    }
-
-    final result = <PuzzleLevel>[];
-    for (int i = 0; i < count; i++) {
-      // Strictly deterministic sequential non-repeating index
-      final questionIndex = (tierOffset * count + i) % targetTier.length;
-      result.add(targetTier[questionIndex].toPuzzleLevel());
-    }
-
-    return result;
+    return [
+      for (var i = 0; i < count; i++)
+        ordered[(globalLevel * count + i) % ordered.length].toPuzzleLevel(),
+    ];
   }
 
   /// Embedded high-quality native banks for instant zero-dependency execution

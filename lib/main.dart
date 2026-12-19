@@ -15103,7 +15103,8 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
       }
     } else {
       final nativeQuestions = LanguageQuestionService.instance.getQuestionsForLevel(
-        globalLevel: Random().nextInt(200),
+        // Five questions a game: the first 49 sets are the easy ones.
+        globalLevel: Random().nextInt(49),
         langCode: activeCode,
         count: 5,
       );
