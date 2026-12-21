@@ -32,7 +32,7 @@ android {
     val flutterVersionName = flutter.versionName
 
     defaultConfig {
-        applicationId = "com.wordpuzzle.languagequest"
+        applicationId = "com.mindtrap.ai.brainpuzzle"
         minSdk = flutter.minSdkVersion
         targetSdk = 36
         versionCode = flutterVersionCode
