@@ -807,7 +807,10 @@ class GameStorage {
     }
     bestScore = savedInt(storage, bestScoreKey);
     currentStreak = savedInt(storage, currentStreakKey);
-    bestStreak = savedInt(storage, bestStreakKey, fallback: currentStreak);
+    bestStreak = max(
+      savedInt(storage, bestStreakKey, fallback: currentStreak),
+      currentStreak,
+    );
     totalGamesPlayed = savedInt(storage, totalGamesPlayedKey);
     totalWins = savedInt(storage, totalWinsKey);
     totalCorrectAnswers = savedInt(storage, totalCorrectAnswersKey);
@@ -1289,6 +1292,14 @@ class GameStorage {
   }
 
   static Future<void> recordQuestionResult({required bool isCorrect}) async {
+    if (isCorrect) {
+      totalCorrectAnswers++;
+      currentStreak++;
+      bestStreak = max(bestStreak, currentStreak);
+    } else {
+      totalWrongAnswers++;
+      currentStreak = 0;
+    }
     await _saveAll(notifyAchievementUnlocks: false);
   }
 
@@ -1587,7 +1598,7 @@ class GameStorage {
     if (totalAnswers == 0) {
       return 0;
     }
-    return (totalCorrectAnswers / totalAnswers * 100).round();
+    return (totalCorrectAnswers / totalAnswers * 100).round().clamp(0, 100);
   }
 
   static Future<void> _saveAchievementState(
@@ -9939,7 +9950,7 @@ class StatsScreen extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
                           Align(
-                            alignment: Alignment.centerLeft,
+                            alignment: AlignmentDirectional.centerStart,
                             child: StatsCircleButton(
                               icon: Icons.arrow_back_rounded,
                               onPressed: () => Navigator.of(context).maybePop(),
@@ -10071,7 +10082,7 @@ class StatsTotalScoreCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final totalScore = GameStorage.totalCorrectAnswers * 10;
-    final streakLabel = '${GameStorage.currentStreak} ${GameStorage.currentStreak == 1 ? tr("day") : tr("days")}';
+    final streakLabel = formatNumber(GameStorage.currentStreak);
 
     return Center(
       child: ConstrainedBox(
@@ -10133,20 +10144,26 @@ class StatsTotalScoreCard extends StatelessWidget {
                     const SizedBox(height: 6),
                     Text(
                       tr('total_score'),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                       style: const TextStyle(
                         color: Color(0xFF3B466A),
                         fontSize: 16,
                         fontWeight: FontWeight.w800,
                       ),
                     ),
-                    const SizedBox(height: 2),
-                    Text(
-                      '$totalScore',
-                      style: const TextStyle(
-                        color: Color(0xFF18A96F),
-                        fontSize: 34,
-                        fontWeight: FontWeight.w900,
-                        height: 1,
+                    const SizedBox(height: 4),
+                    FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Text(
+                        formatNumber(totalScore),
+                        style: const TextStyle(
+                          fontFamily: 'Roboto',
+                          color: Color(0xFF18A96F),
+                          fontSize: 34,
+                          fontWeight: FontWeight.w900,
+                          height: 1.15,
+                        ),
                       ),
                     ),
                   ],
@@ -10169,6 +10186,8 @@ class StatsTotalScoreCard extends StatelessWidget {
                     const SizedBox(height: 10),
                     Text(
                       tr('current_streak'),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                       textAlign: TextAlign.center,
                       style: const TextStyle(
                         color: Color(0xFF3B466A),
@@ -10176,19 +10195,25 @@ class StatsTotalScoreCard extends StatelessWidget {
                         fontWeight: FontWeight.w800,
                       ),
                     ),
-                    const SizedBox(height: 3),
-                    Text(
-                      streakLabel,
-                      style: const TextStyle(
-                        color: Color(0xFF18A96F),
-                        fontSize: 28,
-                        fontWeight: FontWeight.w900,
-                        height: 1,
+                    const SizedBox(height: 4),
+                    FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Text(
+                        streakLabel,
+                        style: const TextStyle(
+                          fontFamily: 'Roboto',
+                          color: Color(0xFF18A96F),
+                          fontSize: 34,
+                          fontWeight: FontWeight.w900,
+                          height: 1.15,
+                        ),
                       ),
                     ),
-                    const SizedBox(height: 5),
+                    const SizedBox(height: 4),
                     Text(
                       tr('keep_it_up'),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                       style: const TextStyle(
                         color: Color(0xFF3B466A),
                         fontSize: 13,
@@ -10211,8 +10236,11 @@ class StatsMetricStrip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final accuracy = '${GameStorage.accuracyPercent}%';
-    final totalStars = GameStorage.totalWins * 3;
+    final accuracy = '${formatNumber(GameStorage.accuracyPercent)}%';
+    final bestStreak = max(GameStorage.bestStreak, GameStorage.currentStreak);
+    final totalStars = GameStorage.stageLevelStars.isNotEmpty
+        ? GameStorage.totalStarsCollected
+        : GameStorage.totalWins * 3;
 
     return Column(
       children: [
@@ -10223,7 +10251,7 @@ class StatsMetricStrip extends StatelessWidget {
                 icon: Icons.extension_rounded,
                 color: Color(0xFF4CD99D),
                 label: tr('puzzles_solved'),
-                value: '${GameStorage.totalCorrectAnswers}',
+                value: formatNumber(GameStorage.totalCorrectAnswers),
               ),
             ),
             const SizedBox(width: 14),
@@ -10245,7 +10273,7 @@ class StatsMetricStrip extends StatelessWidget {
                 icon: Icons.bolt_rounded,
                 color: Color(0xFF9F68E8),
                 label: tr('best_streak'),
-                value: '${GameStorage.bestStreak}',
+                value: formatNumber(bestStreak),
               ),
             ),
             const SizedBox(width: 14),
@@ -10254,7 +10282,7 @@ class StatsMetricStrip extends StatelessWidget {
                 icon: Icons.star_rounded,
                 color: Color(0xFFFFAB2E),
                 label: tr('total_stars'),
-                value: '$totalStars',
+                value: formatNumber(totalStars),
               ),
             ),
           ],
@@ -10324,17 +10352,21 @@ class StatsMetricItem extends StatelessWidget {
               fontWeight: FontWeight.w800,
             ),
           ),
-          const SizedBox(height: 10),
-          FittedBox(
-            fit: BoxFit.scaleDown,
-            child: Text(
-              value,
-              maxLines: 1,
-              style: const TextStyle(
-                color: Color(0xFF111D3A),
-                fontSize: 38,
-                fontWeight: FontWeight.w900,
-                height: 1,
+          const SizedBox(height: 8),
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 2),
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                value,
+                maxLines: 1,
+                style: const TextStyle(
+                  fontFamily: 'Roboto',
+                  color: Color(0xFF111D3A),
+                  fontSize: 34,
+                  fontWeight: FontWeight.w900,
+                  height: 1.15,
+                ),
               ),
             ),
           ),
@@ -10414,12 +10446,13 @@ class StatsCategoryCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final accuracy = GameStorage.accuracyPercent / 100;
+    final accuracy = (GameStorage.accuracyPercent / 100).clamp(0.0, 1.0);
     final winRate = GameStorage.totalGamesPlayed == 0
         ? 0.0
-        : GameStorage.totalWins / GameStorage.totalGamesPlayed;
+        : (GameStorage.totalWins / GameStorage.totalGamesPlayed).clamp(0.0, 1.0);
     final bestScoreProgress = (GameStorage.bestScore / 50).clamp(0.0, 1.0);
-    final streakProgress = (GameStorage.bestStreak / 15).clamp(0.0, 1.0);
+    final bestStreakVal = max(GameStorage.bestStreak, GameStorage.currentStreak);
+    final streakProgress = (bestStreakVal / 15).clamp(0.0, 1.0);
 
     return StatsGlassCard(
       padding: const EdgeInsets.fromLTRB(18, 18, 18, 20),
@@ -10484,6 +10517,7 @@ class StatsCategoryRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final safePercent = percent.clamp(0.0, 1.0);
     return Row(
       children: [
         Container(
@@ -10511,20 +10545,26 @@ class StatsCategoryRow extends StatelessWidget {
           child: ClipRRect(
             borderRadius: BorderRadius.circular(999),
             child: LinearProgressIndicator(
-              value: percent,
+              value: safePercent,
               minHeight: 8,
               backgroundColor: const Color(0xFFD8E8E2),
               valueColor: AlwaysStoppedAnimation<Color>(color),
             ),
           ),
         ),
-        const SizedBox(width: 12),
-        Text(
-          '${(percent * 100).round()}%',
-          style: const TextStyle(
-            color: Color(0xFF27325E),
-            fontSize: 15,
-            fontWeight: FontWeight.w900,
+        const SizedBox(width: 10),
+        SizedBox(
+          width: 46,
+          child: Text(
+            '${formatNumber((safePercent * 100).round())}%',
+            maxLines: 1,
+            textAlign: TextAlign.end,
+            style: const TextStyle(
+              fontFamily: 'Roboto',
+              color: Color(0xFF27325E),
+              fontSize: 15,
+              fontWeight: FontWeight.w900,
+            ),
           ),
         ),
       ],
@@ -15510,8 +15550,12 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
                 ),
                 if (isShowingLevelCompletePage)
                   LevelCompleteScreen(
-                    score: 10,
-                    accuracy: 100,
+                    score: max(10, correctAnswers * 10),
+                    accuracy: totalAnswers == 0
+                        ? 100
+                        : (correctAnswers / totalAnswers * 100)
+                            .round()
+                            .clamp(0, 100),
                     isExiting: isDismissingLevelCompletePage,
                     isStageComplete: widget.isStageMode &&
                         widget.levelIndex == (StageSelectScreen.levelsPerStage - 1),
