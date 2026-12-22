@@ -291,7 +291,7 @@
     "question": "Ka ciyar da ni kuma zan rayu, amma ka bayar da ruwa zai hallaka ni. Mene ne ni?",
     "options": [
       "Wuta",
-      "Sponge (Sifon)",
+      "Sponge",
       "Tsiron hamada",
       "Goldfish"
     ],
@@ -319,7 +319,7 @@
       "Piyano",
       "Tirampit",
       "Taswira",
-      "Ajiye kudi (Safe)"
+      "Ajiye kudi"
     ],
     "correctAnswer": "Piyano",
     "explanation": "Piyano na da makulli na kiɗa da aka tsara don samar da sauti na kiɗa."
@@ -512,7 +512,7 @@
     "question": "Menene mai rauni sosai wanda kawai yin ambaton sunansa ke karya shi nan take?",
     "options": [
       "Shiru",
-      "Bulo (bubble)",
+      "Bulo",
       "Crystal mai kyau",
       "Wani reshe"
     ],
@@ -538,7 +538,7 @@
     "question": "Wane irin guguwa na yanayi ne ke da idanun nutsuwa a tsakiya, amma ba zai iya gani ba?",
     "options": [
       "Guguwa mai karfi",
-      "Kankara mai ƙarfi (Blizzard)",
+      "Kankara mai ƙarfi",
       "Guguwa mai tsawa da walƙiya",
       "Guguwa mai yashi"
     ],
@@ -565,7 +565,7 @@
     "options": [
       "Piyano",
       "Akkordiyon",
-      "Kirkira (Harp)",
+      "Kirkira",
       "Tirampit"
     ],
     "correctAnswer": "Piyano",
@@ -798,7 +798,7 @@
     "question": "Wanne tsuntsun daji na Ostiraliya ne aka sani da yin kwaikwayon saws na itace, ƙarar mota, da sautunan kamara da cikakkiyar dacewa?",
     "options": [
       "Lyrebird",
-      "Tsuntsu mai magana (parrot)",
+      "Tsuntsu mai magana",
       "Cockatoo",
       "Raven"
     ],
@@ -2149,12 +2149,12 @@
     "difficulty": "easy",
     "question": "Me yasa taurari masu nisa a sararin samaniya ba sa bayyana a idanuwanmu a tsakiyar rana mai haske?",
     "options": [
-      "Yaduwar hasken rana ta hanyar iska (Rayleigh scattering) ta fi ƙarfin hasken su mai rauni",
+      "Yaduwar hasken rana ta hanyar iska ta fi ƙarfin hasken su mai rauni",
       "Taurari sun shuɗe ƙasa da layin gajimare",
       "Taurari suna kasawa a rana",
       "Rana tana ƙonata"
     ],
-    "correctAnswer": "Yaduwar hasken rana ta hanyar iska (Rayleigh scattering) ta fi ƙarfin hasken su mai rauni",
+    "correctAnswer": "Yaduwar hasken rana ta hanyar iska ta fi ƙarfin hasken su mai rauni",
     "explanation": "Haske mai haske na sama mai launin shuɗi a rana ya wuce bambancin hasken taurari sosai."
   },
   {
@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Yaya jan kangaroo da ke hutawa yake tsayawa a kafafunsa na baya ba tare da faduwarsa ba?",
     "options": [
-      "Yin amfani da ƙyarfin, nauyin wutsiyar sa a matsayin kafar goyon baya ta uku mai ƙarfi (tsayuwar tripod)",
+      "Yin amfani da ƙyarfin, nauyin wutsiyar sa a matsayin kafar goyon baya ta uku mai ƙarfi",
       "Kulle haɗin gwiwar gwiwa da sanduna",
       "Hada farce a cikin ƙasa",
       "Rataye kan bishiyoyin eucalyptus"
     ],
-    "correctAnswer": "Yin amfani da ƙyarfin, nauyin wutsiyar sa a matsayin kafar goyon baya ta uku mai ƙarfi (tsayuwar tripod)",
+    "correctAnswer": "Yin amfani da ƙyarfin, nauyin wutsiyar sa a matsayin kafar goyon baya ta uku mai ƙarfi",
     "explanation": "Wutsiyar da ke da tsoka mai kauri tana ɗaukar nauyin jiki sosai, tana samar da tushen goyon baya mai wurare uku kamar tripod."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Wane irin salo na musamman na tsarin jikin jini ja na raƙuman raƙumai guda ɗaya yake da shi don jure mummunan rashin ruwa?",
     "options": [
-      "Siffar kwance (elliptical) wanda ke yawo cikin sauƙi ta cikin jini mai kauri da bushe",
+      "Siffar kwance wanda ke yawo cikin sauƙi ta cikin jini mai kauri da bushe",
       "Siffar murabba'i",
       "Siffar tauraro",
       "Siffar zoben rami"
     ],
-    "correctAnswer": "Siffar kwance (elliptical) wanda ke yawo cikin sauƙi ta cikin jini mai kauri da bushe",
+    "correctAnswer": "Siffar kwance wanda ke yawo cikin sauƙi ta cikin jini mai kauri da bushe",
     "explanation": "Erythrocytes na elliptic suna daidaita da tsarin gudu na jini a ƙananan jijiyoyin jini, suna jure kumburin osmotic lokacin da raƙuman raƙumi suka sha galan 30 na ruwa."
   },
   {
@@ -3008,7 +3008,7 @@
     "question": "Me ya sa cin hanta na giwar Arctic yake guba kuma yana haɗari ga masu binciken Arctic na ɗan adam?",
     "options": [
       "Yana ɗauke da yawan sinadarin bitamin A mai haɗari sosai",
-      "Yana dauke da cutar zazzaɓi na karnuka (rabies)",
+      "Yana dauke da cutar zazzaɓi na karnuka",
       "Yana ɗauke da gubobi na mercury masu nauyi",
       "Yana daskare sosai"
     ],
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Wane irin gudun ƙafa na ƙasa mafi yawa da za a iya cimma ta yakkifar damisa Afirka a cikin filayen ciyawa na savanna?",
     "options": [
-      "Har zuwa mil 43 a kowace awa (70 km/h)",
+      "Har zuwa mil 43 a kowace awa",
       "Kimanin mil 15 a kowace awa",
       "Fiye da mil 90 a kowace awa",
       "Kusantar mil 25 a kowace awa"
     ],
-    "correctAnswer": "Har zuwa mil 43 a kowace awa (70 km/h)",
+    "correctAnswer": "Har zuwa mil 43 a kowace awa",
     "explanation": "Elastic tendon bounce da tsawon tsalle na ƙafa 15 suna sanya damisa ta zama dabba mafi sauri mai ƙafafun biyu a duniya."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Kana da agogon kasa na minti 7 da na minti 4. Ta yaya zaka auna daidai minti 9 don dafawa wani abin dadi?",
     "options": [
-      "Fara duka biyu; lokacin da minti 4 ya kare, juya shi; lokacin da minti 7 ya kare (mint 1 saura a 4-min), juya minti 7; lokacin da minti 4 ya kare (mint 8), juya minti 7 don kai minti 9.",
+      "Fara duka biyu; lokacin da minti 4 ya kare, juya shi; lokacin da minti 7 ya kare, juya minti 7; lokacin da minti 4 ya kare, juya minti 7 don kai minti 9.",
       "Yi amfani da minti 7 sau biyu.",
       "Yi hasashen tsakiyar minti 7.",
       "Yi amfani da minti 4 sau biyu."
     ],
-    "correctAnswer": "Fara duka biyu; lokacin da minti 4 ya kare, juya shi; lokacin da minti 7 ya kare (mint 1 saura a 4-min), juya minti 7; lokacin da minti 4 ya kare (mint 8), juya minti 7 don kai minti 9.",
+    "correctAnswer": "Fara duka biyu; lokacin da minti 4 ya kare, juya shi; lokacin da minti 7 ya kare, juya minti 7; lokacin da minti 4 ya kare, juya minti 7 don kai minti 9.",
     "explanation": "Rarraba lokutan zubar kasa yana ware minti ɗaya ɗaya don kai ga jimillar minti 9."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Masu tafiya huɗu suna buƙatar ketare gadar igiya mai ƙanƙanta da dare tare da fitila guda 1 wanda ke ƙonewa na mintuna 17. Gudun su shine mintuna 1, 2, 5, da 10. A mafi yawan lokaci mutum 2 ne za su iya ketarewa tare. Ta yaya duka huɗun za su ketare cikin mintuna 17?",
     "options": [
-      "1 da 2 suna ketarewa (mintuna 2), 1 ya dawo (mintuna 3), 5 da 10 suna ketarewa (mintuna 13), 2 ya dawo (mintuna 15), 1 da 2 suna ketarewa (mintuna 17)",
+      "1 da 2 suna ketarewa, 1 ya dawo, 5 da 10 suna ketarewa, 2 ya dawo, 1 da 2 suna ketarewa",
       "1 yana raka kowane mutum daya bayan daya",
       "Mafi sauri yana gudu yana ɗaukar sauran",
       "Suna ketarewa ba tare da fitilar ba"
     ],
-    "correctAnswer": "1 da 2 suna ketarewa (mintuna 2), 1 ya dawo (mintuna 3), 5 da 10 suna ketarewa (mintuna 13), 2 ya dawo (mintuna 15), 1 da 2 suna ketarewa (mintuna 17)",
+    "correctAnswer": "1 da 2 suna ketarewa, 1 ya dawo, 5 da 10 suna ketarewa, 2 ya dawo, 1 da 2 suna ketarewa",
     "explanation": "Hadin masu tafiya sannu (5 da 10) tare yana hana ɓata sauri wajen mayar da fitilar."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "A cikin ɗakin makaranta mai dakunan ajiye kaya 100 waɗanda aka rufe, ɗalibai 100 suna wucewa. Dalibi na 1 ya buɗe dukansu. Dalibi na 2 ya rufe kowane na 2. Dalibi na 3 yana canza kowane na 3, har zuwa dalibi na 100. Waɗanne dakunan ajiyar kaya ne suka kasance a buɗe?",
     "options": [
-      "Duk ɗakunan ajiyar kaya masu lamba mai cikakken murabba'i ne kawai (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Duk ɗakunan ajiyar kaya masu lamba mai cikakken murabba'i ne kawai",
       "Duk ɗakunan ajiyar kaya masu lambobi masu farko",
       "Duk ɗakunan ajiyar kaya masu lambobi maƙi",
       "Duk ɗakunan ajiyar kaya masu lambobi marasa maƙi"
     ],
-    "correctAnswer": "Duk ɗakunan ajiyar kaya masu lamba mai cikakken murabba'i ne kawai (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Duk ɗakunan ajiyar kaya masu lamba mai cikakken murabba'i ne kawai",
     "explanation": "Sai ɗakunan ajiyar kaya masu lamba mai cikakken murabba'i ne kawai suke da yawan abubuwan haɗi mai banbanci; sauran lambobi suna da abubuwan haɗi a cikin ma'aurata wanda ke sa su rufe."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "A kan matattarar talabijin, ka zaɓi Ƙofa ta 1 daga cikin 3. Mai gabatarwar shirin ya buɗe Ƙofa ta 3, yana bayyana akuya, sannan ya ba da shawarar ka canza zuwa Ƙofa ta 2. Wanne zai ba ka mafi girman yiyuwar samun motar wasanni ta lissafi?",
     "options": [
-      "Canza zuwa Ƙofa ta 2 (yiyuwar 2/3 na cin nasara)",
-      "Tsayawa da Ƙofa ta 1 (yiyuwar 2/3)",
+      "Canza zuwa Ƙofa ta 2",
+      "Tsayawa da Ƙofa ta 1",
       "Kaucewa ce 50/50, babu bambanci",
       "Jujjuya tsabar kudi"
     ],
-    "correctAnswer": "Canza zuwa Ƙofa ta 2 (yiyuwar 2/3 na cin nasara)",
+    "correctAnswer": "Canza zuwa Ƙofa ta 2",
     "explanation": "Zaɓin farko naka yana da yiyuwar 1/3; ƙofar da ba a buɗe ba ta saura ta rike dukkan yiyuwar 2/3 na ƙofe biyu da sauran."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Wani shaidar ya ikirari cewa yayin da take wanke kwanoni a cikin kicin, ta kalli madubi a bango ta kuma kalli wanda ake zargi yana saka wa wanda aka ci zarafi a cikin ɗakin cin abinci kusa da shi. Mai bincike ya musanta hakan. Yaya?",
     "options": [
-      "Dokar madubi (matsayin lissafin kusurwa daidai da kusurwar haske mai nunawa) tana nuna cewa ɗakin cin abinci yana wajen layin hangen nesa",
+      "Dokar madubi tana nuna cewa ɗakin cin abinci yana wajen layin hangen nesa",
       "Madubin ya kasance datti",
       "Madubai ba za su iya nuna laifi ba",
       "Kicin ɗin yana duhu"
     ],
-    "correctAnswer": "Dokar madubi (matsayin lissafin kusurwa daidai da kusurwar haske mai nunawa) tana nuna cewa ɗakin cin abinci yana wajen layin hangen nesa",
+    "correctAnswer": "Dokar madubi tana nuna cewa ɗakin cin abinci yana wajen layin hangen nesa",
     "explanation": "Harsashin hangen nesa na ilmin ilimin lissafi yana nuna cewa kusurwoyin da haske ke fuskanta da kuma wanda ya bayyana dole su daidaita da idon mai kallo don nuna wurin da ake nufi."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Wani likitan binciken kisan kai na forensic yana duba raunukan harbin bindiga da ke kewaye da cunkoson garin bindiga mai zagaye da kuma kwayoyin garin bindiga wadanda ba a kone ba da aka saka cikin fata. Menene wannan ke nuna game da nisan da aka harba bindigar?",
     "options": [
-      "An harbi bindigar daga nesa mai kusa (yawanci daga ƙafa ɗaya zuwa uku daga wurin da aka nufa)",
+      "An harbi bindigar daga nesa mai kusa",
       "Harbin ya fito ne daga bindigar sniper mai nisa",
       "An harbi makamin a cikin babu iska",
       "Balarbindiga bata da garin bindiga"
     ],
-    "correctAnswer": "An harbi bindigar daga nesa mai kusa (yawanci daga ƙafa ɗaya zuwa uku daga wurin da aka nufa)",
+    "correctAnswer": "An harbi bindigar daga nesa mai kusa",
     "explanation": "Garin bindiga mai ƙonewa da jagoran da aka tafasa suna tafiya ƙafa kaɗan kafin su ɓace a cikin iska ta yau da kullum."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Me ya sa wani tabarau mai siffar kusurwa uku wanda yake a sarari yake rarraba bakan hasken rana fari zuwa launuka iri-iri na bakan?",
     "options": [
-      "Bambancin tsawon igiyar haske suna lanƙwasawa a kusurwa daban-daban saboda fadada launuka (shuɗi yana lanƙwasa fiye da ja)",
+      "Bambancin tsawon igiyar haske suna lanƙwasawa a kusurwa daban-daban saboda fadada launuka",
       "Tabarau yana ɗauke da sinadarin launin bakan",
       "Hasken fari yana dumama gilashin",
       "Tabarau suna mayar da haske a cikin zagaye"
     ],
-    "correctAnswer": "Bambancin tsawon igiyar haske suna lanƙwasawa a kusurwa daban-daban saboda fadada launuka (shuɗi yana lanƙwasa fiye da ja)",
+    "correctAnswer": "Bambancin tsawon igiyar haske suna lanƙwasawa a kusurwa daban-daban saboda fadada launuka",
     "explanation": "Matsayin lanƙwasa na gilashi yana bambanta da tsawon igiyar; gajerun igiyoyin shuɗi suna rage sauri kuma suna lanƙwasa sosai fiye da igiyoyin ja."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Me yasa jiragen ruwa na kasuwanci ke dogara da gyrocompasses masu juyawa maimakon na'urorin agogo na gargajiya masu amfani da magnetic compass?",
     "options": [
-      "Gyroscope mai juyawa da mota yana daidaita kansa da axis na juyawar Duniya (gabas na gaskiya), ba ya shafar filayen magnetic na jirgin",
+      "Gyroscope mai juyawa da mota yana daidaita kansa da axis na juyawar Duniya, ba ya shafar filayen magnetic na jirgin",
       "Gyrocompasses suna aiki ba tare da wuta ba",
       "Magnetic compasses suna toshewa a cikin ruwa mai gishiri",
       "Gyrocompasses suna iyo a ruwa"
     ],
-    "correctAnswer": "Gyroscope mai juyawa da mota yana daidaita kansa da axis na juyawar Duniya (gabas na gaskiya), ba ya shafar filayen magnetic na jirgin",
+    "correctAnswer": "Gyroscope mai juyawa da mota yana daidaita kansa da axis na juyawar Duniya, ba ya shafar filayen magnetic na jirgin",
     "explanation": "Precession da juyawar axis ta Duniya ke haifarwa yana tilastawa axis na gyroscope mai hangingin hannu ya daidaita da madaidaitan layukan meridian na gaskiya."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Kafin Dutse Everest ya kasance an auna shi da cikakken binciken Trigonometrical na 1856, wane ne dutse mafi tsawo a Duniya?",
     "options": [
-      "Dutse Everest (har yanzu shi ne dutse mafi tsawo, ko da kafin gano shi ta mutane)",
+      "Dutse Everest",
       "Dutse Kilimanjaro",
       "K2",
       "Dutse Blanc"
     ],
-    "correctAnswer": "Dutse Everest (har yanzu shi ne dutse mafi tsawo, ko da kafin gano shi ta mutane)",
+    "correctAnswer": "Dutse Everest",
     "explanation": "Tsayin yanayi na kasa yana wanzu ba tare da sanin mutum ko aunawa ba."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Wani wanda ake zargi mai yawan yawo a duniya ya ce yana barci a gidansa na London da karfe 3:00 na safe a lokacin gida. Wane bincike a kan agogon sa na hannu ya nuna cewa ya fito ne daga Tokyo kwanan nan?",
     "options": [
-      "Agogon hannunsa an saita shi awanni tara gaba, daidai da lokacin rana na gida na Tokyo (12:00 PM)",
+      "Agogon hannunsa an saita shi awanni tara gaba, daidai da lokacin rana na gida na Tokyo",
       "Agogon sa ya lalace",
       "Agogon an yi shi a Switzerland",
       "Kafar agogon ta yi ruwa"
     ],
-    "correctAnswer": "Agogon hannunsa an saita shi awanni tara gaba, daidai da lokacin rana na gida na Tokyo (12:00 PM)",
+    "correctAnswer": "Agogon hannunsa an saita shi awanni tara gaba, daidai da lokacin rana na gida na Tokyo",
     "explanation": "Yawancin matafiya suna riƙe da lokutan tashin jirgi a agogon su na hannu, wanda ke bayyana tashi daga ƙasashen waje kwanan nan."
   },
   {
@@ -4931,12 +4931,12 @@
     "difficulty": "normal",
     "question": "An gano wani babban jami'in kamfani (CEO) matacce a dakinsa tare da wani abin da ake zargin wasikar kashe kai. Mai bincike nan da nan ya yi zargin kisa. Wane cikakken bayani na rubutu ne ya bayyana hakan?",
     "options": [
-      "An buga wasikar ne ta amfani da firinta na ofis mai haske (laser printer) tare da takardar kamfani mai alamar ruwa daga wani reshe da ke mil biyu dari nesa",
+      "An buga wasikar ne ta amfani da firinta na ofis mai haske tare da takardar kamfani mai alamar ruwa daga wani reshe da ke mil biyu dari nesa",
       "An rubuta wasikar da Turanci",
       "CEO baya da alkalami",
       "Wasikar ta yi matukar ladabi"
     ],
-    "correctAnswer": "An buga wasikar ne ta amfani da firinta na ofis mai haske (laser printer) tare da takardar kamfani mai alamar ruwa daga wani reshe da ke mil biyu dari nesa",
+    "correctAnswer": "An buga wasikar ne ta amfani da firinta na ofis mai haske tare da takardar kamfani mai alamar ruwa daga wani reshe da ke mil biyu dari nesa",
     "explanation": "Takarda da kuma alamar bin diddigin na’ura ta zamani ta nuna ainihin inda aka fara buga takardun damfara."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "A cikin ɗakin makaranta mai dakunan ajiye kaya 100 waɗanda aka rufe, ɗalibai 100 sun wuce ta wurin. Dalibi na 1 ya buɗe dukansu. Dalibi na 2 ya rufe kowanne na biyu. Dalibi na 3 ya canza matsayin kowanne na uku, har zuwa ɗalibi na 100. Waɗanne dakunan ajiye kaya za su zauna a buɗe?",
     "options": [
-      "Duk dakunan ajiye kayan da lambarsu cikakken murabba'i ne kawai (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Duk dakunan ajiye kayan da lambarsu cikakken murabba'i ne kawai",
       "Duk dakunan ajiye kayan da lambarsu firimi ne kawai",
       "Duk dakunan ajiye kayan da lambarsu ma'auni ne kawai",
       "Duk dakunan ajiye kayan da lambarsu babu ma'auni daidai ba ne kawai"
     ],
-    "correctAnswer": "Duk dakunan ajiye kayan da lambarsu cikakken murabba'i ne kawai (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Duk dakunan ajiye kayan da lambarsu cikakken murabba'i ne kawai",
     "explanation": "Cikakken murabba'i kawai ne ke da adadi mai banbanci na abubuwan rarrabawa; duk sauran lambobi suna da haɗaɗɗen abubuwan rarrabawa wanda ke haifar da kasancewar su a rufe."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "A cikin shirin wasa, ka zaɓi Ƙofa ta 1 daga cikin 3. Mai gabatarwar ya buɗe Ƙofa ta 3, yana bayyana akuya, sannan yana ba ka Ƙofa ta 2. Wane zai baka mafi girman damar samun motar bisa lissafi?",
     "options": [
-      "Canjawa zuwa Ƙofa ta 2 (damar 2/3 na cin nasara)",
-      "Zama da Ƙofa ta 1 (damar 2/3)",
+      "Canjawa zuwa Ƙofa ta 2",
+      "Zama da Ƙofa ta 1",
       "Babu bambanci, kashi 50/50 kawai",
       "Jefar da tsabar kudi"
     ],
-    "correctAnswer": "Canjawa zuwa Ƙofa ta 2 (damar 2/3 na cin nasara)",
+    "correctAnswer": "Canjawa zuwa Ƙofa ta 2",
     "explanation": "Zaɓin farko naka yana da damar 1/3; ƙofar da ba a buɗe ba ta rage tana ɗaukar duk damar 2/3 na sauran ƙofofi biyu."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Wani sandar baseball da ƙwallo sun kai dala 1.10 gaba ɗaya. Sandar tana da tsada dala 1.00 fiye da ƙwallon. Nawa ƙwallon ke kashewa?",
     "options": [
-      "$0.05 (5 cent)",
-      "$0.10 (10 cent)",
-      "$0.01 (1 cent)",
-      "$0.50 (50 cent)"
+      "$0.05",
+      "$0.10",
+      "$0.01",
+      "$0.50"
     ],
-    "correctAnswer": "$0.05 (5 cent)",
+    "correctAnswer": "$0.05",
     "explanation": "Sandar + Ƙwallo = 1.10; Sandar = Ƙwallo + 1.00; saboda haka 2*Ƙwallo + 1.00 = 1.10, don haka Ƙwallo = $0.05 kuma Sandar = $1.05."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Likita ya ba ka ƙwayoyi uku na magani kuma ya umarce ka da ka sha ƙwaya ɗaya kowane minti 30. Nawa minti ne ƙwayoyin zasu wuce?",
     "options": [
-      "Minti 60 (awanni 1)",
+      "Minti 60",
       "Minti 90",
       "Minti 30",
       "Minti 120"
     ],
-    "correctAnswer": "Minti 60 (awanni 1)",
+    "correctAnswer": "Minti 60",
     "explanation": "Ka sha ƙwaya ta 1 a minti 0, ƙwaya ta 2 a minti 30, da ƙwaya ta 3 a minti 60; jimillar lokaci da aka wuce minti 60 ne."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Ta yaya 'yan uwa biyu za su raba kek ɗin haihuwa mai ƙanshi da adalci don kada kowanne ya yi tunanin ɗayan ya samu babban yanki?",
     "options": [
-      "Ɗaya daga cikin 'yan uwa zai yanke kek ɗin zuwa sassa biyu, ɗayan kuma zai zaɓi nasa yanki da farko ('Ni na yanke, kai ka zaɓi')",
+      "Ɗaya daga cikin 'yan uwa zai yanke kek ɗin zuwa sassa biyu, ɗayan kuma zai zaɓi nasa yanki da farko",
       "Auna kowane yanki a kan sikeli na gidan wasiku",
       "A bar mahaifi ya yanke shi da idanunsa a rufe",
       "Cin duka kek ɗin tare"
     ],
-    "correctAnswer": "Ɗaya daga cikin 'yan uwa zai yanke kek ɗin zuwa sassa biyu, ɗayan kuma zai zaɓi nasa yanki da farko ('Ni na yanke, kai ka zaɓi')",
+    "correctAnswer": "Ɗaya daga cikin 'yan uwa zai yanke kek ɗin zuwa sassa biyu, ɗayan kuma zai zaɓi nasa yanki da farko",
     "explanation": "Mai yanka yana da sha'awar sanya kowane rabin ya yi kama da ɗayan, yayin da mai zaɓi yake tabbatar da yanki da yake so."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "A cikin wasan Russian roulette da bindiga mai dakuna 6 da aka cika da harsashi 2 masu jere, dan wasa na 1 ya danna trigger a kan dakin da babu harsashi. Shin dan wasa na 2 ya kamata ya juyar da silinda ko ya danna trigger kai tsaye?",
     "options": [
-      "Danna trigger kai tsaye ba tare da juyawa ba (dama 1/4 na harbi idan aka kwatanta da 2/6 = 1/3 idan an juyar)",
+      "Danna trigger kai tsaye ba tare da juyawa ba",
       "Juyar da silinda don gauraya dakuna",
       "Bai yi wani bambanci na lissafi ba",
       "Cire harsashun"
     ],
-    "correctAnswer": "Danna trigger kai tsaye ba tare da juyawa ba (dama 1/4 na harbi idan aka kwatanta da 2/6 = 1/3 idan an juyar)",
+    "correctAnswer": "Danna trigger kai tsaye ba tare da juyawa ba",
     "explanation": "Dakuna hudu babu harsashi suna nan a jere; daga cikin dakuna 4 bayan banharsashi, daya kacal ne ke kai ga harsashi (25% vs 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Me yasa man zaitun na tsabta ke yin tururi da zama rabin ƙarfi lokacin da aka ajiye shi a cikin firiji na gida na yau da kullum?",
     "options": [
-      "Furannin mai ɗaya da ke da babban yanayin narkewa suna kristal a yanayin firiji (kimanin 4°C)",
+      "Furannin mai ɗaya da ke da babban yanayin narkewa suna kristal a yanayin firiji",
       "Ruwa a cikin man na daskarewa zuwa kankara",
       "Sanyin iska yana haifar da oksidization ga triglycerides",
       "Furotin suna hade saboda aikin ƙwayoyin cuta"
     ],
-    "correctAnswer": "Furannin mai ɗaya da ke da babban yanayin narkewa suna kristal a yanayin firiji (kimanin 4°C)",
+    "correctAnswer": "Furannin mai ɗaya da ke da babban yanayin narkewa suna kristal a yanayin firiji",
     "explanation": "Acid oleic da triacylglycerols suna da yanayin daskarewa tsakanin 0°C da 5°C, wanda ke sa su ƙara wuya ba tare da lalata man ba."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Me ya sa motoci na zamani na fasinja ke da wuraren murkushewa a gaba da aka tsara su don su murƙushe cikin sauƙi yayin haɗarin girma?",
     "options": [
-      "Faɗaɗa tsawon lokacin tasirin haɗari yana rage ƙarfin hanzarin da aka mika zuwa fasinjoji (F = dp/dt)",
+      "Faɗaɗa tsawon lokacin tasirin haɗari yana rage ƙarfin hanzarin da aka mika zuwa fasinjoji",
       "Don sanya motocin su zama masu rahusa wajen kera su",
       "Don hana sassa na injin yin tashi",
       "Don ɗaukar fashewar mai cikin aminci"
     ],
-    "correctAnswer": "Faɗaɗa tsawon lokacin tasirin haɗari yana rage ƙarfin hanzarin da aka mika zuwa fasinjoji (F = dp/dt)",
+    "correctAnswer": "Faɗaɗa tsawon lokacin tasirin haɗari yana rage ƙarfin hanzarin da aka mika zuwa fasinjoji",
     "explanation": "Ta hanyar murƙushewa a hankali, wuraren murkushewa suna ɗaukar ƙarfin motsi na zamani cikin tsawon lokaci, suna rage girman hanzarin da zai iya zama fatal."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Me ya sa madubi ke juyar da hagu da dama daga hangen mu, amma bai taɓa juyar da sama da ƙasa ba?",
     "options": [
-      "Madubi a zahiri yana juyar da gaba-da-baya (axis na zurfi), wanda kwakwalwarmu ke fahimtar sa a matsayin musayar hagu-da-dama",
+      "Madubi a zahiri yana juyar da gaba-da-baya, wanda kwakwalwarmu ke fahimtar sa a matsayin musayar hagu-da-dama",
       "Ƙarfin nauyi yana daidaita fatar haske a tsaye",
       "Idanuwan ɗan adam suna nesa da juna a kwance",
       "Gilashin madubi yana da daidaiton kwance"
     ],
-    "correctAnswer": "Madubi a zahiri yana juyar da gaba-da-baya (axis na zurfi), wanda kwakwalwarmu ke fahimtar sa a matsayin musayar hagu-da-dama",
+    "correctAnswer": "Madubi a zahiri yana juyar da gaba-da-baya, wanda kwakwalwarmu ke fahimtar sa a matsayin musayar hagu-da-dama",
     "explanation": "Gargadi yana juyar da axis-z (da yake a tsaye da plane ɗin madubi). Muna tunanin juyawa digiri 180 don fuskantar kanmu, wanda ke haifar da ganin musayar gefe."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Me ya sa wuƙa na dafa abinci mai kaifi ke yanka kayan lambu masu ɗanɗano da sauƙi sosai fiye da wuƙa mai kauri wacce ta shuɗe?",
     "options": [
-      "Ƙananan yankin gefen wuƙa yana mai da ƙarfin da aka yi amfani da shi kai tsaye zuwa matsa lamba mafi girma sosai (P = F/A)",
+      "Ƙananan yankin gefen wuƙa yana mai da ƙarfin da aka yi amfani da shi kai tsaye zuwa matsa lamba mafi girma sosai",
       "Karfen mai kaifi yana da yawa mai yawa",
       "Faski mai kauri yana samar da zafin gogayya",
       "Kayan lambu suna jawo manyan kaifuffuka ta hanyar sinadaran su"
     ],
-    "correctAnswer": "Ƙananan yankin gefen wuƙa yana mai da ƙarfin da aka yi amfani da shi kai tsaye zuwa matsa lamba mafi girma sosai (P = F/A)",
+    "correctAnswer": "Ƙananan yankin gefen wuƙa yana mai da ƙarfin da aka yi amfani da shi kai tsaye zuwa matsa lamba mafi girma sosai",
     "explanation": "Matsa lamba yana da alaƙa da akasin yanki. Gefen reza mai ƙanƙanta yana ƙirƙirar dubban fam na matsa lamba a kowanne inci murabba'i."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Me yasa yayyafa gishirin sodium chloride mai bushewa a kan titunan kankara ke sa kankara ta narke a yanayin ƙasa da sifili?",
     "options": [
-      "Ƙwayoyin gishiri da aka narkar suna rage maki daskarewar ruwa ƙasa da digiri sifili Celsius (raguwa maki daskarewa)",
+      "Ƙwayoyin gishiri da aka narkar suna rage maki daskarewar ruwa ƙasa da digiri sifili Celsius",
       "Gishiri yana ƙone kankara ta hanyoyin sinadarai da acid mai sakin zafi",
       "Gishiri yana ɗaukar hasken rana kuma yana dumama zuwa digiri 50",
       "Kristalan gishiri suna niƙa kankara ta hanyar mekaniki"
     ],
-    "correctAnswer": "Ƙwayoyin gishiri da aka narkar suna rage maki daskarewar ruwa ƙasa da digiri sifili Celsius (raguwa maki daskarewa)",
+    "correctAnswer": "Ƙwayoyin gishiri da aka narkar suna rage maki daskarewar ruwa ƙasa da digiri sifili Celsius",
     "explanation": "Ƙwayoyin solute suna hana daidaiton thermodynamic na samar da kristalin kankara, suna tilasta ruwa ya kasance ruwa har zuwa kusan -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Me yasa kumfar ruwa ke fitowa a ƙasan tukunya mai ruwa kafin ruwan ya kai matsakaicin zafin tafasa na digiri 100 Celsius?",
     "options": [
-      "Gases masu narkewa a cikin iska (nitrogen da oxygen) suna fitarwa daga narkewar yayin da zafin ruwan ke ƙaruwa",
+      "Gases masu narkewa a cikin iska suna fitarwa daga narkewar yayin da zafin ruwan ke ƙaruwa",
       "Kwayoyin ruwa suna rabuwa zuwa iskar hydrogen",
       "Ƙasan ƙarfe yana narke zuwa hayaki",
       "Iska tana zuba ta cikin ƙarfe mara tsatsa"
     ],
-    "correctAnswer": "Gases masu narkewa a cikin iska (nitrogen da oxygen) suna fitarwa daga narkewar yayin da zafin ruwan ke ƙaruwa",
+    "correctAnswer": "Gases masu narkewa a cikin iska suna fitarwa daga narkewar yayin da zafin ruwan ke ƙaruwa",
     "explanation": "Narkewar gas tana raguwa sosai da dumama, yana haifar da iska da aka riga aka narkarwa ta kasance kumfar da za a gani a 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Me yasa ruwa da ke kwarara lafiya daga famfon kicin yake samun karami a cikin wani karamin kwari yayin da yake fadowa ƙasa?",
     "options": [
-      "Hanzarin nauyi yana ƙara saurin ruwa, wanda ke buƙatar ƙaramin yanki don kiyaye adadin kwararar ruwa (A1*v1 = A2*v2)",
+      "Hanzarin nauyi yana ƙara saurin ruwa, wanda ke buƙatar ƙaramin yanki don kiyaye adadin kwararar ruwa",
       "Matsin lamba na iska yana matse ruwan cikin juna",
       "Ƙarfi na saman yana jan ruwa zuwa ciki",
       "Zafewa yana rage girman ruwa"
     ],
-    "correctAnswer": "Hanzarin nauyi yana ƙara saurin ruwa, wanda ke buƙatar ƙaramin yanki don kiyaye adadin kwararar ruwa (A1*v1 = A2*v2)",
+    "correctAnswer": "Hanzarin nauyi yana ƙara saurin ruwa, wanda ke buƙatar ƙaramin yanki don kiyaye adadin kwararar ruwa",
     "explanation": "Ƙa'idar daidaiton ruwa mara leƙa tana nuna cewa yayin da sauri ya ƙaru saboda nauyi, yakamata yankin yanki ya ragu."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Me ya sa dan kankara ke juyawa da sauri sosai lokacin da ta matse hannayenta da suka shimfidu zuwa cikin kirjinta?",
     "options": [
-      "Addugar kiyaye juyin kusurwar yana nuna cewa rage girman juyin jiki yana ƙara saurin juyawa na kusurwa (L = I * omega)",
+      "Addugar kiyaye juyin kusurwar yana nuna cewa rage girman juyin jiki yana ƙara saurin juyawa na kusurwa",
       "Farfajiyar iska na ragewa a kan hannayenta",
       "Ƙarfin centrifugal yana turanta a kewayen",
       "Tsokokinta suna samar da juyawar juyawa"
     ],
-    "correctAnswer": "Addugar kiyaye juyin kusurwar yana nuna cewa rage girman juyin jiki yana ƙara saurin juyawa na kusurwa (L = I * omega)",
+    "correctAnswer": "Addugar kiyaye juyin kusurwar yana nuna cewa rage girman juyin jiki yana ƙara saurin juyawa na kusurwa",
     "explanation": "Tare da babu ƙarfin waje, juyin kusurwa yana ci gaba da kasancewa daidai. Neman nauyi kusa da axis ɗin juyawa yana rage girman juyin jiki."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Me yasa sauti ke tafiya kimanin sau hudu cikin sauri ta cikin dogayen karafan ƙarfe fiye da ta cikin iska a fili?",
     "options": [
-      "Karfe yana da babban matakin lanƙwasa na roba (ƙarfi gaba ɗaya) wanda ke mayar da ƙwayoyin da aka matsar da su cikin sauri duk da yawa mai yawa",
+      "Karfe yana da babban matakin lanƙwasa na roba wanda ke mayar da ƙwayoyin da aka matsar da su cikin sauri duk da yawa mai yawa",
       "Bakin karfe yana ɗaukar igiyoyin sauti na lantarki",
       "Kwayoyin iska suna da nauyi sosai don yin girgiza",
       "Sauti a cikin ƙarfe yana tafiya kamar igiyoyin haske"
     ],
-    "correctAnswer": "Karfe yana da babban matakin lanƙwasa na roba (ƙarfi gaba ɗaya) wanda ke mayar da ƙwayoyin da aka matsar da su cikin sauri duk da yawa mai yawa",
+    "correctAnswer": "Karfe yana da babban matakin lanƙwasa na roba wanda ke mayar da ƙwayoyin da aka matsar da su cikin sauri duk da yawa mai yawa",
     "explanation": "Gudun sauti yana dogara ne akan rabo na taurin elastik zuwa ƙarfin nauyi: c = sqrt(E / rho). Tauri mai yawa na ƙarfe yana mamaye."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Me ya sa igiyar dumama ta toaster ta lantarki ke haskakawa ja-orange mai ƙarfi yayin da igiyar wutar da aka saka a cikin ramin bango ta kasance sanyi?",
     "options": [
-      "Igiyar Nichrome tana da ƙarfin juriya na lantarki mafi girma fiye da tagulla, tana fitar da babban zafin Joule (P = I^2 * R)",
+      "Igiyar Nichrome tana da ƙarfin juriya na lantarki mafi girma fiye da tagulla, tana fitar da babban zafin Joule",
       "Igiyoyin wutar lantarki suna ɗauke da ruwa mai sanyaya",
       "Ramukan bango suna tace zafi",
       "Igiyoyin tagulla suna ƙin karɓar makamashin lantarki"
     ],
-    "correctAnswer": "Igiyar Nichrome tana da ƙarfin juriya na lantarki mafi girma fiye da tagulla, tana fitar da babban zafin Joule (P = I^2 * R)",
+    "correctAnswer": "Igiyar Nichrome tana da ƙarfin juriya na lantarki mafi girma fiye da tagulla, tana fitar da babban zafin Joule",
     "explanation": "Yanzu I iri ɗaya ne a ko'ina cikin jerin kewayawa. Ƙananan juriya na tagulla yana haifar da ƙarancin zafi, yayin da babban juriya na Nichrome ke haskakawa."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Me yasa wani mai tsalle ruwa yake nade guiwoyinsa sosai a kirjinsa yayin yin juyawa da yawa daga babban dandamali?",
     "options": [
-      "Rage girman radius na juyawa yana rage karfin juyawa, yana kara saurin juyi sosai (Ajiyar Matsayin Juyawa)",
+      "Rage girman radius na juyawa yana rage karfin juyawa, yana kara saurin juyi sosai",
       "Don jure matsi iska kan fuska",
       "Don kasancewa da zafi yayin tsalle mai tsawo",
       "Don sassauta bugun ruwa"
     ],
-    "correctAnswer": "Rage girman radius na juyawa yana rage karfin juyawa, yana kara saurin juyi sosai (Ajiyar Matsayin Juyawa)",
+    "correctAnswer": "Rage girman radius na juyawa yana rage karfin juyawa, yana kara saurin juyi sosai",
     "explanation": "Saboda ana adana matsayi mai juyawa idan an shiga cikin tashi a iska, rage karfin juyawa yana kara saurin zagayawa."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Me yasa ɗigon ruwa a kan tanda mai zafi yake ƙyallu kuma yake tsallaka ƙarfe ba tare da tafasa nan da nan ba idan tanda ta yi matuƙar zafi?",
     "options": [
-      "Ana samar da siririn yanayi mai ɗumi a ƙarƙashin ɗigon, wanda ke raba shi daga kai tsaye haɗin zafi (tasirin Leidenfrost)",
+      "Ana samar da siririn yanayi mai ɗumi a ƙarƙashin ɗigon, wanda ke raba shi daga kai tsaye haɗin zafi",
       "Ruwa yana mai da ƙanƙara mai kyau",
       "Ƙarfe yana faɗaɗa kuma yana janye ruwa ta hanyar ƙarfin maganadisu",
       "Matsanancin zafi yana daskare saman ruwa"
     ],
-    "correctAnswer": "Ana samar da siririn yanayi mai ɗumi a ƙarƙashin ɗigon, wanda ke raba shi daga kai tsaye haɗin zafi (tasirin Leidenfrost)",
+    "correctAnswer": "Ana samar da siririn yanayi mai ɗumi a ƙarƙashin ɗigon, wanda ke raba shi daga kai tsaye haɗin zafi",
     "explanation": "Sama da ƙimar Leidenfrost, ƙasan ruwa yana wucewa cikin tururi da sauri tare da rashin ingantaccen ɗaukar zafi, yana riƙe ɗigon."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Me yasa janareta na lantarki ke samar da wutar lantarki lokacin da aka juya igiyar waya ta ƙarfe a cikin filin maganadisu?",
     "options": [
-      "Canjin yanayin maganadisu ta hanyar juyawar igiyar waya yana haifar da karfin lantarki (Dokar Faraday na Induction Electromagnetic)",
+      "Canjin yanayin maganadisu ta hanyar juyawar igiyar waya yana haifar da karfin lantarki",
       "Maganadisun na dumama wayar har sai wutar lantarki ta tashi",
       "Friction tsakanin tagulla da baƙin ƙarfe yana samar da wutar lantarki",
       "Ionization na iska yana ba da ƙarfin lantarki a cikin kewayawa"
     ],
-    "correctAnswer": "Canjin yanayin maganadisu ta hanyar juyawar igiyar waya yana haifar da karfin lantarki (Dokar Faraday na Induction Electromagnetic)",
+    "correctAnswer": "Canjin yanayin maganadisu ta hanyar juyawar igiyar waya yana haifar da karfin lantarki",
     "explanation": "Dokar Faraday ta tanadi cewa filin maganadisu mai canzawa lokaci-lokaci yana yin tasiri ga electrons masu motsi, yana samar da ƙarfin lantarki."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Me yasa mutum da ke amfani da famfon hannu na yau da kullum ke jin ya fi wuya matsawa kasa yayin da tayar babur ta cika iska sosai?",
     "options": [
-      "Matsin iska mai yawa a cikin tayar yana turawa baya kan fuskar famfon da ƙarfi mai ƙarfi na iska da ke tawaye (F = P * A)",
+      "Matsin iska mai yawa a cikin tayar yana turawa baya kan fuskar famfon da ƙarfi mai ƙarfi na iska da ke tawaye",
       "Karfen famfon yana faɗaɗa daga zafi",
       "Rubber ɗin taya yana sha mai famfo",
       "Iska ta koma zama gogayya mai ƙarfi"
     ],
-    "correctAnswer": "Matsin iska mai yawa a cikin tayar yana turawa baya kan fuskar famfon da ƙarfi mai ƙarfi na iska da ke tawaye (F = P * A)",
+    "correctAnswer": "Matsin iska mai yawa a cikin tayar yana turawa baya kan fuskar famfon da ƙarfi mai ƙarfi na iska da ke tawaye",
     "explanation": "Don buɗe bawul ɗin taya, dole ne matsin famfon silinda ya wuce matsin taya; turawa a kan babban matsin baya yana buƙatar ƙarfi mai yawa."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Jirgin ruwa yana barin tashar jiragen ruwa a Japan a safiyar Talata kuma yana tashi kai tsaye zuwa gabas a fadin Tekun Pasifik na tsawon awanni 24. Lokacin da ya isa inda yake nufi, wane rana ce a kan kalandar gida?",
     "options": [
-      "Safiyar Talata (ko Litinin)",
+      "Safiyar Talata",
       "Safiyar Laraba",
       "Safiyar Alhamis",
       "Safiyar Juma'a"
     ],
-    "correctAnswer": "Safiyar Talata (ko Litinin)",
+    "correctAnswer": "Safiyar Talata",
     "explanation": "Ketare Layin Kwanakin Duniya zuwa gabas yana rage duk rana guda ta kalandar (awanni 24), wanda ke sa jirgin ya maimaita ranar kalandar guda."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Akwatin kuɗi yana da kulle haɗin namba 3, kowanne dial yana da lambobi daga 0 zuwa 9. Ɗan fashi ya san cewa jimillar lambobin haɗin da ta dace ita ce 25 kuma duk lambobi uku suna da lamba marasa kyau. Nawa ne haɗin da zai iya gwadawa?",
     "options": [
-      "Kawai haɗin 3 (9-9-7, 9-7-9, 7-9-9)",
+      "Kawai haɗin 3",
       "Haɗin 10",
       "Haɗin 27",
       "Haɗin 1"
     ],
-    "correctAnswer": "Kawai haɗin 3 (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Kawai haɗin 3",
     "explanation": "Lambobin marasa kyau na single-digit sune 1, 3, 5, 7, 9. Mafi girman jimillar lambobi uku marasa kyau na single-digit shine 9+9+9=27. Hanya ɗaya kawai da za a sami lambobi uku marasa kyau na single-digit su kai 25 shine {9, 9, 7} a cikin permutations guda uku."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Me yasa karanta kalmar 'BLUE' da aka buga da ja mai haske ke sa mutane su yi jinkiri sosai kafin su fada launin tawada da suka gani?",
     "options": [
-      "Hankalin yana sarrafa karatun kalma ta atomatik cikin sauri fiye da fahimtar launi, wanda ke haifar da katsewar hankali (Tasirin Stroop)",
+      "Hankalin yana sarrafa karatun kalma ta atomatik cikin sauri fiye da fahimtar launi, wanda ke haifar da katsewar hankali",
       "Ja da shuɗi su ne launuka masu cike juna",
       "Hanyoyin gani suna juyar da hasken ja",
       "Cibiyoyin motsa baki na ɗan adam suna jinkirta da launuka"
     ],
-    "correctAnswer": "Hankalin yana sarrafa karatun kalma ta atomatik cikin sauri fiye da fahimtar launi, wanda ke haifar da katsewar hankali (Tasirin Stroop)",
+    "correctAnswer": "Hankalin yana sarrafa karatun kalma ta atomatik cikin sauri fiye da fahimtar launi, wanda ke haifar da katsewar hankali",
     "explanation": "Sarrafa ma'anar rubutu ta atomatik yana katsalandan da aikin fahimtar launi mai jinkiri, yana rage saurin amsawa."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Wani ɗan leƙen asiri ya gano agogon hannu da ya karye a wurin aikata laifi. Hannun sa'a ya karye gaba ɗaya, amma hannun minti na nuna daidai mintuna 48 bayan sa'a. Menene daidai matsayin hannun sa'a da ya ɓace?",
     "options": [
-      "Hudu bisa biyar na hanya tsakanin lambobi biyu (daidai da digiri 288 na zagayowar sa'a)",
+      "Hudu bisa biyar na hanya tsakanin lambobi biyu",
       "Kai tsaye a kan lambar 9",
       "Tsakiyar hanya tsakanin lambobi biyu",
       "Kai tsaye a kan lambar 10"
     ],
-    "correctAnswer": "Hudu bisa biyar na hanya tsakanin lambobi biyu (daidai da digiri 288 na zagayowar sa'a)",
+    "correctAnswer": "Hudu bisa biyar na hanya tsakanin lambobi biyu",
     "explanation": "Mintuna 48 suna wakiltar 48/60 = 4/5 (0.8) na cikakken sa'a; hannun sa'a yana motsawa daidai da 4/5 na nisan kusurwa zuwa sa'a ta gaba."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Ana gabatar da ɗan gidan yari da kwandon guda biyu daidai da kuma ƙwallo 50 farare da 50 baki. Mai aiwatarwa zai zaɓi kwandon ɗaya a bazuwar, sannan ya ja ƙwallo ɗaya a bazuwar. Idan fari, ɗan gidan yari zai sami 'yanci; idan baki, a yi masa hukunci. Ta yaya ɗan gidan yari ya kamata ya rarraba ƙwallon don ƙara yuwuwar tsira?",
     "options": [
-      "Sanya ɗaya farin duwatsu a cikin Kwandon A, sannan duk sauran duwatsun 99 (49 fari, 50 baki) a cikin Kwandon B",
+      "Sanya ɗaya farin duwatsu a cikin Kwandon A, sannan duk sauran duwatsun 99 a cikin Kwandon B",
       "Sanya farare 25 da baki 25 a cikin kowace tukunya",
       "Sanya duk fari 50 a cikin Tukunya A da duk baki 50 a cikin Tukunya B",
       "Saka baki 50 a cikin Tukunya A da fari 50 a cikin Tukunya B"
     ],
-    "correctAnswer": "Sanya ɗaya farin duwatsu a cikin Kwandon A, sannan duk sauran duwatsun 99 (49 fari, 50 baki) a cikin Kwandon B",
+    "correctAnswer": "Sanya ɗaya farin duwatsu a cikin Kwandon A, sannan duk sauran duwatsun 99 a cikin Kwandon B",
     "explanation": "Wannan yana bada: 0.5 * (1/1) + 0.5 * (49/99) = 0.5 + 0.247 = ~74.7% yuwuwar tsira, idan aka kwatanta da 50% don raba daidai."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Ana juyar da tsabar kudi sau 9 kuma tana faduwa a kan fuskar gaba a kowane lokaci. Menene cikakken yuwuwar lissafi cewa juyar ta 10 za ta fadi a kan fuskar gaba, idan aka dauki tsabar kudin gaskiya ce da adalci?",
     "options": [
-      "Cikakken kashi 50 cikin 100 (1 a cikin 2)",
+      "Cikakken kashi 50 cikin 100",
       "Kasa da kashi 1 cikin 100",
       "Kashi 90 cikin 100",
       "Kashi 75 cikin 100"
     ],
-    "correctAnswer": "Cikakken kashi 50 cikin 100 (1 a cikin 2)",
+    "correctAnswer": "Cikakken kashi 50 cikin 100",
     "explanation": "Kuskuren Masanin Caca yana sa mutane su yi imani cewa fuskar baya tana 'nabawa'. Gwaje-gwajen bazuwar masu zaman kansu ba su da tuna; kowane juyawa yana da kashi 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Wani mai binciken laifuka yana yin tambayoyi ga shaidu uku game da hatsarin mota da aka ja da baya. Shaida A ya ce motar tana da launin shudi; Shaida B ya ce launin toka mai duhu ce; Shaida C ya ce launin shudi mai duhu ce. Hatsarin ya faru da karfe 2:00 na dare a ƙarƙashin fitilun titin sulfur mai ƙarancin matsa lamba da ke da launin rawaya. Mene ne launin gaske na motar?",
     "options": [
-      "Shudi (fitilun sulfur mai haske guda ɗaya suna mayar da shudi na gaske ya kasance mai duhu sosai ko launin toka)",
+      "Shudi",
       "Ruwan rawaya mai haske",
       "Fari",
       "Ja mai haske"
     ],
-    "correctAnswer": "Shudi (fitilun sulfur mai haske guda ɗaya suna mayar da shudi na gaske ya kasance mai duhu sosai ko launin toka)",
+    "correctAnswer": "Shudi",
     "explanation": "Fitilun iskar sulfur mai ƙarancin matsa lamba suna fitar da haske guda ɗaya da ke kusan 589 nm; pigments na shudi ba sa bayyana hasken rawaya, suna bayyana kusan baki ko toka mai duhu."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Me yasa tsuntsaye da ke zaune a kan layukan wutar lantarki ke tashi tare da juna seconds kafin girgizar ƙasa ta ji ga mutane a ƙasa?",
     "options": [
-      "Masu karɓar motsi na ƙafar tsuntsaye (Herbst corpuscles) suna gane saurin gajeren gajeren igiyoyin P-waves tun kafin igiyoyin S-waves masu lalacewa su iso",
+      "Masu karɓar motsi na ƙafar tsuntsaye suna gane saurin gajeren gajeren igiyoyin P-waves tun kafin igiyoyin S-waves masu lalacewa su iso",
       "Tsuntsaye suna ganowa radiasiyon lantarki daga raunin ƙasa",
       "Tsuntsaye suna jin warin ozone da ƙasa mai fashewa ke fitarwa",
       "Tsuntsaye suna jin sautin infrasound daga tsakiyar duniya"
     ],
-    "correctAnswer": "Masu karɓar motsi na ƙafar tsuntsaye (Herbst corpuscles) suna gane saurin gajeren gajeren igiyoyin P-waves tun kafin igiyoyin S-waves masu lalacewa su iso",
+    "correctAnswer": "Masu karɓar motsi na ƙafar tsuntsaye suna gane saurin gajeren gajeren igiyoyin P-waves tun kafin igiyoyin S-waves masu lalacewa su iso",
     "explanation": "Igiyoyin P-waves na latsawa suna tafiya kusan ninki biyu fiye da igiyoyin S-waves masu gogayya, suna haifar da ɗabi'un farkawa a masu ji na dabbobin da ke da hankali."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "An ɗan isar da sako an ɗora masa aikin kai fakiti a cikin hamada cikin kwanaki 4. Wani mutum guda zai iya ɗaukar ruwa na kwana 3 kawai. Ƙarancin mutane nawa ake buƙata don isar da fakitin lafiya tare da dawowar kowa da rai?",
     "options": [
-      "mutane 2 (mai taimako yana tafiya 1 rana, yana miƙa ruwan kwana 1 ga ɗan isarwa, yana riƙe 1 don dawowa)",
+      "mutane 2",
       "mutane 3",
       "mutum 1",
       "mutane 4"
     ],
-    "correctAnswer": "mutane 2 (mai taimako yana tafiya 1 rana, yana miƙa ruwan kwana 1 ga ɗan isarwa, yana riƙe 1 don dawowa)",
+    "correctAnswer": "mutane 2",
     "explanation": "Rana ta 1: Dukkanin suna shan ruwa na 1 rana. Mai taimako yana miƙa ruwa 1 ga ɗan isarwa (ɗan isarwa yana cikakke da ruwan kwanaki 3). Mai taimako yana amfani da sauran 1 don dawowa. Ɗan isarwa yana ketare sauran kwanaki 3."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Wani masanin kimiyya ya saka kwalban diet cola da ba'a bude ba da kwalban cola mai sukari na yau da kullum da ba'a bude ba cikin tulu na ruwa. Diet cola yana iyo, yayin da regular cola ya nutse zuwa kasan tulu. Me ya sa?",
     "options": [
-      "Regular cola yana dauke da syrup mai nauyi na high-fructose da aka narke (kimanin gram 39 na sukari), wanda yana kara yawan nauyin kwalban fiye da na ruwa",
+      "Regular cola yana dauke da syrup mai nauyi na high-fructose da aka narke, wanda yana kara yawan nauyin kwalban fiye da na ruwa",
       "Diet cola yana dauke da iskar helium",
       "Kwalban regular cola yana amfani da aluminum mai kauri",
       "Kwalban diet yana dauke da karancin ruwa"
     ],
-    "correctAnswer": "Regular cola yana dauke da syrup mai nauyi na high-fructose da aka narke (kimanin gram 39 na sukari), wanda yana kara yawan nauyin kwalban fiye da na ruwa",
+    "correctAnswer": "Regular cola yana dauke da syrup mai nauyi na high-fructose da aka narke, wanda yana kara yawan nauyin kwalban fiye da na ruwa",
     "explanation": "Sukari yana kara kimanin gram 39 na nauyi ba tare da fadada girman kwalban ba, wanda yake sa nauyin duka na regular cola ya fi 1.0 g/cm^3."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Wani mai tafiya a daji da ya bace a rana mai ruwan gajimare yana tantance arewa daidai ba tare da amfani da compass ko ganin rana ba. Ya duba ciyawar moss a kan trunk na itace kuma ya ga tana yaduwa daidai, amma ya lura reshen itatuwa suna girma kauri a gefe daya. Wane gefe?",
     "options": [
-      "Kudu (a Arewa Hemisphere, itatuwa suna samun karin hasken rana kai tsaye daga kudu, yana karfafa girman ganyayyaki)",
+      "Kudu",
       "Arewa",
       "Gabas",
       "Yamma"
     ],
-    "correctAnswer": "Kudu (a Arewa Hemisphere, itatuwa suna samun karin hasken rana kai tsaye daga kudu, yana karfafa girman ganyayyaki)",
+    "correctAnswer": "Kudu",
     "explanation": "Heliotropism na photosynthetic yana motsa reshe da yawan ganye zuwa inda hasken rana ke tafiya, wanda yake kudu a yankunan arewacin yanayi masu matsakaici."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Me yasa maganadiso na firiji na yau da kullum yake manne sosai ga ƙofar firiji ta karfe, amma yana zamewa a hankali idan aka sanya takardar katako mai nauyi tsakanin su?",
     "options": [
-      "Ƙarfin filin maganadiso yana raguwa sosai da nisa (yana raguwa kimanin karfinsa da kusan lamba ta uku ko ta huɗu na nisan)",
+      "Ƙarfin filin maganadiso yana raguwa sosai da nisa",
       "Katako yana kawar da maganadiso",
       "Katako yana samar da kariya ta lantarki",
       "Ƙarfin nauyi yana ƙaruwa akan katako"
     ],
-    "correctAnswer": "Ƙarfin filin maganadiso yana raguwa sosai da nisa (yana raguwa kimanin karfinsa da kusan lamba ta uku ko ta huɗu na nisan)",
+    "correctAnswer": "Ƙarfin filin maganadiso yana raguwa sosai da nisa",
     "explanation": "Ƙarfin jan hankali na maganadiso dipolu yana raguwa cikin sauri da nisa (F ~ 1/r^4); ƙara kaurin tazarar iska yana rage ƙarfi sosai na riƙe maganadiso."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Me ya sa karar rawar guitar na acoustic yake bambanta sosai idan an shafa shi kusa da gada idan aka kwatanta da shafawa a kan ramin sauti?",
     "options": [
-      "Shafawa kusa da gada mai ƙarfi yana motsa yanayin hanyoyin yanayi na high-frequency (sauti mai kauri), yayin da shafawa a tsakiyar rami yana motsa yanayin sautunan tushe masu dumi",
+      "Shafawa kusa da gada mai ƙarfi yana motsa yanayin hanyoyin yanayi na high-frequency, yayin da shafawa a tsakiyar rami yana motsa yanayin sautunan tushe masu dumi",
       "Kwayoyin suna da kauri kusa da gada",
       "Yatsun hannu suna dumi kwayoyin a kusa da gada",
       "Shafawa a gada yana amfani da na'urar ɗaukar sauti ta maganadisu kawai"
     ],
-    "correctAnswer": "Shafawa kusa da gada mai ƙarfi yana motsa yanayin hanyoyin yanayi na high-frequency (sauti mai kauri), yayin da shafawa a tsakiyar rami yana motsa yanayin sautunan tushe masu dumi",
+    "correctAnswer": "Shafawa kusa da gada mai ƙarfi yana motsa yanayin hanyoyin yanayi na high-frequency, yayin da shafawa a tsakiyar rami yana motsa yanayin sautunan tushe masu dumi",
     "explanation": "Yanayin farko na karkatar da ƙwayar yana ƙayyade Fourier harmonic coefficients; kusancin iyaka yana fifita gajerun tsaye-tsaye (sauti mai haske, mai ƙuya)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Me ya sa tsohon agogon madaidaicin shekaru yake samun lokaci kuma yana gudu da sauri idan aka ɗauke shi zuwa kololuwa na dutse mai tsawo?",
     "options": [
-      "A gaskiya, yana gudu a hankali a tsayin dutse mai girma saboda saurin nauyi g yana raguwa da nisa daga tsakiyar ƙasa (T = 2*pi*sqrt(L/g))",
+      "A gaskiya, yana gudu a hankali a tsayin dutse mai girma saboda saurin nauyi g yana raguwa da nisa daga tsakiyar ƙasa)",
       "Yana gudu da sauri saboda iska tana da siriri",
       "Iskar sanyi ta dutse tana rage haɓakar kayan agogo",
       "Matsi na yanayi yana jan madaidaicin shekaru"
     ],
-    "correctAnswer": "A gaskiya, yana gudu a hankali a tsayin dutse mai girma saboda saurin nauyi g yana raguwa da nisa daga tsakiyar ƙasa (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "A gaskiya, yana gudu a hankali a tsayin dutse mai girma saboda saurin nauyi g yana raguwa da nisa daga tsakiyar ƙasa)",
     "explanation": "Ja na nauyi g yana raguwa da tsayi; saboda lokacin T yana da alaƙa da inverse na sqrt(g), lokacin ya tsawaita, yana rage gudun agogo."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Me yasa tsunami na teku ke tafiya a cikin teku mai zurfi da saurin mamaki kamar jirgin sama na jet (500 mph) ba tare da tsawo mai girma na igiyar ruwa ba?",
     "options": [
-      "Tsunami igiyoyi ne na ruwa mai ƙasa idan aka kwatanta da tsawon igiyoyinsu masu girma (dariyar mil), inda saurin igiyar yake daidai da sqrt(g * zurfi)",
+      "Tsunami igiyoyi ne na ruwa mai ƙasa idan aka kwatanta da tsawon igiyoyinsu masu girma, inda saurin igiyar yake daidai da sqrt",
       "Iskar teku na tura su da sauri mai yawa",
       "Zafin ƙasar ƙarƙashin ruwa na tafasa ruwa gaba",
       "Girgizar ƙasa na karkatar da kwandon teku"
     ],
-    "correctAnswer": "Tsunami igiyoyi ne na ruwa mai ƙasa idan aka kwatanta da tsawon igiyoyinsu masu girma (dariyar mil), inda saurin igiyar yake daidai da sqrt(g * zurfi)",
+    "correctAnswer": "Tsunami igiyoyi ne na ruwa mai ƙasa idan aka kwatanta da tsawon igiyoyinsu masu girma, inda saurin igiyar yake daidai da sqrt",
     "explanation": "Saboda tsawon igiyoyin ya kai har zuwa 200 km, zurfin teku (4 km) yana da ƙasa sosai. Saurin igiyar ruwa v = sqrt(9.8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Me yasa bututun fitowar hayaƙin mota na yau da kullum ke zubar da ɗigon ruwa a safiyar sanyi da zarar an kunna injin sanyi?",
     "options": [
-      "Ƙonewar man fetur na hydrocarbon yana samar da tururin ruwa (H2O) da carbon dioxide, wanda ke taruwa a kan sassaƙaƙƙen ƙarfe mai sanyi na bututun hayaƙi.",
+      "Ƙonewar man fetur na hydrocarbon yana samar da tururin ruwa da carbon dioxide, wanda ke taruwa a kan sassaƙaƙƙen ƙarfe mai sanyi na bututun hayaƙi.",
       "Radiyata tana zubarwa cikin bututun hayaƙi.",
       "An haɗa leƙa da ruwa na famfo.",
       "Mai canza katalis yana haifar da ruwan sama."
     ],
-    "correctAnswer": "Ƙonewar man fetur na hydrocarbon yana samar da tururin ruwa (H2O) da carbon dioxide, wanda ke taruwa a kan sassaƙaƙƙen ƙarfe mai sanyi na bututun hayaƙi.",
+    "correctAnswer": "Ƙonewar man fetur na hydrocarbon yana samar da tururin ruwa da carbon dioxide, wanda ke taruwa a kan sassaƙaƙƙen ƙarfe mai sanyi na bututun hayaƙi.",
     "explanation": "Cikakken aikin ƙonewa: C_n H_2n+2 + O2 -> CO2 + H2O. Lokacin da bututun hayaƙi ya yi sanyi, danshin hayaƙin zafi yana taruwa cikin ɗigon ruwa."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Me yasa mai iyo a cikin ruwan teku mai zurfi ke ganin komai cikin launuka masu zurfin shuɗi da turquoise, tare da rashin launin ja gaba ɗaya?",
     "options": [
-      "Ƙwayoyin ruwa suna sha tsawon igiyoyin haske (ja, lemu, rawaya) a cikin zurfin mita 10-15 na farko",
+      "Ƙwayoyin ruwa suna sha tsawon igiyoyin haske a cikin zurfin mita 10-15 na farko",
       "Gilashin ido na ruwa suna tace hasken ja",
       "Kifi suna cin photons na hasken ja",
       "Ruwan teku mai zurfi yana haifar da hasken shuɗi"
     ],
-    "correctAnswer": "Ƙwayoyin ruwa suna sha tsawon igiyoyin haske (ja, lemu, rawaya) a cikin zurfin mita 10-15 na farko",
+    "correctAnswer": "Ƙwayoyin ruwa suna sha tsawon igiyoyin haske a cikin zurfin mita 10-15 na farko",
     "explanation": "Bambancin sha na spectrum na lantarki ta ruwa mai ruwa yana rage wavelengths na ja cikin sauri; kawai shuɗi mai ƙarfi ke shiga zurfi."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Me ya sa kankarar bushewa (carbon dioxide mai sanyi) ke sauyawa kai tsaye zuwa tururi ba tare da barin wani ruwan ruwa a tebur ba?",
     "options": [
-      "Matsi na iska a matakin teku (1 atm) ya kasa matakin matsi na carbon dioxide na triple-point (5.1 atm), wanda ke haifar da sauyawa kai tsaye",
+      "Matsi na iska a matakin teku ya kasa matakin matsi na carbon dioxide na triple-point, wanda ke haifar da sauyawa kai tsaye",
       "Kankarar bushewa an yi ta da iska mai matsewa",
       "Ruwa na tafasa cikin nanosekon",
       "Zafin daki yana lalata carbon mai ruwa"
     ],
-    "correctAnswer": "Matsi na iska a matakin teku (1 atm) ya kasa matakin matsi na carbon dioxide na triple-point (5.1 atm), wanda ke haifar da sauyawa kai tsaye",
+    "correctAnswer": "Matsi na iska a matakin teku ya kasa matakin matsi na carbon dioxide na triple-point, wanda ke haifar da sauyawa kai tsaye",
     "explanation": "Abubuwa na iya kasancewa cikin matakin ruwa ne kawai a sama da matsi na triple-point dinsu. A matsi na yau da kullum, CO2 mai sanyi yana sauyawa kai tsaye zuwa iskar gas a -78.5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Me yasa mutum da ke amfani da almakashi na yau da kullum ke yanke zane mai wuya cikin sauki a kusa da maƙarƙashiyar hinge, amma yana fama lokacin da yake yanke a very tips na bakin almakashin?",
     "options": [
-      "Gajeren nesa daga hinge yana ba da babban fa'ida na injiniyanci da babban ƙarfin yankan riƙe (Torque = Ƙarfi * Nesa)",
+      "Gajeren nesa daga hinge yana ba da babban fa'ida na injiniyanci da babban ƙarfin yankan riƙe",
       "Bakin almakashin sun fi kaifi kusa da hinge",
       "Tips suna da karin gogayya",
       "Zanen yana shimfiɗa a tips"
     ],
-    "correctAnswer": "Gajeren nesa daga hinge yana ba da babban fa'ida na injiniyanci da babban ƙarfin yankan riƙe (Torque = Ƙarfi * Nesa)",
+    "correctAnswer": "Gajeren nesa daga hinge yana ba da babban fa'ida na injiniyanci da babban ƙarfin yankan riƙe",
     "explanation": "Almakashin yana aiki a matsayin lever na aji-1. Hannun lodin yana gajeren kusa da fulcrum, yana samar da mafi girman rabo na ƙarfin yankan injiniyanci."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Me yasa cikin jirgin sama ke jin bushewa kuma yana sa makogwaro da fata na fasinjoji su bushe cikin gaggawa yayin dogon tafiya ta nahiyar duniya?",
     "options": [
-      "Iska daga waje da ake jan cikin cabin a tsayin hawa jirgi (-50°C) ba ta dauke da danshi kwata-kwata, wanda yake bushewa idan aka dumama",
+      "Iska daga waje da ake jan cikin cabin a tsayin hawa jirgi ba ta dauke da danshi kwata-kwata, wanda yake bushewa idan aka dumama",
       "Na'urar sanyaya iska tana sha danshin jiki na mutane",
       "Fitar da hayakin man fetur na jirgi yana busar da iska",
       "Matsin lamba a cikin cabin yana sa zufa ya gurgunce nan take"
     ],
-    "correctAnswer": "Iska daga waje da ake jan cikin cabin a tsayin hawa jirgi (-50°C) ba ta dauke da danshi kwata-kwata, wanda yake bushewa idan aka dumama",
+    "correctAnswer": "Iska daga waje da ake jan cikin cabin a tsayin hawa jirgi ba ta dauke da danshi kwata-kwata, wanda yake bushewa idan aka dumama",
     "explanation": "A tsayin kafa 35,000, iska na waje tana matukar sanyi kuma ba ta iya daukar danshi; dumama ta zuwa 22°C yana rage danshin dangi na cabin kasa da 10-15%, ya fi bushe fiye da mafi yawancin sahara."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Dial ɗin haɗin banki yana da lambobi 40. Nawa haɗin da za a iya samu ga kulle 3-lamba na yau da kullum?",
     "options": [
-      "Haɗin 64,000 (40 * 40 * 40)",
+      "Haɗin 64,000",
       "Haɗin 120",
       "Haɗin 400",
       "Haɗin 1,600"
     ],
-    "correctAnswer": "Haɗin 64,000 (40 * 40 * 40)",
+    "correctAnswer": "Haɗin 64,000",
     "explanation": "Kowane daga cikin wurare 3 masu zaman kansu yana da zaɓuɓɓuka 40: 40^3 = haɗin 64,000 daban-daban."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Kwamandan jirgin ruwa mai zurfi yana tafiya a karkashin ruwa na tsawon watanni uku ba tare da fitowa sama ba. Ta yaya jiragen ruwa masu nukiliya ke samar da sabuwar iskar oxygen mai sha ga ma'aikata daga ruwan teku?",
     "options": [
-      "Rarrabewar ruwa mara gishiri ta hanyar lantarki tana raba kwayoyin H2O zuwa iskar oxygen da za a iya sha da hydrogen da aka sallama (2 H2O -> 2 H2 + O2)",
+      "Rarrabewar ruwa mara gishiri ta hanyar lantarki tana raba kwayoyin H2O zuwa iskar oxygen da za a iya sha da hydrogen da aka sallama",
       "Suna ɗaukar kwalaben iska da aka matse kawai",
       "Algae na sinadarai yana sha CO2",
       "Suna tace oxygen da ke narkewa a cikin kifi"
     ],
-    "correctAnswer": "Rarrabewar ruwa mara gishiri ta hanyar lantarki tana raba kwayoyin H2O zuwa iskar oxygen da za a iya sha da hydrogen da aka sallama (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Rarrabewar ruwa mara gishiri ta hanyar lantarki tana raba kwayoyin H2O zuwa iskar oxygen da za a iya sha da hydrogen da aka sallama",
     "explanation": "Wutar lantarki daga na'urar nukiliya tana ba da ikon sel na electrolysis, tana fashewa kwayoyin ruwa don samar da iskar oxygen mara iyaka"
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Me yasa tsuntsaye da ke zaune a kan igiyoyin waya ke tsaga kansu da tazarar da kusan daidai suke da juna?",
     "options": [
-      "Saurin gani na mutum (nisa na mutum) yana daidaita son kasancewa cikin taron jama'a da iyakar fili don gujewa tsuntsaye",
+      "Saurin gani na mutum yana daidaita son kasancewa cikin taron jama'a da iyakar fili don gujewa tsuntsaye",
       "Guɗaɗɗen lantarki yana raba gashinsu",
       "Wayoyi suna da katako masu ƙarfin lantarki daidai",
       "Don daidaita nauyin jiki na wayar"
     ],
-    "correctAnswer": "Saurin gani na mutum (nisa na mutum) yana daidaita son kasancewa cikin taron jama'a da iyakar fili don gujewa tsuntsaye",
+    "correctAnswer": "Saurin gani na mutum yana daidaita son kasancewa cikin taron jama'a da iyakar fili don gujewa tsuntsaye",
     "explanation": "Nisa na mutum a cikin halayyar dabbobi yana tabbatar da cewa kowanne tsuntsu yana tsaye a waje da ikon cizo makwabcinsa yayin da yake kiyaye aminci ga kirjin tsuntsaye."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Me yasa kogunan da ke karkashin yanayi suke haɓaka lanƙwasa (meanders) maimakon su kwarara a layi madaidaiciya a kan fili mai santsi?",
     "options": [
-      "Ruwa yana gudu da sauri a kusa da wuyan kogi na waje, yana lalata bankin waje yayinda yake ajiye laka a wuyan ciki mai hankali (helical flow)",
+      "Ruwa yana gudu da sauri a kusa da wuyan kogi na waje, yana lalata bankin waje yayinda yake ajiye laka a wuyan ciki mai hankali",
       "Tushen bishiyoyi suna karkatar da hanyoyin kogin",
       "Girgizar ƙasa suna lanƙwasa kwari na kogi",
       "Kwanukan kifi suna toshe kwararraki madaidaiciya"
     ],
-    "correctAnswer": "Ruwa yana gudu da sauri a kusa da wuyan kogi na waje, yana lalata bankin waje yayinda yake ajiye laka a wuyan ciki mai hankali (helical flow)",
+    "correctAnswer": "Ruwa yana gudu da sauri a kusa da wuyan kogi na waje, yana lalata bankin waje yayinda yake ajiye laka a wuyan ciki mai hankali",
     "explanation": "Secondary helical flow yana haifar da sufuri a fadin kogi: bankin waje yana fuskantar ɓarna na centrifugal (cut bank), yayin da bankin ciki yake tattara laka na point-bar."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Me yasa berayen da ke yawo a cikin cikakkiyar duhu ba sa karo da siririn wayoyin kifi da aka shimfida a cikin daki?",
     "options": [
-      "Suna fitar da sautin ultrasonic mai yawan gaske (20-100 kHz) kuma suna sarrafa ƙaramin jinkirin Doppler echo zuwa hoton sauti na 3D mai ƙuduri sosai",
+      "Suna fitar da sautin ultrasonic mai yawan gaske kuma suna sarrafa ƙaramin jinkirin Doppler echo zuwa hoton sauti na 3D mai ƙuduri sosai",
       "Beraye suna da ido mai hangen dare na infrared",
       "Wayoyin suna dawo da filayen maganadisu",
       "Beraye suna jin iskar da ke zagayawa da gashin jikinsu"
     ],
-    "correctAnswer": "Suna fitar da sautin ultrasonic mai yawan gaske (20-100 kHz) kuma suna sarrafa ƙaramin jinkirin Doppler echo zuwa hoton sauti na 3D mai ƙuduri sosai",
+    "correctAnswer": "Suna fitar da sautin ultrasonic mai yawan gaske kuma suna sarrafa ƙaramin jinkirin Doppler echo zuwa hoton sauti na 3D mai ƙuduri sosai",
     "explanation": "Bugun echolocation na laryngeal suna da tsawon igiyar sauti na millimeter, wanda ke ba ƙwaƙwalwar kunnuwan berayen damar sake gina ƙananan shinge."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "A cikin binciken harbin bindiga, ta yaya masu bincike ke tabbatar da cewa harsasai guda biyu da aka harba sun fito ne daga bututun bindiga ɗaya daidai?",
     "options": [
-      "Alamomin kayan aikin ƙananan ƙwayoyin halitta (ƙasa da ramuka) da aka danna a kan murfin harsashin mai laushi suna daidaita da halaye na musamman na kowane harsashi",
+      "Alamomin kayan aikin ƙananan ƙwayoyin halitta da aka danna a kan murfin harsashin mai laushi suna daidaita da halaye na musamman na kowane harsashi",
       "Harsasai suna da lambobin serial iri ɗaya",
       "Duka harsasai suna da nauyi daidai da sifili gram",
       "Formulan sinadarin biredin harsashi na musamman ne ga kowanne harsashi"
     ],
-    "correctAnswer": "Alamomin kayan aikin ƙananan ƙwayoyin halitta (ƙasa da ramuka) da aka danna a kan murfin harsashin mai laushi suna daidaita da halaye na musamman na kowane harsashi",
+    "correctAnswer": "Alamomin kayan aikin ƙananan ƙwayoyin halitta da aka danna a kan murfin harsashin mai laushi suna daidaita da halaye na musamman na kowane harsashi",
     "explanation": "Rifling broaches suna barin ƙarancin alamun kayan aiki a cikin ƙarfe na bututun bindiga; waɗannan ƙananan ƙurakurai na musamman suna zanawa daidai akan kowanne murfin harsashi."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Me yasa rami na harsashi a cikin gilashin taga yake haifar da zobba masu zagaye masu zagayo a kusa da ramin a gefen fita maimakon gefen shiga?",
     "options": [
-      "Tsunami na bugun jiki yana lanƙwasa gilashin mai laushi zuwa waje cikin ƙarfin tenshe a fuskar baya, yana haifar da fantsaron kuwando mai faɗi (karyewar cone na Hertzian)",
+      "Tsunami na bugun jiki yana lanƙwasa gilashin mai laushi zuwa waje cikin ƙarfin tenshe a fuskar baya, yana haifar da fantsaron kuwando mai faɗi",
       "Gilashin yana narke daga zafin harsashi",
       "Matsin iska yana jan gilashin zuwa ciki",
       "Harsasai suna juyawa kawai a sa'o'i"
     ],
-    "correctAnswer": "Tsunami na bugun jiki yana lanƙwasa gilashin mai laushi zuwa waje cikin ƙarfin tenshe a fuskar baya, yana haifar da fantsaron kuwando mai faɗi (karyewar cone na Hertzian)",
+    "correctAnswer": "Tsunami na bugun jiki yana lanƙwasa gilashin mai laushi zuwa waje cikin ƙarfin tenshe a fuskar baya, yana haifar da fantsaron kuwando mai faɗi",
     "explanation": "Gilashin yana karyewa ƙarƙashin tenshe maimakon matsawa. Bugun jikin yana lanƙwasa fuskar baya cikin tenshe, yana yada karyewar cone da ke fita zuwa waje."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Me yasa injin dizal ke aiki da ingancin fetur na musamman ba tare da buƙatar kowanne bututun wuta a cikin dakunan konewarsa ba?",
     "options": [
-      "Babban rabo na matsa lamba (16:1 zuwa 22:1) yana dumama iskar silinda sama da 550°C, wanda ke sa fetur da aka shigar ya kuwace da kansa nan take",
+      "Babban rabo na matsa lamba yana dumama iskar silinda sama da 550°C, wanda ke sa fetur da aka shigar ya kuwace da kansa nan take",
       "Fetur dizal yana dauke da kwayoyin makamashi masu dauke da radiyo",
       "Piston suna haifar da haramtattun tsananin wutan lantarki",
       "Injinan dizal basu da bawul ɗin fitar da hayaki"
     ],
-    "correctAnswer": "Babban rabo na matsa lamba (16:1 zuwa 22:1) yana dumama iskar silinda sama da 550°C, wanda ke sa fetur da aka shigar ya kuwace da kansa nan take",
+    "correctAnswer": "Babban rabo na matsa lamba yana dumama iskar silinda sama da 550°C, wanda ke sa fetur da aka shigar ya kuwace da kansa nan take",
     "explanation": "Matsa lamba na adiabatic na iska yana ɗaga zafin jiki sama da ƙimar kona kansa na dizal; shigar da fetur kai tsaye yana fara konewa nan take ba tare da kunna wuta na lantarki ba."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Me ya sa kankara mai girma a tekun teku take iyo da kusan kashi 90 na girman ta yana ɓoye a ƙarƙashin layin ruwa?",
     "options": [
-      "Matsakaicin nauyin kankara mai tsafta daga glacier (0.917 g/cm^3) kusan kashi tara bisa goma ne na nauyin ruwan teku mai sanyi (1.025 g/cm^3)",
+      "Matsakaicin nauyin kankara mai tsafta daga glacier kusan kashi tara bisa goma ne na nauyin ruwan teku mai sanyi",
       "Ana jan kankara zuwa kasan teku ta hanyar maganadisu",
       "Ruwan karkashin ruwa yana ja kankara ƙasa",
       "Sama tana tafasa a cikin iska mai sanyi"
     ],
-    "correctAnswer": "Matsakaicin nauyin kankara mai tsafta daga glacier (0.917 g/cm^3) kusan kashi tara bisa goma ne na nauyin ruwan teku mai sanyi (1.025 g/cm^3)",
+    "correctAnswer": "Matsakaicin nauyin kankara mai tsafta daga glacier kusan kashi tara bisa goma ne na nauyin ruwan teku mai sanyi",
     "explanation": "Ka'idar Archimedes: kashi na ɓoyayyen yanki yana daidai da rabo tsakanin nauyin kankara da nauyin ruwan teku (0.917 / 1.025 = ~89.5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Me yasa ma'aikatan jirgin sama ke rage hasken ciki yayin tashin ko saukar dare?",
     "options": [
-      "Don baiwa idanuwan fasinja da ma'aikata damar daidaitawa da duhu (daidaituwar rod na rhodopsin) idan akwai gaggawa wajen fitarwa a duhu",
+      "Don baiwa idanuwan fasinja da ma'aikata damar daidaitawa da duhu idan akwai gaggawa wajen fitarwa a duhu",
       "Don adana ƙarfin batir ɗin jirgin sama",
       "Don taimakawa fasinja su yi barci",
       "Don hana gano jirgin daga tauraron dan adam na ƙasa"
     ],
-    "correctAnswer": "Don baiwa idanuwan fasinja da ma'aikata damar daidaitawa da duhu (daidaituwar rod na rhodopsin) idan akwai gaggawa wajen fitarwa a duhu",
+    "correctAnswer": "Don baiwa idanuwan fasinja da ma'aikata damar daidaitawa da duhu idan akwai gaggawa wajen fitarwa a duhu",
     "explanation": "Daidaituwar duhu na ɗaukar kusan mintuna 20-30; rage hasken cikin jirgi yana tabbatar da ganin dare nan take idan haske ya ƙare yayin hatsarin saukar dare mai sauri."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "A cikin wani kauye mai nisa, mai aski yana aske dukkan maza, kuma sai waɗancan maza ne kawai, waɗanda ba sa aske kansu. To, wa zai aske mai askin?",
     "options": [
-      "Wannan matsala ce da ba za a iya warwarewa ba (Russell's Paradox)",
+      "Wannan matsala ce da ba za a iya warwarewa ba",
       "Mai askin yana aske kansa",
       "Baban gari yana aske shi",
       "Ɗalibinsa yana aske shi"
     ],
-    "correctAnswer": "Wannan matsala ce da ba za a iya warwarewa ba (Russell's Paradox)",
+    "correctAnswer": "Wannan matsala ce da ba za a iya warwarewa ba",
     "explanation": "Idan ya aske kansa, yana karya ƙa'idar ta hanyar aske mutum wanda ke aske kansa. Idan kuma bai yi ba, dole ne ya aske kansa. Asalin magana tana da cin karo da kanta."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Igiyar lif ɗin ta yage a bene na 40. Shin fasinja zai iya tsira daga tashin hankali na ƙarshe ta hanyar tsalle sama daidai lokacin da kabin ya buga bene na ƙasa?",
     "options": [
-      "A'a, gudun tsalle na ɗan adam (2-3 m/s) yana da ƙarancin daidaita gudun haɗarin da ke faɗowa ƙasa (30+ m/s)",
+      "A'a, gudun tsalle na ɗan adam yana da ƙarancin daidaita gudun haɗarin da ke faɗowa ƙasa",
       "Ee, tsalle yana soke momentum gaba ɗaya",
       "Sai dai idan lif ɗin an rufe shi da kumfa",
       "Ee, idan sun yi tsalle a tsaye"
     ],
-    "correctAnswer": "A'a, gudun tsalle na ɗan adam (2-3 m/s) yana da ƙarancin daidaita gudun haɗarin da ke faɗowa ƙasa (30+ m/s)",
+    "correctAnswer": "A'a, gudun tsalle na ɗan adam yana da ƙarancin daidaita gudun haɗarin da ke faɗowa ƙasa",
     "explanation": "Faɗuwar kyauta daga bene na 40 tana hanzarta kabin da fasinja zuwa ~35 m/s. Tsalle sama na 3 m/s yana barin gudun haɗari mai mutuwa na 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Idan ka haskaka fitilar lantarki gaba daga gaban bango na jirgin sama mai tafiya da kashi 99 cikin ɗari na saurin haske, a wane sauri ne hasken zai tafi?",
     "options": [
-      "A saurin haske (c) a cikin dukkanin tsarin tunanin inertial",
+      "A saurin haske a cikin dukkanin tsarin tunanin inertial",
       "A sau 1.99 na saurin haske",
       "A sau 0.99 na saurin haske",
       "A ninka saurin sauti"
     ],
-    "correctAnswer": "A saurin haske (c) a cikin dukkanin tsarin tunanin inertial",
+    "correctAnswer": "A saurin haske a cikin dukkanin tsarin tunanin inertial",
     "explanation": "Ka'idar Musamman ta Einstein ta Dangantakar: saurin haske a cikin sarari mara nauyi c (300,000 km/s) yana da daidaito a dukkanin tsarin tunanin inertial."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Me yasa babban tsarin nukiliya ke haskakawa da hasken shuɗi mai ban mamaki a ƙarƙashin ruwa (radiyan Cherenkov)?",
     "options": [
-      "Ƙwayoyin beta masu caji suna tafiya ta cikin ruwa cikin sauri fiye da saurin yanayin haske a wannan matsakaici (c / 1.33)",
+      "Ƙwayoyin beta masu caji suna tafiya ta cikin ruwa cikin sauri fiye da saurin yanayin haske a wannan matsakaici",
       "Uranium yana fitar da hasken laser mai shuɗi",
       "Ruwa tana zama mai radiyoaktifu kuma tana haskakawa",
       "Garkuwar gubar tana yin wutar lantarki a ƙarƙashin ruwa"
     ],
-    "correctAnswer": "Ƙwayoyin beta masu caji suna tafiya ta cikin ruwa cikin sauri fiye da saurin yanayin haske a wannan matsakaici (c / 1.33)",
+    "correctAnswer": "Ƙwayoyin beta masu caji suna tafiya ta cikin ruwa cikin sauri fiye da saurin yanayin haske a wannan matsakaici",
     "explanation": "A cikin ruwa, haske yana tafiya a saurin 0.75c (~225,000 km/s). Lantarki masu sauri wadanda suka wuce wannan saurin na gida suna haifar da wata girgizar gani mai kama da karar banwo."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Me yasa taurarin dan sama a ciki na Tsarin Sararin Samaniya na Duniya suke shawagi a yanayin rashin nauyi, kodayake ja da baya na Duniya a tsayin su (km 400) kusan kashi 90 cikin 100 ne na nauyin saman duniya?",
     "options": [
-      "Tsarin sararin samaniya da taurarin dan sama suna ci gaba da fadawa kyauta zuwa Duniya yayin da suke tafiya a gefe cikin saurin zagaye (mph 17,500).",
+      "Tsarin sararin samaniya da taurarin dan sama suna ci gaba da fadawa kyauta zuwa Duniya yayin da suke tafiya a gefe cikin saurin zagaye.",
       "Ja da baya na Duniya yana dakatawa a km 100.",
       "Motocin roket suna ci gaba da turawa akasin ja da baya.",
       "Karin kariya na tsarin sararin samaniya yana hana ja da baya."
     ],
-    "correctAnswer": "Tsarin sararin samaniya da taurarin dan sama suna ci gaba da fadawa kyauta zuwa Duniya yayin da suke tafiya a gefe cikin saurin zagaye (mph 17,500).",
+    "correctAnswer": "Tsarin sararin samaniya da taurarin dan sama suna ci gaba da fadawa kyauta zuwa Duniya yayin da suke tafiya a gefe cikin saurin zagaye.",
     "explanation": "Hanzari na tsakiya yayi daidai da hanzarin nauyi na gida (v^2 / R = g). Jirgin sama yana ci gaba da fadawa a kusa da Duniya, yana haifar da kamar rashin nauyi (zero-G)."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya ƙaramin mantis shrimp zai iya bugawa da isasshen saurin fashewa a ƙarƙashin ruwa don karya manyan bangarorin gilashin akwatin kifi?",
     "options": [
-      "Ƙungiyarta ta ninka sauri fiye da harsashin bindiga (10,000 Gs), tana samar da kumfa na cavitation wanda faɗuwarsa ke haifar da mummunan tashin hankali na sauti da zazzabi na 4,000°C",
+      "Ƙungiyarta ta ninka sauri fiye da harsashin bindiga, tana samar da kumfa na cavitation wanda faɗuwarsa ke haifar da mummunan tashin hankali na sauti da zazzabi na 4,000°C",
       "Yana da ƙwayoyin lantarki masu tsoratarwa kamar kifi eel",
       "Yana harba allurai na guba da matsin lamba",
       "Yana yanka gilashi da haƙoran lu'u-lu'u"
     ],
-    "correctAnswer": "Ƙungiyarta ta ninka sauri fiye da harsashin bindiga (10,000 Gs), tana samar da kumfa na cavitation wanda faɗuwarsa ke haifar da mummunan tashin hankali na sauti da zazzabi na 4,000°C",
+    "correctAnswer": "Ƙungiyarta ta ninka sauri fiye da harsashin bindiga, tana samar da kumfa na cavitation wanda faɗuwarsa ke haifar da mummunan tashin hankali na sauti da zazzabi na 4,000°C",
     "explanation": "Kungiyoyin dactyl masu lanƙwashe da aka ɗora a spring suna sakin adadin kuzarin tauri da aka adana a cikin ɗan dakikoki; faɗuwar kumfar vacuum mai cavitation na ruwa yana ƙirƙirar wasu tashin hankali masu lalatawa."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Me yasa cokali mai lanƙwasa idan an sanya gefenta ƙarƙashin layin ruwa mai laushi daga famfo ke jan cikin ruwan sosai maimakon a turarashi?",
     "options": [
-      "Ruwa na manne wa saman da ke kumbura, kuma ruwan da aka karkatar yana ƙirƙirar wurin ƙarancin lamba wanda ke jan cokali (tasirin Coandă)",
+      "Ruwa na manne wa saman da ke kumbura, kuma ruwan da aka karkatar yana ƙirƙirar wurin ƙarancin lamba wanda ke jan cokali",
       "Ruwa na jan ƙarfe mara tsatsa",
       "Ƙarfin saman yana turawa cokali",
       "Matsin iska yana turawa ruwa"
     ],
-    "correctAnswer": "Ruwa na manne wa saman da ke kumbura, kuma ruwan da aka karkatar yana ƙirƙirar wurin ƙarancin lamba wanda ke jan cokali (tasirin Coandă)",
+    "correctAnswer": "Ruwa na manne wa saman da ke kumbura, kuma ruwan da aka karkatar yana ƙirƙirar wurin ƙarancin lamba wanda ke jan cokali",
     "explanation": "Tasirin Coandă yana bayyana mannewar ruwa ga saman lanƙwasacce; ta Dokar Na uku ta Newton, karkatar da ruwa zuwa waje yana haifar da ƙarfin daidai zuwa ciki a kan cokali."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Me yasa kwallon baseball na mai jefa kwallo ke juyawa kwatsam a tsaye a cikin iska idan aka jefa ta da babban juyi sama ko gefe?",
     "options": [
-      "Iska tana tafiya da sauri fiye da bangaren da ke juyawa a cikin hanyar tafiya, wanda ke rage matsi kuma yana haifar da karfin iska na gefe (tasirin Magnus)",
+      "Iska tana tafiya da sauri fiye da bangaren da ke juyawa a cikin hanyar tafiya, wanda ke rage matsi kuma yana haifar da karfin iska na gefe",
       "Fingocin mai jefa kwallo suna shafawa kwallon",
       "Iskar da ke tashi tana biye da ɗinki",
       "Ƙarfin nauyin ƙasa yana lanƙwasa kwallon gefe"
     ],
-    "correctAnswer": "Iska tana tafiya da sauri fiye da bangaren da ke juyawa a cikin hanyar tafiya, wanda ke rage matsi kuma yana haifar da karfin iska na gefe (tasirin Magnus)",
+    "correctAnswer": "Iska tana tafiya da sauri fiye da bangaren da ke juyawa a cikin hanyar tafiya, wanda ke rage matsi kuma yana haifar da karfin iska na gefe",
     "explanation": "Tasirin Magnus: saman da ke juyawa yana jan siririn layin iska, yana hanzarta kwararar iska a gefe guda kuma yana ragewa a ɗayan, yana haifar da rashin daidaiton matsi na gefe."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa gaurayawar garin masara da ruwa (Oobleck) ke aiki kamar ruwa mai laushi idan an motsa shi a hankali, amma ya koma saman dutse lokacin da aka buga shi da murfi?",
     "options": [
-      "Karfi mai girma na gogayya yana tilasta garin masara ya makale a juna cikin tsarin crystalline mai tsauri (ruwan dilatant mai kauri da gogayya)",
+      "Karfi mai girma na gogayya yana tilasta garin masara ya makale a juna cikin tsarin crystalline mai tsauri",
       "Ruwa yana bushewa nan take a ƙarƙashin matsa lamba",
       "Gogayya tana dumama garin masara ya zama liƙa",
       "Ƙwayoyin iska suna faɗaɗa a ƙarƙashin bugun"
     ],
-    "correctAnswer": "Karfi mai girma na gogayya yana tilasta garin masara ya makale a juna cikin tsarin crystalline mai tsauri (ruwan dilatant mai kauri da gogayya)",
+    "correctAnswer": "Karfi mai girma na gogayya yana tilasta garin masara ya makale a juna cikin tsarin crystalline mai tsauri",
     "explanation": "A cikin ruwan dilatant marar-Newton, saurin matsa lamba mai girma yana tilasta fitar da ruwan dake shimfiɗa tsakanin ƙananan barbashi da ke shawagi, wanda ke haifar da makalewar barbashi na zahiri."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Me yasa bututun siphon na roba mai sassauci na yau da kullum ke ci gaba da canja ruwa sama da shinge mai tsayi ko a cikin dakin vakum da aka fitar da iska?",
     "options": [
-      "Hadin gwiwar kwayoyin ruwa (ƙarfi mai jure ruwa) yana jan ruwan sama a cikin bututun kamar sarkar da ke motsi ci gaba",
+      "Hadin gwiwar kwayoyin ruwa yana jan ruwan sama a cikin bututun kamar sarkar da ke motsi ci gaba",
       "Matsi na iska yana tura ruwan sama",
       "Ƙarfi nauyi yana jan ma'ajiyar kasa",
       "Aiki na capillary shi kadai ne ke motsa siphon"
     ],
-    "correctAnswer": "Hadin gwiwar kwayoyin ruwa (ƙarfi mai jure ruwa) yana jan ruwan sama a cikin bututun kamar sarkar da ke motsi ci gaba",
+    "correctAnswer": "Hadin gwiwar kwayoyin ruwa yana jan ruwan sama a cikin bututun kamar sarkar da ke motsi ci gaba",
     "explanation": "Duk da yake matsi na iska yana taimaka wa siphons a iska, gwaje-gwaje sun tabbatar cewa siphons na aiki a cikin babban vakum ta hanyar haɗin ruwa da rashin daidaiton nauyi."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa shakar iskar sulfur hexafluoride mai nauyi (SF6) ke sa muryar mutum ta yi sauti mai zurfi sosai, kamar baritone, kuma mai kama da aljannu?",
     "options": [
-      "Sauti yana tafiya a hankali sosai a cikin iskar SF6 mai nauyi (kimanin 150 m/s), wanda ke sauya muryar resonant cikin zurfin bass",
+      "Sauti yana tafiya a hankali sosai a cikin iskar SF6 mai nauyi, wanda ke sauya muryar resonant cikin zurfin bass",
       "SF6 yana shafar igiyar murya ta yadda take a buɗe",
       "SF6 yana sanyaya larynx har zuwa matakin kankara",
       "SF6 yana dauke da enzymes masu rage sauti"
     ],
-    "correctAnswer": "Sauti yana tafiya a hankali sosai a cikin iskar SF6 mai nauyi (kimanin 150 m/s), wanda ke sauya muryar resonant cikin zurfin bass",
+    "correctAnswer": "Sauti yana tafiya a hankali sosai a cikin iskar SF6 mai nauyi, wanda ke sauya muryar resonant cikin zurfin bass",
     "explanation": "SF6 ya fi iska nauyi sau biyar; raguwar saurin sauti yana matsa tsawon igiyar sauti, yana rage sauyin mitoci na resonant fiye da octave ɗaya."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Wanne yanayin thermodynamic na musamman ne ke ba ruwa mai tsarki damar kasancewa a lokaci guda a cikin daidaiton jiki a matsayin kankara mai ƙarfi, ruwa mai ruwa, da tururin ruwa a cikin gilashi ɗaya?",
     "options": [
-      "Mahimmancin Triple na ruwa (0.01°C a 611.65 Pa)",
+      "Mahimmancin Triple na ruwa",
       "Mahimmancin Critical na ruwa",
       "Zazzabin sifili na cikakke",
       "Matsakaicin Leidenfrost"
     ],
-    "correctAnswer": "Mahimmancin Triple na ruwa (0.01°C a 611.65 Pa)",
+    "correctAnswer": "Mahimmancin Triple na ruwa",
     "explanation": "Ta hanyar ƙa'idar matakin Gibbs, ana iya samun matakai uku na wani sinadari mai tsabta a cikin daidaito daidai a sifili darajan 'yanci: 273.16 K da 0.006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Me yasa niƙa kyankyaso na wintergreen Lifesaver ko ƙwayar sukari mai bushe da pliyar a cikakken duhu ke haifar da haske mai ƙayatarwa na shuɗi-da-kore?",
     "options": [
-      "Karyewar ƙwayoyin da ba su da daidaito yana raba caji na lantarki wanda ke ionize nitrogen a cikin iska, yana haifar da hasken fluorescence (triboluminescence)",
+      "Karyewar ƙwayoyin da ba su da daidaito yana raba caji na lantarki wanda ke ionize nitrogen a cikin iska, yana haifar da hasken fluorescence",
       "Girgiza yana kunna ƙaramin fashewar sukari",
       "Pliyaren suna haifar da tsananin wutar lantarki daga induction na tsaye",
       "Sukari yana komawa phosphorus mai radiation"
     ],
-    "correctAnswer": "Karyewar ƙwayoyin da ba su da daidaito yana raba caji na lantarki wanda ke ionize nitrogen a cikin iska, yana haifar da hasken fluorescence (triboluminescence)",
+    "correctAnswer": "Karyewar ƙwayoyin da ba su da daidaito yana raba caji na lantarki wanda ke ionize nitrogen a cikin iska, yana haifar da hasken fluorescence",
     "explanation": "Triboluminescence yana faruwa lokacin da fashewar injiniya ta yanke faranti na ƙwayoyin da ba su da daidaito, yana haifar da manyan ƙarar wutar lantarki waɗanda ke sakin kamar ƙaramin walƙiya, suna tayar da fitar da nitrogen."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa Albert Einstein ya lashe Kyautar Nobel a fannin Physics ta shekarar 1921 don bayyana Tasirin Hasken Lantarki maimakon don shahararren Ka'idar Dangantaka?",
     "options": [
-      "Ya tabbatar da cewa haske yana isar da makamashi a cikin fakitin quantized da aka riga aka ware (photons), wanda ya kaddamar da kimiyyar quantum ta zamani",
+      "Ya tabbatar da cewa haske yana isar da makamashi a cikin fakitin quantized da aka riga aka ware, wanda ya kaddamar da kimiyyar quantum ta zamani",
       "Kwamitin Nobel sun yi tunanin Dangantaka wani kallo ne kawai",
       "Tasirin Hasken Lantarki ya haifar da bama-bamai na atomic",
       "Dangantaka ta riga ta ci nasara a baya"
     ],
-    "correctAnswer": "Ya tabbatar da cewa haske yana isar da makamashi a cikin fakitin quantized da aka riga aka ware (photons), wanda ya kaddamar da kimiyyar quantum ta zamani",
+    "correctAnswer": "Ya tabbatar da cewa haske yana isar da makamashi a cikin fakitin quantized da aka riga aka ware, wanda ya kaddamar da kimiyyar quantum ta zamani",
     "explanation": "Einstein ya nuna cewa sakin electron na dogara ne da yawan photon da ke faruwa (E = hf), ba karfin raƙuman ruwa ba, wanda ya kafa duality na raƙuman ruwa-da-particle."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Dalilin da yasa Ka'idojin Rashin Tabbas na Werner Heisenberg ke cewa ba za ka taɓa sanin duka madaidaicin matsayi da madaidaicin motsi na ƙwayar ƙarama ba a lokaci guda ba shi ne?",
     "options": [
-      "Matsayi da motsi su ne canje-canje masu haɗi na Fourier da ake sarrafa su ta hanyar masu aiki na quantum da ba sa haɗawa (Delta x * Delta p >= h-bar / 2)",
+      "Matsayi da motsi su ne canje-canje masu haɗi na Fourier da ake sarrafa su ta hanyar masu aiki na quantum da ba sa haɗawa",
       "Ba a gina mikroskop ba tukuna da kaifi isasshe",
       "Hasken zafi yana tura ƙwayar mai nisa",
       "Kwayoyin ƙarami suna lalata kayan aunawa"
     ],
-    "correctAnswer": "Matsayi da motsi su ne canje-canje masu haɗi na Fourier da ake sarrafa su ta hanyar masu aiki na quantum da ba sa haɗawa (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Matsayi da motsi su ne canje-canje masu haɗi na Fourier da ake sarrafa su ta hanyar masu aiki na quantum da ba sa haɗawa",
     "explanation": "Ka'idar rashin tabbas ba iyaka ce ga kayan aunawa ba, amma wata dabi'ar raƙuman ruwa ta zahiri na abu ce: guntuwar raƙuman ruwa da aka tanadar tana ɗauke da faɗin tsararren tsawon raƙuman ruwa."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa saman dare yake duhu maimakon ya yi haske kamar fuskar Rana, duk da cewa akwai taurari tiriliyan a kowane bangare (Matsalar Olbers)?",
     "options": [
-      "Duniya tana da shekaru iyakantacce (biliyan 13.8) kuma tana fadada, tana ja haske da kuma iyakance hangen nesa da za a iya gani",
+      "Duniya tana da shekaru iyakantacce kuma tana fadada, tana ja haske da kuma iyakance hangen nesa da za a iya gani",
       "Gurbataccen ƙura yana toshe kashi 100 na hasken taurari",
       "Taurari suna haskakawa ne kawai a lokacin rana",
       "Kayan duhu yana sha duk wani haske mai nisa"
     ],
-    "correctAnswer": "Duniya tana da shekaru iyakantacce (biliyan 13.8) kuma tana fadada, tana ja haske da kuma iyakance hangen nesa da za a iya gani",
+    "correctAnswer": "Duniya tana da shekaru iyakantacce kuma tana fadada, tana ja haske da kuma iyakance hangen nesa da za a iya gani",
     "explanation": "Idan duniya ta daina motsi, tana da shekaru marasa iyaka, kuma ba ta da iyaka, kowace layin hangen nesa zai tsaya a kan tauraro. Ƙarfin shekaru da ja hasken sararin samaniya suna warware wannan matsala."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Me yasa fuskar Wata ɗaya kawai ke fuskantar Ƙasa koyaushe, tana barin gefen nesa a ɓoye daga masu kallo na duniya?",
     "options": [
-      "Ƙarfafan juyawar nauyi ya ɓatar da ƙarfin juyawa har sai lokacin juyawar Wata ya yi daidai da lokacin zagayowarsa (rufe da nauyi)",
+      "Ƙarfafan juyawar nauyi ya ɓatar da ƙarfin juyawa har sai lokacin juyawar Wata ya yi daidai da lokacin zagayowarsa",
       "Gefen nesa yana da nauyi sosai don juyawa",
       "Tutar ƙarfe ta Ƙasa ta riƙe Wata",
       "Wata ba ya juyawa a kan axinsa gaba ɗaya"
     ],
-    "correctAnswer": "Ƙarfafan juyawar nauyi ya ɓatar da ƙarfin juyawa har sai lokacin juyawar Wata ya yi daidai da lokacin zagayowarsa (rufe da nauyi)",
+    "correctAnswer": "Ƙarfafan juyawar nauyi ya ɓatar da ƙarfin juyawa har sai lokacin juyawar Wata ya yi daidai da lokacin zagayowarsa",
     "explanation": "Ƙauruwan ruwa na Ƙasa sun yi tasiri ta hanyar jawo nauyi kan Wata tsawon biliyoyin shekaru, suna rage juyawarsa har lokacin zagayowarsa ya yi daidai da juyawar axinsa (1:1 daidaituwa)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa Aerogel (hayaki mai daskarewa)—wanda ya ƙunshi fiye da kashi 99 cikin ɗari na iska marar komai—ke iya kare fata daga wutar kai tsaye ta blowtorch ba tare da yin zafi ba?",
     "options": [
-      "Cibiyar rami mai ƙananan silica da ke da manyan lanƙwasawa tana hana watsar da zafi, yayin da diamita na ramukan (20 nm) suka fi gajarta fiye da tsawon tafiyar iska (tasirin Knudsen).",
+      "Cibiyar rami mai ƙananan silica da ke da manyan lanƙwasawa tana hana watsar da zafi, yayin da diamita na ramukan suka fi gajarta fiye da tsawon tafiyar iska.",
       "Aerogel an yi shi ne da kankara mai ƙarfi.",
       "Blowtorch yana yin gangara daga aerogel.",
       "Iska a cikin aerogel tana juya zuwa ruwan helium."
     ],
-    "correctAnswer": "Cibiyar rami mai ƙananan silica da ke da manyan lanƙwasawa tana hana watsar da zafi, yayin da diamita na ramukan (20 nm) suka fi gajarta fiye da tsawon tafiyar iska (tasirin Knudsen).",
+    "correctAnswer": "Cibiyar rami mai ƙananan silica da ke da manyan lanƙwasawa tana hana watsar da zafi, yayin da diamita na ramukan suka fi gajarta fiye da tsawon tafiyar iska.",
     "explanation": "Tasirin Knudsen: ƙwayoyin gas a cikin ramuka masu 20-nm suna karo da bangarorin ramin maimakon junansu, wanda ke hana dukkan nau'in watsar da zafi ta gas."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Me yasa One-Time Pad (Vernam cipher) aka tabbatar da lissafi cewa ba za a iya karya shi ba kashi 100 cikin ɗari ko da ga abokin gaba mai ƙarfin kwamfuta marar iyaka?",
     "options": [
-      "Lokacin amfani da mabuɗin gaske na bazuwar da tsawon sa ya yi daidai da rubutun da ake so a sirrinsa kuma an yi amfani da shi sau ɗaya kawai, rubutun sirri baya bayyana wani bayani na Shannon (sirri cikakke)",
+      "Lokacin amfani da mabuɗin gaske na bazuwar da tsawon sa ya yi daidai da rubutun da ake so a sirrinsa kuma an yi amfani da shi sau ɗaya kawai, rubutun sirri baya bayyana wani bayani na Shannon",
       "Ana rubuta mabuɗin cikin tawada na quantum",
       "Lambar tana lalata kwamfutoci",
       "Yana amfani da lambobin farko masu girma fiye da duniya"
     ],
-    "correctAnswer": "Lokacin amfani da mabuɗin gaske na bazuwar da tsawon sa ya yi daidai da rubutun da ake so a sirrinsa kuma an yi amfani da shi sau ɗaya kawai, rubutun sirri baya bayyana wani bayani na Shannon (sirri cikakke)",
+    "correctAnswer": "Lokacin amfani da mabuɗin gaske na bazuwar da tsawon sa ya yi daidai da rubutun da ake so a sirrinsa kuma an yi amfani da shi sau ɗaya kawai, rubutun sirri baya bayyana wani bayani na Shannon",
     "explanation": "Claude Shannon ya tabbatar da sirrin bayanan-lissafi: H(M | C) = H(M). Domin kowace rubutun bayani da tsawon daidai tana da yiwuwar daidai, gwajin tashin hankali yana samar da duk rubutun yiwuwar da ake da shi."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "A cikin ilimin yiwuwar, me ya sa ake bukatar mutane 23 kawai a cikin ɗaki don samun yuwuwar sama da kashi 50 cikin ɗari cewa mutane biyu za su yi daidai da ranar haihuwarsu (Abin Mamaki na Haihuwa)?",
     "options": [
-      "Ana kwatanta ma'auratan mutane (ma'aurata 253 daban-daban) maimakon kwatanta mutane guda da wani ranar guda",
+      "Ana kwatanta ma'auratan mutane maimakon kwatanta mutane guda da wani ranar guda",
       "Shekaru masu tsalle suna da kwanaki 366",
       "Yawancin mutane ana haihuwa a lokacin rani",
       "Mutane suna manta da ainihin ranar haihuwarsu"
     ],
-    "correctAnswer": "Ana kwatanta ma'auratan mutane (ma'aurata 253 daban-daban) maimakon kwatanta mutane guda da wani ranar guda",
+    "correctAnswer": "Ana kwatanta ma'auratan mutane maimakon kwatanta mutane guda da wani ranar guda",
     "explanation": "Tare da mutane 23, yawan haɗin ma'aurata daban-daban shine 23*22/2 = 253. Yiwuwar kariya ta rashin samun daidaito ta sauka kasa da 0.5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "A cikin Matsalar Kyakkyawar Barci, an sanya Kyakkyawa a barci kuma an farke ta a ranar Litinin (kuma har ranar Talata idan tsabar kudi ta nuna Guda, tare da share tunaninta). Bayan farkewa, menene tunanin kanta na yiwuwar cewa tsabar kudin ta nuna Guda?",
     "options": [
-      "'Masu Rabin' suna cewa yiwuwar farko har yanzu ita ce 1/2, yayin da 'Masu Uku' ke cewa tana cikin ɗaya daga cikin abubuwan farkewa guda 3 da suka yi yiwuwar daidai (1/3).",
+      "'Masu Rabin' suna cewa yiwuwar farko har yanzu ita ce 1/2, yayin da 'Masu Uku' ke cewa tana cikin ɗaya daga cikin abubuwan farkewa guda 3 da suka yi yiwuwar daidai.",
       "Ta kirga daidai 3/4",
       "Yiwuwar ta ta ragu zuwa sifili",
       "Ana hana jefa tsabar kudi"
     ],
-    "correctAnswer": "'Masu Rabin' suna cewa yiwuwar farko har yanzu ita ce 1/2, yayin da 'Masu Uku' ke cewa tana cikin ɗaya daga cikin abubuwan farkewa guda 3 da suka yi yiwuwar daidai (1/3).",
+    "correctAnswer": "'Masu Rabin' suna cewa yiwuwar farko har yanzu ita ce 1/2, yayin da 'Masu Uku' ke cewa tana cikin ɗaya daga cikin abubuwan farkewa guda 3 da suka yi yiwuwar daidai.",
     "explanation": "Masu Uku sun nuna cewa akwai yanayi guda uku na farkewa da ba a iya bambancewa (Litinin/Guda, Litinin/Guda baya, Talata/Guda baya), wanda ke sa Guda ya zama 1/3. Masu Rabin suna cewa ba a samu wani sabon shaida mai mahimmanci ba."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "A cikin Matsalar Ratayuwar Ba Zata ba, alkali ya yanke wa ɗan gidan yari hukuncin ratayawa a ranar aiki da rana, amma ya yi alkawarin cewa ranar zai zama mamaki kwata-kwata. Me ya sa amfani da tunanin baya ya kasa ceton ɗan gidan yari?",
     "options": [
-      "Mamaki wani yanayi ne na ilimi; shaidar ɗan gidan yari ta rashin yiwuwar hakan faruwa yana sa Juma'a (ko kowace rana) ta zama mamaki na gaske",
+      "Mamaki wani yanayi ne na ilimi; shaidar ɗan gidan yari ta rashin yiwuwar hakan faruwa yana sa Juma'a ta zama mamaki na gaske",
       "Alkali ya soke hukuncin kisa",
       "Gidan yari yana da kwanaki 3 kacal",
       "Yan gidan yari ba za su iya tunani a sarari ba"
     ],
-    "correctAnswer": "Mamaki wani yanayi ne na ilimi; shaidar ɗan gidan yari ta rashin yiwuwar hakan faruwa yana sa Juma'a (ko kowace rana) ta zama mamaki na gaske",
+    "correctAnswer": "Mamaki wani yanayi ne na ilimi; shaidar ɗan gidan yari ta rashin yiwuwar hakan faruwa yana sa Juma'a ta zama mamaki na gaske",
     "explanation": "Ɗan gidan yari ya gano cewa ba zai iya faruwa a Juma'a ba, sannan Alhamis, da sauransu, har ya kai ga karshe cewa ba zai yiwu ba. Lokacin da aka rataye shi a Laraba, ya kasance cikin mamaki sosai, wanda ya tabbatar da hukuncin alkalin."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "A cikin Aikin Zaɓen Wason, me ya sa fiye da kashi 80 cikin 100 na mutane ke kasa gwada ƙa'idar 'Idan kati yana nuna sauti a gefe ɗaya, dole ne ya nuna lamba mai ma'ana a ɗayan gefe' tare da katuna [A, K, 4, 7]?",
     "options": [
-      "Son tabbaci: mutane suna juya kati '4' don tabbatar da ƙa'idar maimakon juya '7' don ƙoƙarin ƙaryata ta (modus tollens)",
+      "Son tabbaci: mutane suna juya kati '4' don tabbatar da ƙa'idar maimakon juya '7' don ƙoƙarin ƙaryata ta",
       "Mutane suna rikita haruffa da lambobi",
       "Katuna suna da baya fanko",
       "Lambobi masu ma'ana suna sa'a"
     ],
-    "correctAnswer": "Son tabbaci: mutane suna juya kati '4' don tabbatar da ƙa'idar maimakon juya '7' don ƙoƙarin ƙaryata ta (modus tollens)",
+    "correctAnswer": "Son tabbaci: mutane suna juya kati '4' don tabbatar da ƙa'idar maimakon juya '7' don ƙoƙarin ƙaryata ta",
     "explanation": "Ƙa'idar ita ce P -> Q. Don gwada ta, dole ne a duba P (kati 'A') ba -Q (kati '7') ba. Juya '4' (Q) yana aikata tabbatar da sakamakon kuma baya iya ƙaryata ƙa'idar."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa marasa lafiya da Kurawar Fuska (Blindsight) za su iya nuna hasken da ke motsi a cikin ɗaki daidai yayin da suke cewa suna ganin cikakken duhu?",
     "options": [
-      "Hanyoyin gani na ƙasan kwakwalwa (superior colliculus) suna sarrafa wurin sarari ba tare da samun hankalin kwakwalwar gani ta farko (V1) ba",
+      "Hanyoyin gani na ƙasan kwakwalwa suna sarrafa wurin sarari ba tare da samun hankalin kwakwalwar gani ta farko ba",
       "Haske yana wucewa ta fata a goshi",
       "Marasa lafiya suna jin photons na vibrating",
       "Ƙwaƙwalwa tana sake ƙirƙirar hasken"
     ],
-    "correctAnswer": "Hanyoyin gani na ƙasan kwakwalwa (superior colliculus) suna sarrafa wurin sarari ba tare da samun hankalin kwakwalwar gani ta farko (V1) ba",
+    "correctAnswer": "Hanyoyin gani na ƙasan kwakwalwa suna sarrafa wurin sarari ba tare da samun hankalin kwakwalwar gani ta farko ba",
     "explanation": "Raunin V1 yana rushe wayewar ganin da hankalin kai, amma tsohuwar hanyar retinotectal tana kauce wa V1 kai tsaye zuwa tsakiyar kwakwalwa, yana ba da damar motsi ba tare da hankalin kai ba."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "A cikin Gwajin Zaɓin-Jinkirin John Archibald Wheeler, ta yaya zaɓin yadda za a auna photon a yanzu ke bayyana yana shafar tarihin sa da shekaru biliyoyi da suka gabata?",
     "options": [
-      "Photon ba ya samun tabbataccen tarihin baya (hanyar igiya ko kwayar zarra) sai an zaɓi ƙarshe na tsarin aunawa manyan abubuwa",
+      "Photon ba ya samun tabbataccen tarihin baya sai an zaɓi ƙarshe na tsarin aunawa manyan abubuwa",
       "Photon yana tafiya baya ta cikin lokaci a zahiri",
       "Masu gano abubuwan gaba suna fitar da igiyoyin tachyon",
       "Lenses na ajiye photons a cikin rijiyoyin kristal"
     ],
-    "correctAnswer": "Photon ba ya samun tabbataccen tarihin baya (hanyar igiya ko kwayar zarra) sai an zaɓi ƙarshe na tsarin aunawa manyan abubuwa",
+    "correctAnswer": "Photon ba ya samun tabbataccen tarihin baya sai an zaɓi ƙarshe na tsarin aunawa manyan abubuwa",
     "explanation": "Wheeler ya nuna cewa photons daga quasars masu nisa da aka lanƙwasa ta hanyar lakaƙan nauyi suna ci gaba da kasancewa cikin haɗin hanyoyi har sai mai binciken taurari ya zaɓi ko zai saka beam splitter a yau."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Me yasa juriya ta Hall a cikin Tasirin Hall na Quantum take daidai da tsauraran ƙididdiga zuwa madaidaitan matakai na h / (n * e^2)?",
     "options": [
-      "Abubuwan da ba sa canzawa na topological (lambobin Chern) suna kare tashoshin wucewar ƙarshen chiral daga duk wasu tarkace da kurakuran ƙira",
+      "Abubuwan da ba sa canzawa na topological suna kare tashoshin wucewar ƙarshen chiral daga duk wasu tarkace da kurakuran ƙira",
       "Dakunan gwaje-gwaje suna daidaita kayan aiki zuwa madaidaitan ƙididdiga",
       "Voltmeter suna zagaye lambobi ta atomatik",
       "Nitrogen mai ruwa yana daskare lahani na jan karfe"
     ],
-    "correctAnswer": "Abubuwan da ba sa canzawa na topological (lambobin Chern) suna kare tashoshin wucewar ƙarshen chiral daga duk wasu tarkace da kurakuran ƙira",
+    "correctAnswer": "Abubuwan da ba sa canzawa na topological suna kare tashoshin wucewar ƙarshen chiral daga duk wasu tarkace da kurakuran ƙira",
     "explanation": "Thouless, Kohmoto, Nightingale, da den Nijs (TKNN) sun nuna cewa jigilar Hall tana daidai da lambar Chern ta farko, wani adadi na topological da ba ya shan rauni daga karkatattu da tashin hankali."
   },
   {
@@ -10457,7 +10457,7 @@
     "question": "Ta yaya ci-gaba na al'umma zai iya fitar da makamashi mai tsabta daga rami mai juyawa na Kerr (Tsarin Penrose) a hankali?",
     "options": [
       "Ta hanyar jefa abu cikin ergosphere wanda ya rabu, yana tura makamashi mara kyau cikin ramin yayin da wani ɓangaren ya kubuta da karin makamashi",
-      "Ta hanyar huda bututun geothermal cikin iyakar abubuwan da ba su dawo ba (event horizon)",
+      "Ta hanyar huda bututun geothermal cikin iyakar abubuwan da ba su dawo ba",
       "Ta hanyar haskaka manyan madubai don jefa nauyi",
       "Ta hanyar ja ramin baƙar fata kusa da tauraro"
     ],
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "A cikin Matsalar Rashin Daidaiton Baryon, me ya sa duniyarmu ta fi cike da abubuwa maimakon daidaitattun kashi-kashi na abubuwa da abubuwan antimatter?",
     "options": [
-      "Sharuddan Sakharov: Keta CP, keta adadin baryon, da fita daga daidaiton zafin jiki sun fi son ƙananan yawa na abubuwa (1 cikin biliyan)",
+      "Sharuddan Sakharov: Keta CP, keta adadin baryon, da fita daga daidaiton zafin jiki sun fi son ƙananan yawa na abubuwa",
       "Antimatter yana da ƙwayar nauyi mara kyau kuma ya fado",
       "Antimatter ta ɓaci ta hanyar rami baki",
       "Antimatter ba ta taɓa wanzuwa ba"
     ],
-    "correctAnswer": "Sharuddan Sakharov: Keta CP, keta adadin baryon, da fita daga daidaiton zafin jiki sun fi son ƙananan yawa na abubuwa (1 cikin biliyan)",
+    "correctAnswer": "Sharuddan Sakharov: Keta CP, keta adadin baryon, da fita daga daidaiton zafin jiki sun fi son ƙananan yawa na abubuwa",
     "explanation": "A lokacin farkon baryogenesis, don kowane kwayar antimatter miliyan 1,000,000,000 da suka ɓace tare da abubuwa, kwayoyin abubuwa miliyan 1,000,000,001 sun samuwa, suna barin ragowar abubuwa da ke samar da tauraronmu."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Me yasa hasken huhu na kimiyar taurari mai nuna kai tsaye zuwa Duniya ke bayyana har zuwa sau 1,000 mafi haske fiye da huhu iri ɗaya da ke nuna baya?",
     "options": [
-      "Canjin Lorentz yana mayar da fitarwar photon cikin kunkuntar kwafin gaba da kuma inganta sauyawar launi (Doppler boosting)",
+      "Canjin Lorentz yana mayar da fitarwar photon cikin kunkuntar kwafin gaba da kuma inganta sauyawar launi",
       "Huhun da ke zuwa yana kona hydrogen mai tsabta",
       "Huhun da ke dawowa yana shiga cikin nebula mai duhu",
       "Gravitiy yana ƙara hasken kwafin da ke zuwa"
     ],
-    "correctAnswer": "Canjin Lorentz yana mayar da fitarwar photon cikin kunkuntar kwafin gaba da kuma inganta sauyawar launi (Doppler boosting)",
+    "correctAnswer": "Canjin Lorentz yana mayar da fitarwar photon cikin kunkuntar kwafin gaba da kuma inganta sauyawar launi",
     "explanation": "Sakamakon rashin daidaiton relativistik da Doppler shift, matakin hasken da aka lura da shi yana daidaita kamar S_obs = S_0 * delta^(3 + alpha), yana ƙara fitarwar haske zuwa ga mai ganewa yayin da yake rage hasken huhun da ke tafe."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya ruwan distille mai tsarki sosai zai iya kasancewa cikin ruwa a -10°C ko -15°C ba tare da daskarewa ba (Supercooling)?",
     "options": [
-      "Ruwa na bukatar ƙwayar nucleation mai ƙanƙanta (ƙura ko ƙwayar kankara) don kunna canjin yanayin lattice na kristal",
+      "Ruwa na bukatar ƙwayar nucleation mai ƙanƙanta don kunna canjin yanayin lattice na kristal",
       "Ruwan distille baya da atoms na hydrogen",
       "Sanyi mai tsanani yana mayar da ruwa ya zama ruwa nauyi",
       "Ruwan tsarki yana da ƙarancin daskarewa sifili"
     ],
-    "correctAnswer": "Ruwa na bukatar ƙwayar nucleation mai ƙanƙanta (ƙura ko ƙwayar kankara) don kunna canjin yanayin lattice na kristal",
+    "correctAnswer": "Ruwa na bukatar ƙwayar nucleation mai ƙanƙanta don kunna canjin yanayin lattice na kristal",
     "explanation": "Daskarewa shine canjin yanayin mataki na farko wanda ke bukatar radius na nucleation mai mahimmanci don shawo kan hukuncin makamashi na saman. Ba tare da datti ba, nucleation na homogeneous yana faruwa ne kawai a kasa -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya thermocouple ke samar da ƙarfin lantarki lokacin da aka haɗa wayoyi biyu na ƙarfe daban-daban tare da haɗin su ajiye a yanayin zafin jiki daban-daban (Tasirin Seebeck)?",
     "options": [
-      "Masu ɗaukar caji (electrons ko ramuka) suna bazuwa daga haɗin mai zafi zuwa haɗin mai sanyi, suna haifar da bambancin ƙarfin lantarki na thermo",
+      "Masu ɗaukar caji suna bazuwa daga haɗin mai zafi zuwa haɗin mai sanyi, suna haifar da bambancin ƙarfin lantarki na thermo",
       "Zafi yana narkar da tagulla cikin ruwan batir",
       "Karfe mai sanyi yana haifar da gogayya mai tsayi",
       "Faɗaɗa zafi yana matse lantarki"
     ],
-    "correctAnswer": "Masu ɗaukar caji (electrons ko ramuka) suna bazuwa daga haɗin mai zafi zuwa haɗin mai sanyi, suna haifar da bambancin ƙarfin lantarki na thermo",
+    "correctAnswer": "Masu ɗaukar caji suna bazuwa daga haɗin mai zafi zuwa haɗin mai sanyi, suna haifar da bambancin ƙarfin lantarki na thermo",
     "explanation": "Thomas Johann Seebeck ya gano cewa bambancin zafin jiki nabla T yana motsa yaduwar daukacin zafi, yana haifar da filin lantarki E = -S * nabla T, inda S shine coefficient na Seebeck na kayan."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Me yasa superconductar zafi mai yawa da aka sanya a saman madubin dindindin baya kawai jure shi, amma yana ci gaba da kasancewa daidaitacce a sararin sama a kowanne matsayi (Flux Pinning)?",
     "options": [
-      "Layukan filin maganadisu suna shiga ta cikin ƙananan tashoshin lahani (vortices) a cikin superconductors na Nau'i-II, suna tsayar da layukan flux maganadisu a wurin su",
+      "Layukan filin maganadisu suna shiga ta cikin ƙananan tashoshin lahani a cikin superconductors na Nau'i-II, suna tsayar da layukan flux maganadisu a wurin su",
       "Cajin lantarki na tsaye yana manna madubin",
       "Nitrogen mai sanyi yana ƙirƙirar kofuna masu jan hankali",
       "Ƙarfi nauyi yana soke ta hanyar vakiyum"
     ],
-    "correctAnswer": "Layukan filin maganadisu suna shiga ta cikin ƙananan tashoshin lahani (vortices) a cikin superconductors na Nau'i-II, suna tsayar da layukan flux maganadisu a wurin su",
+    "correctAnswer": "Layukan filin maganadisu suna shiga ta cikin ƙananan tashoshin lahani a cikin superconductors na Nau'i-II, suna tsayar da layukan flux maganadisu a wurin su",
     "explanation": "A cikin superconductors na Nau'i-II tsakanin H_c1 da H_c2, flux maganadisu yana shiga kamar Abrikosov vortices masu ƙayyade. Kokarin kayan abu yana tsayar da waɗannan cores na vortex, yana kulle rarrabuwa ta sarari da ƙarfi."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Me yasa ƙanƙananan ruwan sama ke samar da kusan ƙwallon lu'u-lu'u mai siffar sfera a kan ganyen lotus kuma su juyawa suna ɗauke da duk ƙazanta da su (Tasirin Lotus)?",
     "options": [
-      "Microscopic epidermal papillae da aka rufe da wax mai hana ruwa suna kama manyan ruwan iska a ƙarƙashin ruwan sama (matsayin danshi na Cassie-Baxter)",
+      "Microscopic epidermal papillae da aka rufe da wax mai hana ruwa suna kama manyan ruwan iska a ƙarƙashin ruwan sama",
       "Ganyen lotus suna fitar da ruwa Teflon",
       "Ganyen yana girgiza a mitocin ultrasonic",
       "Ruwa yana yin hulɗa da sinadaran furotin na ganye"
     ],
-    "correctAnswer": "Microscopic epidermal papillae da aka rufe da wax mai hana ruwa suna kama manyan ruwan iska a ƙarƙashin ruwan sama (matsayin danshi na Cassie-Baxter)",
+    "correctAnswer": "Microscopic epidermal papillae da aka rufe da wax mai hana ruwa suna kama manyan ruwan iska a ƙarƙashin ruwan sama",
     "explanation": "Samar da yanayin micro- da nano-textured yana kulle tabarau na iska a ƙarƙashin ruwan (matsayin Cassie-Baxter). Angulan tuntuɓa sun wuce digiri 160, suna ba da damar ruwan sama mai juyawa tarawa da ƙazanta ta hanyar mannewa a saman."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Me yasa fure dake hutawa a saman siriri mai kauri millimita 2 na silica Aerogel zai iya kasancewa ba a ƙone ba gaba ɗaya kuma sabo yayin da ake watsa wutar blowtorch mai zafin 1,000°C kai tsaye a ƙasa?",
     "options": [
-      "Skeleton na silica mai rami na Aerogel ya ƙunshi kashi 99.8 na iska, yana kulle iskar a cikin ramuka da suka fi ƙaramin hanyoyin tafiya na ƙwayoyin iska (Tasirin Knudsen)",
+      "Skeleton na silica mai rami na Aerogel ya ƙunshi kashi 99.8 na iska, yana kulle iskar a cikin ramuka da suka fi ƙaramin hanyoyin tafiya na ƙwayoyin iska",
       "Aerogel yana haskaka zafi kamar madubin azurfa",
       "Gel ɗin yana shan photons na thermal ta hanyar photosynthesis",
       "Zafin blowtorch ana juyawa zuwa lantarki"
     ],
-    "correctAnswer": "Skeleton na silica mai rami na Aerogel ya ƙunshi kashi 99.8 na iska, yana kulle iskar a cikin ramuka da suka fi ƙaramin hanyoyin tafiya na ƙwayoyin iska (Tasirin Knudsen)",
+    "correctAnswer": "Skeleton na silica mai rami na Aerogel ya ƙunshi kashi 99.8 na iska, yana kulle iskar a cikin ramuka da suka fi ƙaramin hanyoyin tafiya na ƙwayoyin iska",
     "explanation": "Tare da girman ramuka (~20 nm) da suka fi ƙaramin hanyar tafiya na ƙwayoyin iska (~70 nm), ƙwayoyin iskar ba za su iya karo don canja makamashin kinetic ba. Haɗe da tsarin silica mai lanƙwasa, isar zafi yana kusan ~0.015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya kayan aikin haske na wucin gadi na Metamaterials ke karkatar da haske zuwa hanyar da ta saba gaba ɗaya daidai, suna ba da damar samun labulen ɓoyewa na ka'idar tunani?",
     "options": [
-      "Suna da ƙarfin wutar lantarki mara kyau (epsilon) da kuma ƙarfin shigar da maganadisu mara kyau (mu) lokaci guda, suna samar da lambar nuni mara kyau",
+      "Suna da ƙarfin wutar lantarki mara kyau da kuma ƙarfin shigar da maganadisu mara kyau lokaci guda, suna samar da lambar nuni mara kyau",
       "Suna amfani da dubunnan ƙaramin madubi masu nuna laser",
       "Suna sha haske sannan su sake fitar da igiyoyin rediyo",
       "Suna dumama iska don ƙirƙirar duhu"
     ],
-    "correctAnswer": "Suna da ƙarfin wutar lantarki mara kyau (epsilon) da kuma ƙarfin shigar da maganadisu mara kyau (mu) lokaci guda, suna samar da lambar nuni mara kyau",
+    "correctAnswer": "Suna da ƙarfin wutar lantarki mara kyau da kuma ƙarfin shigar da maganadisu mara kyau lokaci guda, suna samar da lambar nuni mara kyau",
     "explanation": "Victor Veselago ya yi hasashen cewa kayan da ke da lambar mara kyau (NIMs) suna juyar da dokar Snell: haske yana karkata zuwa gefen daidai na al'ada yayin refractor. Rarraba ƙaramin sarka da ba ta kai ragi ba suna jagorantar gungun raƙuman ruwa a hankali kewaye da abubuwa."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa wucewar hasken layi mai haske ta gilashi da aka sanya a cikin karfin maganadisu mai ƙarfi ke juyar da shafin daidaita haske (Tasirin Faraday)?",
     "options": [
-      "Filin maganadisu na raba matakan kuzarin kwayoyin (Tasirin Zeeman), wanda ke sa hasken da aka daidaita a hagu da dama ya yi tafiya da saurin mataki daban-daban",
+      "Filin maganadisu na raba matakan kuzarin kwayoyin, wanda ke sa hasken da aka daidaita a hagu da dama ya yi tafiya da saurin mataki daban-daban",
       "Filin maganadisu yana lanƙwasa gilashin a zahiri",
       "Hasken yana zama mai ɗaukar lantarki",
       "Foton suna karo da ions maganadisu"
     ],
-    "correctAnswer": "Filin maganadisu na raba matakan kuzarin kwayoyin (Tasirin Zeeman), wanda ke sa hasken da aka daidaita a hagu da dama ya yi tafiya da saurin mataki daban-daban",
+    "correctAnswer": "Filin maganadisu na raba matakan kuzarin kwayoyin, wanda ke sa hasken da aka daidaita a hagu da dama ya yi tafiya da saurin mataki daban-daban",
     "explanation": "Michael Faraday ya gano magneto-optics: filin maganadisu na tsaye B yana haifar da birefringence zagaye. Kusurwar juyawa ita ce theta = V * B * L, inda V shine dindindin Verdet."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa na'urar kallo ta microscope da gilashin ido na yau da kullum ke kai iyakar ƙuduri da ba za a iya cim ma ba wanda yake kusan nanomita 200 (Iyakacin Yaduwar Abbe)?",
     "options": [
-      "Yaduwa: igiyoyin haske da ke wucewa ta rami mai iyaka sukan bazu, suna samar da faifai na Airy waɗanda ke gauraye idan sun fi kusa da lambdan / (2 * NA)",
+      "Yaduwa: igiyoyin haske da ke wucewa ta rami mai iyaka sukan bazu, suna samar da faifai na Airy waɗanda ke gauraye idan sun fi kusa da lambdan /",
       "Gilashin lens yana narke ƙarƙashin fitilun microscope",
       "Zafafan faranti na microscope suna girgiza daga sautin daki",
       "Idanun ɗan adam ba su da isasshen ƙwayar gani"
     ],
-    "correctAnswer": "Yaduwa: igiyoyin haske da ke wucewa ta rami mai iyaka sukan bazu, suna samar da faifai na Airy waɗanda ke gauraye idan sun fi kusa da lambdan / (2 * NA)",
+    "correctAnswer": "Yaduwa: igiyoyin haske da ke wucewa ta rami mai iyaka sukan bazu, suna samar da faifai na Airy waɗanda ke gauraye idan sun fi kusa da lambdan /",
     "explanation": "Ernst Abbe ya tabbatar cewa yaduwar igiyoyi tana saƙa ƙaramar nisan da za a iya bambanta d = lambda / (2 * n * sin alpha). Ba za a iya bambanta abubuwan da suka fi rabin tsawon igiyar haske mai gani ba ta amfani da na’urar gilashi mai nesa."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Me yasa agogon atomic a cikin tauraron dan adam na GPS ke karkatowa kusan microseconds 38 a kowace rana idan aka bar shi ba tare da gyara ba dangane da agogunan a saman ƙasa?",
     "options": [
-      "Musamman Dangantaka tana rage saurin agogon tauraron dan adam da microseconds 7 (sauri), yayin da Babban Dangantaka ke hanzarta su da microseconds 45 (raunin nauyi)",
+      "Musamman Dangantaka tana rage saurin agogon tauraron dan adam da microseconds 7, yayin da Babban Dangantaka ke hanzarta su da microseconds 45",
       "Iska ta rana tana tura lantarkin tauraron dan adam",
       "Tauraron dan adam yana karewa daga lantarki",
       "Ragowar hasken sararin samaniya yana rikitar da ƙididdigar cesium"
     ],
-    "correctAnswer": "Musamman Dangantaka tana rage saurin agogon tauraron dan adam da microseconds 7 (sauri), yayin da Babban Dangantaka ke hanzarta su da microseconds 45 (raunin nauyi)",
+    "correctAnswer": "Musamman Dangantaka tana rage saurin agogon tauraron dan adam da microseconds 7, yayin da Babban Dangantaka ke hanzarta su da microseconds 45",
     "explanation": "Dakatarwar lokaci na kinematic yana rage saurin agogon da ke motsi: -7 microseconds/ranar. Yanayin launin shuɗi na nauyi yana hanzarta agogon da ke tsayin sama: +45 microseconds/ranar. Jimillar karkata shine +38 microseconds/ranar, wanda ke haifar da kuskuren kewayawa na km 11 a kowace rana idan aka yi watsi da shi."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya 'siminti mai warkar da kansa' zai iya rufe tsagewar sa ta ciki da kansa lokacin da ruwan sama ya shiga cikin ramukan gini?",
     "options": [
-      "Kwayoyin cutar da ke bacci (Bacillus pseudofirmus) suna cin ganyayyaki da oxygen don su samar da dutsen carbonate na calcium mai wuya",
+      "Kwayoyin cutar da ke bacci suna cin ganyayyaki da oxygen don su samar da dutsen carbonate na calcium mai wuya",
       "Siminti yana dauke da manne na ruwa mai kwayar microscopic",
       "Karfen rebar yana narkewa don liƙa tsagewa",
       "Ruwan sama yana fadada siminti"
     ],
-    "correctAnswer": "Kwayoyin cutar da ke bacci (Bacillus pseudofirmus) suna cin ganyayyaki da oxygen don su samar da dutsen carbonate na calcium mai wuya",
+    "correctAnswer": "Kwayoyin cutar da ke bacci suna cin ganyayyaki da oxygen don su samar da dutsen carbonate na calcium mai wuya",
     "explanation": "Henk Jonkers ya hada kwayoyin cuta masu juriya da alkalai da calcium lactate cikin siminti. Ruwa mai shigowa yana tada kwayoyin cutar, yana samar da dutsen limestone (CaCO3) wanda ke rufe tsagewar har zuwa fadi 0.8 mm."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Me yasa ake amfani da Kusurwar Brewster a manyan lasers na iskar gas don samun watsin haske kashi 100 cikin 100 ta tagogin bututu ba tare da asarar madubi ba?",
     "options": [
-      "Hasken da aka fitar daidai da tsararren filin da aka fada (p-lafazin) baya dawowa gaba ɗaya a Kusurwar Brewster, yana watsawa kashi 100 cikin 100 cikin matsakaicin",
+      "Hasken da aka fitar daidai da tsararren filin da aka fada baya dawowa gaba ɗaya a Kusurwar Brewster, yana watsawa kashi 100 cikin 100 cikin matsakaicin",
       "Gilashin laser ana shafawa da lu'lu'u marasa gani",
       "A Kusurwar Brewster haske yana hanzarta zuwa matakin da babu iyaka",
       "Madubai suna shan hasken da aka karkatar"
     ],
-    "correctAnswer": "Hasken da aka fitar daidai da tsararren filin da aka fada (p-lafazin) baya dawowa gaba ɗaya a Kusurwar Brewster, yana watsawa kashi 100 cikin 100 cikin matsakaicin",
+    "correctAnswer": "Hasken da aka fitar daidai da tsararren filin da aka fada baya dawowa gaba ɗaya a Kusurwar Brewster, yana watsawa kashi 100 cikin 100 cikin matsakaicin",
     "explanation": "A theta_B = arctan(n2/n1), hasken da aka dawo da shi da wanda aka karkatar suna a tsaye (digiri 90). Dipoles na lantarki da ke girgiza a saman ba za su iya fitar da haske a kan axis ɗin girgizarsu ba, wanda ke haifar da babu dawowa."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa Alan Turing ya tabbatar cewa lissafi ne ba zai yiwu a rubuta babban shirin kwamfuta da zai iya tantance ko kowanne shirin bazai gama gudana ba ko zai ci gaba da gudana har abada (Matsalar Tsayawa)?",
     "options": [
-      "Rashin daidaituwa na dogaro da kai: saka shirin da aka juya cikin kansa yana haifar da rikicin tunani da ba za a iya kauce masa ba (diagonalization)",
+      "Rashin daidaituwa na dogaro da kai: saka shirin da aka juya cikin kansa yana haifar da rikicin tunani da ba za a iya kauce masa ba",
       "Chips ɗin ƙwaƙwalwar kwamfuta suna yin zafi sosai",
       "Masu haɗawa ba za su iya karanta madauwari yayin aiki ba",
       "Injinan Turing basu da saurin agogo isasshe"
     ],
-    "correctAnswer": "Rashin daidaituwa na dogaro da kai: saka shirin da aka juya cikin kansa yana haifar da rikicin tunani da ba za a iya kauce masa ba (diagonalization)",
+    "correctAnswer": "Rashin daidaituwa na dogaro da kai: saka shirin da aka juya cikin kansa yana haifar da rikicin tunani da ba za a iya kauce masa ba",
     "explanation": "Turing ya yi amfani da diagonalization na Cantor: a ce shirin H(P, i) yana yanke shawarar tsayawa. A gina shirin D wanda yake tsayawa idan H ya ce yana yin madauwari, kuma yana yin madauwari idan H ya ce yana tsayawa. Gudanar da D(D) yana haifar da rashin daidaituwa kai tsaye."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "A cikin kimiyyar kwamfuta ta ilmin tunani, wane muhimmin tambaya ne aka gabatar ta hanyar matsalar lambar dala miliyan ta Millennium Prize 'P versus NP'?",
     "options": [
-      "Ko kowace matsalar kwamfuta da za a iya tabbatar da mafita a kanta cikin sauri (a cikin lokaci mai polynomial) za a iya warware ta cikin sauri ma",
+      "Ko kowace matsalar kwamfuta da za a iya tabbatar da mafita a kanta cikin sauri za a iya warware ta cikin sauri ma",
       "Ko kwamfutoci za su iya tunani kamar mutane",
       "Ko kwamfutocin quantum za su iya karya gilashi",
       "Ko saurin intanet zai iya wuce saurin haske"
     ],
-    "correctAnswer": "Ko kowace matsalar kwamfuta da za a iya tabbatar da mafita a kanta cikin sauri (a cikin lokaci mai polynomial) za a iya warware ta cikin sauri ma",
+    "correctAnswer": "Ko kowace matsalar kwamfuta da za a iya tabbatar da mafita a kanta cikin sauri za a iya warware ta cikin sauri ma",
     "explanation": "P shine rukuni na matsaloli da za a iya warwarewa cikin lokaci polynomial; NP shine rukuni da za a iya tabbatar da su cikin lokaci polynomial. Idan P = NP, to samo allurar a cikin ciyawa yana da sauki kamar gane allurar idan an same ta."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "A cikin gwajin tunani na 'Dakin Mary' na Frank Jackson, wane irin fahimtar falsafa ce take faruwa lokacin da Mary—masanin kimiyyar kwakwalwa wanda ya san dukkan gaskiyar jiki game da launi daga cikin ɗaki baki-da-fari—ta fita waje ta ga fure ja?",
     "options": [
-      "Ta sami ilimi na kwarewa da ba na jiki ba (qualia), wanda ke nuna cewa physicalism ba zai iya bayyana cikakkiyar kwarewar hankali ba",
+      "Ta sami ilimi na kwarewa da ba na jiki ba, wanda ke nuna cewa physicalism ba zai iya bayyana cikakkiyar kwarewar hankali ba",
       "Ta gano cewa furanni ana yin su ne da wax",
       "Hanyoyin hangen ta sun yi makanta saboda hasken rana",
       "Ta fahimci ja wasa ne na sauti"
     ],
-    "correctAnswer": "Ta sami ilimi na kwarewa da ba na jiki ba (qualia), wanda ke nuna cewa physicalism ba zai iya bayyana cikakkiyar kwarewar hankali ba",
+    "correctAnswer": "Ta sami ilimi na kwarewa da ba na jiki ba, wanda ke nuna cewa physicalism ba zai iya bayyana cikakkiyar kwarewar hankali ba",
     "explanation": "Muƙaddashin Ilimi yana jayayya cewa duk da sanin dukkan gaskiyar jiki ta zahiri (tsawon raƙuman, harbin jijiyoyi), ganin ja yana ba Mary sabon ilimin kwarewa na 'abun da yake kamar' ganin ja (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa fitattun rikice-rikicen Bertrand Russell game da 'tarin duk tarukan da ba sa ƙunsar kansu' ya girgiza tushen ilimin taruka?",
     "options": [
-      "Idan tarin yana cikin kansa, yana karya ma'anarsa; idan bai kasance cikin kansa ba, dole ne ya kasance cikin kansa (R a R <=> R ba a R)",
+      "Idan tarin yana cikin kansa, yana karya ma'anarsa; idan bai kasance cikin kansa ba, dole ne ya kasance cikin kansa",
       "Taruka suna da nauyi sosai ga lissafi",
       "Fensir ɗin Cantor sun karye yayin lissafi",
       "Sifili ba a yarda da shi a matsayin lamba ta lissafi ba"
     ],
-    "correctAnswer": "Idan tarin yana cikin kansa, yana karya ma'anarsa; idan bai kasance cikin kansa ba, dole ne ya kasance cikin kansa (R a R <=> R ba a R)",
+    "correctAnswer": "Idan tarin yana cikin kansa, yana karya ma'anarsa; idan bai kasance cikin kansa ba, dole ne ya kasance cikin kansa",
     "explanation": "Ilimin taruka na farko ya ba da izinin fahimta maras iyaka {x : P(x)}. Rikice-rikicen Russell ya tabbatar da cewa fahimta maras iyaka tana haifar da cin karo mai tsanani, wanda ya sa akwai buƙatar ilimin taruka na axiomatic Zermelo-Fraenkel tare da matakan nau'i."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya Rolf Landauer ya warware fitinar thermodynamics ta Demon na Maxwell (Ka'idar Landauer)?",
     "options": [
-      "Goge ko sake saita 1 bit na bayanin jiki a cikin ƙwaƙwalwar kwamfuta yana sakin mafi ƙarancin k_B * T * ln(2) na zafi zuwa muhalli",
+      "Goge ko sake saita 1 bit na bayanin jiki a cikin ƙwaƙwalwar kwamfuta yana sakin mafi ƙarancin k_B * T * ln na zafi zuwa muhalli",
       "Demon zai mutu saboda yunwa",
       "Kofar tarkon tana daskarewa daga gogewar iska",
       "Molecules suna ɗauke da kalmomin sirri na magnetic"
     ],
-    "correctAnswer": "Goge ko sake saita 1 bit na bayanin jiki a cikin ƙwaƙwalwar kwamfuta yana sakin mafi ƙarancin k_B * T * ln(2) na zafi zuwa muhalli",
+    "correctAnswer": "Goge ko sake saita 1 bit na bayanin jiki a cikin ƙwaƙwalwar kwamfuta yana sakin mafi ƙarancin k_B * T * ln na zafi zuwa muhalli",
     "explanation": "Bayanin shi ne na jiki. Duk da cewa Demon na iya tsara molecules ba tare da aiki ba, gogewa cikin ƙwaƙwalwar cikin gida na waɗanne molecules suka wuce yana ƙara rudanin muhalli, yana kiyaye Dokar Biyu gaba ɗaya."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Me yasa Paradox ɗin Fitch na Iya-Sanwa ke nuna da hankali cewa idan duk gaskiya suna iya zama sanannu, to dole ne a riga an san kowace gaskiya a yanzu?",
     "options": [
-      "Tunanin akwai gaskiya da ba a sani ba (p kuma ba-Kp) yana haifar da rashin daidaito na hankali lokacin da aka yi amfani da mai aiki na iya-sanwa",
+      "Tunanin akwai gaskiya da ba a sani ba yana haifar da rashin daidaito na hankali lokacin da aka yi amfani da mai aiki na iya-sanwa",
       "Ilimin ɗan adam ana adana shi a cikin kwamfutocin quantum",
       "Littattafai suna ƙunshe da dukkanin gaskiyoyi na duniya",
       "Hankalin mutum ba zai iya sarrafa bayanan ƙarya ba"
     ],
-    "correctAnswer": "Tunanin akwai gaskiya da ba a sani ba (p kuma ba-Kp) yana haifar da rashin daidaito na hankali lokacin da aka yi amfani da mai aiki na iya-sanwa",
+    "correctAnswer": "Tunanin akwai gaskiya da ba a sani ba yana haifar da rashin daidaito na hankali lokacin da aka yi amfani da mai aiki na iya-sanwa",
     "explanation": "Frederic Fitch ya tabbatar cewa idan 'domin duk p: p -> Poss(Kp)', to sanya gaskiyar da ba a sani ba 'p kuma ba-Kp' yana haifar da ƙarshe mara yiyuwa cewa mutum zai iya sanin p kuma cewa bai san p ba."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Me yasa Ƙarƙashin Curry ke ba da damar mutum ya tabbatar da kowace bam-banci ta tunani (kamar 'Wata an yi shi da cuku mai kore') ta amfani da ambaton kai ba tare da kowace musanta ba?",
     "options": [
-      "Bayyanar yanayin mai ambaton kai ('Idan wannan jumla gaskiya ne, to X gaskiya ne') tana tabbatar da kanta ta hanyar hujjar dabi'a",
+      "Bayyanar yanayin mai ambaton kai tana tabbatar da kanta ta hanyar hujjar dabi'a",
       "Jimloli game da cuku suna kaucewa ƙa'idodin nahawu",
       "Wata yana nuna haske mai rawaya",
       "Karya na canzawa zuwa gaskiya a lokacin sanyi"
     ],
-    "correctAnswer": "Bayyanar yanayin mai ambaton kai ('Idan wannan jumla gaskiya ne, to X gaskiya ne') tana tabbatar da kanta ta hanyar hujjar dabi'a",
+    "correctAnswer": "Bayyanar yanayin mai ambaton kai tana tabbatar da kanta ta hanyar hujjar dabi'a",
     "explanation": "Haskell Curry ya nuna cewa ƙayyade jumla C = 'C -> B' yana ba da damar samo B ta hanyar shaidar yanayi da modus ponens ba tare da amfani da musanta na hankali (~) ba, wanda ke bayyana tatsuniyoyi a cikin hankali na farko."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Bisa ga 'Ra'ayin Duniya Mai Rarrafe' na Peter Ward da Donald Brownlee, me ya sa rayuwar dabbobi masu ƙwaya mai yawa da rikitarwa zai iya kasancewa abin wuya sosai a cikin taurarin Milky Way?",
     "options": [
-      "Yayinda rayuwar ƙwayoyin halitta masu sauƙi na iya kasancewa gama gari, rayuwa mai rikitarwa na bukatar haɗin kai mai laushi na abubuwan taurari da na ƙasa (takaicin farfajiyar ƙasa, babban Wata, makamin Jupiter)",
+      "Yayinda rayuwar ƙwayoyin halitta masu sauƙi na iya kasancewa gama gari, rayuwa mai rikitarwa na bukatar haɗin kai mai laushi na abubuwan taurari da na ƙasa",
       "Taurarin mu sun yi zafi sosai don DNA",
       "Halin baƙi sun mamaye dukkan duniyoyi",
       "Taurari suna fitar da ƙwayar cutar antimatter mai guba"
     ],
-    "correctAnswer": "Yayinda rayuwar ƙwayoyin halitta masu sauƙi na iya kasancewa gama gari, rayuwa mai rikitarwa na bukatar haɗin kai mai laushi na abubuwan taurari da na ƙasa (takaicin farfajiyar ƙasa, babban Wata, makamin Jupiter)",
+    "correctAnswer": "Yayinda rayuwar ƙwayoyin halitta masu sauƙi na iya kasancewa gama gari, rayuwa mai rikitarwa na bukatar haɗin kai mai laushi na abubuwan taurari da na ƙasa",
     "explanation": "Ra'ayin yana jayayya cewa rayuwar hankali na bukatar Takaitaccen Yankin Rayuwa na Taurari, Wata mai daidaita matsayi don lankwasa jikin duniya, takaicin farfajiyar ƙasa don zagayowar carbon, da babban gas kamar Jupiter don karkatar da tasirin komet."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "A kan ma'aunin Nikolai Kardashev na wayewar duniya, menene ke bambanta wayewar duniya ta Nau'in II daga Nau'in I?",
     "options": [
-      "Wayewar duniya ta Nau'in II tana amfani da dukkan ƙarfin makamashi na tauraron da take da shi (10^26 Watts), yayin da Nau'in I ke amfani da makamashin duniyarsu kadai.",
+      "Wayewar duniya ta Nau'in II tana amfani da dukkan ƙarfin makamashi na tauraron da take da shi, yayin da Nau'in I ke amfani da makamashin duniyarsu kadai.",
       "Wayewar duniya ta Nau'in II tana rayuwa a karkashin ƙasa.",
       "Wayewar duniya ta Nau'in II tana da rana biyu.",
       "Wayewar duniya ta Nau'in II tana amfani da kwal maimakon mai."
     ],
-    "correctAnswer": "Wayewar duniya ta Nau'in II tana amfani da dukkan ƙarfin makamashi na tauraron da take da shi (10^26 Watts), yayin da Nau'in I ke amfani da makamashin duniyarsu kadai.",
+    "correctAnswer": "Wayewar duniya ta Nau'in II tana amfani da dukkan ƙarfin makamashi na tauraron da take da shi, yayin da Nau'in I ke amfani da makamashin duniyarsu kadai.",
     "explanation": "Kardashev ya rarraba wayewar duniya bisa amfani da wuta: Nau'in I yana amfani da dukkan makamashin duniyar (~10^16 W), Nau'in II yana ɗaukar duk hasken tauraro (~10^26 W ta hanyar Dyson spheres), kuma Nau'in III yana ɗaukar duk wata galaxy (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "A cikin lissafin tafiyar lokaci, ta yaya Ka'idar Daidaiton Kai ta Novikov ke warware Matsalar Kaka ba tare da haifar da lokutan jeri da dama ba?",
     "options": [
-      "Kawai tarihi masu dacewa da kansu waɗanda babu wata rashin daidaito mai ma'ana za su iya faruwa a zahiri a kan zagayen lokaci masu rufi (yuwuwar rashin daidaito tana daidai da sifili).",
+      "Kawai tarihi masu dacewa da kansu waɗanda babu wata rashin daidaito mai ma'ana za su iya faruwa a zahiri a kan zagayen lokaci masu rufi.",
       "Injinan lokaci suna ƙarewa da man fetur na chroniton.",
       "Kakanni suna zama masu juriya ga harbi a baya.",
       "Masu tafiyar lokaci suna rasa tunaninsu."
     ],
-    "correctAnswer": "Kawai tarihi masu dacewa da kansu waɗanda babu wata rashin daidaito mai ma'ana za su iya faruwa a zahiri a kan zagayen lokaci masu rufi (yuwuwar rashin daidaito tana daidai da sifili).",
+    "correctAnswer": "Kawai tarihi masu dacewa da kansu waɗanda babu wata rashin daidaito mai ma'ana za su iya faruwa a zahiri a kan zagayen lokaci masu rufi.",
     "explanation": "Igor Novikov ya gabatar da cewa dokokin zahiri na yankin suna aiki gabaɗaya a cikin zagayen lokaci masu rufi. Duk wani aiki da mai tafiyar lokaci ya yi dole ne ya riga ya kasance wani ɓangare na tarihi na baya wanda babu rashin daidaito."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa photon mai ƙarfin gamma zai iya ɓacewa gaba ɗaya ya kuma zama electron da positron kusa da nukiliyar kwayar halitta (Samuwar Ƙungiyar)?",
     "options": [
-      "Daidaiton ƙarfi da ƙwanƙwasa na Einstein (E = mc^2) yana ba da damar ƙarfi na photon wanda ya wuce 1.022 MeV ya canza zuwa nauyin hutu na kwayar halitta a cikin filin Coulomb",
+      "Daidaiton ƙarfi da ƙwanƙwasa na Einstein yana ba da damar ƙarfi na photon wanda ya wuce 1.022 MeV ya canza zuwa nauyin hutu na kwayar halitta a cikin filin Coulomb",
       "Photons suna rabuwa zuwa rabin ta hanyar injiniya",
       "Nukiliyar kwayar halitta suna aiki a matsayin masana'antar kwayoyi",
       "Gamma rays suna ɗauke da electrons da aka ƙulle"
     ],
-    "correctAnswer": "Daidaiton ƙarfi da ƙwanƙwasa na Einstein (E = mc^2) yana ba da damar ƙarfi na photon wanda ya wuce 1.022 MeV ya canza zuwa nauyin hutu na kwayar halitta a cikin filin Coulomb",
+    "correctAnswer": "Daidaiton ƙarfi da ƙwanƙwasa na Einstein yana ba da damar ƙarfi na photon wanda ya wuce 1.022 MeV ya canza zuwa nauyin hutu na kwayar halitta a cikin filin Coulomb",
     "explanation": "Ƙa'idar Dirac tana umartar cewa photon mai ƙarfi E >= 2 * m_e * c^2 (1.022 MeV) na iya canzawa zuwa electron da positron. Nukiliya da ke kallo tana ɗaukar motsin dawowa don tabbatar da bin dokokin adana."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "A cikin ilimin taurari na tunani, menene 'Kugelblitz'?",
     "options": [
-      "Rami baki da aka ƙirƙira gaba ɗaya daga tarin kuzarin wutar lantarki mai ƙarfi (hasken wuta) maimakon abu",
+      "Rami baki da aka ƙirƙira gaba ɗaya daga tarin kuzarin wutar lantarki mai ƙarfi maimakon abu",
       "Wutar lantarki da aka daskare cikin helium mai ruwa",
       "Makamin plasma da jiragen ruwa ke amfani da shi",
       "Dutse mai ɗauke da uranium"
     ],
-    "correctAnswer": "Rami baki da aka ƙirƙira gaba ɗaya daga tarin kuzarin wutar lantarki mai ƙarfi (hasken wuta) maimakon abu",
+    "correctAnswer": "Rami baki da aka ƙirƙira gaba ɗaya daga tarin kuzarin wutar lantarki mai ƙarfi maimakon abu",
     "explanation": "A Cikakken Juyin Juya Hali na Gabaɗaya, kuzari yana lanƙwasa sarari-lokaci ta hanyar tensor ɗin damuwa-kuzari T_munu. Idan an mayar da hankali sosai wajen haske cikin ƙananan ƙuɓewa, yana makale haske cikin radius ɗin Schwarzschild na ƙarfin jan hankalin sa, yana ƙirƙirar Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Me yasa harshen roka ke kunna wuta ke samar da ƙarin jimillar kuzarin motsi sosai lokacin da aka harba shi a periapsis (matsakaicin kusanci da saurin kewayawa mafi girma) fiye da a apoapsis (Tasirin Oberth)?",
     "options": [
-      "Kuzarin motsi da aka samu yana da alaƙa da saurin yanzu na abin hawa: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+      "Kuzarin motsi da aka samu yana da alaƙa da saurin yanzu na abin hawa: Delta KE = m * v * Delta v + 0.5 * m *^2",
       "Periapsis baya da juriya daga iska ta yanayi",
       "Ƙarfin nauyin duniya yana aiki a matsayin man fetur na roka",
       "Bakwai buɗaɗɗen roka suna faɗaɗa a saurin sama"
     ],
-    "correctAnswer": "Kuzarin motsi da aka samu yana da alaƙa da saurin yanzu na abin hawa: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+    "correctAnswer": "Kuzarin motsi da aka samu yana da alaƙa da saurin yanzu na abin hawa: Delta KE = m * v * Delta v + 0.5 * m *^2",
     "explanation": "Hermann Oberth ya gano cewa saboda kuzarin motsi yana da alaƙa da v^2, amfani da Delta v a babban saurin v yana canza ƙarfin mai sinadarai zuwa kuzarin motsi na abin hawa cikin inganci sosai."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa injunan ion na zurfin sararin samaniya ke bayar da turjiya mai laushi daidai da nauyin takarda guda, amma suna tura na'urorin bincike zuwa duniyoyi masu nisa fiye da roket na sinadarai?",
     "options": [
-      "Injunan ion suna samun ƙwarewar motsi musamman da saurin fitarwa (30 zuwa 50 km/s), suna aiki a kai a kai na tsawon shekaru.",
+      "Injunan ion suna samun ƙwarewar motsi musamman da saurin fitarwa, suna aiki a kai a kai na tsawon shekaru.",
       "Roket na sinadarai ba su halatta a cikin zurfin sararin samaniya ba.",
       "Injunan ion suna amfani da bangarorin hasken rana don mayar da hasken rana.",
       "Rikicin sararin samaniya yana narkar da iskar xenon."
     ],
-    "correctAnswer": "Injunan ion suna samun ƙwarewar motsi musamman da saurin fitarwa (30 zuwa 50 km/s), suna aiki a kai a kai na tsawon shekaru.",
+    "correctAnswer": "Injunan ion suna samun ƙwarewar motsi musamman da saurin fitarwa, suna aiki a kai a kai na tsawon shekaru.",
     "explanation": "Duk da cewa turjiya F = m_dot * v_e yana da ƙanƙanta saboda ƙarancin yawan ƙarfin iskar m_dot, saurin fitarwa v_e yana da ninki 10 fiye da kona sinadarai. Kunna ba tare da tsayawa ba na awanni 10,000 yana tara babban jimillar Delta v."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya Tafin Rana zai iya motsa jirgin sama zuwa sararin samaniya tsakanin taurari ba tare da ɗaukar ko ɗan famfo na mai a cikin jirgin ba?",
     "options": [
-      "Hasken photonu da ya dawo yana canja biyu daga ƙarfin motsi (p = 2E/c) zuwa tafin da ke haskaka ta hanyar matsa lamba na lantarki",
+      "Hasken photonu da ya dawo yana canja biyu daga ƙarfin motsi zuwa tafin da ke haskaka ta hanyar matsa lamba na lantarki",
       "Iskar rana tana busar da tafin kamar iskar teku a kan zane",
       "Tafin yana haifar da walƙiya na lantarki",
       "Hasken rana yana caji baturan rana don kunna fanfo"
     ],
-    "correctAnswer": "Hasken photonu da ya dawo yana canja biyu daga ƙarfin motsi (p = 2E/c) zuwa tafin da ke haskaka ta hanyar matsa lamba na lantarki",
+    "correctAnswer": "Hasken photonu da ya dawo yana canja biyu daga ƙarfin motsi zuwa tafin da ke haskaka ta hanyar matsa lamba na lantarki",
     "explanation": "Photons suna ɗauke da motsi p = E/c. Madubi mai haskaka sosai yana maido da photons, yana ba da motsi Delta p = 2 * E / c. Matsa lamba ta haske mai ci gaba (~9 micro-Newtons/m^2 kusa da Ƙasa) yana hanzarta jirgin sama a ci gaba."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya juyin juya halin Optogenetics ke ba masu binciken kwakwalwa damar kunna wasu takamaiman tunani da halaye da kashe su ta amfani da bugun hasken laser shuɗi?",
     "options": [
-      "An saka tashoshin ion na opsin masu haske (Channelrhodopsin-2) a cikin wasu nau’ikan neurons ta hanyar gado, wanda ke sa su harba lokacin da aka haska su da shuɗin haske",
+      "An saka tashoshin ion na opsin masu haske a cikin wasu nau’ikan neurons ta hanyar gado, wanda ke sa su harba lokacin da aka haska su da shuɗin haske",
       "Hasken yana kona mummunan tunani ta hanyar zafi",
       "Laser shuɗi na dumama neurons don motsa masu aika saƙon sinadaran jinƙai",
       "Photons suna maye gurbin ƙwayoyin jini a jijiyoyin kwakwalwa"
     ],
-    "correctAnswer": "An saka tashoshin ion na opsin masu haske (Channelrhodopsin-2) a cikin wasu nau’ikan neurons ta hanyar gado, wanda ke sa su harba lokacin da aka haska su da shuɗin haske",
+    "correctAnswer": "An saka tashoshin ion na opsin masu haske a cikin wasu nau’ikan neurons ta hanyar gado, wanda ke sa su harba lokacin da aka haska su da shuɗin haske",
     "explanation": "Ed Boyden da Karl Deisseroth sun gabatar da kwayoyin ChR2 ta hanyar hanyoyin cutar. Hasken shuɗi (470 nm) yana buɗe tashar ion na opsin, yana haifar da saurin kwararar Na+ a ciki wanda ke depolarizing neuron ɗin da aka nufa cikin milliseconds."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Ta yaya ƙananan Tardigrades (Bear ɗin Ruwa) ke iya tsira daga bushewa gabaɗaya, rashin yanayi na sararin samaniya, da narke fiye da na mutane da dubban lokaci (Cryptobiosis)?",
     "options": [
-      "Suna maye gurbin ruwan jiki da wasu kwayoyin kariya na gilashin da ba su da tsari na musamman (TDPs), suna shiga cikin yanayin vitrified na dakatar da rai",
+      "Suna maye gurbin ruwan jiki da wasu kwayoyin kariya na gilashin da ba su da tsari na musamman, suna shiga cikin yanayin vitrified na dakatar da rai",
       "Suna girma da fata nauyi na ƙarfe mai wuya na titanium",
       "Suna rabuwa zuwa ƙwayoyin tsiro masu maimaituwa",
       "Suna shan hasken cosmic a matsayin abinci"
     ],
-    "correctAnswer": "Suna maye gurbin ruwan jiki da wasu kwayoyin kariya na gilashin da ba su da tsari na musamman (TDPs), suna shiga cikin yanayin vitrified na dakatar da rai",
+    "correctAnswer": "Suna maye gurbin ruwan jiki da wasu kwayoyin kariya na gilashin da ba su da tsari na musamman, suna shiga cikin yanayin vitrified na dakatar da rai",
     "explanation": "Tardigrades suna bayyana kwayoyin tardigrade-disordered (TDPs) da trehalose. Bushewa yana vitrify ciki na sel dinsu zuwa gilashin halittu, yana hana motsi da dakatar da ayyukan metabolism (tun state) har abada."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Me ya sa manyan ƙwayoyin bututu masu zaune a kusa da mafitsarin zafi na teku mai zurfi a tsayin mita 2,500 suke bunƙasa a cikin duhu cikakke ba tare da wani hasken rana ba?",
     "options": [
-      "Bakteriya masu haɗin gwiwar kemotroph suna ƙona guba hydrogen sulfide daga ramukan wuta don ƙirƙirar abubuwan gina jiki na halitta (Chemosynthesis)",
+      "Bakteriya masu haɗin gwiwar kemotroph suna ƙona guba hydrogen sulfide daga ramukan wuta don ƙirƙirar abubuwan gina jiki na halitta",
       "Ciwon bututun na cin barayin kifi marasa rai kawai",
       "Ramin dutsen mai fashewa na fitar da hasken ultraviolet don hotosintesis",
       "Ciyawa suna shan ƙarfin zafin magma ta cikin huhu"
     ],
-    "correctAnswer": "Bakteriya masu haɗin gwiwar kemotroph suna ƙona guba hydrogen sulfide daga ramukan wuta don ƙirƙirar abubuwan gina jiki na halitta (Chemosynthesis)",
+    "correctAnswer": "Bakteriya masu haɗin gwiwar kemotroph suna ƙona guba hydrogen sulfide daga ramukan wuta don ƙirƙirar abubuwan gina jiki na halitta",
     "explanation": "Riftia pachyptila ba su da tsarin narkar da abinci. Suna daukar biliyoyin kwayoyin cuta masu taimako a cikin wani sashen da ake kira trophosome wanda ke gyara carbon marar rayuwa ta hanyar kona sulfide: H2S + 2O2 -> SO4^2- + 2H+ + makamashi, suna tallafawa tsarin halittu ba tare da dogaro da hasken rana ba."
   },
   {

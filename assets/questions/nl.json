@@ -2708,12 +2708,12 @@
     "difficulty": "easy",
     "question": "Waarom valt een lange savannegiraffe die water drinkt met zijn hoofd gebogen naar een poel niet flauw door een hersenbloeding?",
     "options": [
-      "Kleppen in de halsaders en een vasculair netwerk (rete mirabile) dempen de arteriële druk",
+      "Kleppen in de halsaders en een vasculair netwerk dempen de arteriële druk",
       "Het hart stopt met kloppen tijdens het drinken",
       "Bloed stroomt weg naar de nek",
       "Het hoofd wordt lichter"
     ],
-    "correctAnswer": "Kleppen in de halsaders en een vasculair netwerk (rete mirabile) dempen de arteriële druk",
+    "correctAnswer": "Kleppen in de halsaders en een vasculair netwerk dempen de arteriële druk",
     "explanation": "Een netwerk van elastische haarvaten (rete mirabile) zet uit om de hydrostatische druk op te vangen, terwijl veneuze kleppen voorkomen dat bloed zich ophoopt."
   },
   {
@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Hoe kan een rustende rode kangoeroe rechtop staan op zijn achterpoten zonder achterover te vallen?",
     "options": [
-      "Het gebruiken van zijn gespierde, zware staart als een stabiele derde steunpunt (een driepoothouding)",
+      "Het gebruiken van zijn gespierde, zware staart als een stabiele derde steunpunt",
       "Het vergrendelen van de kniegewrichten met pinnen",
       "Het ingraven van klauwen in de aarde",
       "Leunen tegen eucalyptusstruiken"
     ],
-    "correctAnswer": "Het gebruiken van zijn gespierde, zware staart als een stabiele derde steunpunt (een driepoothouding)",
+    "correctAnswer": "Het gebruiken van zijn gespierde, zware staart als een stabiele derde steunpunt",
     "explanation": "De dikke gespierde staart draagt een aanzienlijk deel van het gewicht van het lichaam, waardoor een driepuntige driepootondersteuning ontstaat."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Welke unieke anatomische vorm hebben de rode bloedcellen van een dromedaris om ernstige uitdroging te doorstaan?",
     "options": [
-      "Ovale (elliptische) vorm die gemakkelijk door dik, viskeus uitgedroogd bloed stroomt",
+      "Ovale vorm die gemakkelijk door dik, viskeus uitgedroogd bloed stroomt",
       "Vierkante vorm",
       "Stervorm",
       "Holle ringvorm"
     ],
-    "correctAnswer": "Ovale (elliptische) vorm die gemakkelijk door dik, viskeus uitgedroogd bloed stroomt",
+    "correctAnswer": "Ovale vorm die gemakkelijk door dik, viskeus uitgedroogd bloed stroomt",
     "explanation": "Elliptische erytrocyten oriënteren zich met de microvasculaire bloedstroom en weerstaan osmotische zwelling wanneer de kameel 30 gallons water drinkt."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Welke maximale aanhoudende terrestrische sprintsnelheid kan een wilde Afrikaanse struisvogel bereiken op de savannegraslanden?",
     "options": [
-      "Tot 43 mijl per uur (70 km/u)",
+      "Tot 43 mijl per uur",
       "Ongeveer 15 mijl per uur",
       "Meer dan 90 mijl per uur",
       "Ongeveer 25 mijl per uur"
     ],
-    "correctAnswer": "Tot 43 mijl per uur (70 km/u)",
+    "correctAnswer": "Tot 43 mijl per uur",
     "explanation": "Het elastische peesbounce en de lange paslengtes van 15 voet maken de struisvogel het snelste tweevoetige dier op aarde."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Je hebt een zandloper van 7 minuten en een zandloper van 4 minuten. Hoe meet je precies 9 minuten om een delicatesse te koken?",
     "options": [
-      "Start beide; wanneer de 4-minuten timer eindigt, draai hem om; wanneer de 7-minuten timer eindigt (1 minuut over in de 4-minuten timer), draai de 7-minuten timer om; wanneer de 4-minuten timer eindigt (8 minuten), draai de 7-minuten timer om om 9 minuten te bereiken",
+      "Start beide; wanneer de 4-minuten timer eindigt, draai hem om; wanneer de 7-minuten timer eindigt, draai de 7-minuten timer om; wanneer de 4-minuten timer eindigt, draai de 7-minuten timer om om 9 minuten te bereiken",
       "Ren twee keer 7 minuten",
       "Raad het midden van 7 minuten",
       "Ren twee keer 4 minuten"
     ],
-    "correctAnswer": "Start beide; wanneer de 4-minuten timer eindigt, draai hem om; wanneer de 7-minuten timer eindigt (1 minuut over in de 4-minuten timer), draai de 7-minuten timer om; wanneer de 4-minuten timer eindigt (8 minuten), draai de 7-minuten timer om om 9 minuten te bereiken",
+    "correctAnswer": "Start beide; wanneer de 4-minuten timer eindigt, draai hem om; wanneer de 7-minuten timer eindigt, draai de 7-minuten timer om; wanneer de 4-minuten timer eindigt, draai de 7-minuten timer om om 9 minuten te bereiken",
     "explanation": "Het stapsgewijs laten stromen van zandintervallen isoleert één-minuut-incrementen tot in totaal 9 minuten."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Vier reizigers moeten 's nachts een smalle touwbrug oversteken met 1 fakkel die 17 minuten brandt. Snelheden zijn 1, 2, 5 en 10 minuten. Maximaal 2 kunnen tegelijk oversteken. Hoe kunnen alle vier in 17 minuten oversteken?",
     "options": [
-      "1 en 2 steken over (2 min), 1 keert terug (3 min), 5 en 10 steken over (13 min), 2 keert terug (15 min), 1 en 2 steken over (17 min)",
+      "1 en 2 steken over, 1 keert terug, 5 en 10 steken over, 2 keert terug, 1 en 2 steken over",
       "1 begeleidt elke persoon één voor één",
       "De snelste rent over terwijl hij de anderen draagt",
       "Ze steken over zonder de fakkel"
     ],
-    "correctAnswer": "1 en 2 steken over (2 min), 1 keert terug (3 min), 5 en 10 steken over (13 min), 2 keert terug (15 min), 1 en 2 steken over (17 min)",
+    "correctAnswer": "1 en 2 steken over, 1 keert terug, 5 en 10 steken over, 2 keert terug, 1 en 2 steken over",
     "explanation": "De twee langzaamste reizigers (5 en 10) samen laten oversteken voorkomt dat snelle reizigers tijd verspillen aan het terugbrengen van de fakkel."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "In een schoolgang met 100 gesloten kluisjes, lopen 100 studenten voorbij. Student 1 opent ze allemaal. Student 2 sluit elke 2e. Student 3 schakelt elke 3e om, enzovoort tot student 100. Welke kluisjes blijven open?",
     "options": [
-      "Alleen kluisjes met een nummer dat een volledig kwadraat is (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Alleen kluisjes met een nummer dat een volledig kwadraat is",
       "Alle kluisjes met een priemgetal",
       "Alle kluisjes met een even nummer",
       "Alle kluisjes met oneven nummers"
     ],
-    "correctAnswer": "Alleen kluisjes met een nummer dat een volledig kwadraat is (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Alleen kluisjes met een nummer dat een volledig kwadraat is",
     "explanation": "Alleen perfecte kwadraten hebben een oneven aantal factoren; alle andere getallen hebben factorparen waardoor ze gesloten zijn."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Op een televisiepodium kies je Deur 1 uit 3. De presentator opent Deur 3, waar een geit achter zit, en biedt aan om over te schakelen naar Deur 2. Wat geeft je de hoogste wiskundige kans om de sportwagen te winnen?",
     "options": [
-      "Overschakelen naar Deur 2 (2/3 kans om te winnen)",
-      "Bij Deur 1 blijven (1/3 kans)",
+      "Overschakelen naar Deur 2",
+      "Bij Deur 1 blijven",
       "Het is strikt 50/50, geen verschil",
       "Een munt opgooien"
     ],
-    "correctAnswer": "Overschakelen naar Deur 2 (2/3 kans om te winnen)",
+    "correctAnswer": "Overschakelen naar Deur 2",
     "explanation": "Je eerste keuze had een kans van 1/3; de ongeopende resterende deur erft de volledige 2/3 kans van de andere twee deuren."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Een getuige beweert dat ze terwijl ze de afwas deed in de keuken, in een wandspiegel keek en zag hoe de verdachte het slachtoffer in de aangrenzende eethoek stak. De onderzoeker weerlegt haar. Hoe?",
     "options": [
-      "De wet van de reflectie (ingangshoek is gelijk aan reflectiehoek) bewijst dat de eethoek buiten het gezichtsveld ligt",
+      "De wet van de reflectie bewijst dat de eethoek buiten het gezichtsveld ligt",
       "De spiegel was vuil",
       "Spiegels kunnen misdaden niet reflecteren",
       "De keuken was donker"
     ],
-    "correctAnswer": "De wet van de reflectie (ingangshoek is gelijk aan reflectiehoek) bewijst dat de eethoek buiten het gezichtsveld ligt",
+    "correctAnswer": "De wet van de reflectie bewijst dat de eethoek buiten het gezichtsveld ligt",
     "explanation": "De geometrische optica dicteert dat de invalshoek en de reflectiehoek moeten uitlijnen met het oog van de waarnemer om een doelzone te reflecteren."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Een forensisch beendokter onderzoekt een schotwond met een kogelinslag, omringd door dicht cirkelvormig kruitstippen en onverbrande kruitkorrels die in de dermis zijn getatoeëerd. Wat zegt dit over het schootsafstand?",
     "options": [
-      "Het vuurwapen werd op korte afstand afgevuurd (meestal binnen één tot drie voet van het doel)",
+      "Het vuurwapen werd op korte afstand afgevuurd",
       "Het schot kwam van een verre sluipschuttergeweer",
       "Het wapen werd afgevuurd in een vacuüm",
       "De kogel bevatte geen kruit"
     ],
-    "correctAnswer": "Het vuurwapen werd op korte afstand afgevuurd (meestal binnen één tot drie voet van het doel)",
+    "correctAnswer": "Het vuurwapen werd op korte afstand afgevuurd",
     "explanation": "Brandende kruitvlokken en verdampt lood reizen slechts een paar voet voordat ze in de omgevingslucht oplossen."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Waarom splitst een helder driehoekig glazen prisma een bundel wit zonlicht in een spectrum van regenboogkleuren?",
     "options": [
-      "Verschillende golflengten van licht buigen onder verschillende hoeken door chromatische dispersie (blauw buigt meer dan rood)",
+      "Verschillende golflengten van licht buigen onder verschillende hoeken door chromatische dispersie",
       "Het prisma bevat regenboogkleurstof",
       "Wit licht verwarmt het glas",
       "Prisma's weerkaatsen licht in cirkels"
     ],
-    "correctAnswer": "Verschillende golflengten van licht buigen onder verschillende hoeken door chromatische dispersie (blauw buigt meer dan rood)",
+    "correctAnswer": "Verschillende golflengten van licht buigen onder verschillende hoeken door chromatische dispersie",
     "explanation": "De brekingsindex van glas varieert omgekeerd met de golflengte; korte blauwe golven vertragen en buigen scherper dan rode golven."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Waarom vertrouwen commerciële scheepvaartnavigatieschepen op draaiende gyrokompassen in plaats van traditionele magnetische kompassen?",
     "options": [
-      "Een gemotoriseerde draaiende gyroscoop richt zich uit op de geografische rotatie-as van de aarde (waar noord), ongevoelig voor de magnetische velden van de romp",
+      "Een gemotoriseerde draaiende gyroscoop richt zich uit op de geografische rotatie-as van de aarde, ongevoelig voor de magnetische velden van de romp",
       "Gyrokompassen werken zonder stroom",
       "Magnetische kompassen bevriezen in zout water",
       "Gyrokompassen drijven op water"
     ],
-    "correctAnswer": "Een gemotoriseerde draaiende gyroscoop richt zich uit op de geografische rotatie-as van de aarde (waar noord), ongevoelig voor de magnetische velden van de romp",
+    "correctAnswer": "Een gemotoriseerde draaiende gyroscoop richt zich uit op de geografische rotatie-as van de aarde, ongevoelig voor de magnetische velden van de romp",
     "explanation": "Precessie veroorzaakt door de dagelijkse axiale rotatie van de aarde dwingt de draaias van een pendelgyroscoop te stabiliseren langs de ware geografische meridianen."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Voordat de Mount Everest officieel werd opgemeten en gemeten door de Grote Trigonometrische Survey in 1856, wat was de hoogste berg op aarde?",
     "options": [
-      "Mount Everest (het was nog steeds fysiek de hoogste berg, zelfs voordat hij door mensen werd ontdekt)",
+      "Mount Everest",
       "Mount Kilimanjaro",
       "K2",
       "Mont Blanc"
     ],
-    "correctAnswer": "Mount Everest (het was nog steeds fysiek de hoogste berg, zelfs voordat hij door mensen werd ontdekt)",
+    "correctAnswer": "Mount Everest",
     "explanation": "Geologische fysieke hoogte bestaat onafhankelijk van menselijke cartografische erkenning of meting."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Een wereldreizende verdachte beweert dat hij om 3:00 uur 's nachts lokale tijd in zijn flat in Londen sliep. Welke aanwijzing op zijn mechanisch polshorloge onthult dat hij net uit Tokyo was aangekomen?",
     "options": [
-      "Zijn horloge stond precies negen uur vooruit, gelijk aan de lokale zonnetijd in Tokyo (12:00 PM)",
+      "Zijn horloge stond precies negen uur vooruit, gelijk aan de lokale zonnetijd in Tokyo",
       "Zijn horloge was kapot",
       "Het horloge was gemaakt in Zwitserland",
       "De band was nat"
     ],
-    "correctAnswer": "Zijn horloge stond precies negen uur vooruit, gelijk aan de lokale zonnetijd in Tokyo (12:00 PM)",
+    "correctAnswer": "Zijn horloge stond precies negen uur vooruit, gelijk aan de lokale zonnetijd in Tokyo",
     "explanation": "Reizigers behouden vaak het tijdstip van vertrek op analoge horloges, wat recente intercontinentale vluchten verraadt."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "In een schoolhal met 100 gesloten kluisjes, passeren 100 studenten. Student 1 opent alle kluisjes. Student 2 sluit elke 2e. Student 3 schakelt elke 3e, tot student 100. Welke kluisjes blijven open?",
     "options": [
-      "Alleen kluisjes met een perfect vierkant nummer (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Alleen kluisjes met een perfect vierkant nummer",
       "Alle kluisjes met een priemgetal nummer",
       "Alle kluisjes met een even nummer",
       "Alle kluisjes met een oneven nummer"
     ],
-    "correctAnswer": "Alleen kluisjes met een perfect vierkant nummer (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Alleen kluisjes met een perfect vierkant nummer",
     "explanation": "Alleen perfect vierkanten hebben een oneven aantal delers; alle andere getallen hebben paren van delers waardoor ze gesloten blijven."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "In een spelshow kies je Deur 1 van de 3. De presentator opent Deur 3, waar een geit achter blijkt te zitten, en biedt je Deur 2 aan. Wat geeft je de hoogste wiskundige kans om de auto te winnen?",
     "options": [
-      "Overschakelen naar Deur 2 (2/3 kans om te winnen)",
-      "Bij Deur 1 blijven (2/3 kans)",
+      "Overschakelen naar Deur 2",
+      "Bij Deur 1 blijven",
       "Het is strikt 50/50, geen verschil",
       "Een muntje opwerpen"
     ],
-    "correctAnswer": "Overschakelen naar Deur 2 (2/3 kans om te winnen)",
+    "correctAnswer": "Overschakelen naar Deur 2",
     "explanation": "Je eerste keuze had een kans van 1/3; de ongeopende overgebleven deur erft de volledige 2/3 kans van de andere twee deuren."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Een honkbalknuppel en een bal kosten samen $1,10. De knuppel kost $1,00 meer dan de bal. Hoeveel kost de bal?",
     "options": [
-      "$0,05 (5 cent)",
-      "$0,10 (10 cent)",
-      "$0,01 (1 cent)",
-      "$0,50 (50 cent)"
+      "$0,05",
+      "$0,10",
+      "$0,01",
+      "$0,50"
     ],
-    "correctAnswer": "$0,05 (5 cent)",
+    "correctAnswer": "$0,05",
     "explanation": "Knuppel + Bal = 1,10; Knuppel = Bal + 1,00; daarom 2*Bal + 1,00 = 1,10, dus Bal = $0,05 en Knuppel = $1,05."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Een arts geeft je drie medicijnpillen en instrueert je om elke 30 minuten één pil in te nemen. Hoeveel minuten zullen de pillen meegaan?",
     "options": [
-      "60 minuten (1 uur)",
+      "60 minuten",
       "90 minuten",
       "30 minuten",
       "120 minuten"
     ],
-    "correctAnswer": "60 minuten (1 uur)",
+    "correctAnswer": "60 minuten",
     "explanation": "Je slikt pil 1 op minuut 0, pil 2 op minuut 30 en pil 3 op minuut 60; de totale verstreken tijd is 60 minuten."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Hoe kunnen twee broers of zussen een verjaardagstaart met glazuur eerlijk verdelen zodat niemand denkt dat de ander het grootste stuk heeft gekregen?",
     "options": [
-      "De ene broer of zus snijdt de taart in twee stukken, en de andere kiest als eerste hun stuk ('ik snijd, jij kiest')",
+      "De ene broer of zus snijdt de taart in twee stukken, en de andere kiest als eerste hun stuk",
       "Weeg elk stuk op een postweegschaal",
       "Laat een ouder het blinddoek snijden",
       "Eet de hele taart samen op"
     ],
-    "correctAnswer": "De ene broer of zus snijdt de taart in twee stukken, en de andere kiest als eerste hun stuk ('ik snijd, jij kiest')",
+    "correctAnswer": "De ene broer of zus snijdt de taart in twee stukken, en de andere kiest als eerste hun stuk",
     "explanation": "Degene die snijdt, is gemotiveerd om beide helften zo identiek mogelijk te maken, terwijl degene die kiest zijn of haar favoriete stuk garandeert."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Bij Russische roulette met een revolver van 6 kamers geladen met 2 aangrenzende kogels, trekt speler 1 de trekker over een lege kamer. Moet speler 2 de trommel draaien of de trekker direct overhalen?",
     "options": [
-      "Trek de trekker direct over zonder te draaien (1/4 kans op afvuren versus 2/6 = 1/3 als je draait)",
+      "Trek de trekker direct over zonder te draaien",
       "Draai de trommel om de kamers door elkaar te schudden",
       "Het maakt wiskundig geen verschil",
       "Verwijder de kogels"
     ],
-    "correctAnswer": "Trek de trekker direct over zonder te draaien (1/4 kans op afvuren versus 2/6 = 1/3 als je draait)",
+    "correctAnswer": "Trek de trekker direct over zonder te draaien",
     "explanation": "Vier lege kamers blijven na elkaar; van de 4 kamers na een lege leidt slechts 1 naar een kogel (25% versus 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Waarom wordt zuivere olijfolie troebel en halfvast wanneer deze in een standaard huishoudelijke koelkast wordt bewaard?",
     "options": [
-      "Mono-onverzadigde vetzuren met hogere smeltpunten kristalliseren bij koelkasttemperaturen (ongeveer 4°C)",
+      "Mono-onverzadigde vetzuren met hogere smeltpunten kristalliseren bij koelkasttemperaturen",
       "Het water in de olie bevriest tot ijs",
       "De koude lucht oxideert de triglyceriden",
       "Eiwitten stollen door bacteriële werking"
     ],
-    "correctAnswer": "Mono-onverzadigde vetzuren met hogere smeltpunten kristalliseren bij koelkasttemperaturen (ongeveer 4°C)",
+    "correctAnswer": "Mono-onverzadigde vetzuren met hogere smeltpunten kristalliseren bij koelkasttemperaturen",
     "explanation": "Oliezuur en triacylglycerolen hebben vriespunten tussen 0°C en 5°C, waardoor ze stollen zonder dat de olie bederft."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Waarom hebben moderne personenauto's voorste kreukelzones die bedoeld zijn om gemakkelijk in te storten bij een zwaar ongeluk?",
     "options": [
-      "Het verlengen van de duur van de botsing vermindert de piekafremkracht die op de inzittenden wordt overgedragen (F = dp/dt)",
+      "Het verlengen van de duur van de botsing vermindert de piekafremkracht die op de inzittenden wordt overgedragen",
       "Om voertuigen goedkoper te maken om te produceren",
       "Om te voorkomen dat motoronderdelen wegvliegen",
       "Om benzinelekken veilig op te vangen"
     ],
-    "correctAnswer": "Het verlengen van de duur van de botsing vermindert de piekafremkracht die op de inzittenden wordt overgedragen (F = dp/dt)",
+    "correctAnswer": "Het verlengen van de duur van de botsing vermindert de piekafremkracht die op de inzittenden wordt overgedragen",
     "explanation": "Door geleidelijk te vervormen, absorberen kreukelzones kinetische energie over een langere tijdsperiode, waardoor dodelijke afrempieken worden verminderd."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Waarom keert een spiegel links en rechts om vanuit ons perspectief, maar nooit boven en onder?",
     "options": [
-      "Een spiegel keert eigenlijk voor-achter (diepte-as) om, wat onze hersenen waarnemen als een links-rechts wisseling.",
+      "Een spiegel keert eigenlijk voor-achter om, wat onze hersenen waarnemen als een links-rechts wisseling.",
       "Zwaartekracht richt fotonen verticaal uit.",
       "Menselijke ogen zijn horizontaal geplaatst.",
       "Spiegelglas heeft horizontale polariteit."
     ],
-    "correctAnswer": "Een spiegel keert eigenlijk voor-achter (diepte-as) om, wat onze hersenen waarnemen als een links-rechts wisseling.",
+    "correctAnswer": "Een spiegel keert eigenlijk voor-achter om, wat onze hersenen waarnemen als een links-rechts wisseling.",
     "explanation": "Reflecties keren de z-as om (loodrecht op het spiegelvlak). We stellen ons mentaal voor dat we 180 graden draaien om onszelf onder ogen te zien, wat schijnbare laterale inversie produceert."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Waarom snijdt een scherp keukenmes rauwe groenten veel moeitelozer dan een bot mes?",
     "options": [
-      "Een microscopisch klein snijvlak concentreert de uitgeoefende neerwaartse kracht tot een veel hogere snijdruk (P = F/A)",
+      "Een microscopisch klein snijvlak concentreert de uitgeoefende neerwaartse kracht tot een veel hogere snijdruk",
       "Scherp staal heeft een hogere dichtheid",
       "Botte messen genereren wrijvingswarmte",
       "Groenten trekken chemisch scherpe randen aan"
     ],
-    "correctAnswer": "Een microscopisch klein snijvlak concentreert de uitgeoefende neerwaartse kracht tot een veel hogere snijdruk (P = F/A)",
+    "correctAnswer": "Een microscopisch klein snijvlak concentreert de uitgeoefende neerwaartse kracht tot een veel hogere snijdruk",
     "explanation": "Druk is omgekeerd evenredig met oppervlakte. Een microscopische scheermesrand creëert duizenden ponden druk per vierkante inch."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Waarom veroorzaakt het strooien van droog natriumchloridezout op ijzige stoepen dat het vaste ijs smelt bij temperaturen onder nul?",
     "options": [
-      "Opgeloste zoutionen verlagen het vriespunt van water onder nul graden Celsius (vriespuntsverlaging)",
+      "Opgeloste zoutionen verlagen het vriespunt van water onder nul graden Celsius",
       "Zout brandt chemisch het ijs met een exotherme zuurreactie",
       "Zout absorbeert zonlicht en warmt op tot 50 graden",
       "Zoutkristallen slijpen het ijs mechanisch"
     ],
-    "correctAnswer": "Opgeloste zoutionen verlagen het vriespunt van water onder nul graden Celsius (vriespuntsverlaging)",
+    "correctAnswer": "Opgeloste zoutionen verlagen het vriespunt van water onder nul graden Celsius",
     "explanation": "Opgeloste ionen verstoren het thermodynamische evenwicht van ijsvorming, waardoor water vloeibaar blijft tot ongeveer -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Waarom vormen zich bubbels op de bodem van een pan met water lang voordat het water zijn kookpunt van 100 graden Celsius bereikt?",
     "options": [
-      "Opgeloste atmosferische gassen (stikstof en zuurstof) slaan neer uit de oplossing naarmate de watertemperatuur stijgt",
+      "Opgeloste atmosferische gassen slaan neer uit de oplossing naarmate de watertemperatuur stijgt",
       "Watermoleculen splitsen in waterstofgas",
       "Het metalen bodem smelt in damp",
       "Lucht lekt door het roestvrij staal"
     ],
-    "correctAnswer": "Opgeloste atmosferische gassen (stikstof en zuurstof) slaan neer uit de oplossing naarmate de watertemperatuur stijgt",
+    "correctAnswer": "Opgeloste atmosferische gassen slaan neer uit de oplossing naarmate de watertemperatuur stijgt",
     "explanation": "De oplosbaarheid van gas neemt sterk af bij verwarming, waardoor eerder opgelost lucht zich als zichtbare bubbels vormt bij 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Waarom vernauwt water dat soepel uit een keukenkraan stroomt tot een dunnere straal als het naar beneden valt?",
     "options": [
-      "Gravitatieversnelling verhoogt de snelheid van het water, waardoor een kleinere dwarsdoorsnede nodig is om de volumestroom (A1*v1 = A2*v2) te behouden",
+      "Gravitatieversnelling verhoogt de snelheid van het water, waardoor een kleinere dwarsdoorsnede nodig is om de volumestroom te behouden",
       "Luchtdruk duwt de straal samen",
       "Oppervlaktespanning trekt het water naar binnen",
       "Verdamping verkleint het volume"
     ],
-    "correctAnswer": "Gravitatieversnelling verhoogt de snelheid van het water, waardoor een kleinere dwarsdoorsnede nodig is om de volumestroom (A1*v1 = A2*v2) te behouden",
+    "correctAnswer": "Gravitatieversnelling verhoogt de snelheid van het water, waardoor een kleinere dwarsdoorsnede nodig is om de volumestroom te behouden",
     "explanation": "De continuïteitsvergelijking voor niet-samendrukbare vloeistoffen bepaalt dat naarmate de snelheid door de zwaartekracht toeneemt, de dwarsdoorsnede moet afnemen."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Waarom draait een kunstschaatser veel sneller wanneer ze haar uitgestrekte armen strak naar haar borst toe brengt?",
     "options": [
-      "De wet van behoud van hoekmomentum bepaalt dat het verminderen van het traagheidsmoment de rotatiesnelheid vergroot (L = I * omega)",
+      "De wet van behoud van hoekmomentum bepaalt dat het verminderen van het traagheidsmoment de rotatiesnelheid vergroot",
       "Luchtwrijving neemt af tegen haar armen",
       "Centrifugale kracht duwt haar rond",
       "Haar spieren genereren draaimoment"
     ],
-    "correctAnswer": "De wet van behoud van hoekmomentum bepaalt dat het verminderen van het traagheidsmoment de rotatiesnelheid vergroot (L = I * omega)",
+    "correctAnswer": "De wet van behoud van hoekmomentum bepaalt dat het verminderen van het traagheidsmoment de rotatiesnelheid vergroot",
     "explanation": "Zonder externe kracht blijft het hoekmoment constant. Het dichter bij de rotatieas brengen van massa vermindert het traagheidsmoment."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Waarom reist geluid ongeveer vier keer sneller door massief stalen rails dan door open atmosferische lucht?",
     "options": [
-      "Staal heeft een veel hogere elastische modulus (bulkstijfheid) die verplaatste atomen snel herstelt ondanks de hogere dichtheid",
+      "Staal heeft een veel hogere elastische modulus die verplaatste atomen snel herstelt ondanks de hogere dichtheid",
       "Staal geleidt elektrische akoestische golven",
       "Luchtmoleculen zijn te zwaar om te vibreren",
       "Geluid in staal reist als lichtgolven"
     ],
-    "correctAnswer": "Staal heeft een veel hogere elastische modulus (bulkstijfheid) die verplaatste atomen snel herstelt ondanks de hogere dichtheid",
+    "correctAnswer": "Staal heeft een veel hogere elastische modulus die verplaatste atomen snel herstelt ondanks de hogere dichtheid",
     "explanation": "Akoestische snelheid hangt af van de verhouding tussen elastische stijfheid en dichtheid: c = sqrt(E / rho). De immense stijfheid van staal domineert."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Waarom gloeit het verwarmingsdraad van een elektrische broodrooster fel rood-oranje terwijl de stroomkabel die in het stopcontact is gestoken koel blijft?",
     "options": [
-      "Nichrome-draad heeft een veel hogere elektrische weerstand dan koper, waardoor aanzienlijke Joule-warmte vrijkomt (P = I^2 * R)",
+      "Nichrome-draad heeft een veel hogere elektrische weerstand dan koper, waardoor aanzienlijke Joule-warmte vrijkomt",
       "Stroomkabels bevatten koelvloeistof",
       "Stopcontacten filteren warmte eruit",
       "Koperdraad stoot elektrische energie af"
     ],
-    "correctAnswer": "Nichrome-draad heeft een veel hogere elektrische weerstand dan koper, waardoor aanzienlijke Joule-warmte vrijkomt (P = I^2 * R)",
+    "correctAnswer": "Nichrome-draad heeft een veel hogere elektrische weerstand dan koper, waardoor aanzienlijke Joule-warmte vrijkomt",
     "explanation": "De stroom I is overal in de serieschakeling identiek. De lage weerstand van koper levert verwaarloosbare warmte op, terwijl de hoge weerstand van nichroom gloeien veroorzaakt."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Waarom trekt een duiker bij het uitvoeren van meerrotatie-salto's vanaf een hoog platform de knieën strak tegen de borst aan?",
     "options": [
-      "Het verkleinen van de gyratieradius vermindert het traagheidsmoment, waardoor het spinnen dramatisch versnelt (behoud van impulsmoment)",
+      "Het verkleinen van de gyratieradius vermindert het traagheidsmoment, waardoor het spinnen dramatisch versnelt",
       "Om winddruk tegen het gezicht te weerstaan",
       "Om warm te blijven tijdens hoge spring",
       "Om de waterinslag te verzachten"
     ],
-    "correctAnswer": "Het verkleinen van de gyratieradius vermindert het traagheidsmoment, waardoor het spinnen dramatisch versnelt (behoud van impulsmoment)",
+    "correctAnswer": "Het verkleinen van de gyratieradius vermindert het traagheidsmoment, waardoor het spinnen dramatisch versnelt",
     "explanation": "Omdat impulsmoment behouden blijft zodra hij zich in vrije vlucht bevindt, verhoogt het verminderen van het rotatie-inertie de hoeksnelheid."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Waarom sist en schuift een druppel water op een heet kookoppervlak over het metaal zonder meteen te verdampen als de pan extreem heet is?",
     "options": [
-      "Er vormt zich een dunne isolerende damplaag onder de druppel, die het beschermt tegen directe warmtegeleiding (Leidenfrost-effect)",
+      "Er vormt zich een dunne isolerende damplaag onder de druppel, die het beschermt tegen directe warmtegeleiding",
       "Water verandert in vast droogijs",
       "Metaal zet uit en stoot water magnetisch af",
       "Extreme hitte bevriest het wateroppervlak"
     ],
-    "correctAnswer": "Er vormt zich een dunne isolerende damplaag onder de druppel, die het beschermt tegen directe warmtegeleiding (Leidenfrost-effect)",
+    "correctAnswer": "Er vormt zich een dunne isolerende damplaag onder de druppel, die het beschermt tegen directe warmtegeleiding",
     "explanation": "Boven het Leidenfrost-punt verdampt het onderste water plotseling tot stoom met slechte warmtegeleiding, waardoor de druppel blijft zweven."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Waarom produceert een elektrische generator elektriciteit wanneer zijn metalen draadspoel wordt rondgedraaid in een magnetisch veld?",
     "options": [
-      "Veranderende magnetische flux door de roterende spoel wekt een elektromotorische kracht op (wet van Faraday van elektromagnetische inductie)",
+      "Veranderende magnetische flux door de roterende spoel wekt een elektromotorische kracht op",
       "De magneet verwarmt de draad totdat er vonken vliegen",
       "Wrijving tussen koper en ijzer maakt elektriciteit",
       "Luchtionisatie voedt het circuit"
     ],
-    "correctAnswer": "Veranderende magnetische flux door de roterende spoel wekt een elektromotorische kracht op (wet van Faraday van elektromagnetische inductie)",
+    "correctAnswer": "Veranderende magnetische flux door de roterende spoel wekt een elektromotorische kracht op",
     "explanation": "De wet van Faraday bepaalt dat het tijdsafhankelijke magnetische veld Lorentzkrachten uitoefent op mobiele elektronen, waardoor elektrische spanning wordt opgewekt."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Waarom voelt een persoon die een gewone handpomp gebruikt dat het veel moeilijker wordt om naar beneden te duwen naarmate de fietsband volledig is opgepompt?",
     "options": [
-      "Hogere interne bandenspanning drukt met een grotere tegenwerkende pneumatische kracht (F = P * A) terug tegen het oppervlak van de pompzuiger",
+      "Hogere interne bandenspanning drukt met een grotere tegenwerkende pneumatische kracht terug tegen het oppervlak van de pompzuiger",
       "Pompmatraal zet uit door warmte",
       "Bandenrubber absorbeert pompolie",
       "Lucht verandert in vaste wrijving"
     ],
-    "correctAnswer": "Hogere interne bandenspanning drukt met een grotere tegenwerkende pneumatische kracht (F = P * A) terug tegen het oppervlak van de pompzuiger",
+    "correctAnswer": "Hogere interne bandenspanning drukt met een grotere tegenwerkende pneumatische kracht terug tegen het oppervlak van de pompzuiger",
     "explanation": "Om het ventiel van de band te openen, moet de druk in de pompcilinder de bandendruk overschrijden; duwen tegen een hoge tegendruk vereist meer kracht."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Een schip vertrekt dinsdagmorgen uit de haven in Japan en vaart 24 uur recht naar het oosten over de Grote Oceaan. Wanneer het op zijn bestemming aankomt, welke dag van de week is het dan op de lokale kalender?",
     "options": [
-      "Dinsdagmorgen (of maandag)",
+      "Dinsdagmorgen",
       "Woensdagmorgen",
       "Donderdagmorgen",
       "Vrijdagmorgen"
     ],
-    "correctAnswer": "Dinsdagmorgen (of maandag)",
+    "correctAnswer": "Dinsdagmorgen",
     "explanation": "Het passeren van de internationale datumgrens naar het oosten trekt een hele kalenderdag (24 uur) af, waardoor het schip dezelfde kalenderdatum opnieuw beleeft."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Een kluis heeft een 3-cijferige combinatieslot, elk cijfer genummerd van 0 tot 9. Een dief weet dat de som van de juiste combinatie 25 is en dat alle drie de cijfers oneven zijn. Hoeveel mogelijke combinaties moet hij proberen?",
     "options": [
-      "Slechts 3 combinaties (9-9-7, 9-7-9, 7-9-9)",
+      "Slechts 3 combinaties",
       "10 combinaties",
       "27 combinaties",
       "1 combinatie"
     ],
-    "correctAnswer": "Slechts 3 combinaties (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Slechts 3 combinaties",
     "explanation": "De ééncijferige oneven getallen zijn 1, 3, 5, 7, 9. De maximale som van drie ééncijferige oneven getallen is 9+9+9=27. De enige manier waarop drie ééncijferige oneven getallen optellen tot 25 is {9, 9, 7} in drie permutaties."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Waarom zorgt het lezen van het woord 'BLAUW' dat in felrode inkt is gedrukt ervoor dat proefpersonen aanzienlijk aarzelen voordat ze de inktkleur hardop noemen?",
     "options": [
-      "De hersenen verwerken het automatisch lezen van woorden sneller dan kleurwaarneming, wat cognitieve interferentie creëert (Het Stroop-effect)",
+      "De hersenen verwerken het automatisch lezen van woorden sneller dan kleurwaarneming, wat cognitieve interferentie creëert",
       "Rood en blauw zijn complementaire kleuren",
       "De oogzenuw keert rood licht om",
       "De motorische centra voor menselijke spraak worden vertraagd door kleuren"
     ],
-    "correctAnswer": "De hersenen verwerken het automatisch lezen van woorden sneller dan kleurwaarneming, wat cognitieve interferentie creëert (Het Stroop-effect)",
+    "correctAnswer": "De hersenen verwerken het automatisch lezen van woorden sneller dan kleurwaarneming, wat cognitieve interferentie creëert",
     "explanation": "Geautomatiseerde semantische tekstverwerking bemoeilijkt de langzamere sensorische taak van het identificeren van pigmenttint, waardoor reactietijden vertragen."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Een detective ontdekt een gebroken polshorloge op een plaats delict. De uurwijzer is volledig afgebroken, maar de minuutwijzer wijst precies 48 minuten over het uur. Wat was de exacte positie van de ontbrekende uurwijzer?",
     "options": [
-      "Vier vijfde van de weg tussen twee cijfers (precies 288 graden van de uurcyclus)",
+      "Vier vijfde van de weg tussen twee cijfers",
       "Recht op het cijfer 9",
       "Halverwege twee cijfers",
       "Recht op het cijfer 10"
     ],
-    "correctAnswer": "Vier vijfde van de weg tussen twee cijfers (precies 288 graden van de uurcyclus)",
+    "correctAnswer": "Vier vijfde van de weg tussen twee cijfers",
     "explanation": "48 minuten vertegenwoordigt 48/60 = 4/5 (0,8) van een volledig uur; de uurwijzer beweegt evenredig 4/5 van de hoekafstand naar het volgende uur."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Een gevangene krijgt twee identieke urnen en 50 witte knikkers en 50 zwarte knikkers. De beul zal willekeurig één urn kiezen en vervolgens willekeurig één knikker trekken. Als deze wit is, wordt de gevangene vrijgelaten; als deze zwart is, wordt hij geëxecuteerd. Hoe moet de gevangene de knikkers verdelen om zijn overlevingskans te maximaliseren?",
     "options": [
-      "Doe 1 witte knikker in Urn A, en alle overige 99 knikkers (49 witte, 50 zwarte) in Urn B",
+      "Doe 1 witte knikker in Urn A, en alle overige 99 knikkers in Urn B",
       "Doe 25 witte en 25 zwarte in elke urn",
       "Doe alle 50 witte in Urn A en alle 50 zwarte in Urn B",
       "Doe 50 zwarte in Urn A en 50 witte in Urn B"
     ],
-    "correctAnswer": "Doe 1 witte knikker in Urn A, en alle overige 99 knikkers (49 witte, 50 zwarte) in Urn B",
+    "correctAnswer": "Doe 1 witte knikker in Urn A, en alle overige 99 knikkers in Urn B",
     "explanation": "Dit geeft: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% overlevingskans, vergeleken met 50% bij gelijke verdeling."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Een munt wordt 9 keer opgegooid en komt elke keer op kop. Wat is de exacte wiskundige kans dat de 10e worp op kop zal landen, ervan uitgaande dat het een eerlijke munt is?",
     "options": [
-      "Precies 50 procent (1 op 2)",
+      "Precies 50 procent",
       "Minder dan 1 procent",
       "90 procent",
       "75 procent"
     ],
-    "correctAnswer": "Precies 50 procent (1 op 2)",
+    "correctAnswer": "Precies 50 procent",
     "explanation": "De gokkersfout laat mensen geloven dat munt 'aan de beurt' is. Onafhankelijke willekeurige proeven hebben geen geheugen; elke worp blijft 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Een detective ondervraagt drie getuigen van een vluchtmisdrijf. Getuige A zegt dat de auto blauw was; Getuige B zegt dat het donkergrijs was; Getuige C zegt dat het donkerblauw was. De botsing gebeurde om 2:00 uur 's nachts onder lage-druk natriumlampen met geel licht. Wat was de werkelijke kleur van de auto?",
     "options": [
-      "Blauw (natrium monochromatisch geel licht laat puur blauw er zeer donker of houtskoolgrijs uitzien)",
+      "Blauw",
       "Fel geel",
       "Wit",
       "Fel rood"
     ],
-    "correctAnswer": "Blauw (natrium monochromatisch geel licht laat puur blauw er zeer donker of houtskoolgrijs uitzien)",
+    "correctAnswer": "Blauw",
     "explanation": "Lage-druk natriumdamplampen zenden smal monochromatisch licht uit rond 589 nm; blauwe pigmenten reflecteren geen geel licht, waardoor ze bijna zwart of donkergrijs lijken."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Waarom vliegen vogels die op elektriciteitslijnen zitten seconden voordat mensen op de grond een aardbevingsschok voelen, allemaal tegelijk weg?",
     "options": [
-      "Aviaire somatosensorische mechanoreceptoren in de poten (Herbst-corpuscles) detecteren snelle hoogfrequente primaire P-golven lang voordat destructieve S-golven aankomen",
+      "Aviaire somatosensorische mechanoreceptoren in de poten detecteren snelle hoogfrequente primaire P-golven lang voordat destructieve S-golven aankomen",
       "Vogels zien elektromagnetische straling van breuken",
       "Vogels ruiken ozon dat vrijkomt uit gebarsten bodem",
       "Vogels horen infrasoon geluid van de kern van de aarde"
     ],
-    "correctAnswer": "Aviaire somatosensorische mechanoreceptoren in de poten (Herbst-corpuscles) detecteren snelle hoogfrequente primaire P-golven lang voordat destructieve S-golven aankomen",
+    "correctAnswer": "Aviaire somatosensorische mechanoreceptoren in de poten detecteren snelle hoogfrequente primaire P-golven lang voordat destructieve S-golven aankomen",
     "explanation": "Primaire compressieve seismische P-golven reizen bijna twee keer zo snel als schuif S-golven, waardoor waakzaam gedrag wordt getriggerd in gevoelige dierensensoren."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Een koerier heeft de taak een pakket over een woestijn te bezorgen in 4 dagen. Eén persoon kan slechts 3 dagen aan watervoorraden dragen. Hoeveel mensen zijn er minimaal nodig om het pakket veilig te bezorgen, waarbij iedereen levend terugkeert?",
     "options": [
-      "2 mensen (hulper loopt 1 dag mee, geeft 1 dagvoorraad aan de koerier, houdt 1 dag om terug te lopen)",
+      "2 mensen",
       "3 mensen",
       "1 persoon",
       "4 mensen"
     ],
-    "correctAnswer": "2 mensen (hulper loopt 1 dag mee, geeft 1 dagvoorraad aan de koerier, houdt 1 dag om terug te lopen)",
+    "correctAnswer": "2 mensen",
     "explanation": "Dag 1: Beiden gebruiken 1 dag water. Hulper geeft 1 voorraad aan de koerier (koerier vol met 3 dagen). Hulper gebruikt de resterende 1 dag om terug te lopen. Koerier legt de resterende 3 dagen af."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Een chemicus plaatst een ongeopend blikje dieetcola en een ongeopend blikje gewone suikerhoudende cola in een emmer water. De dieetcola drijft, terwijl de gewone cola naar de bodem zinkt. Waarom?",
     "options": [
-      "Gewone cola bevat dicht opgeloste fructoserijke maïsstroop (ongeveer 39 gram suiker), waardoor de algehele dichtheid van het blikje boven die van water stijgt",
+      "Gewone cola bevat dicht opgeloste fructoserijke maïsstroop, waardoor de algehele dichtheid van het blikje boven die van water stijgt",
       "Dieetcola bevat heliumgas",
       "Blikjes gewone cola gebruiken dikker aluminium",
       "Dieetblikjes bevatten een kleiner vloeistofvolume"
     ],
-    "correctAnswer": "Gewone cola bevat dicht opgeloste fructoserijke maïsstroop (ongeveer 39 gram suiker), waardoor de algehele dichtheid van het blikje boven die van water stijgt",
+    "correctAnswer": "Gewone cola bevat dicht opgeloste fructoserijke maïsstroop, waardoor de algehele dichtheid van het blikje boven die van water stijgt",
     "explanation": "De suiker voegt ongeveer 39 g dichte massa toe zonder het volume van het blikje te vergroten, waardoor de gemiddelde dichtheid van gewone cola groter is dan 1,0 g/cm³."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Een wandelaar die verdwaald is in het bos op een bewolkte dag bepaalt het noorden nauwkeurig zonder kompas of zichtbare zon. Hij bekijkt het mos op boomstammen en merkt dat het gelijkmatig verdeeld is, maar merkt dat de groei van takken consequent aan één kant dikker is. Welke kant?",
     "options": [
-      "Zuid (in het noordelijk halfrond ontvangen bomen meer direct zonlicht vanaf het zuiden, wat de weelderige groei van het gebladerte bevordert)",
+      "Zuid",
       "Noord",
       "Oost",
       "West"
     ],
-    "correctAnswer": "Zuid (in het noordelijk halfrond ontvangen bomen meer direct zonlicht vanaf het zuiden, wat de weelderige groei van het gebladerte bevordert)",
+    "correctAnswer": "Zuid",
     "explanation": "Fotosynthetische heliotropie stuurt takken en bladdichtheid naar het traject van de zon, dat in noordelijke gematigde breedtegraden naar het zuiden ligt."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Waarom kleeft een gewone koelkastmagneet stevig aan de stalen koelkastdeur, maar glijdt langzaam naar beneden als er een enkel vel zwaar karton tussen wordt geplaatst?",
     "options": [
-      "De magnetische veldsterkte neemt sterk af met de afstand (omgekeerd ongeveer met de derde of vierde macht van de scheiding)",
+      "De magnetische veldsterkte neemt sterk af met de afstand",
       "Karton demagnetiseert de magneet",
       "Karton creëert elektromagnetische afscherming",
       "De zwaartekracht neemt toe op karton"
     ],
-    "correctAnswer": "De magnetische veldsterkte neemt sterk af met de afstand (omgekeerd ongeveer met de derde of vierde macht van de scheiding)",
+    "correctAnswer": "De magnetische veldsterkte neemt sterk af met de afstand",
     "explanation": "Dipoolmagnetische aantrekkingskracht neemt snel af over afstand (F ~ 1/r^4); het vergroten van de luchtspatdiepte vermindert de magnetische kleefkracht drastisch."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Waarom klinkt een akoestische gitaar aanzienlijk anders wanneer je hem bij de brug tokkelt in vergelijking met tokkelen boven de klankkast?",
     "options": [
-      "Tokkelen bij de stijve brug activeert hoogfrequente harmonische modi (treble), terwijl tokkelen in het midden warme fundamentele frequenties activeert.",
+      "Tokkelen bij de stijve brug activeert hoogfrequente harmonische modi, terwijl tokkelen in het midden warme fundamentele frequenties activeert.",
       "De snaren zijn dikker bij de brug.",
       "De vingers verwarmen de snaren bij de brug.",
       "Tokkelen bij de brug gebruikt alleen de magnetische pickup."
     ],
-    "correctAnswer": "Tokkelen bij de stijve brug activeert hoogfrequente harmonische modi (treble), terwijl tokkelen in het midden warme fundamentele frequenties activeert.",
+    "correctAnswer": "Tokkelen bij de stijve brug activeert hoogfrequente harmonische modi, terwijl tokkelen in het midden warme fundamentele frequenties activeert.",
     "explanation": "De initiële verplaatsingsgeometrie van de snaar bepaalt de Fourier-harmonische coëfficiënten; nabijheid van de begrenzing bevoordeelt korte golflengtes (helder, schel timbre)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Waarom loopt een oude slingerklok te snel wanneer hij naar de top van een hoge berg wordt gebracht?",
     "options": [
-      "Eigenlijk loopt hij trager op grote hoogte omdat de zwaartekrachtsversnelling g afneemt met de afstand tot het middelpunt van de aarde (T = 2*pi*sqrt(L/g))",
+      "Eigenlijk loopt hij trager op grote hoogte omdat de zwaartekrachtsversnelling g afneemt met de afstand tot het middelpunt van de aarde)",
       "Hij loopt sneller omdat de lucht ijler is",
       "Koude berglucht krimpt de tandwielen",
       "Luchtdruk trekt aan de slinger"
     ],
-    "correctAnswer": "Eigenlijk loopt hij trager op grote hoogte omdat de zwaartekrachtsversnelling g afneemt met de afstand tot het middelpunt van de aarde (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Eigenlijk loopt hij trager op grote hoogte omdat de zwaartekrachtsversnelling g afneemt met de afstand tot het middelpunt van de aarde)",
     "explanation": "De zwaartekracht g verzwakt met de hoogte; omdat de periode T omgekeerd evenredig is met sqrt(g), wordt de periode langer, waardoor de klok langzamer loopt."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Waarom reist een oceaantsunami over de diepe open oceaan met de verbazingwekkende snelheid van een straalvliegtuig (500 mph) met nauwelijks zichtbare golfhoogte?",
     "options": [
-      "Tsunami's zijn ondiepe golven in verhouding tot hun enorme golflengte (honderden mijlen), waarbij de golf snelheid gelijk is aan sqrt(g * diepte)",
+      "Tsunami's zijn ondiepe golven in verhouding tot hun enorme golflengte, waarbij de golf snelheid gelijk is aan sqrt",
       "Oceanenwinden duwen ze met supersonische snelheden",
       "Onderwatervulkanische hitte kookt water vooruit",
       "Aardbevingen kantelen het oceaanbekken"
     ],
-    "correctAnswer": "Tsunami's zijn ondiepe golven in verhouding tot hun enorme golflengte (honderden mijlen), waarbij de golf snelheid gelijk is aan sqrt(g * diepte)",
+    "correctAnswer": "Tsunami's zijn ondiepe golven in verhouding tot hun enorme golflengte, waarbij de golf snelheid gelijk is aan sqrt",
     "explanation": "Omdat de golflengte tot 200 km beslaat, is de oceaandiepte (4 km) slechts fractioneel ondiep. Golfsnelheid v = sqrt(9,8 * 4000) ~ 200 m/s (~720 km/u)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Waarom druppelt een gewone auto-uitlaatpijp op een koude ochtend direct na het starten van de koude motor vloeibare waterdruppels?",
     "options": [
-      "De verbranding van koolwaterstofbrandstof produceert van nature waterdamp (H2O) en koolstofdioxide, die op de koude metalen uitlaatwanden condenseren.",
+      "De verbranding van koolwaterstofbrandstof produceert van nature waterdamp en koolstofdioxide, die op de koude metalen uitlaatwanden condenseren.",
       "De radiator lekt in de uitlaat.",
       "Benzine is gemengd met kraanwater.",
       "De katalysator veroorzaakt regen."
     ],
-    "correctAnswer": "De verbranding van koolwaterstofbrandstof produceert van nature waterdamp (H2O) en koolstofdioxide, die op de koude metalen uitlaatwanden condenseren.",
+    "correctAnswer": "De verbranding van koolwaterstofbrandstof produceert van nature waterdamp en koolstofdioxide, die op de koude metalen uitlaatwanden condenseren.",
     "explanation": "Volledige verbrandingsreactie: C_n H_2n+2 + O2 -> CO2 + H2O. Wanneer de uitlaatpijp koud is, condenseert hete uitlaatvocht tot vloeibare druppels."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Waarom ziet een duiker in diepe oceaanwateren alles in diepe blauwe en turquoise tinten, met fel rood volledig afwezig?",
     "options": [
-      "Watermoleculen absorberen lange golflengten van licht (rood, oranje, geel) binnen de eerste 10-15 meter diepte",
+      "Watermoleculen absorberen lange golflengten van licht binnen de eerste 10-15 meter diepte",
       "Onderwaterbrillen filteren rood licht uit",
       "Vissen verbruiken fotonen van rood licht",
       "Diep oceaanwater produceert blauwe luminescentie"
     ],
-    "correctAnswer": "Watermoleculen absorberen lange golflengten van licht (rood, oranje, geel) binnen de eerste 10-15 meter diepte",
+    "correctAnswer": "Watermoleculen absorberen lange golflengten van licht binnen de eerste 10-15 meter diepte",
     "explanation": "Differentiële absorptie van het elektromagnetische spectrum door vloeibaar water verzwakt rode golflengten snel; alleen hoogenergetisch blauw dringt diep door."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Waarom verandert droogijs (vast koolstofdioxide) direct in damp zonder dat er een plas vloeistof op de tafel achterblijft?",
     "options": [
-      "De atmosferische druk ter hoogte van de zee (1 atm) ligt ruim onder de drievoudspulsdruk van koolstofdioxide (5,1 atm), waardoor directe sublimering optreedt.",
+      "De atmosferische druk ter hoogte van de zee ligt ruim onder de drievoudspulsdruk van koolstofdioxide, waardoor directe sublimering optreedt.",
       "Droogijs is gemaakt van samengeperste lucht.",
       "De vloeistof verdampt in nanoseconden.",
       "Kamertemperatuur vernietigt vloeibaar koolstof."
     ],
-    "correctAnswer": "De atmosferische druk ter hoogte van de zee (1 atm) ligt ruim onder de drievoudspulsdruk van koolstofdioxide (5,1 atm), waardoor directe sublimering optreedt.",
+    "correctAnswer": "De atmosferische druk ter hoogte van de zee ligt ruim onder de drievoudspulsdruk van koolstofdioxide, waardoor directe sublimering optreedt.",
     "explanation": "Stoffen kunnen alleen in vloeibare fase bestaan boven hun drievoudspuntsdruk. Bij standaarddruk sublimeert vast CO2 direct in gas bij -78,5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Waarom snijdt een persoon die een gewoon paar scharen gebruikt gemakkelijk dikke stof dicht bij het scharnier, maar heeft moeite bij het knippen aan de uiteinden van de bladen?",
     "options": [
-      "Een kortere afstand vanaf het scharnier biedt een groter mechanisch voordeel en een hogere klemschaarkracht (Koppel = Kracht * Afstand)",
+      "Een kortere afstand vanaf het scharnier biedt een groter mechanisch voordeel en een hogere klemschaarkracht",
       "Bladen zijn scherper dicht bij het scharnier",
       "De punten hebben meer wrijving",
       "Stof rekt bij de punten"
     ],
-    "correctAnswer": "Een kortere afstand vanaf het scharnier biedt een groter mechanisch voordeel en een hogere klemschaarkracht (Koppel = Kracht * Afstand)",
+    "correctAnswer": "Een kortere afstand vanaf het scharnier biedt een groter mechanisch voordeel en een hogere klemschaarkracht",
     "explanation": "Scharen werken als een hefboom van klasse 1. De draagarm is het kortst bij het draaipunt, wat de maximale mechanische snijkrachtverhouding oplevert."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Waarom voelt een vliegtuigcabine droog aan en veroorzaakt het dat de keel en huid van passagiers tijdens een lange intercontinentale vlucht snel uitdrogen?",
     "options": [
-      "Buitenlucht die op kruishoogte (-50°C) de cabine binnenkomt, bevat vrijwel geen absolute vochtigheid, wat droog blijft wanneer het wordt verwarmd",
+      "Buitenlucht die op kruishoogte de cabine binnenkomt, bevat vrijwel geen absolute vochtigheid, wat droog blijft wanneer het wordt verwarmd",
       "Airconditioning onttrekt menselijke vochtigheid",
       "Verbranding van vliegtuigbrandstof droogt de lucht uit",
       "Cabinedruk doet zweet onmiddellijk verdampen"
     ],
-    "correctAnswer": "Buitenlucht die op kruishoogte (-50°C) de cabine binnenkomt, bevat vrijwel geen absolute vochtigheid, wat droog blijft wanneer het wordt verwarmd",
+    "correctAnswer": "Buitenlucht die op kruishoogte de cabine binnenkomt, bevat vrijwel geen absolute vochtigheid, wat droog blijft wanneer het wordt verwarmd",
     "explanation": "Op 35.000 voet is de omgevingslucht ijskoud en kan geen vocht vasthouden; het verwarmen tot 22°C verlaagt de relatieve vochtigheid in de cabine tot onder de 10-15%, droger dan de meeste woestijnen."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Een kluiscombinatiewieltje van een bank heeft 40 cijfers. Hoeveel mogelijke combinaties bestaan er voor een standaard 3-cijferig slot?",
     "options": [
-      "64.000 combinaties (40 * 40 * 40)",
+      "64.000 combinaties",
       "120 combinaties",
       "400 combinaties",
       "1.600 combinaties"
     ],
-    "correctAnswer": "64.000 combinaties (40 * 40 * 40)",
+    "correctAnswer": "64.000 combinaties",
     "explanation": "Elk van de 3 onafhankelijke posities heeft 40 mogelijkheden: 40^3 = 64.000 afzonderlijke combinaties."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Een onderzeeërcommandant navigeert drie maanden onder water zonder boven te komen. Hoe creëren atoomboten vers adembare zuurstof voor de bemanning uit zeewater?",
     "options": [
-      "Elektrolyse van gedesalificeerd water splitst H2O-moleculen in adembaar zuurstofgas en vrijgegeven waterstof (2 H2O -> 2 H2 + O2)",
+      "Elektrolyse van gedesalificeerd water splitst H2O-moleculen in adembaar zuurstofgas en vrijgegeven waterstof",
       "Ze dragen alleen samengeperste luchttanks",
       "Chemische algen absorberen CO2",
       "Ze filteren zuurstof opgelost in vissen"
     ],
-    "correctAnswer": "Elektrolyse van gedesalificeerd water splitst H2O-moleculen in adembaar zuurstofgas en vrijgegeven waterstof (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Elektrolyse van gedesalificeerd water splitst H2O-moleculen in adembaar zuurstofgas en vrijgegeven waterstof",
     "explanation": "Elektriciteit van de kernreactor voedt elektrolysecellen, die watermoleculen kraken om een onbeperkte voorraad pure zuurstof te leveren."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Waarom plaatsen vogels die op telefoondraden zitten zich op ongeveer gelijke afstanden van elkaar?",
     "options": [
-      "Individuele visuele persoonlijke ruimte (individuele afstand) balanceert de sociale kuddingsdrang met de territoriale marge om pikken te vermijden",
+      "Individuele visuele persoonlijke ruimte balanceert de sociale kuddingsdrang met de territoriale marge om pikken te vermijden",
       "Elektrische afstoting scheidt hun veren",
       "Draad heeft gelijke magnetische inkepingen",
       "Om de fysieke belasting van de draad in evenwicht te brengen"
     ],
-    "correctAnswer": "Individuele visuele persoonlijke ruimte (individuele afstand) balanceert de sociale kuddingsdrang met de territoriale marge om pikken te vermijden",
+    "correctAnswer": "Individuele visuele persoonlijke ruimte balanceert de sociale kuddingsdrang met de territoriale marge om pikken te vermijden",
     "explanation": "Etologische individuele afstand zorgt ervoor dat elke vogel net buiten het pikbereik van zijn buur blijft terwijl de veiligheid van de zwerm behouden blijft."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Waarom ontwikkelen natuurlijke meanderende rivieren van nature lusvormige bochten (meanders) in plaats van recht te stromen over vlakke vlaktes?",
     "options": [
-      "Water stroomt het snelst rond de buitenbocht van een rivier, waarbij de buitenste oever wordt geërodeerd terwijl sediment wordt afgezet op de langzame binnenbocht (helicale stroming).",
+      "Water stroomt het snelst rond de buitenbocht van een rivier, waarbij de buitenste oever wordt geërodeerd terwijl sediment wordt afgezet op de langzame binnenbocht.",
       "Boomwortels leiden rivierlopen om.",
       "Aardbevingen laten rivierbeddingen krommen.",
       "Vissennesten blokkeren rechte stromen."
     ],
-    "correctAnswer": "Water stroomt het snelst rond de buitenbocht van een rivier, waarbij de buitenste oever wordt geërodeerd terwijl sediment wordt afgezet op de langzame binnenbocht (helicale stroming).",
+    "correctAnswer": "Water stroomt het snelst rond de buitenbocht van een rivier, waarbij de buitenste oever wordt geërodeerd terwijl sediment wordt afgezet op de langzame binnenbocht.",
     "explanation": "Secundaire helicale stroming veroorzaakt transport over de rivier: de buitenste oever ervaart centrifugale erosie (afsnijbocht), terwijl de binnenste oever slib van puntbanken ophoopt."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Waarom botsen vleermuizen die navigeren in totale duisternis nooit tegen dunne visdraden die door een kamer gespannen zijn?",
     "options": [
-      "Ze zenden ultrasone klikken van hoge frequentie uit (20-100 kHz) en verwerken kleine Doppler-echovertragingen tot high-resolution 3D akoestische beelden.",
+      "Ze zenden ultrasone klikken van hoge frequentie uit en verwerken kleine Doppler-echovertragingen tot high-resolution 3D akoestische beelden.",
       "Vleermuizen hebben nachtzicht met infrarode ogen.",
       "Draad reflecteert magnetische velden.",
       "Vleermuizen voelen luchtstromen met hun vacht."
     ],
-    "correctAnswer": "Ze zenden ultrasone klikken van hoge frequentie uit (20-100 kHz) en verwerken kleine Doppler-echovertragingen tot high-resolution 3D akoestische beelden.",
+    "correctAnswer": "Ze zenden ultrasone klikken van hoge frequentie uit en verwerken kleine Doppler-echovertragingen tot high-resolution 3D akoestische beelden.",
     "explanation": "Laryngeale echolocatiepulsen hebben millimeterschaal akoestische golflengtes, waardoor de auditorische cortex van de vleermuis fijne obstakels kan reconstrueren."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "In forensische ballistiek, hoe bewijzen onderzoekers dat twee afgevuurde kogels uit exact hetzelfde loop van een geweer komen?",
     "options": [
-      "Microscopische krassporen van het gereedschap (landjes en groeven) die in de zachte kogelmantel zijn gedrukt, komen overeen met unieke microscopische individuele kenmerken.",
+      "Microscopische krassporen van het gereedschap die in de zachte kogelmantel zijn gedrukt, komen overeen met unieke microscopische individuele kenmerken.",
       "Kogels delen identieke serienummers.",
       "Beide kogels wegen exact nul gram.",
       "De chemische formule van het buskruit is uniek per kogel."
     ],
-    "correctAnswer": "Microscopische krassporen van het gereedschap (landjes en groeven) die in de zachte kogelmantel zijn gedrukt, komen overeen met unieke microscopische individuele kenmerken.",
+    "correctAnswer": "Microscopische krassporen van het gereedschap die in de zachte kogelmantel zijn gedrukt, komen overeen met unieke microscopische individuele kenmerken.",
     "explanation": "Rifling-broezen laten microscopische gereedschapsspornauwkeurigheden achter in het geweerstaal; deze unieke krassen graveren overeenkomende striations op elke kogelmantel."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Waarom veroorzaakt een kogelgat in een ruit concentrische breukringen rond het gat aan de uitgangszijde in plaats van aan de ingangszijde?",
     "options": [
-      "Impact schokgolven buigen het brosse glas naar buiten onder spanning aan het achteroppervlak, waardoor bredere kegelvormige afschilfering ontstaat (Hertziaanse kegelscheur)",
+      "Impact schokgolven buigen het brosse glas naar buiten onder spanning aan het achteroppervlak, waardoor bredere kegelvormige afschilfering ontstaat",
       "Glas lost op door de hitte van de kogel",
       "Luchtdruk zuigt het glas naar binnen",
       "Kogels draaien alleen met de klok mee"
     ],
-    "correctAnswer": "Impact schokgolven buigen het brosse glas naar buiten onder spanning aan het achteroppervlak, waardoor bredere kegelvormige afschilfering ontstaat (Hertziaanse kegelscheur)",
+    "correctAnswer": "Impact schokgolven buigen het brosse glas naar buiten onder spanning aan het achteroppervlak, waardoor bredere kegelvormige afschilfering ontstaat",
     "explanation": "Glas faalt onder spanning in plaats van compressie. De impact buigt het achteroppervlak in spanning, waardoor een kegelvormige breuk zich naar buiten verspreidt."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Waarom werkt een dieselmotor met een uitzonderlijke brandstofefficiëntie zonder dat er bougies in de verbrandingskamers nodig zijn?",
     "options": [
-      "Hoge compressieverhouding (16:1 tot 22:1) verwarmt de cilinderlucht boven 550°C, waardoor ingespoten brandstof spontaan zelfontbrandt",
+      "Hoge compressieverhouding verwarmt de cilinderlucht boven 550°C, waardoor ingespoten brandstof spontaan zelfontbrandt",
       "Dieselbrandstof bevat radioactieve deeltjes",
       "De zuigers creëren voortdurende elektrische vonken",
       "Dieselmotoren hebben geen uitlaatkleppen"
     ],
-    "correctAnswer": "Hoge compressieverhouding (16:1 tot 22:1) verwarmt de cilinderlucht boven 550°C, waardoor ingespoten brandstof spontaan zelfontbrandt",
+    "correctAnswer": "Hoge compressieverhouding verwarmt de cilinderlucht boven 550°C, waardoor ingespoten brandstof spontaan zelfontbrandt",
     "explanation": "Adiabetische compressie van lucht verhoogt de temperatuur boven de zelfontbrandingstemperatuur van diesel; directe brandstofinjectie zorgt voor onmiddellijke verbranding zonder elektrische ontsteking."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Waarom drijft een oceaanijsberg met ongeveer 90 procent van zijn enorme massa onder het wateroppervlak verborgen?",
     "options": [
-      "De dichtheid van puur gletsjerijs (0,917 g/cm^3) is ongeveer negen tienden van de dichtheid van koud zeewater (1,025 g/cm^3)",
+      "De dichtheid van puur gletsjerijs is ongeveer negen tienden van de dichtheid van koud zeewater",
       "IJsbergen worden gemagnetiseerd aan de zeebodem",
       "Onderwaterstromingen trekken ijsbergen naar beneden",
       "De bovenkant verdampt in koude lucht"
     ],
-    "correctAnswer": "De dichtheid van puur gletsjerijs (0,917 g/cm^3) is ongeveer negen tienden van de dichtheid van koud zeewater (1,025 g/cm^3)",
+    "correctAnswer": "De dichtheid van puur gletsjerijs is ongeveer negen tienden van de dichtheid van koud zeewater",
     "explanation": "Principe van Archimedes: het ondergedompelde volume is gelijk aan de verhouding van de ijsdichtheid tot de zeewaterdichtheid (0,917 / 1,025 = ~89,5%)"
   },
   {
@@ -8337,12 +8337,12 @@
     "difficulty": "normal",
     "question": "Waarom vormt een gewone lood-zuur autobatterij na verloop van tijd een bijtend wit korrelig poeder rond de Loodterminals?",
     "options": [
-      "Ontsnapte zwavelzuurelektrolytdampen reageren met koperen lasklemmen en loodterminals om lood(II)sulfaat- en kopersulfaatkristallen te vormen",
+      "Ontsnapte zwavelzuurelektrolytdampen reageren met koperen lasklemmen en loodterminals om loodsulfaat- en kopersulfaatkristallen te vormen",
       "Wegzout hoopt zich op op de bovenkant van de batterij",
       "Lood oxideert direct tot witte verf",
       "Zuur verandert in vaste zuiveringszout"
     ],
-    "correctAnswer": "Ontsnapte zwavelzuurelektrolytdampen reageren met koperen lasklemmen en loodterminals om lood(II)sulfaat- en kopersulfaatkristallen te vormen",
+    "correctAnswer": "Ontsnapte zwavelzuurelektrolytdampen reageren met koperen lasklemmen en loodterminals om loodsulfaat- en kopersulfaatkristallen te vormen",
     "explanation": "Waterstofgas dat wordt afgevoerd, voert sporen van zwavelzuuraerosolen mee; reactie met loodbatterijpolen en messing/koperen terminals geeft neerslag van onoplosbare sulfaatzouten."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Waarom dimt een vliegtuigbemanning de interieurverlichting tijdens een nachtelijke start of landing?",
     "options": [
-      "Om de ogen van passagiers en bemanning aan te laten passen aan de duisternis (rhodopsine staafjesadaptatie) in geval van een noodontruiming in het donker",
+      "Om de ogen van passagiers en bemanning aan te laten passen aan de duisternis in geval van een noodontruiming in het donker",
       "Om de batterij van het vliegtuig te sparen",
       "Om passagiers te helpen in slaap te vallen",
       "Om detectie door grondradar te voorkomen"
     ],
-    "correctAnswer": "Om de ogen van passagiers en bemanning aan te laten passen aan de duisternis (rhodopsine staafjesadaptatie) in geval van een noodontruiming in het donker",
+    "correctAnswer": "Om de ogen van passagiers en bemanning aan te laten passen aan de duisternis in geval van een noodontruiming in het donker",
     "explanation": "Donkeradaptatie duurt 20-30 minuten; het dimmen van de cabineverlichting zorgt voor onmiddellijk nachtzicht als de verlichting uitvalt tijdens een plotselinge nachtelijke noodlanding."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "In een afgelegen dorp scheert de kapper alle mannen, en alleen die mannen, die zichzelf niet scheren. Wie scheert de kapper?",
     "options": [
-      "Het is een logisch onmogelijk paradox (Russell's Paradox)",
+      "Het is een logisch onmogelijk paradox",
       "De kapper scheert zichzelf",
       "De burgemeester van de stad scheert hem",
       "Zijn leerling scheert hem"
     ],
-    "correctAnswer": "Het is een logisch onmogelijk paradox (Russell's Paradox)",
+    "correctAnswer": "Het is een logisch onmogelijk paradox",
     "explanation": "Als hij zichzelf scheert, overtreedt hij de regel door een man te scheren die zichzelf scheert. Als hij dat niet doet, moet hij zichzelf scheren. De premisse is zelf-tegenstrijdig."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Een liftkabel breekt op de 40e verdieping. Kan een passagier het terminale impact overleven door omhoog te springen precies op het moment dat de cabine de begane grond raakt?",
     "options": [
-      "Nee, de snelheid van een menselijke sprong (2-3 m/s) compenseert nauwelijks de catastrofale neerwaartse impactsnelheid (meer dan 30 m/s)",
+      "Nee, de snelheid van een menselijke sprong compenseert nauwelijks de catastrofale neerwaartse impactsnelheid",
       "Ja, springen heft de impuls volledig op",
       "Alleen als de lift met schuim is gevoerd",
       "Ja, als ze horizontaal springen"
     ],
-    "correctAnswer": "Nee, de snelheid van een menselijke sprong (2-3 m/s) compenseert nauwelijks de catastrofale neerwaartse impactsnelheid (meer dan 30 m/s)",
+    "correctAnswer": "Nee, de snelheid van een menselijke sprong compenseert nauwelijks de catastrofale neerwaartse impactsnelheid",
     "explanation": "Vrije val vanaf de 40e verdieping brengt de cabine en passagier tot ongeveer 35 m/s. Een sprong omhoog van 3 m/s laat een dodelijke netto impactsnelheid van 32 m/s over."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Als je een zaklamp vooruit laat schijnen vanaf de voorbumper van een ruimteschip dat met 99 procent van de lichtsnelheid reist, met welke snelheid beweegt de lichtstraal zich dan?",
     "options": [
-      "Met de lichtsnelheid (c) in alle traagheidsreferentiekaders",
+      "Met de lichtsnelheid in alle traagheidsreferentiekaders",
       "Met 1,99 keer de lichtsnelheid",
       "Met 0,99 keer de lichtsnelheid",
       "Met tweemaal de geluidssnelheid"
     ],
-    "correctAnswer": "Met de lichtsnelheid (c) in alle traagheidsreferentiekaders",
+    "correctAnswer": "Met de lichtsnelheid in alle traagheidsreferentiekaders",
     "explanation": "Postulaat van Einsteins speciale relativiteitstheorie: de snelheid van het licht in vacuüm c (300.000 km/s) is invariant in alle traagheidsreferentiekaders."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Waarom straalt de kern van een kernreactor onder water met een spookachtig, buitenaards blauw licht (Cherenkov-straling)?",
     "options": [
-      "Gelijke beta-deeltjes bewegen door water sneller dan de fase-snelheid van licht in dat medium (c / 1,33)",
+      "Gelijke beta-deeltjes bewegen door water sneller dan de fase-snelheid van licht in dat medium",
       "Uranium zendt blauw laserlicht uit",
       "Water wordt radioactief en gloeit",
       "Loodafscherming vonkt onder water"
     ],
-    "correctAnswer": "Gelijke beta-deeltjes bewegen door water sneller dan de fase-snelheid van licht in dat medium (c / 1,33)",
+    "correctAnswer": "Gelijke beta-deeltjes bewegen door water sneller dan de fase-snelheid van licht in dat medium",
     "explanation": "In water reist licht met 0,75c (~225.000 km/s). Relativistische elektronen die deze lokale snelheid overschrijden, produceren een optische schokgolf analoog aan een sonische knal."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Waarom zweven astronauten in het International Space Station gewichtloos, hoewel de zwaartekracht van de aarde op hun hoogte (400 km) ongeveer 90 procent van de zwaartekracht aan het aardoppervlak is?",
     "options": [
-      "Het ruimtestation en de astronauten zijn in voortdurende vrije val naar de aarde terwijl ze zijwaarts met orbitale snelheid (28.000 km/u) reizen.",
+      "Het ruimtestation en de astronauten zijn in voortdurende vrije val naar de aarde terwijl ze zijwaarts met orbitale snelheid reizen.",
       "De zwaartekracht van de aarde stopt op 100 km.",
       "Raketmotoren duwen constant tegen de zwaartekracht.",
       "Het ruimtestation beschermt tegen zwaartekracht."
     ],
-    "correctAnswer": "Het ruimtestation en de astronauten zijn in voortdurende vrije val naar de aarde terwijl ze zijwaarts met orbitale snelheid (28.000 km/u) reizen.",
+    "correctAnswer": "Het ruimtestation en de astronauten zijn in voortdurende vrije val naar de aarde terwijl ze zijwaarts met orbitale snelheid reizen.",
     "explanation": "De centripetale versnelling is gelijk aan de lokale zwaartekrachtsversnelling (v^2 / R = g). Het ruimteschip valt voortdurend rond de aarde, wat schijnbare gewichtloosheid veroorzaakt."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Hoe kan de kleine bidsprinkhaansgarnaal onder water met voldoende explosieve snelheid toeslaan om zware aquariumwanden te verbrijzelen?",
     "options": [
-      "Zijn knots versnelt sneller dan een geweerkogel (10.000 G), waardoor cavitatiebellen ontstaan waarvan het instorten enorme akoestische schokgolven en temperaturen van 4.000°C produceert.",
+      "Zijn knots versnelt sneller dan een geweerkogel, waardoor cavitatiebellen ontstaan waarvan het instorten enorme akoestische schokgolven en temperaturen van 4.000°C produceert.",
       "Hij heeft elektrische verlammingsorganen zoals een paling.",
       "Hij schiet met onder druk staande gifnaalden.",
       "Hij snijdt glas met diamanten tanden."
     ],
-    "correctAnswer": "Zijn knots versnelt sneller dan een geweerkogel (10.000 G), waardoor cavitatiebellen ontstaan waarvan het instorten enorme akoestische schokgolven en temperaturen van 4.000°C produceert.",
+    "correctAnswer": "Zijn knots versnelt sneller dan een geweerkogel, waardoor cavitatiebellen ontstaan waarvan het instorten enorme akoestische schokgolven en temperaturen van 4.000°C produceert.",
     "explanation": "Veerbelaste biologische dactylknotsen zetten opgeslagen elastische energie vrij in microseconden; het instorten van vacuümbellen door hydrodynamische cavitatie creëert secundaire destructieve schokgolven."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Waarom wordt een lepel met de gebogen kant onder een gladde stroom lopend kraanwater sterk in de waterstraal getrokken in plaats van weggeduwd?",
     "options": [
-      "Vloeistof hecht aan het bolle oppervlak, en de afgebogen stroom creëert een zone met lage druk die de lepel naar binnen trekt (Coandă-effect)",
+      "Vloeistof hecht aan het bolle oppervlak, en de afgebogen stroom creëert een zone met lage druk die de lepel naar binnen trekt",
       "Water magnetiseert het roestvrij staal",
       "Oppervlakte spanning duwt de lepel",
       "Luchtdruk duwt water naar buiten"
     ],
-    "correctAnswer": "Vloeistof hecht aan het bolle oppervlak, en de afgebogen stroom creëert een zone met lage druk die de lepel naar binnen trekt (Coandă-effect)",
+    "correctAnswer": "Vloeistof hecht aan het bolle oppervlak, en de afgebogen stroom creëert een zone met lage druk die de lepel naar binnen trekt",
     "explanation": "Het Coandă-effect beschrijft de adhesie van vloeistof aan een gebogen oppervlak; volgens de derde wet van Newton oefent het afbuigen van vloeistof naar buiten een gelijke kracht naar binnen uit op de lepel."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Waarom maakt een honkbalwerper's curvebal een dramatische zijwaartse bocht in de lucht wanneer hij met hoge topspin of sidespin wordt gegooid?",
     "options": [
-      "Lucht beweegt sneller over de zijde die meedraait in de vliegrichting, waardoor de druk daalt en een laterale aerodynamische kracht ontstaat (Magnus-effect)",
+      "Lucht beweegt sneller over de zijde die meedraait in de vliegrichting, waardoor de druk daalt en een laterale aerodynamische kracht ontstaat",
       "De vingers van de werper bewerken de bal met vet",
       "Windstromen volgen de naden",
       "De zwaartekracht van de aarde buigt de bal zijwaarts"
     ],
-    "correctAnswer": "Lucht beweegt sneller over de zijde die meedraait in de vliegrichting, waardoor de druk daalt en een laterale aerodynamische kracht ontstaat (Magnus-effect)",
+    "correctAnswer": "Lucht beweegt sneller over de zijde die meedraait in de vliegrichting, waardoor de druk daalt en een laterale aerodynamische kracht ontstaat",
     "explanation": "Het Magnus-effect: het draaiende oppervlak sleept een dunne luchtgrenslaag mee, waardoor de luchtstroom aan de ene kant versnelt en aan de andere kant vertraagt, wat een netto laterale drukongelijkheid creëert."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Waarom gedraagt een mengsel van maïzena en water (Oobleck) zich als een vloeibare substantie bij zacht roeren, maar verandert het in een rotsachtig oppervlak wanneer er met de vuist op wordt geslagen?",
     "options": [
-      "Hoge schuifspanningen dwingen zetmeelkorrels om mechanisch te klemmen in een stijf vergrendeld kristallijn netwerk (schuifverdikkend dilatant vloeistof)",
+      "Hoge schuifspanningen dwingen zetmeelkorrels om mechanisch te klemmen in een stijf vergrendeld kristallijn netwerk",
       "Het water verdampt onmiddellijk onder druk",
       "Wrijving verwarmt het zetmeel tot lijm",
       "Luchtbellen zetten uit bij impact"
     ],
-    "correctAnswer": "Hoge schuifspanningen dwingen zetmeelkorrels om mechanisch te klemmen in een stijf vergrendeld kristallijn netwerk (schuifverdikkend dilatant vloeistof)",
+    "correctAnswer": "Hoge schuifspanningen dwingen zetmeelkorrels om mechanisch te klemmen in een stijf vergrendeld kristallijn netwerk",
     "explanation": "In niet-Newtoniaanse dilatante vloeistoffen duwen hoge rek-snelheden de smerende waterlaag uit tussen de gesuspendeerde micropartikels, waardoor fysieke particle-klem ontstaat."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Waarom blijft een gewone flexibele plastic sifonslang vloeistof over een hoge barrière transporteren, zelfs in een geëvacueerde vacuümkamer?",
     "options": [
-      "Samenhangende intermoleculaire bindingen (vloeistoftreksterkte) trekken de vloeistof omhoog langs de slang als een continu bewegende ketting",
+      "Samenhangende intermoleculaire bindingen trekken de vloeistof omhoog langs de slang als een continu bewegende ketting",
       "Luchtdruk drukt de vloeistof omhoog",
       "De zwaartekracht trekt het reservoir naar beneden",
       "Alleen capillaire werking drijft het sifon"
     ],
-    "correctAnswer": "Samenhangende intermoleculaire bindingen (vloeistoftreksterkte) trekken de vloeistof omhoog langs de slang als een continu bewegende ketting",
+    "correctAnswer": "Samenhangende intermoleculaire bindingen trekken de vloeistof omhoog langs de slang als een continu bewegende ketting",
     "explanation": "Hoewel de atmosferische druk sifons in lucht helpt, bewijzen experimenten dat sifons werken in een hoogvacuum door vloeistofcohesie en zwaartekrachtsongelijkheid."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Waarom laat het inademen van dicht zwavelhexafluoride (SF6) gas iemands stem dramatisch diep, bariton en demonisch klinken?",
     "options": [
-      "Geluid reist veel langzamer in zwaar SF6-gas (ongeveer 150 m/s), waardoor resonantievormanten van het vocale kanaal naar lagere basregisters verschuiven",
+      "Geluid reist veel langzamer in zwaar SF6-gas, waardoor resonantievormanten van het vocale kanaal naar lagere basregisters verschuiven",
       "SF6 verlamt de stembanden in een open positie",
       "SF6 koelt het strottenhoofd tot het vriespunt",
       "SF6 bevat geluidsdempende enzymen"
     ],
-    "correctAnswer": "Geluid reist veel langzamer in zwaar SF6-gas (ongeveer 150 m/s), waardoor resonantievormanten van het vocale kanaal naar lagere basregisters verschuiven",
+    "correctAnswer": "Geluid reist veel langzamer in zwaar SF6-gas, waardoor resonantievormanten van het vocale kanaal naar lagere basregisters verschuiven",
     "explanation": "SF6 is vijf keer dichter dan lucht; lagere geluidssnelheid comprimeert akoestische golflengten, waardoor resonante formantfrequenties met meer dan een octaaf verlagen."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Welke unieke thermodynamische toestand maakt het mogelijk dat zuiver water gelijktijdig in fysiek evenwicht voorkomt als vast ijs, vloeibaar water en waterdamp in hetzelfde flesje?",
     "options": [
-      "Het Triplepunt van water (0,01°C bij 611,65 Pa)",
+      "Het Triplepunt van water",
       "Het Kritieke Punt van water",
       "Absolute nultemperatuur",
       "De Leidenfrost-drempel"
     ],
-    "correctAnswer": "Het Triplepunt van water (0,01°C bij 611,65 Pa)",
+    "correctAnswer": "Het Triplepunt van water",
     "explanation": "Volgens de faserichtlijn van Gibbs kunnen drie fasen van een zuivere stof in evenwicht bestaan bij precies nul vrijheidsgraden: 273,16 K en 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Waarom veroorzaakt het pletten van een wintergroene Lifesaver-snoep of droge suiker kristal met een tang in complete duisternis een opvallende flits van zichtbaar blauwgroen licht?",
     "options": [
-      "Het breken van asymmetrische kristallen scheidt elektrische ladingen die stikstof in de lucht ioniseren, waardoor fluorescentie ontstaat (triboluminescentie)",
+      "Het breken van asymmetrische kristallen scheidt elektrische ladingen die stikstof in de lucht ioniseren, waardoor fluorescentie ontstaat",
       "Wrijving ontsteekt miniatuur suikerexplosies",
       "Tangen vonken door statische inductie",
       "Suiker verandert in radioactief fosfor"
     ],
-    "correctAnswer": "Het breken van asymmetrische kristallen scheidt elektrische ladingen die stikstof in de lucht ioniseren, waardoor fluorescentie ontstaat (triboluminescentie)",
+    "correctAnswer": "Het breken van asymmetrische kristallen scheidt elektrische ladingen die stikstof in de lucht ioniseren, waardoor fluorescentie ontstaat",
     "explanation": "Triboluminescentie treedt op wanneer mechanische breuk asymmetrische kristalvlakken afschuurt, hoge spanningen genereert die ontladen als micro-bliksem, waardoor stikstofemissie wordt opgewonden."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Waarom won Albert Einstein in 1921 de Nobelprijs voor de Natuurkunde voor het verklaren van het foto-elektrisch effect en niet voor zijn beroemde relativiteitstheorie?",
     "options": [
-      "Hij bewees dat licht energie levert in discrete gekwantiseerde pakketjes (fotonen), wat het begin van de moderne kwantummechanica markeerde",
+      "Hij bewees dat licht energie levert in discrete gekwantiseerde pakketjes, wat het begin van de moderne kwantummechanica markeerde",
       "Het Nobelcomité dacht dat Relativiteit een optische illusie was",
       "Het foto-elektrisch effect creëerde atoombommen",
       "Relativiteit had eerder al gewonnen"
     ],
-    "correctAnswer": "Hij bewees dat licht energie levert in discrete gekwantiseerde pakketjes (fotonen), wat het begin van de moderne kwantummechanica markeerde",
+    "correctAnswer": "Hij bewees dat licht energie levert in discrete gekwantiseerde pakketjes, wat het begin van de moderne kwantummechanica markeerde",
     "explanation": "Einstein toonde aan dat het uitstoten van elektronen afhangt van de frequentie van het invallende foton (E = hf), niet van de golfintensiteit, wat de dualiteit van golf en deeltje vaststelde."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Waarom dicteert het onzekerheidsprincipe van Werner Heisenberg dat je nooit tegelijkertijd zowel de exacte positie als de exacte impuls van een subatomair deeltje kunt kennen?",
     "options": [
-      "Positie en impuls zijn Fourier-getransformeerde geconjugeerde variabelen die worden beheerst door niet-commutatieve kwantumoperatoren (Delta x * Delta p >= h-bar / 2)",
+      "Positie en impuls zijn Fourier-getransformeerde geconjugeerde variabelen die worden beheerst door niet-commutatieve kwantumoperatoren",
       "Microscopen zijn nog niet scherp genoeg gebouwd",
       "Lichtwarmte duwt het deeltje weg",
       "Subatomaire deeltjes vernietigen meetinstrumenten"
     ],
-    "correctAnswer": "Positie en impuls zijn Fourier-getransformeerde geconjugeerde variabelen die worden beheerst door niet-commutatieve kwantumoperatoren (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Positie en impuls zijn Fourier-getransformeerde geconjugeerde variabelen die worden beheerst door niet-commutatieve kwantumoperatoren",
     "explanation": "Het onzekerheidsprincipe is geen beperking van meetinstrumenten, maar een intrinsieke golf-eigenschap van materie: een gelokaliseerd golfpakket bevat een breed spectrum van golflengten."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Waarom is de nachthemel donker in plaats van fel brandend zoals het oppervlak van de zon, ondanks dat er triljoenen sterren in elke richting zijn (Olbers' Paradox)?",
     "options": [
-      "Het universum heeft een eindige leeftijd (13,8 miljard jaar) en zet uit, waardoor licht een rodeverschuiving ondergaat en de waarneembare horizon beperkt wordt",
+      "Het universum heeft een eindige leeftijd en zet uit, waardoor licht een rodeverschuiving ondergaat en de waarneembare horizon beperkt wordt",
       "Interstellair stof blokkeert 100 procent van het sterrenlicht",
       "Sterren schijnen alleen tijdens de daguren",
       "Donkere materie absorbeert al het verre licht"
     ],
-    "correctAnswer": "Het universum heeft een eindige leeftijd (13,8 miljard jaar) en zet uit, waardoor licht een rodeverschuiving ondergaat en de waarneembare horizon beperkt wordt",
+    "correctAnswer": "Het universum heeft een eindige leeftijd en zet uit, waardoor licht een rodeverschuiving ondergaat en de waarneembare horizon beperkt wordt",
     "explanation": "Als het universum statisch, oneindig oud en oneindig groot zou zijn, zou elke gezichtslijn eindigen op een ster. Eindige leeftijd en kosmologische rodeverschuiving lossen de paradox op."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Waarom wijst precies hetzelfde gezicht van de maan altijd naar de aarde, waardoor de achterkant permanent verborgen blijft voor aardse waarnemers?",
     "options": [
-      "Gravitatiegetijdenwrijving heeft de rotatie-energie gedissipeerd totdat de rotatieperiode van de maan gesynchroniseerd was met haar omlooptijd (getijdenvergrendeling)",
+      "Gravitatiegetijdenwrijving heeft de rotatie-energie gedissipeerd totdat de rotatieperiode van de maan gesynchroniseerd was met haar omlooptijd",
       "De achterkant is te zwaar om te draaien",
       "De magnetische pool van de aarde fixeert de maan",
       "De maan draait helemaal niet om haar as"
     ],
-    "correctAnswer": "Gravitatiegetijdenwrijving heeft de rotatie-energie gedissipeerd totdat de rotatieperiode van de maan gesynchroniseerd was met haar omlooptijd (getijdenvergrendeling)",
+    "correctAnswer": "Gravitatiegetijdenwrijving heeft de rotatie-energie gedissipeerd totdat de rotatieperiode van de maan gesynchroniseerd was met haar omlooptijd",
     "explanation": "De getijdenbulten van de aarde oefenden over miljarden jaren een gravitatiekoppel uit op de maan, waardoor haar rotatie vertraagde totdat haar omlooptijd gelijk werd aan haar axiale draaiing (1:1 resonantie)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Waarom kan Aerogel (bevroren rook)—dat voor meer dan 99 procent uit lege lucht bestaat—menselijke huid beschermen tegen de directe vlam van een brander zonder heet te worden?",
     "options": [
-      "Het sterk kronkelige silica-nanopore-netwerk onderdrukt de warmtegeleiding, terwijl de pore-diameters (20 nm) kleiner zijn dan de gemiddelde vrije weg van lucht (Knudsen-effect).",
+      "Het sterk kronkelige silica-nanopore-netwerk onderdrukt de warmtegeleiding, terwijl de pore-diameters kleiner zijn dan de gemiddelde vrije weg van lucht.",
       "Aerogel is gemaakt van vast ijs.",
       "De brander weerkaatst op aerogel.",
       "De lucht in het aerogel verandert in vloeibaar helium."
     ],
-    "correctAnswer": "Het sterk kronkelige silica-nanopore-netwerk onderdrukt de warmtegeleiding, terwijl de pore-diameters (20 nm) kleiner zijn dan de gemiddelde vrije weg van lucht (Knudsen-effect).",
+    "correctAnswer": "Het sterk kronkelige silica-nanopore-netwerk onderdrukt de warmtegeleiding, terwijl de pore-diameters kleiner zijn dan de gemiddelde vrije weg van lucht.",
     "explanation": "Het Knudsen-effect: gasmoleculen in 20-nm pores botsen met de porewanden in plaats van met elkaar, waardoor geleidende en convectieve warmteoverdracht door gas volledig wordt geblokkeerd."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Waarom is de One-Time Pad (Vernam-cijfer) wiskundig bewezen voor 100 procent onbreekbaar, zelfs voor een tegenstander met oneindige rekenkracht?",
     "options": [
-      "Wanneer een echt willekeurige sleutel wordt gebruikt die even lang is als de platte tekst en slechts één keer wordt gebruikt, onthult de ciphertext geen enkele Shannon-informatie (perfecte geheimhouding)",
+      "Wanneer een echt willekeurige sleutel wordt gebruikt die even lang is als de platte tekst en slechts één keer wordt gebruikt, onthult de ciphertext geen enkele Shannon-informatie",
       "De sleutel is geschreven in kwantuminkt",
       "De code vernietigt computers",
       "Het gebruikt priemgetallen die groter zijn dan het universum"
     ],
-    "correctAnswer": "Wanneer een echt willekeurige sleutel wordt gebruikt die even lang is als de platte tekst en slechts één keer wordt gebruikt, onthult de ciphertext geen enkele Shannon-informatie (perfecte geheimhouding)",
+    "correctAnswer": "Wanneer een echt willekeurige sleutel wordt gebruikt die even lang is als de platte tekst en slechts één keer wordt gebruikt, onthult de ciphertext geen enkele Shannon-informatie",
     "explanation": "Claude Shannon bewees informatie-theoretische geheimhouding: H(M | C) = H(M). Omdat elke platte tekst van gelijke lengte even waarschijnlijk is, levert brute-force kraken alle mogelijke teksten op."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "In de kansrekening, waarom heb je slechts 23 mensen in een kamer nodig om een kans van meer dan 50 procent te hebben dat twee mensen exact dezelfde verjaardag delen (de verjaardagsparadox)?",
     "options": [
-      "Je vergelijkt paren van mensen (253 verschillende combinaties) in plaats van individuen te vergelijken met één enkele datum",
+      "Je vergelijkt paren van mensen in plaats van individuen te vergelijken met één enkele datum",
       "Schrikkeljaren hebben 366 dagen",
       "De meeste mensen worden in de zomer geboren",
       "Mensen vergeten hun werkelijke geboortedata"
     ],
-    "correctAnswer": "Je vergelijkt paren van mensen (253 verschillende combinaties) in plaats van individuen te vergelijken met één enkele datum",
+    "correctAnswer": "Je vergelijkt paren van mensen in plaats van individuen te vergelijken met één enkele datum",
     "explanation": "Met 23 individuen is het aantal verschillende koppelcombinaties 23*22/2 = 253. De aanvullende kans op nul overeenkomsten daalt tot onder 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "In het Slaapster-probleem wordt Slaapster in slaap gebracht en wakker gemaakt op maandag (en ook dinsdag als een muntje op Tails valt, met haar geheugen gewist). Bij het ontwaken, wat is haar subjectieve geloofskans dat het muntje op Heads viel?",
     "options": [
-      "'Halfers' beweren dat de eerdere waarschijnlijkheid 1/2 blijft, terwijl 'Thirders' beweren dat ze zich in 1 van de 3 gelijk waarschijnlijke waakmomenten bevindt (1/3)",
+      "'Halfers' beweren dat de eerdere waarschijnlijkheid 1/2 blijft, terwijl 'Thirders' beweren dat ze zich in 1 van de 3 gelijk waarschijnlijke waakmomenten bevindt",
       "Ze berekent precies 3/4",
       "Haar geloofwaardigheid daalt tot nul",
       "Muntwerpen zijn verboden"
     ],
-    "correctAnswer": "'Halfers' beweren dat de eerdere waarschijnlijkheid 1/2 blijft, terwijl 'Thirders' beweren dat ze zich in 1 van de 3 gelijk waarschijnlijke waakmomenten bevindt (1/3)",
+    "correctAnswer": "'Halfers' beweren dat de eerdere waarschijnlijkheid 1/2 blijft, terwijl 'Thirders' beweren dat ze zich in 1 van de 3 gelijk waarschijnlijke waakmomenten bevindt",
     "explanation": "Thirders wijzen erop dat er drie niet te onderscheiden ontwakingsscenario's zijn (Ma/Heads, Ma/Tails, Di/Tails), waardoor Heads 1/3 is. Halfers beweren dat er geen nieuw relevant bewijs is verkregen."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "In het onverwachte-galg-paradox, veroordeelt een rechter een gevangene tot ophanging op een weekdag om twaalf uur, maar belooft dat de dag een totale verrassing zal zijn. Waarom faalt achterwaartse inductie om de gevangene te redden?",
     "options": [
-      "Een verrassing is een epistemologische toestand; de logische afleiding van de gevangene dat het niet kan gebeuren zorgt ervoor dat vrijdag (of een andere dag) een echte verrassing is",
+      "Een verrassing is een epistemologische toestand; de logische afleiding van de gevangene dat het niet kan gebeuren zorgt ervoor dat vrijdag een echte verrassing is",
       "De rechter annuleert de terechtstelling",
       "De gevangenis heeft maar 3 dagen",
       "Gevangenen kunnen niet helder denken"
     ],
-    "correctAnswer": "Een verrassing is een epistemologische toestand; de logische afleiding van de gevangene dat het niet kan gebeuren zorgt ervoor dat vrijdag (of een andere dag) een echte verrassing is",
+    "correctAnswer": "Een verrassing is een epistemologische toestand; de logische afleiding van de gevangene dat het niet kan gebeuren zorgt ervoor dat vrijdag een echte verrassing is",
     "explanation": "De gevangene concludeerde dat het niet op vrijdag kon gebeuren, daarna op donderdag, enzovoort, en concludeerde dat het onmogelijk was. Toen hij op woensdag werd opgehangen, was hij volledig verrast, wat het besluit van de rechter bevestigde."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "In de Wason-selectietaak, waarom faalt meer dan 80 procent van de mensen bij het testen van de regel 'Als een kaart een klinker aan de ene kant heeft, moet er een even nummer aan de andere kant staan' met kaarten die [A, K, 4, 7] laten zien?",
     "options": [
-      "Bevestigingsbias: mensen draaien kaart '4' om de regel te bevestigen in plaats van kaart '7' om te proberen deze te weerleggen (modus tollens)",
+      "Bevestigingsbias: mensen draaien kaart '4' om de regel te bevestigen in plaats van kaart '7' om te proberen deze te weerleggen",
       "Mensen verwarren letters en cijfers",
       "Kaarten hebben blanco achterkanten",
       "Even nummers zijn gelukbrengend"
     ],
-    "correctAnswer": "Bevestigingsbias: mensen draaien kaart '4' om de regel te bevestigen in plaats van kaart '7' om te proberen deze te weerleggen (modus tollens)",
+    "correctAnswer": "Bevestigingsbias: mensen draaien kaart '4' om de regel te bevestigen in plaats van kaart '7' om te proberen deze te weerleggen",
     "explanation": "De regel is P -> Q. Om dit te testen, moet men P (kaart 'A') en niet-Q (kaart '7') controleren. Het omdraaien van '4' (Q) is een bevestiging van het consequent en kan de regel niet weerleggen."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Waarom kunnen patiënten met corticale blindheid (blindsight) nauwkeurig naar bewegende lichten in een kamer wijzen terwijl ze zweren dat ze absolute pikzwarte duisternis zien?",
     "options": [
-      "Subcorticale visuele banen (superieure colliculus) verwerken ruimtelijke locatie onafhankelijk van de bewuste primaire visuele cortex (V1)",
+      "Subcorticale visuele banen verwerken ruimtelijke locatie onafhankelijk van de bewuste primaire visuele cortex",
       "Licht reist door de huid van het voorhoofd",
       "Patiënten horen het gezoem van de fotonen",
       "Geheugen recreëert de lichten"
     ],
-    "correctAnswer": "Subcorticale visuele banen (superieure colliculus) verwerken ruimtelijke locatie onafhankelijk van de bewuste primaire visuele cortex (V1)",
+    "correctAnswer": "Subcorticale visuele banen verwerken ruimtelijke locatie onafhankelijk van de bewuste primaire visuele cortex",
     "explanation": "Laesies van V1 doen het bewuste visuele bewustzijn verdwijnen, maar oude retinotectale banen omzeilen V1 direct naar de middenhersenen, waardoor onbewuste motorische navigatie mogelijk is."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "In John Archibald Wheeler's Experiment van vertraagde keuze, hoe lijkt het kiezen van de manier om een foton in het heden te meten het verleden ervan miljarden jaren geleden te beïnvloeden?",
     "options": [
-      "Het foton krijgt geen definitieve verleden geschiedenis (golf- of deeltjespad) totdat de uiteindelijke macroscropische meetconfiguratie is gekozen",
+      "Het foton krijgt geen definitieve verleden geschiedenis totdat de uiteindelijke macroscropische meetconfiguratie is gekozen",
       "Het foton reist fysiek terug in de tijd",
       "Toekomstige detectoren zenden tachyongolven uit",
       "Lenzen slaan fotonen op in kristalcaviteiten"
     ],
-    "correctAnswer": "Het foton krijgt geen definitieve verleden geschiedenis (golf- of deeltjespad) totdat de uiteindelijke macroscropische meetconfiguratie is gekozen",
+    "correctAnswer": "Het foton krijgt geen definitieve verleden geschiedenis totdat de uiteindelijke macroscropische meetconfiguratie is gekozen",
     "explanation": "Wheeler toonde aan dat fotonen van verre quasars die door zwaartekrachtlenzen worden gebogen, in een superpositie van paden blijven totdat de astronoom vandaag kiest of hij een beamsplitter plaatst of niet."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Waarom is de Hall-weerstand in het Quantum Hall-effect met extreme wiskundige precisie gekwantiseerd in exacte plateaus van h / (n * e^2)?",
     "options": [
-      "Topologische invarianten (Chern-getallen) beschermen de chirale randgeleidingskanalen tegen alle onzuiverheden en geometrische imperfecties",
+      "Topologische invarianten beschermen de chirale randgeleidingskanalen tegen alle onzuiverheden en geometrische imperfecties",
       "Laboratoria kalibreren instrumenten op vaste constanten",
       "Voltmeters ronden automatisch getallen af",
       "Vloeibaar stikstof bevriest koperen defecten"
     ],
-    "correctAnswer": "Topologische invarianten (Chern-getallen) beschermen de chirale randgeleidingskanalen tegen alle onzuiverheden en geometrische imperfecties",
+    "correctAnswer": "Topologische invarianten beschermen de chirale randgeleidingskanalen tegen alle onzuiverheden en geometrische imperfecties",
     "explanation": "Thouless, Kohmoto, Nightingale en den Nijs (TKNN) toonden aan dat de Hall-geleiding recht evenredig is met het eerste Chern-getal, een topologisch geheel getal dat immuun is voor continue vervormingen en wanorde."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "In het Baryon Asymmetriebestand, waarom bestaat ons universum bijna volledig uit materie in plaats van uit gelijke delen materie en antimaterie?",
     "options": [
-      "Sakharov-condities: CP-schending, baryongetalbreuk en vertrek van thermisch evenwicht bevorderden een kleine overtollige hoeveelheid materie (1 op een miljard)",
+      "Sakharov-condities: CP-schending, baryongetalbreuk en vertrek van thermisch evenwicht bevorderden een kleine overtollige hoeveelheid materie",
       "Antimaterie heeft negatieve gravitatie massa en viel weg",
       "Antimaterie verdampte via zwarte gaten",
       "Antimaterie heeft nooit bestaan"
     ],
-    "correctAnswer": "Sakharov-condities: CP-schending, baryongetalbreuk en vertrek van thermisch evenwicht bevorderden een kleine overtollige hoeveelheid materie (1 op een miljard)",
+    "correctAnswer": "Sakharov-condities: CP-schending, baryongetalbreuk en vertrek van thermisch evenwicht bevorderden een kleine overtollige hoeveelheid materie",
     "explanation": "Tijdens de vroege baryogenese, voor elke 1.000.000.000 antimateriedeeltjes die met materie reageerden en werden vernietigd, werden 1.000.000.001 materiedeeltjes gevormd, waardoor de overblijvende materie overbleef die onze sterrenstelsels vormt."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Waarom zorgt relativistische bundeling ervoor dat een astrofysische straal die rechtstreeks naar de aarde wijst tot wel 1.000 keer helderder lijkt dan de identieke straal die weg wijst?",
     "options": [
-      "Lorentz-transformaties concentreren fotonemissie in een strakke, naar voren gerichte kegel en verschuiven de frequentie naar het blauw (Doppler-versterking)",
+      "Lorentz-transformaties concentreren fotonemissie in een strakke, naar voren gerichte kegel en verschuiven de frequentie naar het blauw",
       "De naderende straal verbrandt schoon waterstof",
       "De tegenstraal komt in donkere nevels",
       "Zwaartekracht vergroot de naderende kegel"
     ],
-    "correctAnswer": "Lorentz-transformaties concentreren fotonemissie in een strakke, naar voren gerichte kegel en verschuiven de frequentie naar het blauw (Doppler-versterking)",
+    "correctAnswer": "Lorentz-transformaties concentreren fotonemissie in een strakke, naar voren gerichte kegel en verschuiven de frequentie naar het blauw",
     "explanation": "Door relativistische aberratie en Doppler-verschuiving schaalt de waargenomen fluxdichtheid als S_obs = S_0 * delta^(3 + alpha), waardoor straling naar de waarnemer wordt versterkt terwijl de terugtrekkende straal wordt verduisterd."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Hoe kan ultra-puur gedestilleerd water in vloeibare vorm blijven bij -10°C of -15°C zonder te bevriezen (Superkoeling)?",
     "options": [
-      "Water heeft een microscopisch nucleatiezaadje (stof of ijskern) nodig om de kristallijne fasetransitie te starten.",
+      "Water heeft een microscopisch nucleatiezaadje nodig om de kristallijne fasetransitie te starten.",
       "Gedestilleerd water mist waterstofatomen.",
       "Extreme kou verandert water in zwaar water.",
       "Zuiver water heeft een vriespunt van nul."
     ],
-    "correctAnswer": "Water heeft een microscopisch nucleatiezaadje (stof of ijskern) nodig om de kristallijne fasetransitie te starten.",
+    "correctAnswer": "Water heeft een microscopisch nucleatiezaadje nodig om de kristallijne fasetransitie te starten.",
     "explanation": "Bevriezing is een eerstegraads fasetransitie die een kritische nucleatieradius vereist om oppervlakteregelkosten te overwinnen. Zonder onzuiverheden vindt homogene nucleatie alleen plaats onder -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Hoe genereert een thermokoppel een elektrische spanning wanneer twee verschillende metalen draden aan elkaar worden verbonden met hun aansluitingen op verschillende temperaturen gehouden (het Seebeck-effect)?",
     "options": [
-      "Ladingsdragers (elektronen of gaten) diffunderen van de hete aansluiting naar de koude aansluiting, waardoor een thermoelectrisch potentiaalverschil ontstaat.",
+      "Ladingsdragers diffunderen van de hete aansluiting naar de koude aansluiting, waardoor een thermoelectrisch potentiaalverschil ontstaat.",
       "Hitte smelt koper in accuzuur.",
       "Koud metaal veroorzaakt statische wrijving.",
       "Thermische uitzetting comprimeert elektronen."
     ],
-    "correctAnswer": "Ladingsdragers (elektronen of gaten) diffunderen van de hete aansluiting naar de koude aansluiting, waardoor een thermoelectrisch potentiaalverschil ontstaat.",
+    "correctAnswer": "Ladingsdragers diffunderen van de hete aansluiting naar de koude aansluiting, waardoor een thermoelectrisch potentiaalverschil ontstaat.",
     "explanation": "Thomas Johann Seebeck ontdekte dat een temperatuurgradiënt nabla T de thermische dragerdiffusie aandrijft, waardoor een elektrisch veld E = -S * nabla T wordt gegenereerd, waarbij S de Seebeck-coëfficiënt van het materiaal is."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Waarom stoot een hogetemperatuursupergeleider die boven een permanente magneet wordt geplaatst deze niet alleen af, maar blijft hij stabiel in de lucht vergrendeld in elke oriëntatie (Flux Pinning)?",
     "options": [
-      "Magnetische veldlijnen dringen door microscopische defectkanalen (vortexen) in Type-II supergeleiders, waarbij de magnetische fluxlijnen op hun plaats worden vastgezet",
+      "Magnetische veldlijnen dringen door microscopische defectkanalen in Type-II supergeleiders, waarbij de magnetische fluxlijnen op hun plaats worden vastgezet",
       "Statische elektrische lading lijmt de magneet",
       "Koude stikstof creëert zuignappen",
       "Zwaartekracht wordt geannuleerd door vacuüm"
     ],
-    "correctAnswer": "Magnetische veldlijnen dringen door microscopische defectkanalen (vortexen) in Type-II supergeleiders, waarbij de magnetische fluxlijnen op hun plaats worden vastgezet",
+    "correctAnswer": "Magnetische veldlijnen dringen door microscopische defectkanalen in Type-II supergeleiders, waarbij de magnetische fluxlijnen op hun plaats worden vastgezet",
     "explanation": "In Type-II supergeleiders tussen H_c1 en H_c2 dringt magnetische flux door als gekwantiseerde Abrikosov-vortexen. Materialenonzuiverheden pinnen deze vortexkernen vast, waardoor de ruimtelijke scheiding rigide wordt vergrendeld."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Waarom vormt een druppel water een bijna perfecte bolvormige parel op een lotusblaadje en rolt ervan af terwijl hij alle vuildeeltjes meeneemt (het Lotuseffect)?",
     "options": [
-      "Microscopische epidermale papillen bedekt met hydrofobe was vangen luchtzakjes onder de druppel (de Cassie-Baxter natmaaktoestand)",
+      "Microscopische epidermale papillen bedekt met hydrofobe was vangen luchtzakjes onder de druppel",
       "Lotusbladeren scheiden vloeibaar Teflon af",
       "Het blad trilt op ultrasone frequenties",
       "Water reageert chemisch met bladproteïnen"
     ],
-    "correctAnswer": "Microscopische epidermale papillen bedekt met hydrofobe was vangen luchtzakjes onder de druppel (de Cassie-Baxter natmaaktoestand)",
+    "correctAnswer": "Microscopische epidermale papillen bedekt met hydrofobe was vangen luchtzakjes onder de druppel",
     "explanation": "Het hiërarchische micro- en nanogestructureerde oppervlak vangt luchtkussentjes onder de vloeistof op (Cassie-Baxter-toestand). De contacthoeken overschrijden 160 graden, waardoor rollende druppels stof kunnen verzamelen via oppervlaktehechting."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Waarom kan een bloem die op een 2 millimeter dikke plaat van silica-Aerogel rust, volledig ongeschonden en vers blijven terwijl er direct onder een fakkel van 1.000°C wordt gebruikt?",
     "options": [
-      "Het nanoporeuze silica-skelleton van Aerogel bestaat voor 99,8 procent uit lucht en vangt gas op in poriën kleiner dan de vrije weglengte van luchtmoleculen (Knudsen-effect).",
+      "Het nanoporeuze silica-skelleton van Aerogel bestaat voor 99,8 procent uit lucht en vangt gas op in poriën kleiner dan de vrije weglengte van luchtmoleculen.",
       "Aerogel weerkaatst warmte als een zilveren spiegel.",
       "De gel absorbeert thermische fotonen via fotosynthese.",
       "De hitte van de fakkel wordt omgezet in elektriciteit."
     ],
-    "correctAnswer": "Het nanoporeuze silica-skelleton van Aerogel bestaat voor 99,8 procent uit lucht en vangt gas op in poriën kleiner dan de vrije weglengte van luchtmoleculen (Knudsen-effect).",
+    "correctAnswer": "Het nanoporeuze silica-skelleton van Aerogel bestaat voor 99,8 procent uit lucht en vangt gas op in poriën kleiner dan de vrije weglengte van luchtmoleculen.",
     "explanation": "Met poriegroottes (~20 nm) kleiner dan de vrije weglengte van luchtmoleculen (~70 nm) kunnen gasmoleculen niet botsen om kinetische energie over te dragen. Gecombineerd met een kronkelig silica-netwerk bedraagt de thermische geleidbaarheid ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Hoe kunnen kunstmatige optische metamaterialen licht in de volledig 'verkeerde' richting buigen, waardoor theoretische onzichtbaarheidsmantels mogelijk worden?",
     "options": [
-      "Ze bezitten gelijktijdig negatieve elektrische permittiviteit (epsilon) en magnetische permeabiliteit (mu), waardoor een negatieve brekingsindex ontstaat.",
+      "Ze bezitten gelijktijdig negatieve elektrische permittiviteit en magnetische permeabiliteit, waardoor een negatieve brekingsindex ontstaat.",
       "Ze gebruiken duizenden microscopische spiegels die lasers weerkaatsen.",
       "Ze absorberen licht en zenden radiogolven opnieuw uit.",
       "Ze verwarmen de lucht om luchtspiegelingen te creëren."
     ],
-    "correctAnswer": "Ze bezitten gelijktijdig negatieve elektrische permittiviteit (epsilon) en magnetische permeabiliteit (mu), waardoor een negatieve brekingsindex ontstaat.",
+    "correctAnswer": "Ze bezitten gelijktijdig negatieve elektrische permittiviteit en magnetische permeabiliteit, waardoor een negatieve brekingsindex ontstaat.",
     "explanation": "Victor Veselago voorspelde dat materialen met een negatieve index (NIM's) de wet van Snell omkeren: licht buigt naar dezelfde kant van de normaal bij breking. Subgolfs-splitring-resonatoren sturen golfvoortplantingen soepel rond objecten."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Waarom veroorzaakt het passeren van een straal lineair gepolariseerd licht door glas dat in een sterk magnetisch veld is geplaatst een rotatie van het polarisatievlak (het Faraday-effect)?",
     "options": [
-      "Het magnetische veld splitst atomaire energieniveaus (Zeeman-effect), waardoor links- en rechts-circulair gepolariseerd licht met verschillende fase-snelheden reist",
+      "Het magnetische veld splitst atomaire energieniveaus, waardoor links- en rechts-circulair gepolariseerd licht met verschillende fase-snelheden reist",
       "Het magnetische veld buigt het glas fysiek",
       "Licht wordt elektrisch geleidend",
       "Fotonen botsen met magnetische ionen"
     ],
-    "correctAnswer": "Het magnetische veld splitst atomaire energieniveaus (Zeeman-effect), waardoor links- en rechts-circulair gepolariseerd licht met verschillende fase-snelheden reist",
+    "correctAnswer": "Het magnetische veld splitst atomaire energieniveaus, waardoor links- en rechts-circulair gepolariseerd licht met verschillende fase-snelheden reist",
     "explanation": "Michael Faraday ontdekte magneto-optica: een longitudinaal magnetisch veld B induceert circulaire dubbelbreking. De rotatiehoek is theta = V * B * L, waarbij V de Verdet-constante is."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Waarom bereikt een microscoop met gewone glazen optiek een fundamentele, onoverkomelijke resolutelimiet van ongeveer 200 nanometer (de Abbe-diffractiegrens)?",
     "options": [
-      "Diffractie: lichtgolven die door een beperkte opening gaan, spreiden zich uit en vormen Airy-schijven die samenvloeien wanneer ze dichter bij elkaar liggen dan lambda / (2 * NA)",
+      "Diffractie: lichtgolven die door een beperkte opening gaan, spreiden zich uit en vormen Airy-schijven die samenvloeien wanneer ze dichter bij elkaar liggen dan lambda /",
       "Glazen lenzen smelten onder microscooplampen",
       "Microscooplampen trillen door geluid in de kamer",
       "Menselijke retina’s hebben onvoldoende staafjes"
     ],
-    "correctAnswer": "Diffractie: lichtgolven die door een beperkte opening gaan, spreiden zich uit en vormen Airy-schijven die samenvloeien wanneer ze dichter bij elkaar liggen dan lambda / (2 * NA)",
+    "correctAnswer": "Diffractie: lichtgolven die door een beperkte opening gaan, spreiden zich uit en vormen Airy-schijven die samenvloeien wanneer ze dichter bij elkaar liggen dan lambda /",
     "explanation": "Ernst Abbe bewees dat golfdiffractie een minimale oplosbare afstand oplegt d = lambda / (2 * n * sin alpha). Structuren kleiner dan de helft van de golflengte van zichtbaar licht kunnen niet worden opgelost met optiek op afstand."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Waarom drijft een atoomklok in GPS-satellieten ongeveer 38 microseconden per dag ten opzichte van klokken aan het aardoppervlak als deze niet gecorrigeerd wordt?",
     "options": [
-      "Speciale relativiteit vertraagt satellietklokken met 7 microseconden (snelheid), terwijl Algemene relativiteit ze versnelt met 45 microseconden (zwakkere zwaartekracht)",
+      "Speciale relativiteit vertraagt satellietklokken met 7 microseconden, terwijl Algemene relativiteit ze versnelt met 45 microseconden",
       "Zonnestorm duwt satellietcircuits",
       "Satellieten raken zonder elektrische batterij",
       "Kosmische stralen verstoren cesiumtellingen"
     ],
-    "correctAnswer": "Speciale relativiteit vertraagt satellietklokken met 7 microseconden (snelheid), terwijl Algemene relativiteit ze versnelt met 45 microseconden (zwakkere zwaartekracht)",
+    "correctAnswer": "Speciale relativiteit vertraagt satellietklokken met 7 microseconden, terwijl Algemene relativiteit ze versnelt met 45 microseconden",
     "explanation": "Kinematische tijdsvervorming vertraagt de bewegende klok: -7 microseconden/dag. Gravitatie-blauwverschuiving versnelt de hooggelegen klok: +45 microseconden/dag. Netto afwijking is +38 microseconden/dag, wat 11 km dagelijkse navigatiefouten veroorzaakt als het wordt genegeerd."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Hoe kan 'zelfhelend beton' autonoom zijn eigen interne scheuren dichten wanneer regenwater in scheuren van gebouwen sijpelt?",
     "options": [
-      "Dormontere bacteriesporen (Bacillus pseudofirmus) verbruiken voedingsstoffen en zuurstof om vast calciumcarbonaat kalksteen te neerslaan",
+      "Dormontere bacteriesporen verbruiken voedingsstoffen en zuurstof om vast calciumcarbonaat kalksteen te neerslaan",
       "Beton bevat microscopisch hydraulisch lijm",
       "Stalen wapening smelt om scheuren te lassen",
       "Regenwater zet betoncement uit"
     ],
-    "correctAnswer": "Dormontere bacteriesporen (Bacillus pseudofirmus) verbruiken voedingsstoffen en zuurstof om vast calciumcarbonaat kalksteen te neerslaan",
+    "correctAnswer": "Dormontere bacteriesporen verbruiken voedingsstoffen en zuurstof om vast calciumcarbonaat kalksteen te neerslaan",
     "explanation": "Henk Jonkers mengde alkalibestendige bacteriesporen en calciumlactaat in beton. Binnenkomend water wekt de bacteriën, die kalksteen (CaCO3) neerslaan die scheuren tot 0,8 mm breed afsluit."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Waarom wordt de Brewsterhoek gebruikt in hoogvermogen gaslasers om 100 procent lichttransmissie door buisramen zonder reflectieverliezen te bereiken?",
     "options": [
-      "Licht dat parallel aan het invalvlak is gepolariseerd (p- gepolariseerd) heeft nul reflectie bij de Brewsterhoek, waardoor 100 procent wordt doorgelaten in het medium",
+      "Licht dat parallel aan het invalvlak is gepolariseerd heeft nul reflectie bij de Brewsterhoek, waardoor 100 procent wordt doorgelaten in het medium",
       "Laser glas is gecoat met onzichtbare diamanten",
       "Bij de Brewsterhoek gaat licht oneindig snel",
       "Spiegels absorberen gebroken stralen"
     ],
-    "correctAnswer": "Licht dat parallel aan het invalvlak is gepolariseerd (p- gepolariseerd) heeft nul reflectie bij de Brewsterhoek, waardoor 100 procent wordt doorgelaten in het medium",
+    "correctAnswer": "Licht dat parallel aan het invalvlak is gepolariseerd heeft nul reflectie bij de Brewsterhoek, waardoor 100 procent wordt doorgelaten in het medium",
     "explanation": "Bij θ_B = arctan(n2/n1) zijn de gereflecteerde en gebroken stralen loodrecht op elkaar (90 graden). Elektrische dipolen die in het oppervlak oscilleren kunnen niet stralen langs hun oscillatie-as, wat resulteert in nul reflectie."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Waarom bewees Alan Turing dat het wiskundig onmogelijk is om een hoofdcomputerprogramma te schrijven dat kan bepalen of een willekeurig programma zal stoppen of oneindig zal blijven draaien (het Halting-probleem)?",
     "options": [
-      "Zelfrefererende tegenstrijdigheid: het invoeren van een omgekeerd programma in zichzelf creëert een onvermijdelijke logische paradox (diagonaalconstructie)",
+      "Zelfrefererende tegenstrijdigheid: het invoeren van een omgekeerd programma in zichzelf creëert een onvermijdelijke logische paradox",
       "Geheugenchips van computers oververhitten",
       "Compilers kunnen while-lussen niet lezen",
       "Turing-machines hebben onvoldoende kloksnelheid"
     ],
-    "correctAnswer": "Zelfrefererende tegenstrijdigheid: het invoeren van een omgekeerd programma in zichzelf creëert een onvermijdelijke logische paradox (diagonaalconstructie)",
+    "correctAnswer": "Zelfrefererende tegenstrijdigheid: het invoeren van een omgekeerd programma in zichzelf creëert een onvermijdelijke logische paradox",
     "explanation": "Turing gebruikte Cantors diagonaalconstructie: stel dat programma H(P, i) beslist over halting. Construeer programma D dat stopt als H zegt dat het oneindig draait, en oneindig draait als H zegt dat het stopt. Het uitvoeren van D(D) levert een directe tegenstrijdigheid op."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "In de theoretische informatica, welke kernvraag wordt gesteld door het miljoen-dollar Millenniumprijsprobleem 'P versus NP'?",
     "options": [
-      "Of elk berekeningsprobleem waarvan een voorgestelde oplossing snel kan worden geverifieerd (in polynomiale tijd) ook snel kan worden opgelost",
+      "Of elk berekeningsprobleem waarvan een voorgestelde oplossing snel kan worden geverifieerd ook snel kan worden opgelost",
       "Of computers kunnen denken zoals mensen",
       "Of kwantumcomputers glas kunnen breken",
       "Of internetsnelheden de snelheid van het licht kunnen overschrijden"
     ],
-    "correctAnswer": "Of elk berekeningsprobleem waarvan een voorgestelde oplossing snel kan worden geverifieerd (in polynomiale tijd) ook snel kan worden opgelost",
+    "correctAnswer": "Of elk berekeningsprobleem waarvan een voorgestelde oplossing snel kan worden geverifieerd ook snel kan worden opgelost",
     "explanation": "P is de klasse van problemen die oplosbaar zijn in polynomiale tijd; NP is de klasse die verifieerbaar is in polynomiale tijd. Als P = NP, dan is het vinden van een speld in een hooiberg computationeel net zo eenvoudig als het herkennen van de speld zodra deze is gevonden."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "In Frank Jacksons gedachte-experiment 'Mary's Room', welke filosofische openbaring vindt plaats wanneer Mary—een neurowetenschapper die alle fysieke feiten over kleur kent vanuit een zwart-witte kamer—buiten stapt en een rode roos ziet?",
     "options": [
-      "Ze krijgt niet-fysieke ervaringskennis (qualia), wat aantoont dat het fysisch materialisme de bewuste ervaring niet volledig kan beschrijven",
+      "Ze krijgt niet-fysieke ervaringskennis, wat aantoont dat het fysisch materialisme de bewuste ervaring niet volledig kan beschrijven",
       "Ze ontdekt dat rozen van was zijn gemaakt",
       "Haar oogzenuwen worden blind door zonlicht",
       "Ze beseft dat rood een akoestische illusie is"
     ],
-    "correctAnswer": "Ze krijgt niet-fysieke ervaringskennis (qualia), wat aantoont dat het fysisch materialisme de bewuste ervaring niet volledig kan beschrijven",
+    "correctAnswer": "Ze krijgt niet-fysieke ervaringskennis, wat aantoont dat het fysisch materialisme de bewuste ervaring niet volledig kan beschrijven",
     "explanation": "Het Knowledge Argument stelt dat ondanks dat ze alle objectieve fysieke feiten kent (golflengtes, neurale activatie), het zien van rood Mary nieuwe ervaringskennis geeft van 'hoe het is' om rood te zien (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Waarom schudde Bertrand Russells beroemde paradox over 'de verzameling van alle verzamelingen die zichzelf niet bevatten' de fundamenten van de verzamelingenleer?",
     "options": [
-      "Als de verzameling tot zichzelf behoort, schendt het zijn definitie; als het niet tot zichzelf behoort, moet het tot zichzelf behoren (R in R <=> R niet in R)",
+      "Als de verzameling tot zichzelf behoort, schendt het zijn definitie; als het niet tot zichzelf behoort, moet het tot zichzelf behoren",
       "Verzamelingen zijn te zwaar voor de wiskunde",
       "De potloden van Cantor braken tijdens de berekening",
       "Nul is geen toegestaan wiskundig getal"
     ],
-    "correctAnswer": "Als de verzameling tot zichzelf behoort, schendt het zijn definitie; als het niet tot zichzelf behoort, moet het tot zichzelf behoren (R in R <=> R niet in R)",
+    "correctAnswer": "Als de verzameling tot zichzelf behoort, schendt het zijn definitie; als het niet tot zichzelf behoort, moet het tot zichzelf behoren",
     "explanation": "Naïeve verzamelingenleer stond onbeperkt begrip toe {x : P(x)}. Russells paradox bewees dat naïef begrip leidt tot fatale tegenstrijdigheden, wat de noodzaak van de axiomatische Zermelo-Fraenkel-verzamelingenleer met typehiërarchieën aantoonde."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Hoe loste Rolf Landauer het schijnbare thermodynamische paradox van Maxwell's Demon op (Landauer's Principe)?",
     "options": [
-      "Het wissen of resetten van 1 bit fysieke informatie in het computermemory geeft minimaal k_B * T * ln(2) aan warmte af aan de omgeving.",
+      "Het wissen of resetten van 1 bit fysieke informatie in het computermemory geeft minimaal k_B * T * ln aan warmte af aan de omgeving.",
       "De Demon sterft van de honger.",
       "Valluiken bevriezen door luchtwrijving.",
       "Moleculen dragen magnetische wachtwoorden."
     ],
-    "correctAnswer": "Het wissen of resetten van 1 bit fysieke informatie in het computermemory geeft minimaal k_B * T * ln(2) aan warmte af aan de omgeving.",
+    "correctAnswer": "Het wissen of resetten van 1 bit fysieke informatie in het computermemory geeft minimaal k_B * T * ln aan warmte af aan de omgeving.",
     "explanation": "Informatie is fysiek. Terwijl de Demon moleculen kan sorteren zonder arbeid te verrichten, verhoogt het wissen van zijn interne geheugen over welke moleculen zijn gepasseerd de entropie van de omgeving, waardoor de Tweede Wet perfect wordt behouden."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Waarom bewijst Fitch's Paradox van Kenbaarheid logisch dat als alle waarheden potentieel kenbaar zouden zijn, elke afzonderlijke waarheid nu al bekend moet zijn?",
     "options": [
-      "Het aannemen dat er een onbekende waarheid bestaat (p en niet-Kp) leidt tot een logische contradictie wanneer de kenbaarheidsoperator wordt toegepast.",
+      "Het aannemen dat er een onbekende waarheid bestaat leidt tot een logische contradictie wanneer de kenbaarheidsoperator wordt toegepast.",
       "Menselijke kennis wordt opgeslagen in quantumcomputers.",
       "Boeken bevatten alle universele feiten.",
       "De hersenen kunnen geen valse uitspraken verwerken."
     ],
-    "correctAnswer": "Het aannemen dat er een onbekende waarheid bestaat (p en niet-Kp) leidt tot een logische contradictie wanneer de kenbaarheidsoperator wordt toegepast.",
+    "correctAnswer": "Het aannemen dat er een onbekende waarheid bestaat leidt tot een logische contradictie wanneer de kenbaarheidsoperator wordt toegepast.",
     "explanation": "Frederic Fitch bewees dat als 'voor alle p: p -> Mogelijk(Kp)', het invoegen van de onbekende waarheid 'p en niet-Kp' leidt tot de onmogelijke conclusie dat men zowel p kan kennen als dat men niet weet dat men p kent."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Waarom maakt Curry's Paradox het mogelijk voor een persoon om logisch elke willekeurige absurditeit (zoals 'De maan is gemaakt van groene kaas') te bewijzen met zelfverwijzing zonder enige negatie?",
     "options": [
-      "Een zelfverwijzende voorwaardelijke uitspraak ('Als deze zin waar is, dan is X waar') valideert zichzelf via natuurlijke deductie",
+      "Een zelfverwijzende voorwaardelijke uitspraak valideert zichzelf via natuurlijke deductie",
       "Zinnen over kaas omzeilen grammaticaregels",
       "De maan reflecteert geel licht",
       "Onwaarheden veranderen in waarheden in de winter"
     ],
-    "correctAnswer": "Een zelfverwijzende voorwaardelijke uitspraak ('Als deze zin waar is, dan is X waar') valideert zichzelf via natuurlijke deductie",
+    "correctAnswer": "Een zelfverwijzende voorwaardelijke uitspraak valideert zichzelf via natuurlijke deductie",
     "explanation": "Haskell Curry toonde aan dat door een zin C te definiëren als 'C -> B', B kan worden afgeleid via voorwaardelijk bewijs en modus ponens zonder ooit logische negatie (~) te gebruiken, wat paradoxen in de naïeve logica onthult."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Volgens Peter Ward en Donald Brownlee's 'Rare Earth Hypothese', waarom zou complex meercellig dierlijk leven buitengewoon zeldzaam kunnen zijn in het Melkwegstelsel?",
     "options": [
-      "Hoewel eenvoudig microbieel leven veel kan voorkomen, vereist complex leven een delicate keten van astrofysische en geologische toevalligheden (plaattektoniek, grote Maan, Jupiter als schild)",
+      "Hoewel eenvoudig microbieel leven veel kan voorkomen, vereist complex leven een delicate keten van astrofysische en geologische toevalligheden",
       "Ons sterrenstelsel is te heet voor DNA",
       "Buitenaardse beschavingen hebben alle planeten gekoloniseerd",
       "Sterren zenden giftige antimaterie uit"
     ],
-    "correctAnswer": "Hoewel eenvoudig microbieel leven veel kan voorkomen, vereist complex leven een delicate keten van astrofysische en geologische toevalligheden (plaattektoniek, grote Maan, Jupiter als schild)",
+    "correctAnswer": "Hoewel eenvoudig microbieel leven veel kan voorkomen, vereist complex leven een delicate keten van astrofysische en geologische toevalligheden",
     "explanation": "De hypothese stelt dat intelligent leven een smalle Galactische Bewoonbare Zone vereist, een stabiliserende Maan voor de axiale helling, plaattektoniek voor de koolstofcyclus, en een gasreus zoals Jupiter om komeetinslagen af te buigen."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Op de Nikolai Kardashev-schaal van kosmische beschavingen, wat onderscheidt een Type II-beschaving van een Type I-beschaving?",
     "options": [
-      "Een Type II-beschaving maakt gebruik van de volledige energie-output van zijn gastster (10^26 Watt), terwijl Type I alleen de energie van zijn thuisplaneet benut.",
+      "Een Type II-beschaving maakt gebruik van de volledige energie-output van zijn gastster, terwijl Type I alleen de energie van zijn thuisplaneet benut.",
       "Type II-beschavingen leven ondergronds.",
       "Type II-beschavingen hebben twee zonnen.",
       "Type II-beschavingen gebruiken steenkool in plaats van olie."
     ],
-    "correctAnswer": "Een Type II-beschaving maakt gebruik van de volledige energie-output van zijn gastster (10^26 Watt), terwijl Type I alleen de energie van zijn thuisplaneet benut.",
+    "correctAnswer": "Een Type II-beschaving maakt gebruik van de volledige energie-output van zijn gastster, terwijl Type I alleen de energie van zijn thuisplaneet benut.",
     "explanation": "Kardashev classificeerde beschavingen op basis van energieverbruik: Type I gebruikt alle planetaire energie (~10^16 W), Type II vangt de totale lichtkracht van zijn ster (~10^26 W via Dyson-sferen), en Type III benut een hele melkweg (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "In de natuurkunde van tijdreizen, hoe lost het Novikov Zelfconsistente Principe het Grootvaderparadox op zonder parallelle tijdlijnen te creëren?",
     "options": [
-      "Alleen zelfconsistente geschiedenissen zonder logische tegenstrijdigheden kunnen fysiek plaatsvinden op gesloten tijdachtige krommen (de kans op een tegenstrijdigheid is strikt nul)",
+      "Alleen zelfconsistente geschiedenissen zonder logische tegenstrijdigheden kunnen fysiek plaatsvinden op gesloten tijdachtige krommen",
       "Tijdmachines raken hun chroniton-brandstof kwijt",
       "Grootvaders worden kogelvrij in het verleden",
       "Tijdreizigers verliezen hun geheugen"
     ],
-    "correctAnswer": "Alleen zelfconsistente geschiedenissen zonder logische tegenstrijdigheden kunnen fysiek plaatsvinden op gesloten tijdachtige krommen (de kans op een tegenstrijdigheid is strikt nul)",
+    "correctAnswer": "Alleen zelfconsistente geschiedenissen zonder logische tegenstrijdigheden kunnen fysiek plaatsvinden op gesloten tijdachtige krommen",
     "explanation": "Igor Novikov stelde voor dat lokale natuurwetten wereldwijd gelden op gesloten tijdachtige krommen. Elke handeling van een tijdreiziger moet al een geïntegreerd, niet-tegenstrijdig onderdeel van de verleden geschiedenis zijn."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Waarom kan een hoogenergetisch gammastraal-foton volledig verdwijnen en zich omzetten in een elektron-positron paar nabij een atoomkern (paarvorming)?",
     "options": [
-      "Einsteins massa-energierelatie (E = mc^2) maakt het mogelijk dat fotonenergie groter dan 1,022 MeV wordt omgezet in de rustmassa van de deeltjes in een Coulombveld.",
+      "Einsteins massa-energierelatie maakt het mogelijk dat fotonenergie groter dan 1,022 MeV wordt omgezet in de rustmassa van de deeltjes in een Coulombveld.",
       "Fotonen splitsen mechanisch in twee helften.",
       "Atoomkernen fungeren als deeltjesfabrieken.",
       "Gammastralen bevatten opgesloten elektronen."
     ],
-    "correctAnswer": "Einsteins massa-energierelatie (E = mc^2) maakt het mogelijk dat fotonenergie groter dan 1,022 MeV wordt omgezet in de rustmassa van de deeltjes in een Coulombveld.",
+    "correctAnswer": "Einsteins massa-energierelatie maakt het mogelijk dat fotonenergie groter dan 1,022 MeV wordt omgezet in de rustmassa van de deeltjes in een Coulombveld.",
     "explanation": "De Dirac-vergelijking bepaalt dat een foton met energie E >= 2 * m_e * c^2 (1,022 MeV) kan transformeren in een elektron en een positron. Een toeschouwerkern absorbeert het terugstootmoment om de behoudswetten te voldoen."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "In de theoretische astrofysica, wat is een 'Kugelblitz'?",
     "options": [
-      "Een zwart gat dat volledig gevormd wordt uit een extreme concentratie van gefocuste elektromagnetische straling (licht) in plaats van materie",
+      "Een zwart gat dat volledig gevormd wordt uit een extreme concentratie van gefocuste elektromagnetische straling in plaats van materie",
       "Een bliksemschicht bevroren in vloeibaar helium",
       "Een plasmawapen gebruikt door marineschepen",
       "Een asteroïde bestaande uit uranium"
     ],
-    "correctAnswer": "Een zwart gat dat volledig gevormd wordt uit een extreme concentratie van gefocuste elektromagnetische straling (licht) in plaats van materie",
+    "correctAnswer": "Een zwart gat dat volledig gevormd wordt uit een extreme concentratie van gefocuste elektromagnetische straling in plaats van materie",
     "explanation": "In de Algemene Relativiteit buigt energie de ruimtetijd via de stress-energie-tensor T_munu. Het focussen van voldoende straling in een tiny volume vangt licht binnen zijn eigen gravitationele Schwarzschild-radius, waardoor een Kugelblitz ontstaat."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Waarom genereert een raketmotor bij verbranding aanzienlijk meer totale kinetische energie wanneer hij op periapsis (dichtste nadering en hoogste baansnelheid) wordt afgevuurd dan op apoapsis (het Oberth-effect)?",
     "options": [
-      "De verkregen kinetische energie schaalt met de onmiddellijke snelheid van het voertuig: ΔKE = m * v * Δv + 0,5 * m * (Δv)^2",
+      "De verkregen kinetische energie schaalt met de onmiddellijke snelheid van het voertuig: ΔKE = m * v * Δv + 0,5 * m *^2",
       "Periapsis heeft geen atmosferische luchtweerstand",
       "De zwaartekracht van de planeet werkt als raketbrandstof",
       "Raketdysjes zetten uit bij hoge snelheden"
     ],
-    "correctAnswer": "De verkregen kinetische energie schaalt met de onmiddellijke snelheid van het voertuig: ΔKE = m * v * Δv + 0,5 * m * (Δv)^2",
+    "correctAnswer": "De verkregen kinetische energie schaalt met de onmiddellijke snelheid van het voertuig: ΔKE = m * v * Δv + 0,5 * m *^2",
     "explanation": "Hermann Oberth ontdekte dat omdat kinetische energie evenredig is met v^2, het toepassen van Δv bij hogere snelheid v de chemische brandstofpotentieel veel efficiënter omzet in voertuigkinetische energie."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Waarom leveren Deep Space-ionenmotoren slechts de zachte stuwkracht die gelijk is aan het gewicht van een vel papier, maar stuwen ze sondes toch sneller naar verre planeten dan chemische raketten?",
     "options": [
-      "Ionenkrachtigers bereiken een buitengewone specifieke impuls en uitlaatsnelheden (30 tot 50 km/s) en werken continu gedurende jaren",
+      "Ionenkrachtigers bereiken een buitengewone specifieke impuls en uitlaatsnelheden en werken continu gedurende jaren",
       "Chemische raketten zijn illegaal in de diepe ruimte",
       "Ionmotoren gebruiken zonnepanelen om zonlicht te weerkaatsen",
       "Ruimtevacuüm lost xenongas op"
     ],
-    "correctAnswer": "Ionenkrachtigers bereiken een buitengewone specifieke impuls en uitlaatsnelheden (30 tot 50 km/s) en werken continu gedurende jaren",
+    "correctAnswer": "Ionenkrachtigers bereiken een buitengewone specifieke impuls en uitlaatsnelheden en werken continu gedurende jaren",
     "explanation": "Hoewel de stuwkracht F = m_dot * v_e klein is vanwege de lage massastroomsnelheid m_dot, is de uitlaatsnelheid v_e 10x hoger dan bij chemische verbranding. Ononderbroken vuren gedurende 10.000 uur levert een enorme totale Delta v op."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Hoe kan een zonnzeil een ruimteschip door het interstellaire ruimte voortstuwen zonder ook maar een druppel brandstof aan boord te hebben?",
     "options": [
-      "Reflecterende fotonen dragen tweemaal hun momentum (p = 2E/c) over aan het reflecterende zeil via elektromagnetische stralingsdruk.",
+      "Reflecterende fotonen dragen tweemaal hun momentum over aan het reflecterende zeil via elektromagnetische stralingsdruk.",
       "Zonnewind blaast het zeil zoals oceaanwind op canvas zeilt.",
       "Het zeil genereert elektrostatische bliksemschichten.",
       "Zonlicht laadt zonnebatterijen op om ventilatoren te laten draaien."
     ],
-    "correctAnswer": "Reflecterende fotonen dragen tweemaal hun momentum (p = 2E/c) over aan het reflecterende zeil via elektromagnetische stralingsdruk.",
+    "correctAnswer": "Reflecterende fotonen dragen tweemaal hun momentum over aan het reflecterende zeil via elektromagnetische stralingsdruk.",
     "explanation": "Fotonen dragen momentum p = E/c. Een perfect reflecterende spiegel kaatst fotonen terug, waardoor een momentum Delta p = 2 * E / c wordt overgedragen. Continue stralingsdruk (~9 micro-Newton/m^2 in de buurt van de Aarde) versnelt het ruimteschip continu."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Hoe stelt revolutionaire optogenetica neurowetenschappers in staat om specifieke herinneringen en gedragingen aan en uit te zetten met pulsen van blauw laserlicht?",
     "options": [
-      "Lichtgevoelige microbieel opsine-ionkanalen (Channelrhodopsin-2) worden genetisch in specifieke neuronen ingebracht, waardoor ze vuren bij blauwe belichting",
+      "Lichtgevoelige microbieel opsine-ionkanalen worden genetisch in specifieke neuronen ingebracht, waardoor ze vuren bij blauwe belichting",
       "Licht verbrandt slechte herinneringen thermisch",
       "Blauwe lasers verwarmen neuronen om neurotransmitters te activeren",
       "Fotonen vervangen bloedcellen in cerebrale aderen"
     ],
-    "correctAnswer": "Lichtgevoelige microbieel opsine-ionkanalen (Channelrhodopsin-2) worden genetisch in specifieke neuronen ingebracht, waardoor ze vuren bij blauwe belichting",
+    "correctAnswer": "Lichtgevoelige microbieel opsine-ionkanalen worden genetisch in specifieke neuronen ingebracht, waardoor ze vuren bij blauwe belichting",
     "explanation": "Ed Boyden en Karl Deisseroth introduceerden ChR2-genen via virale vectoren. Blauw licht (470 nm) opent het opsine-ionkanaal, waardoor snelle instroom van Na+ ontstaat die het doelneuron binnen milliseconden depolariseert."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Hoe kunnen microscopische Tardigraden (Waterberen) volledige uitdroging, het vacuüm van de ruimte en duizenden keren meer straling dan mensen overleven (Cryptobiose)?",
     "options": [
-      "Ze vervangen lichaamswater door gespecialiseerde intrinsiek ongeordende beschermende glas-eiwitten (TDP's), waardoor ze een gehard gesuspendeerd animatiestadium binnengaan.",
+      "Ze vervangen lichaamswater door gespecialiseerde intrinsiek ongeordende beschermende glas-eiwitten, waardoor ze een gehard gesuspendeerd animatiestadium binnengaan.",
       "Ze groeien zware titanium pantserplaten.",
       "Ze splitsen zich in dubbele sporen.",
       "Ze absorberen kosmische straling als voedsel."
     ],
-    "correctAnswer": "Ze vervangen lichaamswater door gespecialiseerde intrinsiek ongeordende beschermende glas-eiwitten (TDP's), waardoor ze een gehard gesuspendeerd animatiestadium binnengaan.",
+    "correctAnswer": "Ze vervangen lichaamswater door gespecialiseerde intrinsiek ongeordende beschermende glas-eiwitten, waardoor ze een gehard gesuspendeerd animatiestadium binnengaan.",
     "explanation": "Tardigraden uiten tardigrade-ongeordende eiwitten (TDP's) en trehalose. Uitdroging verglast hun cellulair interieur tot biologisch glas, immobiliseert macromoleculen en stopt de metabole activiteit (tun-staat) voor onbepaalde tijd."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Waarom gedijen gigantische buiswormen die leven rond hydrothermale bronnen op 2.500 meter diepte in totaal pikzwarte duisternis zonder zonlicht?",
     "options": [
-      "Symbiotische chemotrofe bacteriën oxideren toxisch waterstofsulfide van vulkanische bronnen om organische voedingsstoffen te synthetiseren (Chemosynthese)",
+      "Symbiotische chemotrofe bacteriën oxideren toxisch waterstofsulfide van vulkanische bronnen om organische voedingsstoffen te synthetiseren",
       "Buiswormen voeden zich uitsluitend met dode walvissen die neerploffen",
       "Vulkanische bronnen zenden ultraviolet licht uit voor fotosynthese",
       "Wormen absorberen thermische magmakracht via kieuwen"
     ],
-    "correctAnswer": "Symbiotische chemotrofe bacteriën oxideren toxisch waterstofsulfide van vulkanische bronnen om organische voedingsstoffen te synthetiseren (Chemosynthese)",
+    "correctAnswer": "Symbiotische chemotrofe bacteriën oxideren toxisch waterstofsulfide van vulkanische bronnen om organische voedingsstoffen te synthetiseren",
     "explanation": "Riftia pachyptila hebben geen spijsverteringsstelsels. Ze herbergen miljarden endosymbiont-bacteriën in een trophosoomorgaan dat anorganisch koolstof fixeert via sulfide-oxidatie: H2S + 2O2 -> SO4^2- + 2H+ + energie, waardoor ecosystemen onafhankelijk van zonne-energie in stand worden gehouden."
   },
   {

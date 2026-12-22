@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Ikangaroo ebomvu elaleleleni imi kanjani ngemilenze yayo engemuva ingawi emuva?",
     "options": [
-      "Isebenzisa umsila waso onesibindi, osindayo njengomlenze wesithathu ozinzile (ukuma kwe-tripod)",
+      "Isebenzisa umsila waso onesibindi, osindayo njengomlenze wesithathu ozinzile",
       "Ivala amathambo ezinqeni ngamaphini",
       "Ishaya izimpondo emhlabathini",
       "Ithemba izihlahla ze-eucalyptus"
     ],
-    "correctAnswer": "Isebenzisa umsila waso onesibindi, osindayo njengomlenze wesithathu ozinzile (ukuma kwe-tripod)",
+    "correctAnswer": "Isebenzisa umsila waso onesibindi, osindayo njengomlenze wesithathu ozinzile",
     "explanation": "Umsila omkhulu onesibindi uthwala isisindo esikhulu somzimba, udala isisekelo se-tripod esinamanqamu amathathu sokuxhaswa."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Iyiphi indlela ekhethekile yezakhi zomzimba ezinezicubu ezibomvu ze-camel yedromedary ukuze ibekezelele ukoma okukhulu?",
     "options": [
-      "Uhlobo lwe-oval (elliptical) oluhamba kalula egazini elicijile, elinomsoco omncane",
+      "Uhlobo lwe-oval oluhamba kalula egazini elicijile, elinomsoco omncane",
       "Uhlobo lwesikwele",
       "Uhlobo lwenkanyezi",
       "Uhlobo lwesilinda esingenalutho"
     ],
-    "correctAnswer": "Uhlobo lwe-oval (elliptical) oluhamba kalula egazini elicijile, elinomsoco omncane",
+    "correctAnswer": "Uhlobo lwe-oval oluhamba kalula egazini elicijile, elinomsoco omncane",
     "explanation": "Ama-erythrocytes e-elliptic ahlela ngokuhambisana nokugeleza kwegazi emithanjeni emincane, evikela ukuvuvukala okwenzeka lapho ikamelo liphuza amagaloni angama-30 amanzi."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Iyiphi ijubane eliphezulu lomzimba wonke esingayifinyelela inyoni yohlobo lwe-ostrich yasendle yase-Afrika lapho igijima emadlelweni?",
     "options": [
-      "Kufika ku-43 amajoka ngehora (70 km/h)",
+      "Kufika ku-43 amajoka ngehora",
       "Cishe amajoka angama-15 ngehora",
       "Ngaphezu kwama-90 amajoka ngehora",
       "Cishe amajoka angama-25 ngehora"
     ],
-    "correctAnswer": "Kufika ku-43 amajoka ngehora (70 km/h)",
+    "correctAnswer": "Kufika ku-43 amajoka ngehora",
     "explanation": "Izintambo zokudonsela ezenzakalelayo kanye nobude bokugijima obungu-15 ft kwenza i-ostrich ibe yisilwane esisheshayo sezinyawo ezimbili emhlabeni."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Unayo iwashi lesihlabathi leminithi engu-7 nelinemizuzu engu-4. Ungalinganisa kanjani imizuzu eyi-9 ngokunembile ukupheka ukudla okuthile?",
     "options": [
-      "Qalisa womabili; laphezu kwemizuzu emi-4 iphela, jikelezisa; lapho imizuzu engu-7 iphela (kusamele umzuzu owodwa ku-4), jikelezisa le minithi engu-7; lapho imizuzu emi-4 iphela (imizuzu engu-8), jikelezisa imizuzu engu-7 ukuze ufinyelele kwe-9",
+      "Qalisa womabili; laphezu kwemizuzu emi-4 iphela, jikelezisa; lapho imizuzu engu-7 iphela, jikelezisa le minithi engu-7; lapho imizuzu emi-4 iphela, jikelezisa imizuzu engu-7 ukuze ufinyelele kwe-9",
       "Sebenzisa imizuzu engu-7 kabili",
       "Qagela maphakathi kwe-7-min",
       "Sebenzisa imizuzu engu-4 kabili"
     ],
-    "correctAnswer": "Qalisa womabili; laphezu kwemizuzu emi-4 iphela, jikelezisa; lapho imizuzu engu-7 iphela (kusamele umzuzu owodwa ku-4), jikelezisa le minithi engu-7; lapho imizuzu emi-4 iphela (imizuzu engu-8), jikelezisa imizuzu engu-7 ukuze ufinyelele kwe-9",
+    "correctAnswer": "Qalisa womabili; laphezu kwemizuzu emi-4 iphela, jikelezisa; lapho imizuzu engu-7 iphela, jikelezisa le minithi engu-7; lapho imizuzu emi-4 iphela, jikelezisa imizuzu engu-7 ukuze ufinyelele kwe-9",
     "explanation": "Ukwehlukaniswa kwezikhathi zokugeleza kwesihlabathi kuhlukanisa imizuzu eyodwa ukuze ufinyelele kwe-9 imizuzu."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Abahambi abane badinga ukudlula ibhuloho lentambo elincane ebusuku benetorch eyodwa eshisa imizuzu engu-17. Izivinini zabo zimi kanje: 1, 2, 5, no-10 imizuzu. Okungenani ababili bangadlula ndawonye. Bangadlula kanjani bonke abane ngaphakathi kwemizuzu engu-17?",
     "options": [
-      "1 no-2 badlula (imizuzu emi-2), 1 uyabuya (imizuzu emi-3), 5 no-10 badlula (imizuzu eyi-13), 2 ubuya (imizuzu eyi-15), 1 no-2 badlula (imizuzu eyi-17)",
+      "1 no-2 badlula, 1 uyabuya, 5 no-10 badlula, 2 ubuya, 1 no-2 badlula",
       "1 umqondisi udlulisela umuntu ngamunye",
       "Osheshayo ugijima edlulisela abanye",
       "Badlula ngaphandle kwe-torch"
     ],
-    "correctAnswer": "1 no-2 badlula (imizuzu emi-2), 1 uyabuya (imizuzu emi-3), 5 no-10 badlula (imizuzu eyi-13), 2 ubuya (imizuzu eyi-15), 1 no-2 badlula (imizuzu eyi-17)",
+    "correctAnswer": "1 no-2 badlula, 1 uyabuya, 5 no-10 badlula, 2 ubuya, 1 no-2 badlula",
     "explanation": "Ukuhlanganisa abahamba kancane (5 no-10) ndawonye kugwema ukuhamba okusheshayo okubuyela ne-torch okungenasidingo."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "Endaweni yesikole enezikhwama ezigciniwe ezingu-100, abafundi abangu-100 bayadlula. Umfundi wokuqala uvula wonke. Umfundi wesibili uvala wonke wesibili. Umfundi wesithathu ushintsha wonke wesithathu, kuze kufike umfundi wama-100. Yiziphi izikhwama ezisengavulekile?",
     "options": [
-      "Zonke izikhwama ezinamanani ama-perfekthi square kuphela (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Zonke izikhwama ezinamanani ama-perfekthi square kuphela",
       "Zonke izikhwama ezinemibandela yokuqala",
       "Zonke izikhwama ezinamanani alinganayo",
       "Zonke izikhwama ezinamanani angalingani"
     ],
-    "correctAnswer": "Zonke izikhwama ezinamanani ama-perfekthi square kuphela (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Zonke izikhwama ezinamanani ama-perfekthi square kuphela",
     "explanation": "Kodwa kuphela ama-perfekthi square anezinani elingalingani lezici; wonke amanye amanani anezimfanelo ezingama-pairs okuholela ekutheni zivalwe."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Esiteji somsakazo, ukhetha Umnyango 1 phakathi kweyithathu. Umethuli uvula Umnyango 3, uveza imbongolo, futhi unikeza ithuba lokushintsha uye kuMnyango 2. Yini enikeza ithuba eliphezulu kakhulu lezibalo lokuwina imoto yezemidlalo?",
     "options": [
-      "Ukushintsha uye kuMnyango 2 (2/3 ithuba lokuwina)",
-      "Ukuhlala noMnyango 1 (2/3 ithuba)",
+      "Ukushintsha uye kuMnyango 2",
+      "Ukuhlala noMnyango 1",
       "Kuyalingana 50/50, akukho mehluko",
       "Ukuphendulela imali"
     ],
-    "correctAnswer": "Ukushintsha uye kuMnyango 2 (2/3 ithuba lokuwina)",
+    "correctAnswer": "Ukushintsha uye kuMnyango 2",
     "explanation": "Ukukhetha kwakho kokuqala kwakunalo 1/3 ithuba; umnyango ongakavulwa oweleleyo uthola lonke ithuba le-2/3 lamanye amanye amanyango amabili."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Ufakazi uthi ngenkathi egeza izitsha ekhitshini, wabheka esibukweni sodonga wabona isisola sigebhula isigameko eseduze kwe-alcove yokudlela. Umphenyi uyaphikisa. Kanjani?",
     "options": [
-      "Umthetho wokubonakaliswa (i-engeli yokungena ilingana ne-engeli yokubonakaliswa) ukhombisa ukuthi i-alcove ingaphandle komugqa wokubona",
+      "Umthetho wokubonakaliswa ukhombisa ukuthi i-alcove ingaphandle komugqa wokubona",
       "Isibuko besingcolile",
       "Izibuko azikwazi ukubonakalisela ubugebengu",
       "Ikhitshini lalisemnandi"
     ],
-    "correctAnswer": "Umthetho wokubonakaliswa (i-engeli yokungena ilingana ne-engeli yokubonakaliswa) ukhombisa ukuthi i-alcove ingaphandle komugqa wokubona",
+    "correctAnswer": "Umthetho wokubonakaliswa ukhombisa ukuthi i-alcove ingaphandle komugqa wokubona",
     "explanation": "I-geometry yokukhanya ibeka ukuthi ama-engeli okungenela nawokubonakaliswa kufanele ahlalisane namehlo obonayo ukuze kubonakale indawo yokuqondisa."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Uhlolo lwezidumbu luchaza ukulimala okudluliselwe ukudubula, okuzungezwe ukushaywa kothuli lwegunpowder okukhulu okuzungeze futhi okungashiswa okungashisi kuthulelwa esikhumbeni. Lokho kusungula ini mayelana nebanga lokudubula?",
     "options": [
-      "Ithuluzi lishiswe eduze (ngokuvamile phakathi kweenyawo ezi-1 kuye kwezingu-3 kumgomo)",
+      "Ithuluzi lishiswe eduze",
       "Isigcawu sivela esibhamu esikude",
       "Ithuluzi lishiswe emkhathini engenawo umoya",
       "Ibhulethi lalenkanyezi alinalutho lwepowder"
     ],
-    "correctAnswer": "Ithuluzi lishiswe eduze (ngokuvamile phakathi kweenyawo ezi-1 kuye kwezingu-3 kumgomo)",
+    "correctAnswer": "Ithuluzi lishiswe eduze",
     "explanation": "Izingcezu zotshwala nothuli oluya emoyeni zikwazi ukuya kancane ngaphambi kokuhwamuka emoyeni ojwayelekile."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Kungani iphrisimu yeglasi ecacile enesimo sombuthano ihlukanisa umoya welanga omhlophe ube ngumbala wendlovu?",
     "options": [
-      "Amagagasi ahlukene okukhanya aguquka ngamabanga ahlukene ngenxa yokusabalala kombala (okuluhlaza okwesibhakabhaka kugoba kakhulu kunokubomvu)",
+      "Amagagasi ahlukene okukhanya aguquka ngamabanga ahlukene ngenxa yokusabalala kombala",
       "Iphrismu iqukethe umbala wendlovu",
       "Ukukhanya okumhlophe kushisela iglasi",
       "Amaprismu akhombisa ukukhanya emajikeni"
     ],
-    "correctAnswer": "Amagagasi ahlukene okukhanya aguquka ngamabanga ahlukene ngenxa yokusabalala kombala (okuluhlaza okwesibhakabhaka kugoba kakhulu kunokubomvu)",
+    "correctAnswer": "Amagagasi ahlukene okukhanya aguquka ngamabanga ahlukene ngenxa yokusabalala kombala",
     "explanation": "Izinga lokuvezwa kokukhanya kwegilasi liyahluka ngokuphambene nokuqhathaniswa kwamagagasi; amagagasi aluhlaza amfushane ayehla kancane futhi aguquka ngokukhulu kunamagagasi abomvu."
   },
   {
@@ -4281,12 +4281,12 @@
     "difficulty": "normal",
     "question": "Kungani onjiniyela besimanje bezakhiwo zezimoto belungiselela izingxenye zangaphambili zezimoto ukuba zicindezeleke njenge-accordion uma kuba nomphumela kunokwakha izakhiwo zensimbi eziqinile ezingaphukuki?",
     "options": [
-      "Ukukhulisa isikhathi sokunciphisa umthelela we-crash ngokweqile kwehlisa kakhulu amandla aphezulu okuncipha komzimba (g-forces) abahambi abawathola",
+      "Ukukhulisa isikhathi sokunciphisa umthelela we-crash ngokweqile kwehlisa kakhulu amandla aphezulu okuncipha komzimba abahambi abawathola",
       "Ukuze kwenziwe izimoto zibe nezindleko eziphansi zokuhlanganisa",
       "Ukuvikela umgwaqo wokuhamba kwezimoto",
       "Ukuze kuphinde kusetshenziswe insimbi ephukile kalula"
     ],
-    "correctAnswer": "Ukukhulisa isikhathi sokunciphisa umthelela we-crash ngokweqile kwehlisa kakhulu amandla aphezulu okuncipha komzimba (g-forces) abahambi abawathola",
+    "correctAnswer": "Ukukhulisa isikhathi sokunciphisa umthelela we-crash ngokweqile kwehlisa kakhulu amandla aphezulu okuncipha komzimba abahambi abawathola",
     "explanation": "Isimiso se-Impulse momentum (F = delta p / delta t) sisho ukuthi ukukhulisa isikhathi somthelela delta t kunciphisa amandla aphezulu okuncipha F."
   },
   {
@@ -4346,12 +4346,12 @@
     "difficulty": "normal",
     "question": "Kungani izinkampani zikagesi kazwelonke zithumela ugesi phezu kwezintaba ngogesi ongu-500,000 volts esikhundleni se-220 volts ejwayelekile?",
     "options": [
-      "Ugesi ophakeme unciphisa amandla kagesi adlulayo ngokulinganayo, okunciphisa ukuchithwa kwamandla okushisa (I^2*R) ezintanjeni",
+      "Ugesi ophakeme unciphisa amandla kagesi adlulayo ngokulinganayo, okunciphisa ukuchithwa kwamandla okushisa ezintanjeni",
       "Ugesi ophakeme uhamba ngokushesha kunezibani",
       "500 kV kwenza izintambo zibe zilula",
       "Ugesi ophakeme ukhangela izinyoni"
     ],
-    "correctAnswer": "Ugesi ophakeme unciphisa amandla kagesi adlulayo ngokulinganayo, okunciphisa ukuchithwa kwamandla okushisa (I^2*R) ezintanjeni",
+    "correctAnswer": "Ugesi ophakeme unciphisa amandla kagesi adlulayo ngokulinganayo, okunciphisa ukuchithwa kwamandla okushisa ezintanjeni",
     "explanation": "Ukulahleka kwamandla kukho imigqa kulingana namandla kagesi aphindwe kabili kanye nokumelana (P_loss = I^2 * R); ukukhuphula ugesi kwehlisa amandla kagesi ngokufanayo."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Kungani izikebhe zokuzula ezisemthethweni zasolwandle zithemba ama-gyrocompass ajikeleza kunokuba zisebenzise ama-compass kazibuthe wendabuko?",
     "options": [
-      "I-gyroscope ejikelezayo enezinjini ihambisana noxhumano lokujikeleza komhlaba (i-north yangempela), ingathinteki yimikhawulo kazibuthe yomkhumbi",
+      "I-gyroscope ejikelezayo enezinjini ihambisana noxhumano lokujikeleza komhlaba, ingathinteki yimikhawulo kazibuthe yomkhumbi",
       "Ama-gyrocompass asebenza ngaphandle kwamandla",
       "Ama-compass kazibuthe amile emanzini anosawoti",
       "Ama-gyrocompass anyukela emanzini"
     ],
-    "correctAnswer": "I-gyroscope ejikelezayo enezinjini ihambisana noxhumano lokujikeleza komhlaba (i-north yangempela), ingathinteki yimikhawulo kazibuthe yomkhumbi",
+    "correctAnswer": "I-gyroscope ejikelezayo enezinjini ihambisana noxhumano lokujikeleza komhlaba, ingathinteki yimikhawulo kazibuthe yomkhumbi",
     "explanation": "Ukuqhelelana okubangelwa ukujikeleza kwansuku zonke komhlaba kuphoqa i-axis ye-gyroscope ephendukayo ukuthi izinzile phakathi kwemigqa yangempela yezwe."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Ngaphambi kokuba iMount Everest ihlolwe ngokusemthethweni futhi ilinganiswe yiGreat Trigonometrical Survey ngo-1856, iyiphi intaba ephakeme kakhulu emhlabeni?",
     "options": [
-      "IMount Everest (isayizi yayo yayiseyintaba ephakeme kakhulu, ngisho nase ngaphambi kokutholakala kwabantu)",
+      "IMount Everest",
       "IMount Kilimanjaro",
       "K2",
       "IMount Blanc"
     ],
-    "correctAnswer": "IMount Everest (isayizi yayo yayiseyintaba ephakeme kakhulu, ngisho nase ngaphambi kokutholakala kwabantu)",
+    "correctAnswer": "IMount Everest",
     "explanation": "Ukuphakama komhlaba okwengeziwe kwezomhlaba kuyenzeka ngokuzimela, kungakhathalekile ukuthi abantu bayayivuma noma bayilinganisa yini."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Isuspectedi esihambela izwe lonke uthi wayelale eflatini lakhe eLondon ngo-3:00 AM ngesikhathi sendawo. Yisiphi isithombe osibona esibukweni sakhe semishini esiveza ukuthi usanda kufika eTokyo?",
     "options": [
-      "Isibuko sakhe sasibekwe ihora lesishiyagalolunye ngaphambi, sivumelana nesikhathi solanga sendawo yaseTokyo (12:00 PM)",
+      "Isibuko sakhe sasibekwe ihora lesishiyagalolunye ngaphambi, sivumelana nesikhathi solanga sendawo yaseTokyo",
       "Isibuko sakhe sasiphukile",
       "Isibuko senziwe eSwitzerland",
       "Isikhwama sasimanzi"
     ],
-    "correctAnswer": "Isibuko sakhe sasibekwe ihora lesishiyagalolunye ngaphambi, sivumelana nesikhathi solanga sendawo yaseTokyo (12:00 PM)",
+    "correctAnswer": "Isibuko sakhe sasibekwe ihora lesishiyagalolunye ngaphambi, sivumelana nesikhathi solanga sendawo yaseTokyo",
     "explanation": "Abahambi ngokuvamile bagcina izikhathi zokuhamba ezindaweni abavela kuzo ezibukweni zabo zesandla, okudalula ukuhamba kwakamuva kwamazwe omhlaba."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "Egameni lesikole elinama-locker angama-100 avaliwe, abafundi abayi-100 bayadlula. Umfundi wokuqala uvula wonke. Umfundi wesibili uvala wonke wesibili. Umfundi wesithathu ushintsha wonke wesithathu, kuze kufike kumfundi wama-100. Yimaphi ama-locker asala evulekile?",
     "options": [
-      "Ama-locker anezinombolo eziphelele kuphela (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Ama-locker anezinombolo eziphelele kuphela",
       "Zonke ama-locker anezinombolo eziyimbangela yokuqala",
       "Zonke ama-locker anezinombolo ezibaliwe",
       "Zonke ama-locker anezinombolo ezimbili"
     ],
-    "correctAnswer": "Ama-locker anezinombolo eziphelele kuphela (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Ama-locker anezinombolo eziphelele kuphela",
     "explanation": "Kuphela ama-quadrant aphelele anenani elingafani lezici; zonke ezinye izinombolo zineziphambeko ezihlanganisayo okuholela ekuvalweni."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "Kusobho somdlalo, ukhetha Umnyango 1 ku-3. Umethuli uvula Umnyango 3, uveza ibhokhwe, bese enikeza Umnyango 2. Yini enikeza amathuba aphezulu kakhulu mathemathikhi okuwina imoto?",
     "options": [
-      "Ukushintsha uye kuMnyango 2 (amathuba angu-2/3 okuwina)",
-      "Ukuhlala noMnyango 1 (amathuba angu-2/3)",
+      "Ukushintsha uye kuMnyango 2",
+      "Ukuhlala noMnyango 1",
       "Kungungu-50/50 ngokuqinile, akukho mehluko",
       "Ukuphendulela imali"
     ],
-    "correctAnswer": "Ukushintsha uye kuMnyango 2 (amathuba angu-2/3 okuwina)",
+    "correctAnswer": "Ukushintsha uye kuMnyango 2",
     "explanation": "Ukukhethwa kwakho kokuqala bekunamathuba angu-1/3; umnyango ongakavuleki usuthola wonke amathuba angu-2/3 aleminye iminyango emibili."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Ibhethi lebhola likanobhutshuzwayo kanye nebhola zibiza u-$1.10 ngokuhlanganyela. Ibhethi libiza u-$1.00 ngaphezulu kwebhola. Ibholi libiza malini?",
     "options": [
-      "$0.05 (5 cents)",
-      "$0.10 (10 cents)",
-      "$0.01 (1 cent)",
-      "$0.50 (50 cents)"
+      "$0.05",
+      "$0.10",
+      "$0.01",
+      "$0.50"
     ],
-    "correctAnswer": "$0.05 (5 cents)",
+    "correctAnswer": "$0.05",
     "explanation": "Ibhethi + Ibhola = 1.10; Ibhethi = Ibhola + 1.00; ngakho-ke 2*Ibhola + 1.00 = 1.10, ngakho-ke Ibhola = $0.05 kanti Ibhethi = $1.05."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Udokotela ukunika amaphilisi amabili wezokwelapha futhi ekweluleka ukuthi uthatheni iphilisi elilodwa njalo ngemizuzu engu-30. Amaphilisi azohlala imizuzu emingaki?",
     "options": [
-      "60 imizuzu (1 ihora)",
+      "60 imizuzu",
       "90 imizuzu",
       "30 imizuzu",
       "120 imizuzu"
     ],
-    "correctAnswer": "60 imizuzu (1 ihora)",
+    "correctAnswer": "60 imizuzu",
     "explanation": "Uthatha iphilisi 1 ngomzuzu 0, iphilisi 2 ngomzuzu 30, nephilisi 3 ngomzuzu 60; isikhathi esiphelele esiphumile imizuzu engu-60."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Kungenzeka kanjani ukuthi abafowethu ababili bahlukanise ikhekhe lesikhumbuzo elinefrosting ngendlela efanele ukuze kungabikhona okholwa ukuthi omunye uthole isigamu esikhulu?",
     "options": [
-      "Omunye umfowethu usika ikhekhe libe izingcezu ezimbili, kanti umfowethu omunye ukhetha ingcezu yabo kuqala ('Mina ngisika, wena ukhetha')",
+      "Omunye umfowethu usika ikhekhe libe izingcezu ezimbili, kanti umfowethu omunye ukhetha ingcezu yabo kuqala",
       "Linganisani ingcezu ngayinye esikalini seposi",
       "Yenza umzali asike belelindile",
       "Dla wonke ikhekhe ndawonye"
     ],
-    "correctAnswer": "Omunye umfowethu usika ikhekhe libe izingcezu ezimbili, kanti umfowethu omunye ukhetha ingcezu yabo kuqala ('Mina ngisika, wena ukhetha')",
+    "correctAnswer": "Omunye umfowethu usika ikhekhe libe izingcezu ezimbili, kanti umfowethu omunye ukhetha ingcezu yabo kuqala",
     "explanation": "Oskisa ikhekhe unomfutho wokwenza zombili izingcezu zifane ngangokunokwenzeka, kanti okhetha eqinisekisa ingcezu abakuthandayo."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Kwi-Russian roulette ngerivolva enezikhala ezi-6 egcwele amagoli amabili alandelanayo, umdlali wokuqala udonsa isibani esingenalutho. Ingabe umdlali wesibili kufanele azungeze isilinda noma adonse isibani ngqo?",
     "options": [
-      "Donsa isibani ngqo ngaphandle kokuzulisa (ithuba lika-1/4 lokudubula uma liqhathaniswa no-2/6 = 1/3 uma lizungezwe)",
+      "Donsa isibani ngqo ngaphandle kokuzulisa",
       "Zungezisa isilinda ukuze udide izikhala",
       "Akukho mehluko wesibalo",
       "Susa amagoli"
     ],
-    "correctAnswer": "Donsa isibani ngqo ngaphandle kokuzulisa (ithuba lika-1/4 lokudubula uma liqhathaniswa no-2/6 = 1/3 uma lizungezwe)",
+    "correctAnswer": "Donsa isibani ngqo ngaphandle kokuzulisa",
     "explanation": "Kusele izikhala ezine ezingenalutho ezilandelanayo; kwezinye izikhala ezine ezilandelayo ezingenalutho, okukodwa kuphela kuholela ebholeni (25% vs 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Kungani uwoyela we-olive ohlanzekile uguquka ube mfumbe futhi ube semi-solid uma ugcinwa ngaphakathi kwefriji ejwayelekile yasekhaya?",
     "options": [
-      "Amafutha e-monounsaturated anezinga lokuncibilika eliphezulu akha ama-crystals ngezinga lokushisa lefriji (cishe ku-4°C)",
+      "Amafutha e-monounsaturated anezinga lokuncibilika eliphezulu akha ama-crystals ngezinga lokushisa lefriji",
       "Amanzi akuwoyela abanda afike ekubandeni",
       "Umoya obandayo u-oxidize ama-triglycerides",
       "Amaphrotheni ahlanganiswa ngenxa yokusebenza kwamagciwane"
     ],
-    "correctAnswer": "Amafutha e-monounsaturated anezinga lokuncibilika eliphezulu akha ama-crystals ngezinga lokushisa lefriji (cishe ku-4°C)",
+    "correctAnswer": "Amafutha e-monounsaturated anezinga lokuncibilika eliphezulu akha ama-crystals ngezinga lokushisa lefriji",
     "explanation": "I-oleic acid nama-triacylglycerols anamazinga okubanda phakathi kuka-0°C no-5°C, okubenza ukuba abonakale bengasagcini uwoyela ngaphandle kokuwonakalisisa."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Kungani izimoto zesimanje zabagibeli zinezindawo eziguquguqukayo zokushayisana phambili eziklanyelwe ukucindezela kalula ngesikhathi sokushayisana okukhulu?",
     "options": [
-      "Ukwehlisa isikhathi sokushayisana kwehlisa amandla aphezulu okusheshisa adluliselwa kubagibeli (F = dp/dt)",
+      "Ukwehlisa isikhathi sokushayisana kwehlisa amandla aphezulu okusheshisa adluliselwa kubagibeli",
       "Ukwenza izimoto zibe sezingeni eliphansi ukukhiqiza",
       "Ukuvimbela izingxenye ze-injini ukuthi zingandize",
       "Ukumunca ukuchitheka kukaphethiloli ngokuphepha"
     ],
-    "correctAnswer": "Ukwehlisa isikhathi sokushayisana kwehlisa amandla aphezulu okusheshisa adluliselwa kubagibeli (F = dp/dt)",
+    "correctAnswer": "Ukwehlisa isikhathi sokushayisana kwehlisa amandla aphezulu okusheshisa adluliselwa kubagibeli",
     "explanation": "Ngokuguqulwa kancane kancane, izindawo eziguquguqukayo zinciphisa amandla okusheshisa ngokwengxenye yesikhathi eside, kunciphisa ukuhlaselwa okungase kubangele ukufa."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Kungani isibuko siguqula kwesokunxele nakwesokudla ngokombono wethu, kodwa asisiguquli ngaphezulu nangaphansi?",
     "options": [
-      "Isibuko empeleni siguqula phambili-nasemuva (i-axis yobunzima), okubonwa ubuchopho bethu njengokushintshana kwesokunxele kwesokudla",
+      "Isibuko empeleni siguqula phambili-nasemuva, okubonwa ubuchopho bethu njengokushintshana kwesokunxele kwesokudla",
       "Umhlaba uhlela amafotoni ngomumo oqondile",
       "Amehlo abantu akhelwe ngokuvundlile",
       "Ingilazi yesibuko inepolarity evundlile"
     ],
-    "correctAnswer": "Isibuko empeleni siguqula phambili-nasemuva (i-axis yobunzima), okubonwa ubuchopho bethu njengokushintshana kwesokunxele kwesokudla",
+    "correctAnswer": "Isibuko empeleni siguqula phambili-nasemuva, okubonwa ubuchopho bethu njengokushintshana kwesokunxele kwesokudla",
     "explanation": "Izibuko ziguqula i-axis ye-z (evundlile ebangeni lesibuko). Ngokwengqondo sizicabanga siguqula ngo-180 degrees ukuze sibheke thina, okudala ukubonakala kokuguqulwa ngakolunye uhlangothi."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Kungani isipuni sezandla esibukhali sasike imifino eluhlaza kalula kakhulu kunesipuni esigugile esingenakho ukukhanya?",
     "options": [
-      "Indawo encane kakhulu yokugcina umphetho igxila emandleni afakwe phansi ibe ingcindezi yokusika ephakeme kakhulu (P = F/A)",
+      "Indawo encane kakhulu yokugcina umphetho igxila emandleni afakwe phansi ibe ingcindezi yokusika ephakeme kakhulu",
       "Insimbi ebukhali inokunamandla okukhulu",
       "Izimpondo ezibambezelelekile zikhiqiza ukushisa ngenxa yokudlidliza",
       "Imifino ikhangwa amakhemikhali yimiphetho eqinile"
     ],
-    "correctAnswer": "Indawo encane kakhulu yokugcina umphetho igxila emandleni afakwe phansi ibe ingcindezi yokusika ephakeme kakhulu (P = F/A)",
+    "correctAnswer": "Indawo encane kakhulu yokugcina umphetho igxila emandleni afakwe phansi ibe ingcindezi yokusika ephakeme kakhulu",
     "explanation": "Ingcindezi ihambisana ngokuphambene nendawo. Umphumela wesiraya esimincane udala amaphawundi ezinkulungwane zengcindezi nge-intshi yesikwele ngayinye."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Kungani ukushefa usawoti omile we-sodium chloride ezindleleni eziqhwa kubangela ukuthi iqhwa eliqinile lincibilike ngezinga lokushisa elingaphansi kwe-zero?",
     "options": [
-      "Ama-ion kasawoti ahlanganisiwe anciphisa iphuzu lokubanda kwamanzi ngaphansi kwe-zero degrees Celsius (ukwehliswa kwephuzu lokubanda)",
-      "Usawoti ushisa iqhwa ngokwekhemikhali ngezinga lokuphuma kwamandla (exothermic)",
+      "Ama-ion kasawoti ahlanganisiwe anciphisa iphuzu lokubanda kwamanzi ngaphansi kwe-zero degrees Celsius",
+      "Usawoti ushisa iqhwa ngokwekhemikhali ngezinga lokuphuma kwamandla",
       "Usawoti uthatha ilanga futhi ushise ufinyelele ku-50 degrees",
       "Izikrwelela kasawoti zishayisana neqhwa ngomshini"
     ],
-    "correctAnswer": "Ama-ion kasawoti ahlanganisiwe anciphisa iphuzu lokubanda kwamanzi ngaphansi kwe-zero degrees Celsius (ukwehliswa kwephuzu lokubanda)",
+    "correctAnswer": "Ama-ion kasawoti ahlanganisiwe anciphisa iphuzu lokubanda kwamanzi ngaphansi kwe-zero degrees Celsius",
     "explanation": "Ama-ion wesixazululo aphazamisa ukukuhlehla kwe-thermodynamic kokwakheka kweziqweqwe zeqhwa, enza amanzi ahlale e-liquid kuze kufinyelele cishe -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Kungani amabhamuza eba phansi kwepoti lamanzi kade ngaphambi kokuba amanzi afinyelele ekushiseni kwawo okugcwele okungu-100 degrees Celsius?",
     "options": [
-      "Amagesi aphesheya okuhamba emoyeni (i-nitrogen ne-oxygen) aphuma esixazululweni njengoba izinga lokushisa lamanzi likhuphuka",
+      "Amagesi aphesheya okuhamba emoyeni aphuma esixazululweni njengoba izinga lokushisa lamanzi likhuphuka",
       "Amanzi ahlukana abe igesi ye-hydrogen",
       "Phansi kwensimbi kuyanyibilika kube uthuli",
       "Umoya ungangena nge-stainless steel"
     ],
-    "correctAnswer": "Amagesi aphesheya okuhamba emoyeni (i-nitrogen ne-oxygen) aphuma esixazululweni njengoba izinga lokushisa lamanzi likhuphuka",
+    "correctAnswer": "Amagesi aphesheya okuhamba emoyeni aphuma esixazululweni njengoba izinga lokushisa lamanzi likhuphuka",
     "explanation": "Ukuncibilika kwegesi kuncipha kakhulu lapho kushiswa, okubangela ukuthi umoya obese usuxazululiwe ube amabhamuza abonakalayo ku-50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Kungani amanzi aphuma ngokuthambile ephume efasiteleni lakhishini egeza lowo mfanekiso wamanzi ehla aba ngumfula omncane njengoba ehla phansi?",
     "options": [
-      "Ukusheshisa komhlaba kukhuphula ijubane lamanzi, kudinga indawo encane ye-cross-sectional ukuze kugcinwe izinga lokugeleza kwevolumu (A1*v1 = A2*v2)",
+      "Ukusheshisa komhlaba kukhuphula ijubane lamanzi, kudinga indawo encane ye-cross-sectional ukuze kugcinwe izinga lokugeleza kwevolumu",
       "Ukucindezela komoya kudonsa umfula ndawonye",
       "Ukumelana kwendawo kudonsa amanzi ngaphakathi",
       "Ukufuma kwevolumu kunciphisa"
     ],
-    "correctAnswer": "Ukusheshisa komhlaba kukhuphula ijubane lamanzi, kudinga indawo encane ye-cross-sectional ukuze kugcinwe izinga lokugeleza kwevolumu (A1*v1 = A2*v2)",
+    "correctAnswer": "Ukusheshisa komhlaba kukhuphula ijubane lamanzi, kudinga indawo encane ye-cross-sectional ukuze kugcinwe izinga lokugeleza kwevolumu",
     "explanation": "I-equation yokuqhubeka kwamanzi angacindezeliwe idinga ukuthi njengoba ijubane likhuphuka ngenxa yomhlaba, indawo ye-cross-sectional kufanele yehle."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Kungani umdobi weqhwa ezungeza ngokushesha kakhulu lapho edonsela izandla zakhe ezandleni eduze nekhanda lakhe?",
     "options": [
-      "Ukulondolozwa kokujikeleza kwe-angular kusho ukuthi ukunciphisa umzuzwana wokuzungeza kwandisa ijubane lokujikeleza kwe-angular (L = I * omega)",
+      "Ukulondolozwa kokujikeleza kwe-angular kusho ukuthi ukunciphisa umzuzwana wokuzungeza kwandisa ijubane lokujikeleza kwe-angular",
       "Ukungqubuzana komoya kwehla ezandleni zakhe",
       "Amandla e-centrifugal amcindezela ajikeleze",
       "Izicubu zakhe zikhiqiza ijubane le-torque"
     ],
-    "correctAnswer": "Ukulondolozwa kokujikeleza kwe-angular kusho ukuthi ukunciphisa umzuzwana wokuzungeza kwandisa ijubane lokujikeleza kwe-angular (L = I * omega)",
+    "correctAnswer": "Ukulondolozwa kokujikeleza kwe-angular kusho ukuthi ukunciphisa umzuzwana wokuzungeza kwandisa ijubane lokujikeleza kwe-angular",
     "explanation": "Ngaphandle kwe-torque yangaphandle, i-angular momentum ihlala ingashintshi. Ukusondeza isisindo eduze kwesakhiwo sokuzungeza kunciphisa umzuzwana wokuzungeza."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Kungani umsindo uhamba cishe izikhathi ezine ngokushesha kakhulu emithambekeni yensimbi eqinile kunezulu ovulekile womoya?",
     "options": [
-      "Insimbi inokumelana okukhulu kokwesikhathi (ubukhali bokuminyanisa) okuvuselela ama-athomu ahanjisiwe ngokushesha naphezu kobukhulu bayo obukhulu",
+      "Insimbi inokumelana okukhulu kokwesikhathi okuvuselela ama-athomu ahanjisiwe ngokushesha naphezu kobukhulu bayo obukhulu",
       "Insimbi idlulisa ama-wave omsindo wombane",
       "Ama-athomu omoya awesabi ukuthi akhweze",
       "Umsindo wensimbi uhamba njengama-wave okukhanya"
     ],
-    "correctAnswer": "Insimbi inokumelana okukhulu kokwesikhathi (ubukhali bokuminyanisa) okuvuselela ama-athomu ahanjisiwe ngokushesha naphezu kobukhulu bayo obukhulu",
+    "correctAnswer": "Insimbi inokumelana okukhulu kokwesikhathi okuvuselela ama-athomu ahanjisiwe ngokushesha naphezu kobukhulu bayo obukhulu",
     "explanation": "Ijubane lomsindo lixhomeke ekubangeni phakathi kokuminyanisa nokukhanya: c = sqrt(E / rho). Ukuminyanisa okukhulu kwensimbi kuyadlala indima enkulu."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Kungani intambo yokushisa yetoaster kagesi ikhanya ngokubomvu okukhulu kanti intambo yamandla exhunywe ku-wall outlet ihlala ipholile?",
     "options": [
-      "Intambo ye-nichrome inesibopho sikagesi esiphakeme kakhulu kune-khoppula, ikhulula ukushisa okukhulu kwe-Joule (P = I^2 * R)",
+      "Intambo ye-nichrome inesibopho sikagesi esiphakeme kakhulu kune-khoppula, ikhulula ukushisa okukhulu kwe-Joule",
       "Izintambo zamandla ziqukethe uketshezi lokupholisa",
       "Ama-wall outlet ahlunga ukushisa",
       "Izintambo zekhofi ziyayeka amandla kagesi"
     ],
-    "correctAnswer": "Intambo ye-nichrome inesibopho sikagesi esiphakeme kakhulu kune-khoppula, ikhulula ukushisa okukhulu kwe-Joule (P = I^2 * R)",
+    "correctAnswer": "Intambo ye-nichrome inesibopho sikagesi esiphakeme kakhulu kune-khoppula, ikhulula ukushisa okukhulu kwe-Joule",
     "explanation": "Ugesi I ufana kuyo yonke imjikelezo. Ukumelana okuphansi kwekhoppera kukhishwa kancane okushisa, kanti ukumelana okuphezulu kwe-nichrome kuyakhanya."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Kungani umgcini wamanzi efaka amadolo akhe eduze nesisu lapho enza ukushintsha okiningi okuzungezayo ephuma epulatifomu ephakeme?",
     "options": [
-      "Ukunciphisa ububanzi be-gyration kunciphisa umzuzu wobunzima, kusheshisa ijubane lokujikeleza kakhulu (Ukugcinwa Kwe-Angular Momentum)",
+      "Ukunciphisa ububanzi be-gyration kunciphisa umzuzu wobunzima, kusheshisa ijubane lokujikeleza kakhulu",
       "Ukumelana nengcindezi yomoya ebusweni",
       "Ukuhlala ufudumele ngesikhathi ukwehla okuphezulu",
       "Ukuhlambulula umthelela wamanzi"
     ],
-    "correctAnswer": "Ukunciphisa ububanzi be-gyration kunciphisa umzuzu wobunzima, kusheshisa ijubane lokujikeleza kakhulu (Ukugcinwa Kwe-Angular Momentum)",
+    "correctAnswer": "Ukunciphisa ububanzi be-gyration kunciphisa umzuzu wobunzima, kusheshisa ijubane lokujikeleza kakhulu",
     "explanation": "Ngoba i-angular momentum igcinwa uma isendiza ngokukhululeka, ukunciphisa i-rotational inertia kukhuphula ijubane loku jikeleza."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Kungani ukuwa kwamanzi epanini elishisayo kuphonsa umsindo futhi kushayele phezu kwensimbi ngaphandle kokubilisa ngokushesha uma ipani lishisa kakhulu?",
     "options": [
-      "Kwakheka ungqimba oluncane lwevapor oluhlukile ngaphansi kwekhetshana lamanzi, olubavikela ekududuzeleni okushisayo ngqo (umthelela we-Leidenfrost)",
+      "Kwakheka ungqimba oluncane lwevapor oluhlukile ngaphansi kwekhetshana lamanzi, olubavikela ekududuzeleni okushisayo ngqo",
       "Amanzi aguquka abe yiqhwa elomile",
       "Insimbi ikhula futhi iphogalaza amanzi ngogesi",
       "Ukushisa okukhulu kuqandisa ngaphezulu komhlaba wamanzi"
     ],
-    "correctAnswer": "Kwakheka ungqimba oluncane lwevapor oluhlukile ngaphansi kwekhetshana lamanzi, olubavikela ekududuzeleni okushisayo ngqo (umthelela we-Leidenfrost)",
+    "correctAnswer": "Kwakheka ungqimba oluncane lwevapor oluhlukile ngaphansi kwekhetshana lamanzi, olubavikela ekududuzeleni okushisayo ngqo",
     "explanation": "Ngaphezu kwephuzu le-Leidenfrost, amanzi asemzimbeni aphenduka i-vapor ngokushesha abe stimu enokuhamba okuphansi kokushisa, ebamba ikhetshana lamanzi."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Kungani i-generator kagesi ikhiqiza ugesi lapho ikhebula layo lensimbi ligudluzwa ngaphakathi kwensimu kazibuthe?",
     "options": [
-      "Ukushintsha kwesitembu sikazibuthe esidlula kukhebula eligingqayo kudala amandla kagesi (Umthetho kaFaraday Wokufakelwa Kukagesi Kazibuthe)",
+      "Ukushintsha kwesitembu sikazibuthe esidlula kukhebula eligingqayo kudala amandla kagesi",
       "Uhlobo lukazibuthe lufudumeza ikhebula kuze kube yimiphunga ishaya",
       "Ukuqhathaniswa phakathi kwekhophi nensimbi kudala ugesi",
       "Ukungcoliswa komoya kusebenza kumjikelezo"
     ],
-    "correctAnswer": "Ukushintsha kwesitembu sikazibuthe esidlula kukhebula eligingqayo kudala amandla kagesi (Umthetho kaFaraday Wokufakelwa Kukagesi Kazibuthe)",
+    "correctAnswer": "Ukushintsha kwesitembu sikazibuthe esidlula kukhebula eligingqayo kudala amandla kagesi",
     "explanation": "Umthetho kaFaraday uthi insimu kazibuthe eshintsha ngesikhathi isebenza ngamandla ku-electron eshukumayo, ikhiqiza i-voltage kagesi."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Kungani umuntu osebenzisa ipampu yesandla ejwayelekile ezwa kunzima kakhulu ukuyicindezela phansi lapho isondo lebhayisikili ligcwalisa ngokuphelele?",
     "options": [
-      "Ukucindezela okuphezulu ngaphakathi kwesondo kuphakamisa emuva ebusweni beplanja lepampu ngokumelana okukhulu komoya (F = P * A)",
+      "Ukucindezela okuphezulu ngaphakathi kwesondo kuphakamisa emuva ebusweni beplanja lepampu ngokumelana okukhulu komoya",
       "Insimbi yepampu iyandulela ngenxa yokushisa",
       "Ubhontshisi besondo bomunca uwoyela wepampu",
       "Umoya uba ukumelana okungenamsebenzi"
     ],
-    "correctAnswer": "Ukucindezela okuphezulu ngaphakathi kwesondo kuphakamisa emuva ebusweni beplanja lepampu ngokumelana okukhulu komoya (F = P * A)",
+    "correctAnswer": "Ukucindezela okuphezulu ngaphakathi kwesondo kuphakamisa emuva ebusweni beplanja lepampu ngokumelana okukhulu komoya",
     "explanation": "Ukuvula ivale lesondo, ingcindezi yesilinda sepampu kufanele idlule ingcindezi yesondo; ukucindezela ngokumelene nokucindezela okuphezulu kudinga amandla amakhulu."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Umkhumbi ushiya ichweba eJapan ngoLwesibili ekuseni bese uhamba ngqo empumalanga edlula ePacific Ocean amahora angama-24. Uma usufika endaweni oya kuyo, yiliphi ilanga lelisonto okuyo kulo ikhalenda lendawo?",
     "options": [
-      "Ekusebeni kukaLwesibili (noma ngoMsombuluko)",
+      "Ekusebeni kukaLwesibili",
       "Ekusebeni kukaLwesithathu",
       "Ekusebeni kukaLwesine",
       "Ekusebeni kukaLwesihlanu"
     ],
-    "correctAnswer": "Ekusebeni kukaLwesibili (noma ngoMsombuluko)",
+    "correctAnswer": "Ekusebeni kukaLwesibili",
     "explanation": "Ukudlula ku-International Date Line uye empumalanga kunciphisa usuku olulodwa lukhalenda (amahora angama-24), okubangela ukuthi umkhumbi uphinde ube nosuku olufanayo lukhalenda."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "I-safe line-lock yokuxuba enama-dial ama-3, i-dial ngayinye inenombolo kusuka ku-0 kuya ku-9. Isigebengu siyazi ukuthi izinombolo ezifanele zokuxhuma zihlanganisa u-25 futhi zonke izinombolo ezintathu ziyizinombolo ezingezona eziningi (odd numbers). Bangaki ubuso bokuxuba okufanele azame?",
     "options": [
-      "Kunezixhumanisi ezi-3 kuphela (9-9-7, 9-7-9, 7-9-9)",
+      "Kunezixhumanisi ezi-3 kuphela",
       "Izixhumanisi ezi-10",
       "Izixhumanisi ezi-27",
       "Isixhumanisi esisodwa"
     ],
-    "correctAnswer": "Kunezixhumanisi ezi-3 kuphela (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Kunezixhumanisi ezi-3 kuphela",
     "explanation": "Izinombolo ezi-odd ezinemininingwane eyodwa zingu-1, 3, 5, 7, 9. Isamba esiphezulu sezinombolo ezingezona eziningi ezintathu siyisi-9+9+9=27. Indlela eyodwa kuphela yokuthi izinombolo ezintathu ezingezona eziningi zibe nesamba esingu-25 wukuthi {9, 9, 7} ngezinhlobonhlobo ezintathu."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Kungani ukufunda igama elithi 'BLUE' eliprintiwe ngombala obomvu okhanyayo kubangela abantu ukuba beme isikhathi eside ngaphambi kokuthi baveze ngokukhuluma umbala wogazi?",
     "options": [
-      "Ubuchopho buqhuba ukufunda amazwi ngokuzenzakalela ngokushesha kunokubona imibala, okuholela ekuphazamisekeni kokuqonda (Umphumela ka-Stroop)",
+      "Ubuchopho buqhuba ukufunda amazwi ngokuzenzakalela ngokushesha kunokubona imibala, okuholela ekuphazamisekeni kokuqonda",
       "Bomvu noluhlaza okwesibhakabhaka bangamibala aqhathaniswayo",
       "Umonakalo we-optic upheqa ukukhanya okubomvu",
       "Amazungu okukhuluma kwabantu abaqedi ngokushesha ngenxa yemibala"
     ],
-    "correctAnswer": "Ubuchopho buqhuba ukufunda amazwi ngokuzenzakalela ngokushesha kunokubona imibala, okuholela ekuphazamisekeni kokuqonda (Umphumela ka-Stroop)",
+    "correctAnswer": "Ubuchopho buqhuba ukufunda amazwi ngokuzenzakalela ngokushesha kunokubona imibala, okuholela ekuphazamisekeni kokuqonda",
     "explanation": "Ukucubungula ngokuzenzakalela kombhalo okusho izinto kudlala indima ekuthatheni isikhathi eside komsebenzi wezindleko wokuhlonza umbala, kunciphisa ukuzwela kwesikhathi sokuphendula."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Uphenyo uthola iwashi eliphukile endaweni yobugebengu. Isibambo sehora sesiqhekekile ngokuphelele, kodwa isibambo somzuzu sikhomba kahle emizuzwini engu-48 edlule kuwashi. Isibambo sehora esilahlekile sasisesikhundleni esiqondile siphi?",
     "options": [
-      "Kuyizingxenye ezine kwezihlanu phakathi kwenombolo ezimbili (ngokuqondile ku-288 degrees kuhhla wazi lwamahora)",
+      "Kuyizingxenye ezine kwezihlanu phakathi kwenombolo ezimbili",
       "Ngqo esibalo sika-9",
       "Maphakathi phakathi kwenombolo ezimbili",
       "Ngqo esibalo sika-10"
     ],
-    "correctAnswer": "Kuyizingxenye ezine kwezihlanu phakathi kwenombolo ezimbili (ngokuqondile ku-288 degrees kuhhla wazi lwamahora)",
+    "correctAnswer": "Kuyizingxenye ezine kwezihlanu phakathi kwenombolo ezimbili",
     "explanation": "Imizuzu engama-48 imele 48/60 = 4/5 (0.8) yehora eligcwele; isibambo sehora siyahamba ngokulinganayo u-4/5 wendawo yebanga lobude ukuya ehora elilandelayo."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Isiboshwa senziwa ubuso nobuso nezimbewu ezimbili ezifanayo kanye nezimbewu ezimhlophe ezingama-50 nezimbewu ezimnyama ezingama-50. Umthumeli wezijeziso uzokhetha ngokungahleliwe imbiza eyodwa, bese ekhetha ngokungahlelekile imbewu eyodwa. Uma imhlophe, isiboshwa sikhululwa; uma imnyama, siyashiswa. Isiboshwa kufanele sihlele izimbewu kanjani ukuze sandise amathuba okuphila?",
     "options": [
-      "Beka imbewu emhlophe eyodwa ku-Urn A, bese bonke abanye abangu-99 (49 emhlophe, 50 emnyama) ku-Urn B",
+      "Beka imbewu emhlophe eyodwa ku-Urn A, bese bonke abanye abangu-99 ku-Urn B",
       "Beka 25 emhlophe no-25 emnyama kuzo zombili izimbiza",
       "Beka zonke izimbewu ezimhlophe ezingama-50 ku-Urn A nezimbewu ezimnyama ezingama-50 ku-Urn B",
       "Beka izimbewu ezimnyama ezingama-50 ku-Urn A nezimbewu ezimhlophe ezingama-50 ku-Urn B"
     ],
-    "correctAnswer": "Beka imbewu emhlophe eyodwa ku-Urn A, bese bonke abanye abangu-99 (49 emhlophe, 50 emnyama) ku-Urn B",
+    "correctAnswer": "Beka imbewu emhlophe eyodwa ku-Urn A, bese bonke abanye abangu-99 ku-Urn B",
     "explanation": "Lokhu kunikeza: 0.5 * (1/1) + 0.5 * (49/99) = 0.5 + 0.247 = cishe 74.7% amathuba okuphila, uma kuqhathaniswa no-50% uma ukuhlukaniswa ngokulinganayo."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Isikhwama semali siyashumeka izikhathi eziyi-9 futhi siyaqhubeka sishumeka ebusweni ngaso sonke isikhathi. Yini inani eliqondile lesibalo sokuthi isikhwama semali seshumi sizoshumeka ebusweni, uma sithathwa njengesikhwama semali esithembekile, esifanele?",
     "options": [
-      "Ngqo amaphesenti angama-50 (1 ku-2)",
+      "Ngqo amaphesenti angama-50",
       "Ngaphansi kuka-1 ekhulwini",
-      "Amashumi ayisishiyagalolunye ekhulwini (90%)",
-      "Amashumi ayisikhombisa nanhlanu ekhulwini (75%)"
+      "Amashumi ayisishiyagalolunye ekhulwini",
+      "Amashumi ayisikhombisa nanhlanu ekhulwini"
     ],
-    "correctAnswer": "Ngqo amaphesenti angama-50 (1 ku-2)",
+    "correctAnswer": "Ngqo amaphesenti angama-50",
     "explanation": "Iphutha likaGambler libangela abantu bakholelwe ukuthi inhloko iphinde iqale. Ukuhlola okuzimele okungahleliwe akunayo inkumbulo; zonke izikhathi zokushumeka zihlala zingama-50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Umsubathi wophenyo uxoxisana nabafakazi abathathu ngengozi yokushaya nokubaleka. Umfakazi A uthi imoto ibiluhlaza okwesibhakabhaka; Umfakazi B uthi ibiluhlaza okumnyama; Umfakazi C uthi ibiluhlaza okwesibhakabhaka okumnyama. Ingxabano yenzeka ngo-2:00 ekuseni ngaphansi kwezibani zomgwaqo eziphansi zokucindezela eziphuzi. Yini ngempela imibala yemoto?",
     "options": [
-      "Okuluhlaza okwesibhakabhaka (ukukhanya okuphuzi kwe-sodium monochromatic kubonisa okuluhlaza okwesibhakabhaka njengesikhumba esimnyama noma okumnyama)",
+      "Okuluhlaza okwesibhakabhaka",
       "Okuphuzi okugqanyisiwe",
       "Okumhlophe",
       "Okubomvu okuqaqambile"
     ],
-    "correctAnswer": "Okuluhlaza okwesibhakabhaka (ukukhanya okuphuzi kwe-sodium monochromatic kubonisa okuluhlaza okwesibhakabhaka njengesikhumba esimnyama noma okumnyama)",
+    "correctAnswer": "Okuluhlaza okwesibhakabhaka",
     "explanation": "Izibani zokukhanya ze-sodium vapor ezinecindezela eliphansi zikhipha ukukhanya okuncane okuphakathi kuka-589 nm; imibala eluhlaza ayibuyisi ukukhanya okuphuzi, ibonakala cishe imnyama noma imnyama kakhulu."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Kungani izinyoni ezihlala ezintanjeni zikagesi zibhakabhaka ndawonye imizuzwana ngaphambi kokuzwa ukudlidliza komhlaba ngabantu emhlabathini?",
     "options": [
-      "Ama-receptors angaphansi kwezinyawo zezinyoni (ama-Herbst corpuscles) azwa ama-P-waves esheshayo anamandla isikhathi eside ngaphambi kokufika kwama-S-waves ayonakalisa",
+      "Ama-receptors angaphansi kwezinyawo zezinyoni azwa ama-P-waves esheshayo anamandla isikhathi eside ngaphambi kokufika kwama-S-waves ayonakalisa",
       "Izinyoni zibona ukuqhuma kukagesi okuvela ezindaweni zokuphuka",
       "Izinyoni ziyazwela iphunga le-ozone elikhishwa umhlabathi oqhumile",
       "Izinyoni ziyizwa umsindo ophansi ovela enhliziyweni yeMhlaba"
     ],
-    "correctAnswer": "Ama-receptors angaphansi kwezinyawo zezinyoni (ama-Herbst corpuscles) azwa ama-P-waves esheshayo anamandla isikhathi eside ngaphambi kokufika kwama-S-waves ayonakalisa",
+    "correctAnswer": "Ama-receptors angaphansi kwezinyawo zezinyoni azwa ama-P-waves esheshayo anamandla isikhathi eside ngaphambi kokufika kwama-S-waves ayonakalisa",
     "explanation": "Ama-P-waves okucindezelwa okuqala ahamba cishe kabili ngokushesha kunama-S-waves abushelelezi, okuvusa ukuziphatha kokuxwayisa kumasensa ezinhlayiyana ezizwela kakhulu."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Umthwali unikezwe umsebenzi wokuletha iphakethe eduze kwedizethi ezinsukwini ezine. Umuntu oyedwa angakwazi kuphela ukuphatha izinsuku ezintathu zokudla kwamanzi. Kubantu abambalwa okungenani okudingekayo ukuletha iphakethe ngokuphepha bonke bephephile nokuphinde babuye baphile?",
     "options": [
-      "Abantu 2 (umsizi uhamba usuku olulodwa, edlulisa isilinganiso sosuku olulodwa kumthwali, agcine olunye usuku ukubuyela)",
+      "Abantu 2",
       "Abantu 3",
       "Umuntu oyedwa",
       "Abantu 4"
     ],
-    "correctAnswer": "Abantu 2 (umsizi uhamba usuku olulodwa, edlulisa isilinganiso sosuku olulodwa kumthwali, agcine olunye usuku ukubuyela)",
+    "correctAnswer": "Abantu 2",
     "explanation": "Usuku 1: Bobabili badla usuku olulodwa lwamanzi. Umsizi udlulisa isilinganiso sosuku kumthwali (umthwali ugcwele ngezinsuku ezi-3). Umsizi usebenzisa elisele usuku olulodwa ukubuyela emuva. Umthwali uqhuba izinsuku ezi-3 ezisele."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Usosayensi we-chemistry ubeka ikani engakavulwa ye-cola yedayi kanye nekani engakavulwa ye-cola ejwayelekile enoshukela ebhakedeni lamanzi. I-cola yedayi iyancibilika, kanti i-cola ejwayelekile iyazithoba ezansi. Kungani?",
     "options": [
-      "I-cola ejwayelekile iqukethe ushukela ophezulu we-fructose okhulelwe kahle (cishe amagramu angama-39 kashukela), okwandisa ubuningi bekani ngaphezu kwamanzi",
+      "I-cola ejwayelekile iqukethe ushukela ophezulu we-fructose okhulelwe kahle, okwandisa ubuningi bekani ngaphezu kwamanzi",
       "I-cola yedayi iqukethe igesi ye-helium",
       "Amakani e-cola ejwayelekile asebenzisa i-aluminium eqinile",
       "Amakani e-cola yedayi aqukethe ivolumu encane yoketshezi"
     ],
-    "correctAnswer": "I-cola ejwayelekile iqukethe ushukela ophezulu we-fructose okhulelwe kahle (cishe amagramu angama-39 kashukela), okwandisa ubuningi bekani ngaphezu kwamanzi",
+    "correctAnswer": "I-cola ejwayelekile iqukethe ushukela ophezulu we-fructose okhulelwe kahle, okwandisa ubuningi bekani ngaphezu kwamanzi",
     "explanation": "Ushukela wengeza cishe amagramu angama-39 wobukhulu obunzima ngaphandle kokwandisa ivolumu yekani, okwenza ubuningi obukhulu be-cola ejwayelekile bube ngaphezu kuka-1.0 g/cm^3."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Umhambi olahlekile ehlathini ngosuku olunesibhakabhaka esivulekile unquma enyakatho ngokunembile ngaphandle kwekompasi noma ilanga elibonakalayo. Uhlola uthuli olwethule emithini futhi aluthole lusatshalaliswe ngokulinganayo, kodwa ubona ukuthi ukukhula kwemagxolo emithini kuyeqhubeka kuba kothile ngakolunye uhlangothi. Luhlobo luni?",
     "options": [
-      "Ningizimu (eNyakatho Yomhlaba, imithi ithola ukukhanya kwelanga okuqondile okuningi okuvela eningizimu, okukhiqiza ukukhula okuqinile komehluko wamagxolo)",
+      "Ningizimu",
       "Enyakatho",
       "Mpumalanga",
       "Ntshonalanga"
     ],
-    "correctAnswer": "Ningizimu (eNyakatho Yomhlaba, imithi ithola ukukhanya kwelanga okuqondile okuningi okuvela eningizimu, okukhiqiza ukukhula okuqinile komehluko wamagxolo)",
+    "correctAnswer": "Ningizimu",
     "explanation": "I-photosynthetic heliotropism idonsa amagxolo nobuningi bamakhasi kulandelanayo lomzila welanga, okusempumalanga emazingeni okushisa aseNyakatho."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Kungani i-magnet ejwayelekile ye-friji ibambe ngokucindezela emnyango wensimbi ye-friji, kodwa igudluke kancane uma ishidi elilodwa lekhadibhodi elisindayo lifakwa phakathi kwazo?",
     "options": [
-      "Amandla ensimu kazibuthe awela kakhulu ngendlela emangalisayo ngokuhamba kude (ngokuphambene cishe ngamandla amathathu noma amane okuhlukaniswa)",
+      "Amandla ensimu kazibuthe awela kakhulu ngendlela emangalisayo ngokuhamba kude",
       "Ikhadibhodi liyakwazi ukukhipha amandla kumagneti",
       "Ikhadibhodi lenza ukuvikelwa kukagesi omsakazo",
       "Umkhathi wokudonsa ukhula ekhadibhodini"
     ],
-    "correctAnswer": "Amandla ensimu kazibuthe awela kakhulu ngendlela emangalisayo ngokuhamba kude (ngokuphambene cishe ngamandla amathathu noma amane okuhlukaniswa)",
+    "correctAnswer": "Amandla ensimu kazibuthe awela kakhulu ngendlela emangalisayo ngokuhamba kude",
     "explanation": "Ukudonselana kukagesi we-dipole kwehla ngokushesha ngokuhamba kwesikhathi (F ~ 1/r^4); ukwandisa ubukhulu bekhefu lomoya kunciphisa kakhulu amandla okugcina kagesi."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Kungani isigubhu somculo se-acoustic siba nomsindo ohlukile kakhulu uma sithintwa eduze kwebhuloho uma kuqhathaniswa nokuthintwa phezu kwezwe lomculo?",
     "options": [
-      "Ukuthinta eduze kwebhuloho kuthuthukisa ama-harmonic modes aphezulu (treble), kuyilapho ukuthinta phakathi kuthuthukisa imvamisa esemqoka efudumele",
+      "Ukuthinta eduze kwebhuloho kuthuthukisa ama-harmonic modes aphezulu, kuyilapho ukuthinta phakathi kuthuthukisa imvamisa esemqoka efudumele",
       "Izintambo ziqine eduze kwebhuloho",
       "Amazwana afudumeza izintambo ebhulohweni",
       "Ukuthinta kwebhuloho kusebenzisa i-magnetic pickup kuphela"
     ],
-    "correctAnswer": "Ukuthinta eduze kwebhuloho kuthuthukisa ama-harmonic modes aphezulu (treble), kuyilapho ukuthinta phakathi kuthuthukisa imvamisa esemqoka efudumele",
+    "correctAnswer": "Ukuthinta eduze kwebhuloho kuthuthukisa ama-harmonic modes aphezulu, kuyilapho ukuthinta phakathi kuthuthukisa imvamisa esemqoka efudumele",
     "explanation": "Uhlaka lokuqala lokunyakaza kwezintambo lunquma ama-coefficients we-Fourier harmonic; ukusondelana nemingcele kuthanda ama-wavelengths amafushane (umsindo okhanyayo, onesikote)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Kungani iwashi lendandatho elidala lithola isikhathi futhi ligijime ngokushesha uma lithwalwa ekuqongeni kwentaba ephakeme?",
     "options": [
-      "Eqinisweni, iyagijima kancane ezintabeni eziphakeme ngoba ukusheshisa komhlaba g kwehla uma kude nenhloko yomhlaba (T = 2*pi*sqrt(L/g))",
+      "Eqinisweni, iyagijima kancane ezintabeni eziphakeme ngoba ukusheshisa komhlaba g kwehla uma kude nenhloko yomhlaba)",
       "Iyashesha ngoba umoya umncane",
       "Umoya obandayo wezintaba unciphisa izingxenye zesondo",
       "Ingcindezi yasemkhathini idonsa i-pendulum"
     ],
-    "correctAnswer": "Eqinisweni, iyagijima kancane ezintabeni eziphakeme ngoba ukusheshisa komhlaba g kwehla uma kude nenhloko yomhlaba (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Eqinisweni, iyagijima kancane ezintabeni eziphakeme ngoba ukusheshisa komhlaba g kwehla uma kude nenhloko yomhlaba)",
     "explanation": "Amandla edonsela phansi g aya kancane ngokunyuka kwendawo; ngoba isikhathi T sisesimweni esiphambene ne-square root ka-g, isikhathi siba side, sinciphisa ijubane lekloki."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Kungani i-tsunami yasolwandle ihamba kuyo yonke i-olwandle evulekile ejulile ngesivinini esimangalisayo senqola yezindiza (500 mph) ngaphandle kokubonakala okuphezulu komfutho wamagagasi?",
     "options": [
-      "Ama-tsunami amagagasi amanzini angajulile uma kuqhathaniswa nobude bawo obukhulu (amakhulu wamayela), lapho isivinini segagasi silingana ne-sqrt(g * ukujula)",
+      "Ama-tsunami amagagasi amanzini angajulile uma kuqhathaniswa nobude bawo obukhulu, lapho isivinini segagasi silingana ne-sqrt",
       "Amaphaphu olwandle awashukumisela ngamazinga aphezulu kakhulu",
       "Ukushisa kwemithombo yezivunguvungu zangaphansi kolwandle kupheka amanzi phambili",
       "Umehluko womhlaba ushukumisela isizinda solwandle"
     ],
-    "correctAnswer": "Ama-tsunami amagagasi amanzini angajulile uma kuqhathaniswa nobude bawo obukhulu (amakhulu wamayela), lapho isivinini segagasi silingana ne-sqrt(g * ukujula)",
+    "correctAnswer": "Ama-tsunami amagagasi amanzini angajulile uma kuqhathaniswa nobude bawo obukhulu, lapho isivinini segagasi silingana ne-sqrt",
     "explanation": "Ngoba ubude begagasi buzungeza ku-200 km, ukujula kolwandle (4 km) kusengaphezulu kancane. Isivinini segagasi v = sqrt(9.8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Kungani ipayipi lokuphuma kwemoto elijwayelekile linciphisa amathontsi amanzi ekuseni okubanda ngemuva kokuqala injini ebanda?",
     "options": [
-      "Ukushiswa kukaphethroli we-hydrocarbon kuvame ukukhiqiza umusi wamanzi (H2O) ne-carbon dioxide, okuncibilika odongeni lwensimbi olubandayo lokuphuma",
+      "Ukushiswa kukaphethroli we-hydrocarbon kuvame ukukhiqiza umusi wamanzi ne-carbon dioxide, okuncibilika odongeni lwensimbi olubandayo lokuphuma",
       "I-radiator iyatheleleka epayipini lokuphuma",
       "Igeyimu likaphethroli lixubene namanzi ephayipini",
       "I-catalytic converter idala imvula"
     ],
-    "correctAnswer": "Ukushiswa kukaphethroli we-hydrocarbon kuvame ukukhiqiza umusi wamanzi (H2O) ne-carbon dioxide, okuncibilika odongeni lwensimbi olubandayo lokuphuma",
+    "correctAnswer": "Ukushiswa kukaphethroli we-hydrocarbon kuvame ukukhiqiza umusi wamanzi ne-carbon dioxide, okuncibilika odongeni lwensimbi olubandayo lokuphuma",
     "explanation": "Ukuphendula okuphelele kokushiswa: C_n H_2n+2 + O2 -> CO2 + H2O. Lapho ipayipi lokuphuma libanda, umswakama oshisayo wokuphuma uyancibilika ube amathontsi amanzi."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Kungani umgcobi ongaphansi kolwandle olunzulu ebona konke kugcwele imibala eluhlaza okwesibhakabhaka nejikeleza kombala oluhlaza okoturquoise, kanti obomvu abukho nhlobo?",
     "options": [
-      "Amanzi amunca amawavelengths amade okukhanya (obomvu, opinki, ophuzi) ngaphakathi kwamamitha ayi-10-15 okujula",
+      "Amanzi amunca amawavelengths amade okukhanya ngaphakathi kwamamitha ayi-10-15 okujula",
       "Izibuko zokubhukuda zasemanzini zihlunga ukukhanya okubomvu",
       "Izinhlanzi zidla amafothoni okukhanya okubomvu",
       "Amanzi ajulile olwandle akhiqiza ukukhanya okuluhlaza okwesibhakabhaka"
     ],
-    "correctAnswer": "Amanzi amunca amawavelengths amade okukhanya (obomvu, opinki, ophuzi) ngaphakathi kwamamitha ayi-10-15 okujula",
+    "correctAnswer": "Amanzi amunca amawavelengths amade okukhanya ngaphakathi kwamamitha ayi-10-15 okujula",
     "explanation": "Ukuthinteka okuhlukene kwesimiso somsakazo wombane yizinqubo zamanzi okunciphisa ngokushesha amawavelength obomvu; kuphela ukukhanya okuphakeme okuluhlaza okwesibhakabhaka okungena ngokujulile."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Kungani i-ice yomile (i-carbon dioxide eqinile) iguquka ngqo ibe iphunga ngaphandle kokushiya ichibi eliphuma ku-liquid etafuleni?",
     "options": [
-      "Ingcindezi yomoya olwandle (1 atm) iphansi kakhulu kunengcindezi ye-carbon dioxide yesigaba sesithathu (5.1 atm), okubangela ukuthi kube nokushintshela ngokuqondile",
+      "Ingcindezi yomoya olwandle iphansi kakhulu kunengcindezi ye-carbon dioxide yesigaba sesithathu, okubangela ukuthi kube nokushintshela ngokuqondile",
       "I-ice yomile yenziwe ngomoya ocindezelwe",
       "I-liquid iyanyakaziswa ngaphakathi ema-nanosecond",
       "Ukushisa kwegumbi kuphulukisa i-carbon liquid"
     ],
-    "correctAnswer": "Ingcindezi yomoya olwandle (1 atm) iphansi kakhulu kunengcindezi ye-carbon dioxide yesigaba sesithathu (5.1 atm), okubangela ukuthi kube nokushintshela ngokuqondile",
+    "correctAnswer": "Ingcindezi yomoya olwandle iphansi kakhulu kunengcindezi ye-carbon dioxide yesigaba sesithathu, okubangela ukuthi kube nokushintshela ngokuqondile",
     "explanation": "Izinto zingatholakala kuphela esigabeni se-liquid ngaphezu kwengcindezi yesigaba sabo sesithathu. Ngokucindezela okujwayelekile, i-CO2 eqinile idlulela ngqo ebuyela igesi ku -78.5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Kungani umuntu osebenzisa isikelo esijwayelekile esinqamula indwangu enzima kalula eduze nendawo ye-hinge pivot, kodwa ethola kunzima lapho esika emathiphu kakhulu emaphini?",
     "options": [
-      "Ibanga elifushane ukusuka ku-pivot linikeza inzuzo yezobuchwepheshe enkulu kanye namandla aphezulu okuhlela (Torque = Force * Distance)",
+      "Ibanga elifushane ukusuka ku-pivot linikeza inzuzo yezobuchwepheshe enkulu kanye namandla aphezulu okuhlela",
       "Amaphini ansundu eduze ne-hinge",
       "Amathiphu anokunqanda okukhulu",
       "Indwangu iyanda emathiphu"
     ],
-    "correctAnswer": "Ibanga elifushane ukusuka ku-pivot linikeza inzuzo yezobuchwepheshe enkulu kanye namandla aphezulu okuhlela (Torque = Force * Distance)",
+    "correctAnswer": "Ibanga elifushane ukusuka ku-pivot linikeza inzuzo yezobuchwepheshe enkulu kanye namandla aphezulu okuhlela",
     "explanation": "Izikelo zisebenza njengokuphuma kwe-class-1. I-load arm imfishane eduze ne-fulcrum, inikeza i-ratio ephezulu yamandla okusika ngezobuchwepheshe."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Kungani igumbi lendiza lizwakala lomile futhi libangele ukuthi izindlebe nezikhumba zabagibeli zomile ngokushesha ngesikhathi sokundiza okude phakathi kwamazwe?",
     "options": [
-      "Umoya wangaphandle okhutshazwe egumbini lokundiza ngenkathi isendaweni ephakeme yokundiza (-50°C) uqukethe umswakama ophansi kakhulu ongenamsebenzi, ongomileyo lapho ufudunyezwa",
+      "Umoya wangaphandle okhutshazwe egumbini lokundiza ngenkathi isendaweni ephakeme yokundiza uqukethe umswakama ophansi kakhulu ongenamsebenzi, ongomileyo lapho ufudunyezwa",
       "Umoya opholile uthatha umswakama womuntu",
       "Ukushiswa kukaphethiloli we-jet komoya kuyomisa umoya",
       "Ingcindezi yomoya wegumbi iyachitha uketshezi ngokushesha"
     ],
-    "correctAnswer": "Umoya wangaphandle okhutshazwe egumbini lokundiza ngenkathi isendaweni ephakeme yokundiza (-50°C) uqukethe umswakama ophansi kakhulu ongenamsebenzi, ongomileyo lapho ufudunyezwa",
+    "correctAnswer": "Umoya wangaphandle okhutshazwe egumbini lokundiza ngenkathi isendaweni ephakeme yokundiza uqukethe umswakama ophansi kakhulu ongenamsebenzi, ongomileyo lapho ufudunyezwa",
     "explanation": "Emazingeni angama-35,000 feet, umoya ojwayelekile uyabanda futhi awukwazi ukumunca umswakama; ukufudumeza ube ngu-22°C kwehlisa umswakama wesikhashana senqwaba ngaphansi kuka-10-15%, omile kunokwezindawo eziningi zasendle."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Isigxivizo somvuzo webhange sinezinombolo ezingama-40. Kunezixazululo ezingakanani ezingenzeka ku-lock ejwayelekile enezinombolo ezi-3?",
     "options": [
-      "64,000 izixazululo (40 * 40 * 40)",
+      "64,000 izixazululo",
       "120 izixazululo",
       "400 izixazululo",
       "1,600 izixazululo"
     ],
-    "correctAnswer": "64,000 izixazululo (40 * 40 * 40)",
+    "correctAnswer": "64,000 izixazululo",
     "explanation": "Isikhundla ngasinye esingu-3 esizimele sinezinketho ezingama-40: 40^3 = 64,000 izixazululo ezihlukile."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Umphathi wesikebhe-sikhulu uhamba phansi kolwandle izinyanga ezintathu ngaphandle kokuphakama. Kanjani amasikebhe-sikhulu ane-atomic enza umoya omusha ongaphefumulwa wokuphefumula kubasebenzi kusuka olwandle?",
     "options": [
-      "Ukwehlukaniswa kwamanzi adliwe ku-electrolysis kwehlukanisa ama-molecule e-H2O abe umoya ophumulayo ne-hydrogen ekhishiwe (2 H2O -> 2 H2 + O2)",
+      "Ukwehlukaniswa kwamanzi adliwe ku-electrolysis kwehlukanisa ama-molecule e-H2O abe umoya ophumulayo ne-hydrogen ekhishiwe",
       "Baphethe amathangi omoya acindezelwe kuphela",
       "Ama-algae amakhemikhali amaxosha i-CO2",
       "Bahlunga umoya owuhleliwe ezinhlanzini"
     ],
-    "correctAnswer": "Ukwehlukaniswa kwamanzi adliwe ku-electrolysis kwehlukanisa ama-molecule e-H2O abe umoya ophumulayo ne-hydrogen ekhishiwe (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Ukwehlukaniswa kwamanzi adliwe ku-electrolysis kwehlukanisa ama-molecule e-H2O abe umoya ophumulayo ne-hydrogen ekhishiwe",
     "explanation": "Ugesi we-reactor yenuzi unamandla amasheli e-electrolytic, eqhekeza ama-molecule wamanzi ukuhlinzeka ngokunikezela okungenamkhawulo komoya ohlanzekile."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Kungani izinyoni ezihlala ezintanjeni zocingo zizihlukanisa ngamabanga angalinganayo cishe komunye nomunye?",
     "options": [
-      "Isikhala somuntu sihloko sezinyoni (ibanga lomuntu ngamunye) silinganisa isimilo sokuhlangana kwezenhlalo nesikhala sokuvikela indawo yokudlula",
+      "Isikhala somuntu sihloko sezinyoni silinganisa isimilo sokuhlangana kwezenhlalo nesikhala sokuvikela indawo yokudlula",
       "Ukuphikisana kukagesi kuhlukanisa amaphiko azo",
       "Intambo zinamabheringi kagesi alinganayo",
       "Ukulinganisa umthwalo wocingo ngokomzimba"
     ],
-    "correctAnswer": "Isikhala somuntu sihloko sezinyoni (ibanga lomuntu ngamunye) silinganisa isimilo sokuhlangana kwezenhlalo nesikhala sokuvikela indawo yokudlula",
+    "correctAnswer": "Isikhala somuntu sihloko sezinyoni silinganisa isimilo sokuhlangana kwezenhlalo nesikhala sokuvikela indawo yokudlula",
     "explanation": "Ibanga lomuntu sihloko ngokwesayensi yezilwane liqinisekisa ukuthi inyoni ngayinye ihlala ngaphandle kwamandla okudlula komakhelwane wayo ngenkathi igcina ukuphepha kweqembu."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Kungani izigodi zemvelo ezijikeleza ngokwemvelo zithuthukisa ama-bend ajikelezayo (ama-meander) esikhundleni sokugeleza ngomugqa oqondile phezu kwamapulazi avaliwe?",
     "options": [
-      "Amanzi angena ngokushesha kakhulu emnyangweni wangaphandle womfula, eguqula uhlangothi lwangaphandle kuyilapho efaka uthuli emnyangweni ongaphakathi osheshayo (ukugeleza kwe-helical)",
+      "Amanzi angena ngokushesha kakhulu emnyangweni wangaphandle womfula, eguqula uhlangothi lwangaphandle kuyilapho efaka uthuli emnyangweni ongaphakathi osheshayo",
       "Izimpande zezihlahla ziguqula izindlela zomfula",
       "Amazimwandle aguqa izihlaka zomfula",
       "Izinqaba zezinhlanzi zivimba ukugeleza okuqondile"
     ],
-    "correctAnswer": "Amanzi angena ngokushesha kakhulu emnyangweni wangaphandle womfula, eguqula uhlangothi lwangaphandle kuyilapho efaka uthuli emnyangweni ongaphakathi osheshayo (ukugeleza kwe-helical)",
+    "correctAnswer": "Amanzi angena ngokushesha kakhulu emnyangweni wangaphandle womfula, eguqula uhlangothi lwangaphandle kuyilapho efaka uthuli emnyangweni ongaphakathi osheshayo",
     "explanation": "Ukusinakwa kwe-helical kwesibili kubangela ukuthuthwa kosonhlangothi: uhlangothi lwangaphandle luhlangabezana nokuguguleka kwe-centrifugal (ukusika uhlangothi), kanti uhlangothi lwangaphakathi luqoqela uthuli lwesihlalo sephoyinti-bar."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Kungani izimpungushe ezihamba ebumnyameni obugcwele zingalokothi zishayane nezintambo zokudoba ezicashuniwe egumbini?",
     "options": [
-      "Zikhupha ama-ultrasonic clicks aphezulu kakhulu (20-100 kHz) futhi zicubungule ukubambezeleka okuncane kwe-Doppler ekwehlisweni kwezithombe zomculo ezinemininingwane ephezulu ye-3D",
+      "Zikhupha ama-ultrasonic clicks aphezulu kakhulu futhi zicubungule ukubambezeleka okuncane kwe-Doppler ekwehlisweni kwezithombe zomculo ezinemininingwane ephezulu ye-3D",
       "Izimpungushe zinezinso ezibona ebusuku ezisebenzisa i-infrared",
       "Izintambo zibuyisa amasimu kagesi",
       "Izimpungushe zizwela ukugeleza komoya ngezinwele zazo"
     ],
-    "correctAnswer": "Zikhupha ama-ultrasonic clicks aphezulu kakhulu (20-100 kHz) futhi zicubungule ukubambezeleka okuncane kwe-Doppler ekwehlisweni kwezithombe zomculo ezinemininingwane ephezulu ye-3D",
+    "correctAnswer": "Zikhupha ama-ultrasonic clicks aphezulu kakhulu futhi zicubungule ukubambezeleka okuncane kwe-Doppler ekwehlisweni kwezithombe zomculo ezinemininingwane ephezulu ye-3D",
     "explanation": "Ama-pulse echolocation omphimbo anezinhlamvu zomculo ezilinganiselwa kumamilimitha, okuvumela i-auditory cortex yesimpungushe ukuthi yakhe kabusha izithiyo ezincane."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Ezokuhlola izibhamu zobugebengu, abalobi bafakazela kanjani ukuthi izibhamu ezimbili ezidutshulwe zivela empini efanayo ngempela?",
     "options": [
-      "Izibazi zamathuluzi ezincane kakhulu (izintaba nemigodi) ezishulshelwe kujakethi ye-bheleti ethambile zihambisana nezici ezihlukile ezincane kakhulu",
+      "Izibazi zamathuluzi ezincane kakhulu ezishulshelwe kujakethi ye-bheleti ethambile zihambisana nezici ezihlukile ezincane kakhulu",
       "Amabhulethini ane-nombolo yeseriali efanayo",
       "Zonke izibhamu zilingana ngokunembe kulesi sikhotha sezinsimbi",
       "I-formula yekhemikhali yegungube yohlobo ngalunye lwe-bheleti iyahlukahluka"
     ],
-    "correctAnswer": "Izibazi zamathuluzi ezincane kakhulu (izintaba nemigodi) ezishulshelwe kujakethi ye-bheleti ethambile zihambisana nezici ezihlukile ezincane kakhulu",
+    "correctAnswer": "Izibazi zamathuluzi ezincane kakhulu ezishulshelwe kujakethi ye-bheleti ethambile zihambisana nezici ezihlukile ezincane kakhulu",
     "explanation": "Ama-broaches wokubhola agcina izimbobo zamathuluzi ezincane ku-steel yempini; lezi zikhalazo ezihlukile zibhala ukuzijwayeza okufanayo kujakethi yebheleti ngalinye."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Kungani umgodi wesibhamu ongaphandle kwefasitela ukhiqiza imijikelezo yokuqhekeka emaphethelweni omgodi ohlangothini lwesokuphuma kunesokungena?",
     "options": [
-      "Ama-wave wokushayisana athinta iglasi elibuthakathaka ngokuphenduka ngaphandle ngaphansi kokunwebeka ebusweni obuyingemuva, edala ukuphuka kohlaka olubanzi oluphuma ngaphandle (ukuqhekeka kwe-Hertzian cone)",
+      "Ama-wave wokushayisana athinta iglasi elibuthakathaka ngokuphenduka ngaphandle ngaphansi kokunwebeka ebusweni obuyingemuva, edala ukuphuka kohlaka olubanzi oluphuma ngaphandle",
       "Iglass iyancibilika ngenxa yokushisa kwesibhamu",
       "Ucindezelwa komoya kudonsa iglasi ngaphakathi",
       "Izibhamu ziyajikeleza kuphela ngewashi"
     ],
-    "correctAnswer": "Ama-wave wokushayisana athinta iglasi elibuthakathaka ngokuphenduka ngaphandle ngaphansi kokunwebeka ebusweni obuyingemuva, edala ukuphuka kohlaka olubanzi oluphuma ngaphandle (ukuqhekeka kwe-Hertzian cone)",
+    "correctAnswer": "Ama-wave wokushayisana athinta iglasi elibuthakathaka ngokuphenduka ngaphandle ngaphansi kokunwebeka ebusweni obuyingemuva, edala ukuphuka kohlaka olubanzi oluphuma ngaphandle",
     "explanation": "Iglass yehluleka ngaphansi kokunwebeka kunokucindezelwa. Ukushayisana kubuya ebusweni obungemuva ngokunwebeka, ukusabalalisa ukuqhekeka okunohlobo lwe-conical kuphuma ngaphandle."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Kungani injini yedizili isebenza ngokonga uphethiloli ngaphezu kwamanye ngaphandle kokudinga amapulaki esikhuni ezindaweni zayo zokutshala?",
     "options": [
-      "Izinga lokucindezela eliphezulu (16:1 kuya ku-22:1) lifudumeza umoya we-cylinder lidlule ku-550°C, okubangela uphethiloli ofakwe ukuthi uzitshale ngokuzimela",
+      "Izinga lokucindezela eliphezulu lifudumeza umoya we-cylinder lidlule ku-550°C, okubangela uphethiloli ofakwe ukuthi uzitshale ngokuzimela",
       "Uphethiloli wedizili uqukethe izingcezu ezine-radioactive",
       "Ama-piston adala ukushaywa kukagesi okungapheli",
       "Izinjini zedizili azinawo ama-valve wokuphelisa umoya"
     ],
-    "correctAnswer": "Izinga lokucindezela eliphezulu (16:1 kuya ku-22:1) lifudumeza umoya we-cylinder lidlule ku-550°C, okubangela uphethiloli ofakwe ukuthi uzitshale ngokuzimela",
+    "correctAnswer": "Izinga lokucindezela eliphezulu lifudumeza umoya we-cylinder lidlule ku-550°C, okubangela uphethiloli ofakwe ukuthi uzitshale ngokuzimela",
     "explanation": "Ukucindezela komoya okungadonsi kushisa izinga lokushisa lide lidlule umkhawulo wokuzethela wedizili; ukufakwa kukaphethiloli ngqo kuqala ukutshala ngokushesha ngaphandle kokusetshenziswa kukagesi."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Kungani iqhwa lolwandle liqukethe cishe amaphesenti angama-90 amasayizi alo amakhulu afihliwe ngaphansi komugqa wamanzi?",
     "options": [
-      "Ubuningi beqhwa elihlanzekile le-glacial (0.917 g/cm^3) busho cishe kuwumsebenzi wesishiyagalombili nesishiyagalolunye wobuningi bamanzi abandayo olwandle (1.025 g/cm^3).",
+      "Ubuningi beqhwa elihlanzekile le-glacial busho cishe kuwumsebenzi wesishiyagalombili nesishiyagalolunye wobuningi bamanzi abandayo olwandle.",
       "Amaqhwa lolwandle ahlanganiswe nomhlabathi we-ulwandle.",
       "Izifudumezi ezisemanzini zidonsa amaqhwa phansi.",
       "Phezulu liyanyamalala emoyeni obandayo."
     ],
-    "correctAnswer": "Ubuningi beqhwa elihlanzekile le-glacial (0.917 g/cm^3) busho cishe kuwumsebenzi wesishiyagalombili nesishiyagalolunye wobuningi bamanzi abandayo olwandle (1.025 g/cm^3).",
+    "correctAnswer": "Ubuningi beqhwa elihlanzekile le-glacial busho cishe kuwumsebenzi wesishiyagalombili nesishiyagalolunye wobuningi bamanzi abandayo olwandle.",
     "explanation": "Umthetho ka-Archimedes: ingxenye evulekile ngaphansi kwamanzi ilingana nombolo wobuningi beqhwa obuhlobene nobuningi bamanzi olwandle (0.917 / 1.025 = cishe 89.5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Kungani abasebenzi besikebhe somoya bethimisa izibani zangaphakathi ngesikhathi sokundiza ebusuku noma ngesikhathi sokwehla?",
     "options": [
-      "Ukuvumela amehlo abagibeli nabasebenzi ukuthi azivumelanise nobumnyama (ukuzivumelanisa kwe-rhodopsin rod) uma kwenzeka ukuphuma ngokushesha endaweni engakhanyiswanga",
+      "Ukuvumela amehlo abagibeli nabasebenzi ukuthi azivumelanise nobumnyama uma kwenzeka ukuphuma ngokushesha endaweni engakhanyiswanga",
       "Ukugcina amandla webhethri lomkhumbi womoya",
       "Ukusiza abagibeli balale",
       "Ukuvimbela ukutholwa yi-radar yomhlaba"
     ],
-    "correctAnswer": "Ukuvumela amehlo abagibeli nabasebenzi ukuthi azivumelanise nobumnyama (ukuzivumelanisa kwe-rhodopsin rod) uma kwenzeka ukuphuma ngokushesha endaweni engakhanyiswanga",
+    "correctAnswer": "Ukuvumela amehlo abagibeli nabasebenzi ukuthi azivumelanise nobumnyama uma kwenzeka ukuphuma ngokushesha endaweni engakhanyiswanga",
     "explanation": "Ukuzivumelanisa nobumnyama kuthatha cishe imizuzu engu-20-30; ukunciphisa ukukhanya kwezibani zomkhumbi kuqinisekisa ukubona ebusuku ngokushesha uma izibani zehluleka ngesikhathi sokwehla okungalindelekile ebusuku."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Esigodlweni esikude, umshayi-boya uyasika bonke amadoda, futhi kuphela labo madoda, abangazisiki bodwa. Ubani osika umshayi-boya?",
     "options": [
-      "Kuyiphazamiseko engenakwenzeka ngokwengqondo (iRussell's Paradox)",
+      "Kuyiphazamiseko engenakwenzeka ngokwengqondo",
       "Umshayi-boya uyazisika yena",
       "Umkhandi wesiqhingi umyisika yena",
       "Umfundi wakhe umyisika yena"
     ],
-    "correctAnswer": "Kuyiphazamiseko engenakwenzeka ngokwengqondo (iRussell's Paradox)",
+    "correctAnswer": "Kuyiphazamiseko engenakwenzeka ngokwengqondo",
     "explanation": "Uma ezisika yena, uphula umthetho ngokusika indoda esizisika yona. Uma engazisi, kufanele azisike yena. Isigaba siqukethe ukungqubuzana."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Ikhebula le-elevator liphukana efakwe phansi ku-floor yesi-40. Ingabe umzibeli angaphila umthelela wokugcina ngokugijima phezulu ngesikhathi igumbi lifika phansi kwesitezi?",
     "options": [
-      "Cha, ijubane lokugijima komuntu (2-3 m/s) alikwazi ukunciphisa ijubane eliyingozi lokwehla (30+ m/s)",
+      "Cha, ijubane lokugijima komuntu alikwazi ukunciphisa ijubane eliyingozi lokwehla",
       "Yebo, ukugijima kuyayiqeda ngokuphelele imomentum",
       "Kodwa uma i-elevator igcwele i-foam",
       "Yebo, uma begijima uhlangothi"
     ],
-    "correctAnswer": "Cha, ijubane lokugijima komuntu (2-3 m/s) alikwazi ukunciphisa ijubane eliyingozi lokwehla (30+ m/s)",
+    "correctAnswer": "Cha, ijubane lokugijima komuntu alikwazi ukunciphisa ijubane eliyingozi lokwehla",
     "explanation": "Ukwehla mahhala kusukela ku-floor yesi-40 kusheshisa igumbi nomzibeli kufinyelele ku-~35 m/s. Ukugijima phezulu ngo-3 m/s kushiya ijubane eliyingozi lokushayisana lama-32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Uma ukhipha ukukhanya kwe-flashlight phambili kusuka ku-bumper yangaphambili yesikhathi-sikhathi esihamba nge-99 ekhulwini yesivinini sokukhanya, ukukhanya kuthuthuka ngesivinini esingakanani?",
     "options": [
-      "Ngokwesivinini sokukhanya (c) kuzo zonke izinkambu zokubhekisela ezihlala zizinzile",
+      "Ngokwesivinini sokukhanya kuzo zonke izinkambu zokubhekisela ezihlala zizinzile",
       "Ngokuphindwe ka-1.99 kwesivinini sokukhanya",
       "Ngokuphindwe ka-0.99 kwesivinini sokukhanya",
       "Ngokuphindwe kabili kwesivinini somsindo"
     ],
-    "correctAnswer": "Ngokwesivinini sokukhanya (c) kuzo zonke izinkambu zokubhekisela ezihlala zizinzile",
+    "correctAnswer": "Ngokwesivinini sokukhanya kuzo zonke izinkambu zokubhekisela ezihlala zizinzile",
     "explanation": "Isiphakamiso Se-Theory Esiqondene no-Einstein: isivinini sokukhanya emoyeni (c) (300,000 km/s) asiguquki kuzo zonke izinkambu zokubhekisela ezihlala zizinzile."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Kungani ikhosi yomoya wenukliye yakhanyisa ngenkanyezi eluhlaza engavamile ngaphansi kwamanzi (Cherenkov radiation)?",
     "options": [
-      "Amaphathikhali e-beta anezikhala ahamba ngaphansi kwamanzi ngokushesha kunesivinini sokukhanya kwesigaba kulokho okungaphakathi (c / 1.33)",
+      "Amaphathikhali e-beta anezikhala ahamba ngaphansi kwamanzi ngokushesha kunesivinini sokukhanya kwesigaba kulokho okungaphakathi",
       "I-Uranium ikhipha ukukhanya kwe-laser okuluhlaza",
       "Amanzi aguquka abe nolwazi lukamoya futhi akhanye",
       "Uhlelo lokuvikela le-Lead luqhuma ngaphansi kwamanzi"
     ],
-    "correctAnswer": "Amaphathikhali e-beta anezikhala ahamba ngaphansi kwamanzi ngokushesha kunesivinini sokukhanya kwesigaba kulokho okungaphakathi (c / 1.33)",
+    "correctAnswer": "Amaphathikhali e-beta anezikhala ahamba ngaphansi kwamanzi ngokushesha kunesivinini sokukhanya kwesigaba kulokho okungaphakathi",
     "explanation": "Ngaphansi kwamanzi, ukukhanya kuhamba ngo-0.75c (~225,000 km/s). Ama-elekthroni we-relativistic adlula lesi sivinini sendawo adala i-optical shockwave efana ne-sonic boom."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Kungani osomkhathi abase-Inthanethi Space Station behamba bephezu kokungabi nesisindo, noma amandla adonsela phansi omlilo wePlanethi emkhathini wabo (400 km) angena cishe u-90 ekhulwini wamandla adonsela phansi ongaphezulu komhlaba?",
     "options": [
-      "Isiteshi somkhathi kanye nosomkhathi basemkhulwini ophuthumayo baqhubeka behla beya emhlabeni ngenkathi behamba ohlangothini ngesivinini sokuzungeza umhlaba (17,500 mph)",
+      "Isiteshi somkhathi kanye nosomkhathi basemkhulwini ophuthumayo baqhubeka behla beya emhlabeni ngenkathi behamba ohlangothini ngesivinini sokuzungeza umhlaba",
       "Amandla adonsela phansi omhlaba ayema ku-100 km",
       "Izinqamuleli zomkhathi zihlala ziqhuba umphumela wokumelana namandla adonsela phansi",
       "Izivikelo zesiteshi somkhathi zivimba amandla adonsela phansi"
     ],
-    "correctAnswer": "Isiteshi somkhathi kanye nosomkhathi basemkhulwini ophuthumayo baqhubeka behla beya emhlabeni ngenkathi behamba ohlangothini ngesivinini sokuzungeza umhlaba (17,500 mph)",
+    "correctAnswer": "Isiteshi somkhathi kanye nosomkhathi basemkhulwini ophuthumayo baqhubeka behla beya emhlabeni ngenkathi behamba ohlangothini ngesivinini sokuzungeza umhlaba",
     "explanation": "Ukuqina kwesikhungo emigqeni yesikhungo kusho isivinini sokudonsela phansi sendawo (v^2 / R = g). Isikebhe somkhathi siwela emhlabeni ngokuqhubekayo, sivelisa okubonakala kungabi namandla adonsela phansi (zero-G)."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Kungakanani ukuthi i-mantis shrimp encane ingasheka kanjani ngesivinini esishubile ngaphansi kwamanzi ukuze yephule odongeni lwengilazi olunzima lwesilwanyana?",
     "options": [
-      "I-club yayo isheshisa ngokushesha kunesibhamu se-rifle (10,000 Gs), ikhiqiza amathumbu e-cavitation lapho ewa ake akhiqize ama-wave acoustic amakhulu kanye nezinga lokushisa lika-4,000°C",
+      "I-club yayo isheshisa ngokushesha kunesibhamu se-rifle, ikhiqiza amathumbu e-cavitation lapho ewa ake akhiqize ama-wave acoustic amakhulu kanye nezinga lokushisa lika-4,000°C",
       "Inamathumbu kagesi okudonsa njengomfene we-eel",
       "Ikhipha izinaliti ezinomunyu omkhulu",
       "Ichela ingilazi ngamazinyo edayimane"
     ],
-    "correctAnswer": "I-club yayo isheshisa ngokushesha kunesibhamu se-rifle (10,000 Gs), ikhiqiza amathumbu e-cavitation lapho ewa ake akhiqize ama-wave acoustic amakhulu kanye nezinga lokushisa lika-4,000°C",
+    "correctAnswer": "I-club yayo isheshisa ngokushesha kunesibhamu se-rifle, ikhiqiza amathumbu e-cavitation lapho ewa ake akhiqize ama-wave acoustic amakhulu kanye nezinga lokushisa lika-4,000°C",
     "explanation": "Amaklabhu e-dactyl asekwe ngentwasahlobo akhipha amandla agcinwe e-elastic emizuzwini emincane; ukuwa kwamabhamuza e-cavitation e-hydrodynamic kudala ama-wave okudiliza wesibili."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Kungani isipuni esisigubuzelwe ngaphansi komthombo wamanzi ogijima kahle sihudulwa ngamandla kakhulu emanzini esikhundleni sokudonswa kude?",
     "options": [
-      "Amanzi anamathela ebusweni obugobile, futhi ukugeleza okwengeziwe kudala indawo engaphansi kwengcindezi edonsa isipuni ngaphakathi (umthelela we-Coandă)",
+      "Amanzi anamathela ebusweni obugobile, futhi ukugeleza okwengeziwe kudala indawo engaphansi kwengcindezi edonsa isipuni ngaphakathi",
       "Amanzi akhangelela insimbi engagqwali",
       "Ukunamathisela kobuso kucindezela isipuni",
       "Ingcindezi yomoya icindezela amanzi ukuthi aphume"
     ],
-    "correctAnswer": "Amanzi anamathela ebusweni obugobile, futhi ukugeleza okwengeziwe kudala indawo engaphansi kwengcindezi edonsa isipuni ngaphakathi (umthelela we-Coandă)",
+    "correctAnswer": "Amanzi anamathela ebusweni obugobile, futhi ukugeleza okwengeziwe kudala indawo engaphansi kwengcindezi edonsa isipuni ngaphakathi",
     "explanation": "Umthelela we-Coandă uchaza ukunamathela kwamanzi ebusweni obugobile; ngokomthetho wesithathu kaNewton, ukuqondanisa amanzi ngaphandle kudala umfutho ofanayo ngaphakathi esipunini."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Kungani iqembu lebhola likabhola eliqhumayo liphenduka ngokumangalisayo eceleni phakathi nomoya lapho liqhutshelwa ngokushesha okukhulu noma ngokujikeleza eceleni?",
     "options": [
-      "Umoya uhamba ngokushesha phezu kwendawo ejikeleza ngenkathi indiza iqhubeka, kwehlisa ingcindezi futhi kudale amandla e-aerodynamic eceleni (umphumela kaMagnus)",
+      "Umoya uhamba ngokushesha phezu kwendawo ejikeleza ngenkathi indiza iqhubeka, kwehlisa ingcindezi futhi kudale amandla e-aerodynamic eceleni",
       "Aminwe womdlali we-pitcher akwaqhakathele ibhola",
       "Izikhukhula zomoya zilandela imigqa",
       "Umswakama womhlaba ugoba ibhola eceleni"
     ],
-    "correctAnswer": "Umoya uhamba ngokushesha phezu kwendawo ejikeleza ngenkathi indiza iqhubeka, kwehlisa ingcindezi futhi kudale amandla e-aerodynamic eceleni (umphumela kaMagnus)",
+    "correctAnswer": "Umoya uhamba ngokushesha phezu kwendawo ejikeleza ngenkathi indiza iqhubeka, kwehlisa ingcindezi futhi kudale amandla e-aerodynamic eceleni",
     "explanation": "Umphumela kaMagnus: indawo ejikeleza idonsa ungqimba lomoya oluncane, yenza umoya usheshe eceleni elilodwa futhi wehle kulomunye, ukudala ukungalingani kwengcindezi eceleni."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Kungani ingxube yesitshalo sombila namanzi (i-Oobleck) iziphatha njengomphunga oqandayo uma ixutshwe kancane, kodwa iguquka ibe ungqimba oluqinile uma ishaywe ngesandla?",
     "options": [
-      "Amandla aphezulu okudlula aphoqelela ama-granule esitshalo ukuthi angene ngokomshini enethwekhi ye-crystalline eqinile exhunywe (uketshezi olwandayo ngokukhuluma nge-shear-thickening dilatant)",
+      "Amandla aphezulu okudlula aphoqelela ama-granule esitshalo ukuthi angene ngokomshini enethwekhi ye-crystalline eqinile exhunywe",
       "Amanzi ayanyamalala ngokushesha ngaphansi kwengcindezi",
       "Ukuqina kudala ukuthi isitshalo sishintshe sibe ngokuqinileyo njengeglue",
       "Amabhamuza omoya ayakhula ngaphansi komthelela"
     ],
-    "correctAnswer": "Amandla aphezulu okudlula aphoqelela ama-granule esitshalo ukuthi angene ngokomshini enethwekhi ye-crystalline eqinile exhunywe (uketshezi olwandayo ngokukhuluma nge-shear-thickening dilatant)",
+    "correctAnswer": "Amandla aphezulu okudlula aphoqelela ama-granule esitshalo ukuthi angene ngokomshini enethwekhi ye-crystalline eqinile exhunywe",
     "explanation": "Kwizixazululo ezingezona i-Newtonian dilatant, izinga eliphezulu lokwelula liphoqa ungqimba lwamanzi alubusayo ukuthi luphume phakathi kwezinhlayiyana ezincane ezimi, okubangela ukuvaleka kwezinhlayiyana ngomzimba."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Kungani induku evamile yeziphon zobhontshisi eziguquguqukayo ziqhubeka nokudlulisa oketshezi phezu kwebhutha eliphezulu ngisho nangaphakathi kwegumbi le-vacuum elingenalutho?",
     "options": [
-      "Amandla wokubopha phakathi kwamangqamuzana (ukumelana nokudonsa oketshezi) adonsa uketshezi phezulu ngaphakathi kwenduku njengochungechunge oluqhubekayo",
+      "Amandla wokubopha phakathi kwamangqamuzana adonsa uketshezi phezulu ngaphakathi kwenduku njengochungechunge oluqhubekayo",
       "Ingcindezi yasemkhathini icindezela uketshezi phezulu",
       "Umhlaba udonsa isitshalo phansi",
       "Isenzo se-capillary sodwa sigqugquzela induku yokudonsa"
     ],
-    "correctAnswer": "Amandla wokubopha phakathi kwamangqamuzana (ukumelana nokudonsa oketshezi) adonsa uketshezi phezulu ngaphakathi kwenduku njengochungechunge oluqhubekayo",
+    "correctAnswer": "Amandla wokubopha phakathi kwamangqamuzana adonsa uketshezi phezulu ngaphakathi kwenduku njengochungechunge oluqhubekayo",
     "explanation": "Nakuba ingcindezi yasemkhathini isiza iziphon emoyeni, izivivinyo ziveza ukuthi iziphon zisebenza ku-vacuum ephezulu ngokuhlanganyela koketshezi nokungalingani komhlaba."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Kungani ukuphefumula igesi ye-sulfur hexafluoride (SF6) ejulile kwenza izwi lomuntu lizwakale lijulile kakhulu, lifana nelika-baritone, futhi lifana nelomoya wamademoni?",
     "options": [
-      "Umsindo uhamba kancane kakhulu emgqonyeni oyisigamu se-SF6 esisindayo (cishe 150 m/s), ushintsha amafomanti e-resonant omgudu wezwi aye phansi aze afinyelele kumarejista e-bass ajulile",
+      "Umsindo uhamba kancane kakhulu emgqonyeni oyisigamu se-SF6 esisindayo, ushintsha amafomanti e-resonant omgudu wezwi aye phansi aze afinyelele kumarejista e-bass ajulile",
       "I-SF6 iyaphazamisa amathambo okukhuluma esesimweni esivulekile",
       "I-SF6 ipholisa ilarynx ibe buqamama",
       "I-SF6 iqukethe ama-enzyme okunciphisa umsindo"
     ],
-    "correctAnswer": "Umsindo uhamba kancane kakhulu emgqonyeni oyisigamu se-SF6 esisindayo (cishe 150 m/s), ushintsha amafomanti e-resonant omgudu wezwi aye phansi aze afinyelele kumarejista e-bass ajulile",
+    "correctAnswer": "Umsindo uhamba kancane kakhulu emgqonyeni oyisigamu se-SF6 esisindayo, ushintsha amafomanti e-resonant omgudu wezwi aye phansi aze afinyelele kumarejista e-bass ajulile",
     "explanation": "I-SF6 inomthamo omkhulu kunomoya kanhlanu; isivinini esiphansi somsindo sinciphisa ama-wavelengths omsindo, kwehlisa ama-frequencies aphendukayo ezimweni ngaphezu kwe-octave eyodwa."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Yimuphi isimiso esiyingqayizivele sezinguquko zamandla esivumela amanzi acocekile ukuba akhona ngesikhathi esifanayo ekulinganisweni komzimba njengesiqandisi esiwuqiniso, amanzi asensimini, kanye nomusi wamanzi efleshini elilodwa?",
     "options": [
-      "Iphuzu LokuThathu lamanzi (0.01°C ku-611.65 Pa)",
+      "Iphuzu LokuThathu lamanzi",
       "Iphuzu Elibucayi lamanzi",
       "Izinga lokushisa eliphelele elingenalutho",
       "Umthamo we-Leidenfrost"
     ],
-    "correctAnswer": "Iphuzu LokuThathu lamanzi (0.01°C ku-611.65 Pa)",
+    "correctAnswer": "Iphuzu LokuThathu lamanzi",
     "explanation": "Ngokomthetho wezigaba kaGibbs, izigaba ezintathu zento ehlanzekile zingaphila ngokulingana ngokunembile kuma-degree zero okukhululeka: 273.16 K kanye no-0.006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Kungani ukucubungula ikhekhe le-wintergreen Lifesaver noma ikristalu kashukela owomileyo ngamapleyersi ebumnyameni obumnyama kudala ukukhanya okubomvu okuluhlaza okubonakalayo?",
     "options": [
-      "Ukuqhekeka kwamakristalu angalingani kuhlukanisa amashaja kagesi akhulula i-nitrogen emoyeni, okudala ukukhanya okukhanyayo (i-triboluminescence)",
+      "Ukuqhekeka kwamakristalu angalingani kuhlukanisa amashaja kagesi akhulula i-nitrogen emoyeni, okudala ukukhanya okukhanyayo",
       "Ukuphikisana kubangela ukuqhuma koshukela okuncane",
       "Amapleyersi akhanyisa ngenxa yokufakwa komthamo kagesi",
       "Ushukela uguquka ube yi-phosphorus e-radioactive"
     ],
-    "correctAnswer": "Ukuqhekeka kwamakristalu angalingani kuhlukanisa amashaja kagesi akhulula i-nitrogen emoyeni, okudala ukukhanya okukhanyayo (i-triboluminescence)",
+    "correctAnswer": "Ukuqhekeka kwamakristalu angalingani kuhlukanisa amashaja kagesi akhulula i-nitrogen emoyeni, okudala ukukhanya okukhanyayo",
     "explanation": "I-Triboluminescence yenzeka lapho ukuqhekeka komshini kushaya izindiza ezihlukahlukene zekristalu, kukhiqiza amandla kagesi aphezulu akhishwa njenge-micro-lightning, okuvusa ukukhishwa kwe-nitrogen."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Kungani u-Albert Einstein ewinile iNobel Prize ye-Physics ngonyaka wango-1921 ngokuchaza i-Photoelectric Effect kunokuthi ngenxa yeTheory yakhe edumile ye-Relativity?",
     "options": [
-      "Wafakazela ukuthi ukukhanya kunikeza amandla ngamaphakethe ahlukene anqunyelwe (ama-photons), okuvulela indlela kwe-quantum mechanics yanamuhla",
+      "Wafakazela ukuthi ukukhanya kunikeza amandla ngamaphakethe ahlukene anqunyelwe, okuvulela indlela kwe-quantum mechanics yanamuhla",
       "Ikhomithi ye-Nobel yacabanga ukuthi i-Relativity kwakuyiphupha elibonwayo",
       "I-Photoelectric Effect yadala amabhamu e-athomu",
       "I-Relativity yayisiphumelele phambilini"
     ],
-    "correctAnswer": "Wafakazela ukuthi ukukhanya kunikeza amandla ngamaphakethe ahlukene anqunyelwe (ama-photons), okuvulela indlela kwe-quantum mechanics yanamuhla",
+    "correctAnswer": "Wafakazela ukuthi ukukhanya kunikeza amandla ngamaphakethe ahlukene anqunyelwe, okuvulela indlela kwe-quantum mechanics yanamuhla",
     "explanation": "Einstein wakhombisa ukuthi ukukhipha ama-electron kuncike ku-frequency yefoto eshaye (E = hf), hhayi ekuqiniseni kwamagagasi, okuqinisa ubudlelwano obuphakathi kwamagagasi nama-particle."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Kungani umthetho wokungaqiniseki kaWerner Heisenberg uthinta ukuthi awusoze wazi ngokugcwele kokubili indawo eqondile kanye nesisindo esiqondile sempahla yesubatomic ngesikhathi esisodwa?",
     "options": [
-      "Indawo nesisindo yiziguquko ze-Fourier ezenzakalayo ezilawulwa izisebenzi ze-quantum ezingahambelani (Delta x * Delta p >= h-bar / 2)",
+      "Indawo nesisindo yiziguquko ze-Fourier ezenzakalayo ezilawulwa izisebenzi ze-quantum ezingahambelani",
       "Amamaski awakakhiwe kahle okwamanje",
       "Ukukhanya nokushisa kuqhuba impahla kude",
       "Izitho zesubatomic ziyachitha amathuluzi okulinganisa"
     ],
-    "correctAnswer": "Indawo nesisindo yiziguquko ze-Fourier ezenzakalayo ezilawulwa izisebenzi ze-quantum ezingahambelani (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Indawo nesisindo yiziguquko ze-Fourier ezenzakalayo ezilawulwa izisebenzi ze-quantum ezingahambelani",
     "explanation": "Umthetho wokungaqiniseki awuyona imingcele yamathuluzi okulinganisa, kodwa uyimpawu eyisisekelo yegagasi lezinto: iphakethe legagasi elibekiwe liqukethe ububanzi obukhulu bemigqa yamagagasi."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Kungani izulu lobusuku lihlaba mnyama kunokuba libe liqaqambile njengendawo yeLanga, nakuba kunemithala engamawillioni wonke umkhombandlela (i-Olbers' Paradox)?",
     "options": [
-      "Izulu lineminyaka emkhawulelwe (iminyaka eyizigidigidi eziyi-13.8) futhi liyakhula, elibangela ukukhanya kube bomvu futhi lilethe umkhawulo wombono wokubona",
+      "Izulu lineminyaka emkhawulelwe futhi liyakhula, elibangela ukukhanya kube bomvu futhi lilethe umkhawulo wombono wokubona",
       "Uhlobo lukathuli phakathi kwezinkanyezi luvimba wonke ukukhanya kwezinkanyezi",
       "Izinkanyezi zikhanya kuphela phakathi nezikhathi zosuku",
       "Izinto ezimnyama zimunca yonke ukukhanya okude"
     ],
-    "correctAnswer": "Izulu lineminyaka emkhawulelwe (iminyaka eyizigidigidi eziyi-13.8) futhi liyakhula, elibangela ukukhanya kube bomvu futhi lilethe umkhawulo wombono wokubona",
+    "correctAnswer": "Izulu lineminyaka emkhawulelwe futhi liyakhula, elibangela ukukhanya kube bomvu futhi lilethe umkhawulo wombono wokubona",
     "explanation": "Uma umkhathi wawumile, wahlala njalo, futhi ungapheli, yonke umugqa wombono wawungaphetha enkosini yezinkanyezi. Iminyaka emkhawulelwe nokubomvu kokubuka kwenkanyezi kusombulula lo mbono ongemuhle."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Kungani ubuso obufanayo beNyanga buhlale bukubhekela uMhlaba, kushiya uhlangothi olulodwa lufihlakele kwababukeli bomhlaba?",
     "options": [
-      "Ugesi wokudonsa kwamandla okuheha udilize amandla okujikeleza kuze kube isikhathi sokuzungeza kweNyanga sikhononda nesikhathi sokujikeleza kwayo emkhathini (ukuvalwa kwamagagasi)",
+      "Ugesi wokudonsa kwamandla okuheha udilize amandla okujikeleza kuze kube isikhathi sokuzungeza kweNyanga sikhononda nesikhathi sokujikeleza kwayo emkhathini",
       "Uhlangothi olude luyisindo kakhulu ukuze lujikele",
       "Ipoli lensimu kagesi likaMhlaba libopha iNyanga",
       "I-Nyanga ayijikelezi nhlobo ezinhlangothini zayo"
     ],
-    "correctAnswer": "Ugesi wokudonsa kwamandla okuheha udilize amandla okujikeleza kuze kube isikhathi sokuzungeza kweNyanga sikhononda nesikhathi sokujikeleza kwayo emkhathini (ukuvalwa kwamagagasi)",
+    "correctAnswer": "Ugesi wokudonsa kwamandla okuheha udilize amandla okujikeleza kuze kube isikhathi sokuzungeza kweNyanga sikhononda nesikhathi sokujikeleza kwayo emkhathini",
     "explanation": "Amagagasi kaMhlaba adonse amandla adonsela phansi kuNyanga eminyakeni eyizigidi, ehlehlisa ukujikeleza kwayo kuze kube yisikhathi sayo sokuzungeza saba yileso sokujikeleza kwayo (i-1:1 resonance)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Kungani i-Aerogel (intuthu eqandisiwe)—equkethe ngaphezu kuka-99 ekhulwini komoya okungenalutho—ikwazi ukuvikela isikhumba somuntu emlilweni oqondile we-blowtorch ngaphandle kokuba shisa?",
     "options": [
-      "Inethiwekhi yayo ye-silica nanopore enokugoqa kakhulu ivimbela ukudluliswa kokushisa, kanti ububanzi bamaphora (20 nm) buncane kunendlela evamile yomoya (umthelela kaKnudsen)",
+      "Inethiwekhi yayo ye-silica nanopore enokugoqa kakhulu ivimbela ukudluliswa kokushisa, kanti ububanzi bamaphora buncane kunendlela evamile yomoya",
       "I-Aerogel yenziwa ngesiqandisi esiqinile",
       "I-blowtorch ikhombisa ku-aerogel",
       "Umoya ngaphakathi kwe-aerogel uguquka ube i-helium egeleza"
     ],
-    "correctAnswer": "Inethiwekhi yayo ye-silica nanopore enokugoqa kakhulu ivimbela ukudluliswa kokushisa, kanti ububanzi bamaphora (20 nm) buncane kunendlela evamile yomoya (umthelela kaKnudsen)",
+    "correctAnswer": "Inethiwekhi yayo ye-silica nanopore enokugoqa kakhulu ivimbela ukudluliswa kokushisa, kanti ububanzi bamaphora buncane kunendlela evamile yomoya",
     "explanation": "Umphumela ka-Knudsen: ama-athikili egesi asemaphakathi emi-20-nm angqubana nezindonga zobuningi kunokuhlangana omunye nomunye, okuvimba ngokuphelele ukudluliswa okushisayo kwegesi ngokudluliswa kokushisa nokusakazeka."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Kungani i-One-Time Pad (i-Vernam cipher) ifakazelwe ngokwezibalo ukuthi ayinakuphulwa ngokuphelele ngisho nasomkhonyovu onamandla okucubungula angenamkhawulo?",
     "options": [
-      "Uma usebenzisa ukhiye ongahleliwe ngokuphelele okude njengombhalo ocacile oyisebenzisile kanye kuphela ngokuphindiwe, umbhalo ocashuniwe awudaluli lutho lolwazi lweShannon (ubumfihlo obuphelele)",
+      "Uma usebenzisa ukhiye ongahleliwe ngokuphelele okude njengombhalo ocacile oyisebenzisile kanye kuphela ngokuphindiwe, umbhalo ocashuniwe awudaluli lutho lolwazi lweShannon",
       "Ukhiye ubhalwe ngombala we-quantum",
       "Ikhodi yibhubhisa amakhompyutha",
       "Isebenzisa izinombolo eziyinqaba ezinkulu kunezulu"
     ],
-    "correctAnswer": "Uma usebenzisa ukhiye ongahleliwe ngokuphelele okude njengombhalo ocacile oyisebenzisile kanye kuphela ngokuphindiwe, umbhalo ocashuniwe awudaluli lutho lolwazi lweShannon (ubumfihlo obuphelele)",
+    "correctAnswer": "Uma usebenzisa ukhiye ongahleliwe ngokuphelele okude njengombhalo ocacile oyisebenzisile kanye kuphela ngokuphindiwe, umbhalo ocashuniwe awudaluli lutho lolwazi lweShannon",
     "explanation": "UClaude Shannon ubonisile ukufihla kolwazi okusezimiso zolwazi: H(M | C) = H(M). Ngoba noma yimuphi umbhalo ocacile onobude obulinganayo unamathuba alinganayo, ukuqhuma ngokusebenzisa amandla wonke kudala wonke imibhalo engenzeka."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "Kwimfundiso yamathuba, kungani kudingeka abantu abangama-23 kuphela egumbini ukuze kube nethuba elingaphezu kuka-50 ekhulwini lokuthi abantu ababili babelane ngosuku lokuzalwa olufanayo (i-Birthday Paradox)?",
     "options": [
-      "Uqhathanisa iziphetho zabantu (izinhlanganisela ezihlukanisiwe ezingama-253) kunokuhlanganisa abantu ngabanye nosuku olulodwa",
-      "Iminyaka enonyaka ongamashumi amathathu namahlanu (leap years) inezinsuku ezingama-366",
+      "Uqhathanisa iziphetho zabantu kunokuhlanganisa abantu ngabanye nosuku olulodwa",
+      "Iminyaka enonyaka ongamashumi amathathu namahlanu inezinsuku ezingama-366",
       "Abantu abaningi bazalwa entwasahlobo",
       "Abantu bakhohlwa izinsuku zabo zangempela zokuzalwa"
     ],
-    "correctAnswer": "Uqhathanisa iziphetho zabantu (izinhlanganisela ezihlukanisiwe ezingama-253) kunokuhlanganisa abantu ngabanye nosuku olulodwa",
+    "correctAnswer": "Uqhathanisa iziphetho zabantu kunokuhlanganisa abantu ngabanye nosuku olulodwa",
     "explanation": "Ngabantu abangama-23, inani lezihlanganiso ezihlukanisiwe lifinyelela ku-23*22/2 = 253. Ithuba eliphambene lokungabi khona ukuhlangana lehla ngaphansi kuka-0.5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Esimweni se-Sleeping Beauty, uBeauty ulala bese evuswa ngoMsombuluko (futhi futhi ngoLwesibili uma imali iwela kuTails, lapho inkumbulo yakhe isusiwe). Lapho evuka, yini inkolelo yakhe yomuntu siqu yokuthi imali iwela ku-Heads?",
     "options": [
-      "'Ongahlanganisi' baphikisa ukuthi amathuba okuqala ahlala engu-1/2, kuyilapho 'Abathathu' baphikisa ukuthi usekuyo omunye wemicimbi yokuvuka engu-3 enethuba elifanayo (1/3).",
+      "'Ongahlanganisi' baphikisa ukuthi amathuba okuqala ahlala engu-1/2, kuyilapho 'Abathathu' baphikisa ukuthi usekuyo omunye wemicimbi yokuvuka engu-3 enethuba elifanayo.",
       "Ubalela ngokunembile 3/4.",
       "Inkolelo yakhe yehlile iye ku-zero.",
       "Ukuphonswa kwemali akuvunyelwe."
     ],
-    "correctAnswer": "'Ongahlanganisi' baphikisa ukuthi amathuba okuqala ahlala engu-1/2, kuyilapho 'Abathathu' baphikisa ukuthi usekuyo omunye wemicimbi yokuvuka engu-3 enethuba elifanayo (1/3).",
+    "correctAnswer": "'Ongahlanganisi' baphikisa ukuthi amathuba okuqala ahlala engu-1/2, kuyilapho 'Abathathu' baphikisa ukuthi usekuyo omunye wemicimbi yokuvuka engu-3 enethuba elifanayo.",
     "explanation": "Abathathu bakhomba ukuthi kunezimo ezintathu zokuvuka ezingafani (Mon/Heads, Mon/Tails, Tue/Tails), okwenza i-Heads ibe yi-1/3. Ongahlanganisi baphikisa ukuthi akukho bufakazi obusha obubalulekile obutholakele."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Ku-Paradox ye-Unexpected Hanging, ijaji liphonsa isigwebo sokuthi isigwili sizopha ngosuku lwamasonto phakathi naphakathi nosuku, kodwa lithembisa ukuthi lolu suku luzoba isimanga esiphelele. Kungani ukubuyela emuva kwesiphetho kwehluleka ukusindisa isigwili?",
     "options": [
-      "Isimanga isimo solwazi; ukuphuma kwesiphetho kwesigwili kokuthi akukwenzeki kwenza uLwesihlanu (noma yimuphi usuku) ube isimanga sangempela",
+      "Isimanga isimo solwazi; ukuphuma kwesiphetho kwesigwili kokuthi akukwenzeki kwenza uLwesihlanu ube isimanga sangempela",
       "Ijaji liyakhansela ukujeziswa",
       "Isiboshwa sinezinsuku ezi-3 kuphela",
       "Iziboshwa aziwucabangi kahle"
     ],
-    "correctAnswer": "Isimanga isimo solwazi; ukuphuma kwesiphetho kwesigwili kokuthi akukwenzeki kwenza uLwesihlanu (noma yimuphi usuku) ube isimanga sangempela",
+    "correctAnswer": "Isimanga isimo solwazi; ukuphuma kwesiphetho kwesigwili kokuthi akukwenzeki kwenza uLwesihlanu ube isimanga sangempela",
     "explanation": "Isigwili sacabanga ukuthi bekungeke kwenzeke ngoLwesihlanu, bese ngoLwesine, njalo njalo, sagcina ukuthi bekungenzeki. Lapho sisoniswa ngoLwesithathu, sasimangaliswe ngokuphelele, siqinisekisa umyalo wejaji."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Emsebenzini Wokukhetha ka-Wason, kungani abantu abangaphezu kuka-80 ekhulwini behluleka ukuhlola umthetho othi 'Uma ikhadi libonisa isivumelwano ngomunye uhlangothi, kumele libonise inombolo ephindwe kabili kolunye' namakhadi akhombisa [A, K, 4, 7]?",
     "options": [
-      "Ukukhetha ukuqinisekisa: abantu bayaphendula ikhadi '4' ukuze baqinisekise umthetho kunokuphendula '7' ukuzama ukuqinisekisa ukuthi awulungi (modus tollens)",
+      "Ukukhetha ukuqinisekisa: abantu bayaphendula ikhadi '4' ukuze baqinisekise umthetho kunokuphendula '7' ukuzama ukuqinisekisa ukuthi awulungi",
       "Abantu baxubana ohlamvu nezibalo",
       "Amakhadi anemvelaphi engenalutho",
       "Izinombolo eziphindwe kabili ziyathandeka"
     ],
-    "correctAnswer": "Ukukhetha ukuqinisekisa: abantu bayaphendula ikhadi '4' ukuze baqinisekise umthetho kunokuphendula '7' ukuzama ukuqinisekisa ukuthi awulungi (modus tollens)",
+    "correctAnswer": "Ukukhetha ukuqinisekisa: abantu bayaphendula ikhadi '4' ukuze baqinisekise umthetho kunokuphendula '7' ukuzama ukuqinisekisa ukuthi awulungi",
     "explanation": "Umthetho uthi P -> Q. Ukuwuhlola, umuntu kumele ahlole P (ikhadi 'A') futhi hhayi-Q (ikhadi '7'). Ukuphendula '4' (Q) kusho ukuqinisekisa umphumela futhi akukwazi ukuphikisa umthetho."
   },
   {
@@ -9884,12 +9884,12 @@
     "difficulty": "tricky",
     "question": "Kungani Umthelela kaDunning-Kruger ubangela ukuthi abasaqalayo abanobuchwepheshe obuncane endaweni ethile bathande ukubona amakhono abo ngokweqile?",
     "options": [
-      "Ukuntuleka kwamakhono okuzazi (metacognitive) adingekayo ukuze benze kahle futhi kuvimbela ukuthi bazi ukubona ubuthakathaka babo",
+      "Ukuntuleka kwamakhono okuzazi adingekayo ukuze benze kahle futhi kuvimbela ukuthi bazi ukubona ubuthakathaka babo",
       "Abasaqalayo bafunda izincwadi eziningi kakhulu",
       "Ochwepheshe bayakhohlisa abasaqalayo",
       "Izivivinyo zakhelwe kalula kakhulu"
     ],
-    "correctAnswer": "Ukuntuleka kwamakhono okuzazi (metacognitive) adingekayo ukuze benze kahle futhi kuvimbela ukuthi bazi ukubona ubuthakathaka babo",
+    "correctAnswer": "Ukuntuleka kwamakhono okuzazi adingekayo ukuze benze kahle futhi kuvimbela ukuthi bazi ukubona ubuthakathaka babo",
     "explanation": "UDunning noKruger bathole ukuthi abenze kabi bahlushwa isono esiphindwe kabili: ukungabi nalo ulwazi kuholela emaphutheni, futhi ukushoda kwabo kolwazi kubavimba ukuthi bahlolisise ikhwalithi ngendlela efanele."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Kungani iziguli ezine-Cortical Blindness (Blindsight) zingakhomba ngokunembile izibani ezihambayo egumbini ngenkathi bethembisa ukuthi babona ubumnyama obugcwele?",
     "options": [
-      "Izindlela zokubona ezingaphansi kweshukela (superior colliculus) zisebenza indawo ngokuzimela kwe-primary visual cortex (V1) engaguquki",
+      "Izindlela zokubona ezingaphansi kweshukela zisebenza indawo ngokuzimela kwe-primary visual cortex engaguquki",
       "Ukukhanya kuhamba ngesikhumba selilona",
       "Iziguli zimele umsindo we-photon",
       "Inkumbulo iphinda idale izibani"
     ],
-    "correctAnswer": "Izindlela zokubona ezingaphansi kweshukela (superior colliculus) zisebenza indawo ngokuzimela kwe-primary visual cortex (V1) engaguquki",
+    "correctAnswer": "Izindlela zokubona ezingaphansi kweshukela zisebenza indawo ngokuzimela kwe-primary visual cortex engaguquki",
     "explanation": "Ukuvuvukala kwe-V1 kushabalalisa ukuqaphela ukubona, kodwa izindlela zakudala ze-retinotectal zidlula i-V1 ziya ngqo ebuchosheni obuphakathi, okuvumela ukuhamba kwegazi okungaqondi."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "Ekuhlolweni kuka-John Archibald Wheeler kwe-Delayed-Choice, ukukhetha ukuthi ungalinganisa kanjani iphotoni njengamanje kubonakala kuthinta kanjani umlando wayo odlule eminyakeni eyizigidi eziyizinkulungwane ezimbili edlule?",
     "options": [
-      "Iphothoni ayitholi umlando ocacile odlule (indlela yamaza noma ye-pharticle) kuze kube ukukhethwa kokumiswa kokulinganisa okukhulu kokugcina",
+      "Iphothoni ayitholi umlando ocacile odlule kuze kube ukukhethwa kokumiswa kokulinganisa okukhulu kokugcina",
       "Iphothoni ihamba ibuye emuva ngesikhathi ngomzimba",
       "Iziboni zesikhathi esizayo zikhipha amaza e-tachyon",
       "Ama-lensi agcina ama-photoni ema-cavity amash kristalu"
     ],
-    "correctAnswer": "Iphothoni ayitholi umlando ocacile odlule (indlela yamaza noma ye-pharticle) kuze kube ukukhethwa kokumiswa kokulinganisa okukhulu kokugcina",
+    "correctAnswer": "Iphothoni ayitholi umlando ocacile odlule kuze kube ukukhethwa kokumiswa kokulinganisa okukhulu kokugcina",
     "explanation": "U-Wheeler wakhombisa ukuthi ama-photoni avela kuma-quasars akude agobelelwe yi-gravitational lensing ahlala esesimweni sokuhlanganiswa kwezindlela kuze kube yilapho isazi sezinkanyezi sikhetha ukuthi sifaka i-beam splitter namuhla."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Kungani ukumelana kwe-Hall ku-Quantum Hall Effect kulinganiswa ngokunembile kakhulu kwezibalo kuze kube sezikhuphukeni eziqondile ze-h / (n * e^2)?",
     "options": [
-      "Ama-topological invariants (amanani e-Chern) avikela iziteshi zokuhambisa eziseceleni kwe-chiral kukho konke ukungcola kanye nokungafaneleki komumo",
+      "Ama-topological invariants avikela iziteshi zokuhambisa eziseceleni kwe-chiral kukho konke ukungcola kanye nokungafaneleki komumo",
       "Amalabhorethri alungisa izinsiza kumakhalekhukhwini aqinile",
       "Ama-voltmeters ayazungeza izinombolo ngokuzenzakalelayo",
       "I-nitrojeni yamanzi eqandayo ipholisa amaphutha wesikhumba se-copper"
     ],
-    "correctAnswer": "Ama-topological invariants (amanani e-Chern) avikela iziteshi zokuhambisa eziseceleni kwe-chiral kukho konke ukungcola kanye nokungafaneleki komumo",
+    "correctAnswer": "Ama-topological invariants avikela iziteshi zokuhambisa eziseceleni kwe-chiral kukho konke ukungcola kanye nokungafaneleki komumo",
     "explanation": "UThouless, uKohmoto, uNightingale, no den Nijs (TKNN) bakhombise ukuthi ukuhamba kwe-Hall kuhlobene ngqo nenani lokuqala le-Chern, inani le-topological elingathintwa yizinguquko eziqhubekayo nokungabi nemephu."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Enkinga ye-Baryon Asymmetry, kungani umhlaba wethu wakhiwe cishe ngokuphelele yimatter kunokulingana phakathi kwesibindi nematter?",
     "options": [
-      "Izimo zikaSakharov: ukuphulwa kwe-CP, ukuphulwa kwesibalo se-baryon, nokuphuma ekuvumelaniseni okushisayo kwakuthanda kakhulu ukwanda okuncane kwematter (1 kwabangu-bili)",
+      "Izimo zikaSakharov: ukuphulwa kwe-CP, ukuphulwa kwesibalo se-baryon, nokuphuma ekuvumelaniseni okushisayo kwakuthanda kakhulu ukwanda okuncane kwematter",
       "I-Antimatter inomthwalo ophikisana nomthwalo wenhlangano futhi yawela",
       "I-Antimatter yanyamalala ngezingoga ezimnyama",
       "I-Antimatter ayizange ikhona"
     ],
-    "correctAnswer": "Izimo zikaSakharov: ukuphulwa kwe-CP, ukuphulwa kwesibalo se-baryon, nokuphuma ekuvumelaniseni okushisayo kwakuthanda kakhulu ukwanda okuncane kwematter (1 kwabangu-bili)",
+    "correctAnswer": "Izimo zikaSakharov: ukuphulwa kwe-CP, ukuphulwa kwesibalo se-baryon, nokuphuma ekuvumelaniseni okushisayo kwakuthanda kakhulu ukwanda okuncane kwematter",
     "explanation": "Ngesikhathi sokudala i-baryogenesis ekuqaleni, kuzo zonke izingxenye eziyi-1,000,000,000 ze-antimatter ezabhujiswa nematter, izingxenye eziyi-1,000,000,001 zematter zakhiwa, zishiya ngemuva i-matter esele eyakha izinkanyezi zethu."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Kungani i-relativistic beaming yenza i-jet yezinkanyezi ebheka ngqo eMhlabeni ibonakale ikhanya izikhathi ezingu-1,000 kune-jet efanayo ebheke kude?",
     "options": [
-      "Izinguquko zeLorentz zigxila ekukhipheni amafothoni zibe ikhona eliqinile elibheke phambili futhi zishintsha imvamisa zibe yibhulueru (ukukhuthazwa kweDoppler)",
+      "Izinguquko zeLorentz zigxila ekukhipheni amafothoni zibe ikhona eliqinile elibheke phambili futhi zishintsha imvamisa zibe yibhulueru",
       "I-jet esondelayo ishisa i-hydrogen ehlanzekile",
       "I-counter-jet lingena ema-nebula amnyama",
       "Amandla adonsela phansi akhuphula ikhoni esondela"
     ],
-    "correctAnswer": "Izinguquko zeLorentz zigxila ekukhipheni amafothoni zibe ikhona eliqinile elibheke phambili futhi zishintsha imvamisa zibe yibhulueru (ukukhuthazwa kweDoppler)",
+    "correctAnswer": "Izinguquko zeLorentz zigxila ekukhipheni amafothoni zibe ikhona eliqinile elibheke phambili futhi zishintsha imvamisa zibe yibhulueru",
     "explanation": "Ngenxa yokuphambuka kwe-relativistic kanye nokushintsha kwe-Doppler, ukuminyana kokukhanya okubhekiwe kukhula njenge S_obs = S_0 * delta^(3 + alpha), kukhuphula imisebe iye komubukeli kuyilapho kwehlisa i-jet ehambele kude."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Kungenzeka kanjani ukuthi amanzi ahlanzwe kakhulu angahlala esemanzini ngo -10°C noma -15°C ngaphandle kokubanda (Supercooling)?",
     "options": [
-      "Amanzi adinga iseli elincane lokuqala lokwenziwa kweqhwa (uthuli noma inhlokwana yeqhwa) ukuze kuqale ukuguquka kwe-lattice yeqhwa",
+      "Amanzi adinga iseli elincane lokuqala lokwenziwa kweqhwa ukuze kuqale ukuguquka kwe-lattice yeqhwa",
       "Amanzi ahlanzwe awanawo ama-athomu e-hydrogen",
       "Ubanda obukhulu buguqula amanzi abe amanzi asindayo",
       "Amanzi ahlanzekile anendawo epholile engu-zero"
     ],
-    "correctAnswer": "Amanzi adinga iseli elincane lokuqala lokwenziwa kweqhwa (uthuli noma inhlokwana yeqhwa) ukuze kuqale ukuguquka kwe-lattice yeqhwa",
+    "correctAnswer": "Amanzi adinga iseli elincane lokuqala lokwenziwa kweqhwa ukuze kuqale ukuguquka kwe-lattice yeqhwa",
     "explanation": "Ukuqandeka kungukuguquka kwesigaba sokuqala okudinga ububanzi obubalulekile beseli lokuqala ukuze kudlule izigwebo zamandla ebusweni. Ngaphandle kokungcola, ukuqalwa okulinganayo kwenzeka kuphela ngaphansi kuka -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "I-thermocouple ikhiqiza kanjani i-voltage kagesi lapho izintambo zensimbi ezimbili ezingafani zixhunywe ndawonye futhi izixhumi zazo zigcinwa ezingeni lokushisa elihlukile (Umphumela we-Seebeck)?",
     "options": [
-      "Abaphakeli bamandla (ama-electron noma izimbobo) basakazwa ukusuka ku-junction eshisayo besiya ku-junction ebanda, bedala umehluko wesikh potential we-thermoelectric",
+      "Abaphakeli bamandla basakazwa ukusuka ku-junction eshisayo besiya ku-junction ebanda, bedala umehluko wesikh potential we-thermoelectric",
       "Ukushisa kushisa insimbi yobhedu kube i-asidi yebhethri",
       "Insimbi ebandayo ikhiqiza ukumelana okungashintshi",
       "Ukwandiswa kokushisa kucindezela ama-elekthroni"
     ],
-    "correctAnswer": "Abaphakeli bamandla (ama-electron noma izimbobo) basakazwa ukusuka ku-junction eshisayo besiya ku-junction ebanda, bedala umehluko wesikh potential we-thermoelectric",
+    "correctAnswer": "Abaphakeli bamandla basakazwa ukusuka ku-junction eshisayo besiya ku-junction ebanda, bedala umehluko wesikh potential we-thermoelectric",
     "explanation": "UThomas Johann Seebeck wathola ukuthi umehluko wokushisa nabla T ushukumisa ukuminyanisa kwezithwali zokushisa, ukudala insimu kagesi E = -S * nabla T, lapho u-S uyisici seSeebeck sezinto."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Kungani i-superconductor eshisayo ephakeme ebekwe ngaphezu kwe-magnet yaphakade ingamkhiphi nje, kodwa ihlale imisiwe ngokuzinza emoyeni kunoma yiluphi uhlangothi (Flux Pinning)?",
     "options": [
-      "Imigqa yensimu kagesi idlula ngeziteshi ezincane ezinemibimbi (vortices) kuma-Type-II superconductors, ibopha imigqa yensimu kagesi endaweni yayo",
+      "Imigqa yensimu kagesi idlula ngeziteshi ezincane ezinemibimbi kuma-Type-II superconductors, ibopha imigqa yensimu kagesi endaweni yayo",
       "Ishaja kagesi yasimama inamachibi e-magnet",
       "I-nitrogen ebanda idala izinkomishi zokudonsa",
       "Amandla adonsela phansi akhanseliwe yi-vacuum"
     ],
-    "correctAnswer": "Imigqa yensimu kagesi idlula ngeziteshi ezincane ezinemibimbi (vortices) kuma-Type-II superconductors, ibopha imigqa yensimu kagesi endaweni yayo",
+    "correctAnswer": "Imigqa yensimu kagesi idlula ngeziteshi ezincane ezinemibimbi kuma-Type-II superconductors, ibopha imigqa yensimu kagesi endaweni yayo",
     "explanation": "Kuma-Type-II superconductors phakathi kwe-H_c1 ne-H_c2, umugqa wensimu kagesi ungena njenge-Abrikosov vortices emayunithi. Ukungcola kwezinto kubopha lezi zikhungo zevortex, kuqinisa ukuhlukaniswa kwe-spatial okuqinile."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Kungani umjovo wamanzi wakhe i-pearl ecishe ibe yindilinga egcwele esikhwameni se-lotus bese ukhwehlela phansi uthathe yonke uthuli (Umphumela we-Lotus)?",
     "options": [
-      "Amapapilla amancane kakhulu esikhumbeni agqoke i-wax engamanzi athwebula izikhala zomoya ngaphansi komjovo (isimo sokuthambisa i-Cassie-Baxter)",
+      "Amapapilla amancane kakhulu esikhumbeni agqoke i-wax engamanzi athwebula izikhala zomoya ngaphansi komjovo",
       "Amaqabunga e-lotus akhipha i-Teflon emanzini",
       "Iqabunga liyashukumisa ngamazinga aphezulu omsindo",
       "Amanzi aphendula ngokwemvelo namaprotheni eqabunga"
     ],
-    "correctAnswer": "Amapapilla amancane kakhulu esikhumbeni agqoke i-wax engamanzi athwebula izikhala zomoya ngaphansi komjovo (isimo sokuthambisa i-Cassie-Baxter)",
+    "correctAnswer": "Amapapilla amancane kakhulu esikhumbeni agqoke i-wax engamanzi athwebula izikhala zomoya ngaphansi komjovo",
     "explanation": "Uhlaka olubekwe ngendlela ye-micro- ne-nano lubamba amabhakede omoya ngaphansi kwamanzi (isimo se-Cassie-Baxter). Amakona oxhumano adlula ku-160 degrees, okuvumela imijovo eshukumayo ukuba iqoqe uthuli ngokunamathela ebusweni."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Kungani ihluma elibekwe phezulu kwesiqongo esingu-2 millimeter se-silica Aerogel lingashi ngokuphelele futhi lihlale lihle ngesikhathi i-blowtorch engu-1,000°C ishisa ngqo ngaphansi kwalo?",
     "options": [
-      "Isakhiwo se-silica esinamagobolondo ema-nano e-Aerogel siqukethe umoya angu-99.8%, sibamba igesi ezikolweni ezincane kune-mean free path yamangqamuzana omoya (Umphumela ka-Knudsen)",
+      "Isakhiwo se-silica esinamagobolondo ema-nano e-Aerogel siqukethe umoya angu-99.8%, sibamba igesi ezikolweni ezincane kune-mean free path yamangqamuzana omoya",
       "I-Aerogel ibonisa ukushisa njengekhilimu lesiliva",
       "I-gel ifaka ama-thermal photons ngokusebenzisa i-photosynthesis",
       "Ukushisa kwe-blowtorch kuguqulwa kube ugesi"
     ],
-    "correctAnswer": "Isakhiwo se-silica esinamagobolondo ema-nano e-Aerogel siqukethe umoya angu-99.8%, sibamba igesi ezikolweni ezincane kune-mean free path yamangqamuzana omoya (Umphumela ka-Knudsen)",
+    "correctAnswer": "Isakhiwo se-silica esinamagobolondo ema-nano e-Aerogel siqukethe umoya angu-99.8%, sibamba igesi ezikolweni ezincane kune-mean free path yamangqamuzana omoya",
     "explanation": "Ngosayizi wezenkowa (~20 nm) abancane kune-mean free path yamangqamuzana omoya (~70 nm), amangqamuzana egetsi awakwazi ukungqubuzana ukuhambisa amandla we-kinetic. Xubene nenethiwekhi ye-silica ecikizayo, ukufudumala okwedlulele kungu ~0.015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Kungenzeka kanjani ukuthi izinto zokufakelwa zokukhanya ze-Metamaterials zigobe ukukhanya ngendlela ephelele 'engeyiyo', kuvumele izembozo zokungabonakali ezibhekwa ngokwesayensi?",
     "options": [
-      "Zine-permittivity kagesi engemihle (epsilon) kanye ne-permeability kagesi engamamagnezi (mu) ngasikhathi sinye, zikhiqiza inkomba yokuphambuka engemihle",
+      "Zine-permittivity kagesi engemihle kanye ne-permeability kagesi engamamagnezi ngasikhathi sinye, zikhiqiza inkomba yokuphambuka engemihle",
       "Zisebenzisa izibuko ezincane ezinkulungwaneni eziveza ukukhanya kwe-laser",
       "Zimunca ukukhanya bese ziphinde zithumele imisebe yomsakazo",
       "Zishisa umoya ukudala imifanekiso engokoqobo"
     ],
-    "correctAnswer": "Zine-permittivity kagesi engemihle (epsilon) kanye ne-permeability kagesi engamamagnezi (mu) ngasikhathi sinye, zikhiqiza inkomba yokuphambuka engemihle",
+    "correctAnswer": "Zine-permittivity kagesi engemihle kanye ne-permeability kagesi engamamagnezi ngasikhathi sinye, zikhiqiza inkomba yokuphambuka engemihle",
     "explanation": "UVictor Veselago wabikezela ukuthi izinto ezinenkomba engemihle (NIMs) ziphinde umthetho kaSnell: ukukhanya kugoba ohlangothini olufanayo lwenormal uma kudluliswe. Ama-resonator wesigaba se-split-ring angaphansi kwesilinganiso samaza aqondisa ama-wavefronts ngokuthambile ezungeze izinto."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Kungani ukudlula komthunzi wokukhanya okuhlangene ngokumugqa kwezwe ngokusebenzisa ingilazi efakwe ensimini yamandla kazibuthe eqinile kuvula indawo yokuhlukanisa umbala wokukhanya (Umphumela kaFaraday)?",
     "options": [
-      "Insimu kazibuthe ihlukanisa amazinga wamandla ama-athomu (umphumela weZeeman), okubangela ukuthi ukukhanya okuhlangene okuphambili nangakwesokudla kuhambe ngamazinga ahlukene wesigaba",
+      "Insimu kazibuthe ihlukanisa amazinga wamandla ama-athomu, okubangela ukuthi ukukhanya okuhlangene okuphambili nangakwesokudla kuhambe ngamazinga ahlukene wesigaba",
       "Insimu kazibuthe iyagoba ngempela ingilazi",
       "Ukukhanya kuba nokuhamba kukagesi",
       "Amafoton ahlangana nama-ion kazibuthe"
     ],
-    "correctAnswer": "Insimu kazibuthe ihlukanisa amazinga wamandla ama-athomu (umphumela weZeeman), okubangela ukuthi ukukhanya okuhlangene okuphambili nangakwesokudla kuhambe ngamazinga ahlukene wesigaba",
+    "correctAnswer": "Insimu kazibuthe ihlukanisa amazinga wamandla ama-athomu, okubangela ukuthi ukukhanya okuhlangene okuphambili nangakwesokudla kuhambe ngamazinga ahlukene wesigaba",
     "explanation": "UMichael Faraday wathola i-magneto-optics: insimu kazibuthe ehambisanayo B idala ukuhlukaniswa okungokwesiyingi emigqeni yesikwele. I-engeli yokujikisa yi theta = V * B * L, lapho u-V engumlinganiso kaVerdet."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Kungani imikroskopu enama-optics eglasi evamile ifinyelela emkhawulweni oyisisekelo, ongadluleki wokulungiswa cishe ku-200 nanometers (Umkhawulo Wokuhlambalaza ka-Abbe)?",
     "options": [
-      "Ukuphambuka: ama-wave okuhlaza adlula ngaphesheya kwe-aperture encane asabalale, enza ama-Airydisk ahlangana ngokuxubile uma eduze kuno lambda / (2 * NA)",
+      "Ukuphambuka: ama-wave okuhlaza adlula ngaphesheya kwe-aperture encane asabalale, enza ama-Airydisk ahlangana ngokuxubile uma eduze kuno lambda /",
       "Amalensi eglasi anyibilika ngaphansi kwemalambu yemikroskopu",
       "Amashidi emikroskopu ayashukuma ngenxa komsindo wasekamagumbini",
       "I-retina yomuntu ayinazo izinti eziwanele"
     ],
-    "correctAnswer": "Ukuphambuka: ama-wave okuhlaza adlula ngaphesheya kwe-aperture encane asabalale, enza ama-Airydisk ahlangana ngokuxubile uma eduze kuno lambda / (2 * NA)",
+    "correctAnswer": "Ukuphambuka: ama-wave okuhlaza adlula ngaphesheya kwe-aperture encane asabalale, enza ama-Airydisk ahlangana ngokuxubile uma eduze kuno lambda /",
     "explanation": "U-Ernst Abbe wafakazela ukuthi ukuphambuka kwamagagasi kubeka ibanga elincane elingaxazululeki d = lambda / (2 * n * sin alpha). Izici ezincane kunengxenye yesigaba sokukhanya okubonakalayo azikwazi ukuhlukaniswa kusetshenziswa ama-optics angaphandle."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Kungani iwashi le-atomic kumasathelayithi e-GPS lishukuma cishe imizuzwana engu-38 ngosuku uma liqhathaniswa namawashi angaphezulu komhlaba uma lingalungiswa?",
     "options": [
-      "I-Special Relativity icindezela amawashi esathelayithi ngo-7 microseconds (isivinini), kanti i-General Relativity iyawasheshisa ngo-45 microseconds (umthwalo wempi onzima kancane)",
+      "I-Special Relativity icindezela amawashi esathelayithi ngo-7 microseconds, kanti i-General Relativity iyawasheshisa ngo-45 microseconds",
       "Umoya welanga ufaka amandla emijikelezweni yesathelayithi",
       "Izikhala zezindiza ziphela ibhethri likagesi",
       "Ama-ray omsakazo adida izibalo ze-cesium"
     ],
-    "correctAnswer": "I-Special Relativity icindezela amawashi esathelayithi ngo-7 microseconds (isivinini), kanti i-General Relativity iyawasheshisa ngo-45 microseconds (umthwalo wempi onzima kancane)",
+    "correctAnswer": "I-Special Relativity icindezela amawashi esathelayithi ngo-7 microseconds, kanti i-General Relativity iyawasheshisa ngo-45 microseconds",
     "explanation": "Ukwehla kwesikhathi kwe-kinematic kunciphisa iwashi elihambayo: -7 microseconds/ngosuku. Ukushintsha kombala we-gravitational kukhuphula iwashi eliphakeme: +45 microseconds/ngosuku. Ukuhamba okuhlangene kungu +38 microseconds/ngosuku, okubangela amaphutha okuzulazula angama-11 km ngosuku uma kungenandaba."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Ingakwazi kanjani 'ikhonkrithi ezelapheka yona' ukuvala ngokuzimela izicucu zalo zangaphakathi lapho amanzi emvula engena emqeleni wezindlu?",
     "options": [
-      "Amaspore agqunyiweyo ebhaktheriya (Bacillus pseudofirmus) adla izakhamzimba nomoya-mpilo ukuveza itshe eliqinile le-calcium carbonate",
+      "Amaspore agqunyiweyo ebhaktheriya adla izakhamzimba nomoya-mpilo ukuveza itshe eliqinile le-calcium carbonate",
       "I-Khonkrithi iqukethe iglue yamanzi encane kakhulu",
       "I-Steel rebar inyibilika ukuhlanganisa izicucu",
       "Amanzi emvula akhuphula isementi yekhonkrithi"
     ],
-    "correctAnswer": "Amaspore agqunyiweyo ebhaktheriya (Bacillus pseudofirmus) adla izakhamzimba nomoya-mpilo ukuveza itshe eliqinile le-calcium carbonate",
+    "correctAnswer": "Amaspore agqunyiweyo ebhaktheriya adla izakhamzimba nomoya-mpilo ukuveza itshe eliqinile le-calcium carbonate",
     "explanation": "U-Henk Jonkers waxuba amaspore ebhaktheriya avikela i-alkali ne-calcium lactate kukhonkrithi. Amanzi angenayo evusa ibhaktheriya, ekhipha itshe le-limestone (CaCO3) elivalela izicucu ezingafinyelela ku-0.8 mm ububanzi."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Kungani i-Angle kaBrewster isetshenziswa kumalaza egasi anamandla kakhulu ukuze kutholwe ukudluliswa kokukhanya okuphelele (100%) ngokusebenzisa amawindi empahla ngaphandle kokulahlekelwa ukubonakaliswa?",
     "options": [
-      "Ukhanyiso oluqondiswe ngokulandelana neplanethi yokufika (p-polarized) alunabo ubuyekezwa ku-Angle kaBrewster, luthumela okuphelele (100%) endaweni",
+      "Ukhanyiso oluqondiswe ngokulandelana neplanethi yokufika alunabo ubuyekezwa ku-Angle kaBrewster, luthumela okuphelele endaweni",
       "Ingilazi ye-laser ifakwe uwoyela ongabonakali",
       "Ku-Angle kaBrewster ukukhanya kuyashesha kuze kube unomphela",
       "Izibuko zifaka imisebe eguquliwe"
     ],
-    "correctAnswer": "Ukhanyiso oluqondiswe ngokulandelana neplanethi yokufika (p-polarized) alunabo ubuyekezwa ku-Angle kaBrewster, luthumela okuphelele (100%) endaweni",
+    "correctAnswer": "Ukhanyiso oluqondiswe ngokulandelana neplanethi yokufika alunabo ubuyekezwa ku-Angle kaBrewster, luthumela okuphelele endaweni",
     "explanation": "Ku-theta_B = arctan(n2/n1), imisebe ebonakaliswayo neguquliwe ime ngaphezulu (amadegree angu-90). Ama-dipole kagesi akhuphuka ebusweni angeke akwazi ukukhanya ngokuhamba kwawo, okuholela ekubuyekezweni okungaphansi (zero reflection)."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Kungani u-Alan Turing efakazele ukuthi akunakwenzeka ngokwezibalo ukubhala uhlelo lwekhompyutha oluyinhloko olungakwazi ukunquma ukuthi yiluphi uhlelo nganoma yisiphi isikhathi luzophela noma luzoqhubeka unomphela (Inkinga Yokuma)?",
     "options": [
-      "Ukuphikisana okusho ngokwakho: ukufaka uhlelo oluphikisiwe kulo uqobo kudala iphutha lengqondo elingagwemeki (i-diagonalization)",
+      "Ukuphikisana okusho ngokwakho: ukufaka uhlelo oluphikisiwe kulo uqobo kudala iphutha lengqondo elingagwemeki",
       "Izichibi zememori yekhompyutha ziyashisa kakhulu",
       "Abahlanganisi abakwazi ukufunda imijikelezo ye-while",
       "Imishini ka-Turing ayinayo ijubane lekhalenda elanele"
     ],
-    "correctAnswer": "Ukuphikisana okusho ngokwakho: ukufaka uhlelo oluphikisiwe kulo uqobo kudala iphutha lengqondo elingagwemeki (i-diagonalization)",
+    "correctAnswer": "Ukuphikisana okusho ngokwakho: ukufaka uhlelo oluphikisiwe kulo uqobo kudala iphutha lengqondo elingagwemeki",
     "explanation": "UTuring wasebenzisa i-diagonalization ka-Cantor: cabanga uhlelo H(P, i) oluthatha isinqumo sokuma. Yakha uhlelo D oluma uma u-H uthi luhamba, futhi luhambe uma u-H uthi luma. Ukuqhuba u-D(D) kukhiqiza ukuphikisana okuqondile."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Esayensini yekhompyutha engqondweni, iyiphi imibuzo eyinhloko ephakanyiswa inkinga ye-Millennium Prize enenani elingamamilionu edola ethi 'P versus NP'?",
     "options": [
-      "Ingabe zonke izinkinga zekhompyutha lapho isixazululo esiphakanyisiwe singaqinisekiswa ngokushesha (ngesikhathi sepolynomial) zingaxazululwa ngokushesha futhi",
+      "Ingabe zonke izinkinga zekhompyutha lapho isixazululo esiphakanyisiwe singaqinisekiswa ngokushesha zingaxazululwa ngokushesha futhi",
       "Ingabe amakhompyutha angacabanga njengabantu",
       "Ingabe amakhompyutha e-quantum angaphula ingilazi",
       "Ingabe izivinini ze-inthanethi zingadlula ukukhanya"
     ],
-    "correctAnswer": "Ingabe zonke izinkinga zekhompyutha lapho isixazululo esiphakanyisiwe singaqinisekiswa ngokushesha (ngesikhathi sepolynomial) zingaxazululwa ngokushesha futhi",
+    "correctAnswer": "Ingabe zonke izinkinga zekhompyutha lapho isixazululo esiphakanyisiwe singaqinisekiswa ngokushesha zingaxazululwa ngokushesha futhi",
     "explanation": "I-P iwuhlobo lwezinkinga ezingaxazululwa ngesikhathi sepolynomial; i-NP iwuhlobo lwezinkinga ezingaqinisekiswa ngesikhathi sepolynomial. Uma P = NP, khona-ke ukuthola umbhontshisi engqondweni yezembe kube lula ngokwekhompyutha njengokumazi umbhontshisi uma sewutholakele."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Ebumqondweni bomcabango ka-Frank Jackson othi 'Igumbi likaMary', yisiphi isifundo sezifilosofi esivela lapho uMary—onguchwepheshe we-neuroscience owaziyo yonke imininingwane ngokombono wobomvu ephuma ekamelweni elimnyama nelimhlophe—aphuma ngaphandle futhi abone imbali ebomvu?",
     "options": [
-      "Uzuza ulwazi olungokungokwemvelo (qualia), okubonisa ukuthi i-physicalism ayikwazi ukuchaza ngokuphelele ulwazi lokuzibona",
+      "Uzuza ulwazi olungokungokwemvelo, okubonisa ukuthi i-physicalism ayikwazi ukuchaza ngokuphelele ulwazi lokuzibona",
       "Uthola ukuthi izimbali zenziwe ngophawu",
       "Amehlo akhe ayakhala ngenxa yokukhanya kwelanga",
       "Uqaphela ukuthi ubomvu uyisimanga somsindo"
     ],
-    "correctAnswer": "Uzuza ulwazi olungokungokwemvelo (qualia), okubonisa ukuthi i-physicalism ayikwazi ukuchaza ngokuphelele ulwazi lokuzibona",
+    "correctAnswer": "Uzuza ulwazi olungokungokwemvelo, okubonisa ukuthi i-physicalism ayikwazi ukuchaza ngokuphelele ulwazi lokuzibona",
     "explanation": "I-Knowledge Argument ifakazela ukuthi naphezu kokwazi yonke imininingwane emayelana nomzimba (amalingeza, ukuqhuma kwemizwa yomzimba), ukubona okubomvu kunikeza uMary ulwazi olusha lokuhlangenwe nakho 'ukuthi yini okufana nokuyibona' okubomvu (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Kungani iphuzu elidumile likaBertrand Russell mayelana 'nesethi yonkana yezinhlelo ezingazifaki zona ngokwazo' laqula izisekelo zefomula yesethi?",
     "options": [
-      "Uma isethi ingeyayo, iphula incazelo yayo; uma ingeyayo, kufanele ibe yayo ngokwayo (R ku-R <=> R akukona ku-R)",
+      "Uma isethi ingeyayo, iphula incazelo yayo; uma ingeyayo, kufanele ibe yayo ngokwayo",
       "Izinhlelo zisisinda kakhulu ezibalo",
       "Amapensela kaCantor aphukile ngesikhathi sokubala",
       "Zero ayikwazi ukuba inombolo evunyelwe yezibalo"
     ],
-    "correctAnswer": "Uma isethi ingeyayo, iphula incazelo yayo; uma ingeyayo, kufanele ibe yayo ngokwayo (R ku-R <=> R akukona ku-R)",
+    "correctAnswer": "Uma isethi ingeyayo, iphula incazelo yayo; uma ingeyayo, kufanele ibe yayo ngokwayo",
     "explanation": "Ifomula yesethi elula ivumela ukuqonda okungenamkhawulo {x : P(x)}. Iphuzu likaRussell libonise ukuthi ukuqonda okulula kuholela ekuphikisaneni okungabulala, okwenza kudingeke ifomula yezinhlelo zeZermelo-Fraenkel enezigaba zezinhlobo."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "U-Rolf Landauer wasabela kanjani iphazili elibonakala lingafaniyo le-thermodynamic lika-Demon ka-Maxwell (Isimiso sikaLandauer)?",
     "options": [
-      "Ukusula noma ukusetha kabusha i-bit eyodwa yolwazi lwemvelo kwimemori yekhompyutha kukhipha okuncane okungu k_B * T * ln(2) okushisayo endaweni ezungezile",
+      "Ukusula noma ukusetha kabusha i-bit eyodwa yolwazi lwemvelo kwimemori yekhompyutha kukhipha okuncane okungu k_B * T * ln okushisayo endaweni ezungezile",
       "IDemon ifa ngenxa yokulamba",
       "Iminyango ye-trap iyabanda ngenxa yokumelana nomoya",
       "Amamolekyuli aphethe amaphasiwedi kagesi"
     ],
-    "correctAnswer": "Ukusula noma ukusetha kabusha i-bit eyodwa yolwazi lwemvelo kwimemori yekhompyutha kukhipha okuncane okungu k_B * T * ln(2) okushisayo endaweni ezungezile",
+    "correctAnswer": "Ukusula noma ukusetha kabusha i-bit eyodwa yolwazi lwemvelo kwimemori yekhompyutha kukhipha okuncane okungu k_B * T * ln okushisayo endaweni ezungezile",
     "explanation": "Ukwazi kuyinto yemvelo. Nakuba uDemon engakwazi ukuhlela amamolekyuli ngaphandle komsebenzi, ukusula imemori yakhe yangaphakathi yokuthi yimaphi amamolekyuli aphume kwandisa i-entropy yemvelo, kugcina ngokugcwele UMthetho Wesibili."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Kungani i-Fitch's Paradox of Knowability ifakazela ngokwengqondo ukuthi uma zonke izimanga zingaba khona ukwaziwa, khona-ke zonke izimanga kufanele sezivele zaziwa njengamanje?",
     "options": [
-      "Ukucabanga ukuthi khona iqiniso elingaziwa (p futhi hhayi-Kp) kuholela ekuphikisaneni ngokwengqondo lapho kusetshenziswa i-knowability operator",
+      "Ukucabanga ukuthi khona iqiniso elingaziwa kuholela ekuphikisaneni ngokwengqondo lapho kusetshenziswa i-knowability operator",
       "Ulwazi lomuntu lugcinwa kumakhompyutha e-quantum",
       "Izincwadi ziqukethe wonke amaqiniso omhlaba wonke",
       "Ubuchopho abunakucubungula izitatimende ezingamanga"
     ],
-    "correctAnswer": "Ukucabanga ukuthi khona iqiniso elingaziwa (p futhi hhayi-Kp) kuholela ekuphikisaneni ngokwengqondo lapho kusetshenziswa i-knowability operator",
+    "correctAnswer": "Ukucabanga ukuthi khona iqiniso elingaziwa kuholela ekuphikisaneni ngokwengqondo lapho kusetshenziswa i-knowability operator",
     "explanation": "UFrederic Fitch ubonise ukuthi uma 'kubo bonke p: p -> Poss(Kp)', khona-ke ukufaka iqiniso elingaziwa 'p futhi hhayi-Kp' kuvelisa isiphetho esingenakwenzeka sokuthi umuntu angakwazi kokubili p nokuthi akwazi p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Kungani I-Curry's Paradox ivumela umuntu ukufakazela ngokwengqondo noma iyiphi into engenangqondo (efana nokuthi 'Inyanga yenziwe ushizi oluhlaza') ngokusebenzisa ukuzibhekisa ngokwakho ngaphandle kwanoma iyiphi inkohliso?",
     "options": [
-      "Umyalezo ozibhekisela wona uqobo ('Uma lesi sihloko siyiqiniso, khona-ke X iyiqiniso') uzivuma ngokwakhe ngokudonswa kwemvelo",
+      "Umyalezo ozibhekisela wona uqobo uzivuma ngokwakhe ngokudonswa kwemvelo",
       "Imisho mayelana noshizi idlula imithetho yolimi",
       "Inyanga ibonisa ukukhanya okuphuzi",
       "Amaphutha aguquka abe amaqiniso ebusika"
     ],
-    "correctAnswer": "Umyalezo ozibhekisela wona uqobo ('Uma lesi sihloko siyiqiniso, khona-ke X iyiqiniso') uzivuma ngokwakhe ngokudonswa kwemvelo",
+    "correctAnswer": "Umyalezo ozibhekisela wona uqobo uzivuma ngokwakhe ngokudonswa kwemvelo",
     "explanation": "U-Haskell Curry wakhombisa ukuthi ukuchaza umusho C = 'C -> B' kuvumela ukuthola u-B ngokusebenzisa ifakazela lezimo kanye ne-modus ponens ngaphandle kokusebenzisa nhlobo inkohliso yezengqondo (~), okukhombisa iziphazamiso engqondweni engaziwa."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Ngokuka-Peter Ward no-Donald Brownlee ku-'Rare Earth Hypothesis', kungani ukuphila kwesilwane esiyinkimbinkimbi naphakathi kwamangqamuzana kungaba yinto encane kakhulu eMilky Way galaxy?",
     "options": [
-      "Ngenkathi ukuphila okulula kwamagciwane kungaba kuvame, ukuphila okuyinkimbinkimbi kudinga uchungechunge olucophelela lwemicimbi ye-astrophysical ne-geo (ukuhamba kwephakethe lomhlaba, inyanga enkulu, isivikelo esivela kuJupiter)",
+      "Ngenkathi ukuphila okulula kwamagciwane kungaba kuvame, ukuphila okuyinkimbinkimbi kudinga uchungechunge olucophelela lwemicimbi ye-astrophysical ne-geo",
       "Igalaksi yethu ishisa kakhulu ukwamukela i-DNA",
       "Izimfihlo zangaphandle kosomabhizinisi zihlala kuwo wonke amaplanethi",
       "Izinkanyezi zikhipha izinto eziyingozi ezibizwa ngokuthi yi-antimatter"
     ],
-    "correctAnswer": "Ngenkathi ukuphila okulula kwamagciwane kungaba kuvame, ukuphila okuyinkimbinkimbi kudinga uchungechunge olucophelela lwemicimbi ye-astrophysical ne-geo (ukuhamba kwephakethe lomhlaba, inyanga enkulu, isivikelo esivela kuJupiter)",
+    "correctAnswer": "Ngenkathi ukuphila okulula kwamagciwane kungaba kuvame, ukuphila okuyinkimbinkimbi kudinga uchungechunge olucophelela lwemicimbi ye-astrophysical ne-geo",
     "explanation": "Le hypothesis ithi ukuphila okuyikhono kudinga iGalactic Habitable Zone encane, inyanga ezinzile yokugcina ukushintsha kwe-axial, ukuhamba kwephakethe lomhlaba ukuze kushintshe i-carbon, kanye nesikhulu segesi efana noJupiter ukuvimbela ukuthintana kwe-comet."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Esikalini sika-Nikolai Kardashev sezimphakathi zasemkhathini, yini ehlukile phakathi komphakathi we-Type II kanye no-Type I?",
     "options": [
-      "Umphakathi we-Type II usebenzisa wonke amandla akhiqizwa yinkanyezi yabo (10^26 Watts), kanti i-Type I isebenzisa kuphela amandla avelayo eplanethi yabo.",
+      "Umphakathi we-Type II usebenzisa wonke amandla akhiqizwa yinkanyezi yabo, kanti i-Type I isebenzisa kuphela amandla avelayo eplanethi yabo.",
       "Abantu be-Type II bahlala phansi komhlaba.",
       "Abantu be-Type II banezinsika ezimbili.",
       "Abantu be-Type II basebenzisa amakhowe esikhundleni sikawoyela."
     ],
-    "correctAnswer": "Umphakathi we-Type II usebenzisa wonke amandla akhiqizwa yinkanyezi yabo (10^26 Watts), kanti i-Type I isebenzisa kuphela amandla avelayo eplanethi yabo.",
+    "correctAnswer": "Umphakathi we-Type II usebenzisa wonke amandla akhiqizwa yinkanyezi yabo, kanti i-Type I isebenzisa kuphela amandla avelayo eplanethi yabo.",
     "explanation": "Kardashev wahlela izimphakathi ngokusetshenziswa kwamandla: I-Type I isebenzisa wonke amandla eplanethi (~10^16 W), I-Type II ithatha wonke ukukhanya kwenkanyezi yayo (~10^26 W nge-Dyson spheres), kanti I-Type III ithatha yonke igalaksi (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Kwezemvelo zokuhamba ngesikhathi, umthetho we-Novikov Self-Consistency uqeda kanjani i-Grandfather Paradox ngaphandle kokudala izikhathi ezihambisanayo eziningi?",
     "options": [
-      "Zonke izindaba ezizimele ngokwazo ezingenawo umehluko wokungqubuzana ngokwengqondo zingenzeka ngokomzimba ezindaweni ezivaliwe zesikhathi (amathuba okungqubuzana aphakanyisiwe ngokungapheli).",
+      "Zonke izindaba ezizimele ngokwazo ezingenawo umehluko wokungqubuzana ngokwengqondo zingenzeka ngokomzimba ezindaweni ezivaliwe zesikhathi.",
       "Izimoto zesikhathi ziyaphela uphethiloli lwe-chroniton.",
       "Ogogo baba abangenakudutshulwa esikhathini esedlule.",
       "Abahambi besikhathi bayalahlekelwa izinkumbulo zabo."
     ],
-    "correctAnswer": "Zonke izindaba ezizimele ngokwazo ezingenawo umehluko wokungqubuzana ngokwengqondo zingenzeka ngokomzimba ezindaweni ezivaliwe zesikhathi (amathuba okungqubuzana aphakanyisiwe ngokungapheli).",
+    "correctAnswer": "Zonke izindaba ezizimele ngokwazo ezingenawo umehluko wokungqubuzana ngokwengqondo zingenzeka ngokomzimba ezindaweni ezivaliwe zesikhathi.",
     "explanation": "U-Igor Novikov uphakamise ukuthi imithetho yemvelo yasendaweni isebenza emhlabeni wonke ezindaweni ezivaliwe zesikhathi. Noma yisiphi isenzo somhambeli wesikhathi kumele sesivele siyingxenye ehlanganisiwe, engaphikisi umlando wesikhathi esidlule."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Kungani i-photon ye-gamma enomfutho omkhulu inganyamalala ngokuphelele bese iveza ama-electron kanye ne-positron eduze kwesibindi se-athomu (Ukukhiqizwa Kwezibhamu)?",
     "options": [
-      "Ukulingana kobukhulu namandla kuka-Einstein (E = mc^2) kuvumela amandla e-photon adlula 1.022 MeV ukuba aguqulwe abe ubukhulu be-particle endaweni ye-Coulomb",
+      "Ukulingana kobukhulu namandla kuka-Einstein kuvumela amandla e-photon adlula 1.022 MeV ukuba aguqulwe abe ubukhulu be-particle endaweni ye-Coulomb",
       "Ama-photons ahlukaniswa yingxenye ngamandla",
       "Izibindi ze-athomu zisebenza njengemifektri yama-particle",
       "Ama-gamma rays aqukethe ama-electron aboshiwe"
     ],
-    "correctAnswer": "Ukulingana kobukhulu namandla kuka-Einstein (E = mc^2) kuvumela amandla e-photon adlula 1.022 MeV ukuba aguqulwe abe ubukhulu be-particle endaweni ye-Coulomb",
+    "correctAnswer": "Ukulingana kobukhulu namandla kuka-Einstein kuvumela amandla e-photon adlula 1.022 MeV ukuba aguqulwe abe ubukhulu be-particle endaweni ye-Coulomb",
     "explanation": "I-equation ka-Dirac imisa ukuthi i-photon enomandla E >= 2 * m_e * c^2 (1.022 MeV) ingaguquka ibe yi-electron kanye ne-positron. Isibindi esibukeli simunca i-momentum ephindayo ukuze kuhlangatshezwane nemithetho yokugcina izinto."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Esikhathini sefiziksi yezinkanyezi eceleni, yini i-'Kugelblitz'?",
     "options": [
-      "Umbhobho omnyama owakhiwe ngokuphelele ngenxa yokugqokwa okukhulu kokukhanya okuqondiswe kahle kwesibani somsebenzi kagesi (ukukhanya) kunokwakheka kwesibindi",
+      "Umbhobho omnyama owakhiwe ngokuphelele ngenxa yokugqokwa okukhulu kokukhanya okuqondiswe kahle kwesibani somsebenzi kagesi kunokwakheka kwesibindi",
       "Umlilo kagesi obandisiwe ku-helium yomile",
       "Isihlangu se-plasma esisetshenziswa izikebhe zasemanzini",
       "I-asteroid eyakhiwe ngama-uranium"
     ],
-    "correctAnswer": "Umbhobho omnyama owakhiwe ngokuphelele ngenxa yokugqokwa okukhulu kokukhanya okuqondiswe kahle kwesibani somsebenzi kagesi (ukukhanya) kunokwakheka kwesibindi",
+    "correctAnswer": "Umbhobho omnyama owakhiwe ngokuphelele ngenxa yokugqokwa okukhulu kokukhanya okuqondiswe kahle kwesibani somsebenzi kagesi kunokwakheka kwesibindi",
     "explanation": "Ku-General Relativity, amandla aguqula isikhala nesikhathi nge-stress-energy tensor T_munu. Ukuqondisa ukukhanya okwanele endaweni encane kubamba ukukhanya ngaphakathi kwe-radius yayo yobumnyama be-Schwarzschild, kwakha i-Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Kungani i-injini yesibhakela eshisa ikhona ikhiqiza amandla e-kinetic amaningi kakhulu uma ishiswa ku-periapsis (ukusondela okuseduze kakhulu nokushesha okuphezulu kwe-orbital) kunaku-apoapsis (Umphumela ka-Oberth)?",
     "options": [
-      "Amandla e-kinetic atholwayo akhula ngokushesha kwenqwaba yesithuthi: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+      "Amandla e-kinetic atholwayo akhula ngokushesha kwenqwaba yesithuthi: Delta KE = m * v * Delta v + 0.5 * m *^2",
       "I-periapsis ayinawo ukumelana komoya emkhathini",
       "Umhlaba uqina njengomlilo wesikhukhula",
       "Izikhulu zesibhakela zikhula ngamandla aphezulu"
     ],
-    "correctAnswer": "Amandla e-kinetic atholwayo akhula ngokushesha kwenqwaba yesithuthi: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+    "correctAnswer": "Amandla e-kinetic atholwayo akhula ngokushesha kwenqwaba yesithuthi: Delta KE = m * v * Delta v + 0.5 * m *^2",
     "explanation": "UHermann Oberth wathola ukuthi ngenxa yokuthi amandla e-kinetic ahlobene no-v^2, ukuhlanganisa i-Delta v ngesivinini esiphezulu v kuguqula amandla okuphakela amakhemikhali ube amandla e-kinetic wesithuthi ngokuphumelelayo kakhulu."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Kungani ama-ion thrusters endaweni ejulile yesikhala ehambisa amandla aphansi alingana nobunzima beshidi lephepha, kodwa agqula amasathelayithi aye eplanethini ekude ngokushesha kunamakhabhu amakhemikhali?",
     "options": [
-      "Ama-ion thrusters afinyelela i-impulse ekhethekile ephakeme kakhulu kanye nezivinini zokukhishwa (30 kuya ku-50 km/s), esebenza ngokuqhubekayo iminyaka eminingi.",
+      "Ama-ion thrusters afinyelela i-impulse ekhethekile ephakeme kakhulu kanye nezivinini zokukhishwa, esebenza ngokuqhubekayo iminyaka eminingi.",
       "Amakhabhu amakhemikhali awavumelekile esikhaleni esijulile.",
       "Onjiniyela be-ion basebenzisa amashidi elanga ukubonakalisa ukukhanya kwelanga.",
       "Isikhulu sesikhalane siyanyibilikisa igesi ye-xenon."
     ],
-    "correctAnswer": "Ama-ion thrusters afinyelela i-impulse ekhethekile ephakeme kakhulu kanye nezivinini zokukhishwa (30 kuya ku-50 km/s), esebenza ngokuqhubekayo iminyaka eminingi.",
+    "correctAnswer": "Ama-ion thrusters afinyelela i-impulse ekhethekile ephakeme kakhulu kanye nezivinini zokukhishwa, esebenza ngokuqhubekayo iminyaka eminingi.",
     "explanation": "Nakuba amandla F = m_dot * v_e emancane ngenxa yokugeleza okuncane kwesisindo m_dot, isivinini sokukhishwa v_e siphakeme kakhulu kunokushiswa kwamakhemikhali. Ukushaya isikhathi eside cishe amahora angu-10,000 kuhlanganisa i-Delta v enkulu kakhulu."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Indlela i-Solar Sail engakwazi ngayo ukuqhuba isikhala semkhathi ngaphandle kokuthwala inyunyana eyodwa kawoyela ephakathi kwekhondi?",
     "options": [
-      "Ukubonakaliswa kwamaphoton kudlulisa kabili amandla awo (p = 2E/c) esikhangweni esibonakalayo ngegesi yokukhanya",
+      "Ukubonakaliswa kwamaphoton kudlulisa kabili amandla awo esikhangweni esibonakalayo ngegesi yokukhanya",
       "Umoya welanga uphakamisa isikhala njengomoya wolwandle ophakamisa isikhala",
       "Isikhala sikhiqiza izikhungu zikagesi",
       "Ukukhanya kwelanga kugcwalisa amabhethri elanga ukuqhuba izifeni"
     ],
-    "correctAnswer": "Ukubonakaliswa kwamaphoton kudlulisa kabili amandla awo (p = 2E/c) esikhangweni esibonakalayo ngegesi yokukhanya",
+    "correctAnswer": "Ukubonakaliswa kwamaphoton kudlulisa kabili amandla awo esikhangweni esibonakalayo ngegesi yokukhanya",
     "explanation": "Amaphoton aphethe amandla p = E/c. Isibuko esibuyisela ngokugcwele amaphoton sibuyisela amandla, sinikezela amandla Delta p = 2 * E / c. Umfutho oqhubekayo wokukhanya (~9 micro-Newtons/m^2 eduze kwePlanethi) usheshisa isikhala esisemkhathini ngokuqhubekayo."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Kanjani i-Optogenetics eshintsha umqondo ivumela ososayensi bobuchopho ukuthi bavule futhi bavale izinkumbulo nezindlela ezenzakalayo ezithile besebenzisa ama-pulse okuluhlaza okwesibhakabhaka e-laser?",
     "options": [
-      "Iziteshi ze-ion ezicubungula ukukhanya ezibizwa ngokuthi i-opsin yamagciwane (i-Channelrhodopsin-2) zifakwa ngokwezakhi zofuzo kuzicubu ezithile ezinezintambo, okubenza bacishe uma kukhanya okwesibhakabhaka",
+      "Iziteshi ze-ion ezicubungula ukukhanya ezibizwa ngokuthi i-opsin yamagciwane zifakwa ngokwezakhi zofuzo kuzicubu ezithile ezinezintambo, okubenza bacishe uma kukhanya okwesibhakabhaka",
       "Ukukhanya kushisa izinkumbulo ezimbi ngokushisa",
       "Ama-laser aluhlaza ashisa ama-neurons ukuvusa ama-neurotransmitters",
       "Amafothoni ayashesha izicubu zegazi emithanjeni yobuchopho"
     ],
-    "correctAnswer": "Iziteshi ze-ion ezicubungula ukukhanya ezibizwa ngokuthi i-opsin yamagciwane (i-Channelrhodopsin-2) zifakwa ngokwezakhi zofuzo kuzicubu ezithile ezinezintambo, okubenza bacishe uma kukhanya okwesibhakabhaka",
+    "correctAnswer": "Iziteshi ze-ion ezicubungula ukukhanya ezibizwa ngokuthi i-opsin yamagciwane zifakwa ngokwezakhi zofuzo kuzicubu ezithile ezinezintambo, okubenza bacishe uma kukhanya okwesibhakabhaka",
     "explanation": "U-Ed Boyden no-Karl Deisseroth banethule ama-gene e-ChR2 ngezakhi zofuzo ezithathelwayo. Ukukhanya okuluhlaza okwesibhakabhaka (470 nm) kuvula isiteshi se-ion se-opsin, kushayela ukungena kwe-Na+ okusheshayo okujwayele ukufinyelela ukudlidliza kweseli somzimba esihlosiwe phakathi kwamamilisekhondi."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "I-Tardigrades encane kakhulu (Amabhande Amanzi) ingaphila kanjani ngaphandle kwamanzi ngokuphelele, ekungeneni komoya wangaphandle, nasekutholeni ukushiswa okungaphezu kwesikhathi esiningi kwabantu (i-Cryptobiosis)?",
     "options": [
-      "Bathatha indawo yamanzi emzimbeni ngamaprotheni akhethekile avikela i-glass (TDPs), bangena esimweni esibanjelwe njenge-vitrified",
+      "Bathatha indawo yamanzi emzimbeni ngamaprotheni akhethekile avikela i-glass, bangena esimweni esibanjelwe njenge-vitrified",
       "Bakhula amaski esisindo esinzima se-titanium",
       "Bahlukanisa babe izithombo eziphindwe kabili",
       "Bamunca imisebe yangaphandle njengesidlo"
     ],
-    "correctAnswer": "Bathatha indawo yamanzi emzimbeni ngamaprotheni akhethekile avikela i-glass (TDPs), bangena esimweni esibanjelwe njenge-vitrified",
+    "correctAnswer": "Bathatha indawo yamanzi emzimbeni ngamaprotheni akhethekile avikela i-glass, bangena esimweni esibanjelwe njenge-vitrified",
     "explanation": "Ama-Tardigrades aveza ama-protein angahlelekile e-tardigrade (TDPs) kanye ne-trehalose. Ukoma ku-vitrifies ingaphakathi leseli labo libe iglasi yebhayoloji, kubophe ama-macromolecule futhi kumisa ukusebenza kwesimiso (isimo se-tun) unomphela."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Kungani izintwala ezinkulu ezingaphansi kolwandle ezihlala emigodini ye-hydrothermal ejulile ku-2,500 metres zikhula kahle ebumnyameni obuphelele ngaphandle kwanoma yiluphi ukhanyiso lwelanga?",
     "options": [
-      "Amabhaktheriya e-chemotrophic asebenzisanayo aguqula i-hydrogen sulfide eyingozi evela emgodini wevolokano ukuze akhe izakhamzimba eziphilayo (iChemosynthesis)",
+      "Amabhaktheriya e-chemotrophic asebenzisanayo aguqula i-hydrogen sulfide eyingozi evela emgodini wevolokano ukuze akhe izakhamzimba eziphilayo",
       "Izintwala zidla izindlovu ezifa ezwehlela phansi kuphela",
       "Imigodi yevolokano ikhipha ukukhanya kwe-ultraviolet ukuze kube nokufotoynthesis",
       "Izintwala zamukela amandla ashisayo e-magma ngegills"
     ],
-    "correctAnswer": "Amabhaktheriya e-chemotrophic asebenzisanayo aguqula i-hydrogen sulfide eyingozi evela emgodini wevolokano ukuze akhe izakhamzimba eziphilayo (iChemosynthesis)",
+    "correctAnswer": "Amabhaktheriya e-chemotrophic asebenzisanayo aguqula i-hydrogen sulfide eyingozi evela emgodini wevolokano ukuze akhe izakhamzimba eziphilayo",
     "explanation": "IRiftia pachyptila ayinazo izinhlelo zokugaya ukudla. Ibanikeza amabhaktheriya ayizigidigidi endaweni ye-trophosome agxotha i-carbon engenzi lutho nge-oxidation ye-sulfide: H2S + 2O2 -> SO4^2- + 2H+ + amandla, okugcina izinhlelo zemvelo zizimele emandleni elanga."
   },
   {
@@ -12835,12 +12835,12 @@
     "difficulty": "tricky",
     "question": "Kungani umuntu oneziteshi zangaphakathi zomphimbo ezilimele ezindlebeni ezibangelwa iziteshi eziyindilinga ezibhekelelwa umuzwa, ehlangabezana nokujikeleza okukhulu kwegumbi njalo lapho eguqa ikhanda (BPPV)?",
     "options": [
-      "Amaqhwa e-calcium carbonate (otoconia) ahlukanisiwe ahamba ngaphakathi emafutheni eziteshi eziyindilinga, adonsa izicubu zomsebenzi wokuzwa ngendlela engafanele ngenxa yomhlaba.",
+      "Amaqhwa e-calcium carbonate ahlukanisiwe ahamba ngaphakathi emafutheni eziteshi eziyindilinga, adonsa izicubu zomsebenzi wokuzwa ngendlela engafanele ngenxa yomhlaba.",
       "Isikhumba sendlebe sithola imihuzuko emincane.",
       "Imithambo yokuzwa ilahlekelwa yonke imisebe kagesi.",
       "Umhuzuko wendlebe uvimba ukugeleza kwegazi okuya ebuchosheni."
     ],
-    "correctAnswer": "Amaqhwa e-calcium carbonate (otoconia) ahlukanisiwe ahamba ngaphakathi emafutheni eziteshi eziyindilinga, adonsa izicubu zomsebenzi wokuzwa ngendlela engafanele ngenxa yomhlaba.",
+    "correctAnswer": "Amaqhwa e-calcium carbonate ahlukanisiwe ahamba ngaphakathi emafutheni eziteshi eziyindilinga, adonsa izicubu zomsebenzi wokuzwa ngendlela engafanele ngenxa yomhlaba.",
     "explanation": "Ku-Benign Paroxysmal Positional Vertigo, ama-otoconia ahlukanisiwe ahlala esiteshini sangemuva esiyindilinga semisebenzi. Ukuqagela ikhanda kubangela ukudonswa komhlaba emanzini e-endolymph, ukujikeleza kwe-cupula, nokuzwa okunenkohliso kwe-nystagmus."
   },
   {

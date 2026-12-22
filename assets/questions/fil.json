@@ -485,12 +485,12 @@
     "difficulty": "easy",
     "question": "Ano ang madaling mahuli sa isang araw ng taglamig, ngunit hindi kailanman mababato gamit ang iyong mga kamay?",
     "options": [
-      "Sipon (A cold)",
+      "Sipon",
       "Snowball",
       "Baseball",
       "Frisbee"
     ],
-    "correctAnswer": "Sipon (A cold)",
+    "correctAnswer": "Sipon",
     "explanation": "Nahuhuli mo ang respiratory cold virus, ngunit hindi mo ito maaaring ihagis gamit ang pisikal na paraan."
   },
   {
@@ -511,12 +511,12 @@
     "difficulty": "easy",
     "question": "Ano ang napaka- marupok na ang simpleng boses ng pangalan nito ay agad na bumabali?",
     "options": [
-      "Katahimikan (Silence)",
-      "Bula (A bubble)",
-      "Pinong kristal (Fine crystal)",
+      "Katahimikan",
+      "Bula",
+      "Pinong kristal",
       "Isang sanga"
     ],
-    "correctAnswer": "Katahimikan (Silence)",
+    "correctAnswer": "Katahimikan",
     "explanation": "Ang pagbigkas ng anumang tunog ay nakakapagpahina ng tahimik na katahimikan."
   },
   {
@@ -2149,12 +2149,12 @@
     "difficulty": "easy",
     "question": "Bakit hindi nakikita ng ating mga mata ang malalayong bituin sa kalangitan sa kalagitnaan ng maliwanag na araw?",
     "options": [
-      "Ang pagkalat ng liwanag ng Araw sa atmospera (Rayleigh scattering) ay mas malakas kaysa sa mahina nilang liwanag",
+      "Ang pagkalat ng liwanag ng Araw sa atmospera ay mas malakas kaysa sa mahina nilang liwanag",
       "Ang mga bituin ay lumulubog sa ibaba ng abot-tanaw",
       "Ang mga bituin ay nawawala tuwing araw",
       "Sinusunog sila ng Araw"
     ],
-    "correctAnswer": "Ang pagkalat ng liwanag ng Araw sa atmospera (Rayleigh scattering) ay mas malakas kaysa sa mahina nilang liwanag",
+    "correctAnswer": "Ang pagkalat ng liwanag ng Araw sa atmospera ay mas malakas kaysa sa mahina nilang liwanag",
     "explanation": "Ang maliwanag na asul na liwanag ng kalangitan sa araw ay napakalakas kumpara sa liwanag ng mga bituin."
   },
   {
@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Paano nakatayo nang patayo sa mga hulihan nitong mga paa ang isang nakahingalong pulang kangaroo nang hindi natatumba paharap?",
     "options": [
-      "Ginagamit ang makapal at makapangyarihang buntot bilang matatag na pangatlong paa ng suporta (isang tripod na posisyon)",
+      "Ginagamit ang makapal at makapangyarihang buntot bilang matatag na pangatlong paa ng suporta",
       "Ipinipit ang mga tuhod gamit ang mga pin",
       "Hinuhukay ang mga kuko sa lupa",
       "Sumasandal sa mga puno ng eucalyptus"
     ],
-    "correctAnswer": "Ginagamit ang makapal at makapangyarihang buntot bilang matatag na pangatlong paa ng suporta (isang tripod na posisyon)",
+    "correctAnswer": "Ginagamit ang makapal at makapangyarihang buntot bilang matatag na pangatlong paa ng suporta",
     "explanation": "Tinutulungan ng makapal na makapangyarihang buntot ang malaking timbang ng katawan, na lumilikha ng tatlong-puntong tripod na base ng suporta."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Anong natatanging hugis ng anatomiya ang mayroon ang mga pulang selula ng dugo ng dromedary camel upang tiisin ang matinding dehydration?",
     "options": [
-      "Hugis obalo (elliptical) na dumadaloy nang madali sa makapal at malapot na dehyrated na dugo",
+      "Hugis obalo na dumadaloy nang madali sa makapal at malapot na dehyrated na dugo",
       "Hugis parisukat",
       "Hugis bituin",
       "Hugis hollow ring"
     ],
-    "correctAnswer": "Hugis obalo (elliptical) na dumadaloy nang madali sa makapal at malapot na dehyrated na dugo",
+    "correctAnswer": "Hugis obalo na dumadaloy nang madali sa makapal at malapot na dehyrated na dugo",
     "explanation": "Ang mga elliptic erythrocytes ay nakaposisyon ayon sa daloy ng microvascular na dugo, na lumalaban sa osmotic swelling kapag uminom ang camel ng 30 galon ng tubig."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Anong pinakamataas na tuloy-tuloy na bilis sa pagtakbo sa lupa ang maabot ng isang ligaw na ostrich sa Africa sa mga damuhan ng savanna?",
     "options": [
-      "Hanggang 43 milya kada oras (70 km/h)",
+      "Hanggang 43 milya kada oras",
       "Mga 15 milya kada oras",
       "Higit sa 90 milya kada oras",
       "Mga 25 milya kada oras"
     ],
-    "correctAnswer": "Hanggang 43 milya kada oras (70 km/h)",
+    "correctAnswer": "Hanggang 43 milya kada oras",
     "explanation": "Ang elastikong tendon na bouncy at mahahabang lapad ng hakbang na 15 talampakan ang dahilan kung bakit ang ostrich ang pinakamabilis na hayop na may dalawang paa sa mundo."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Mayroon kang 7-minutong orasan na may buhangin at 4-minutong orasan na may buhangin. Paano mo susukatin nang eksakto ang 9 na minuto para magluto ng isang delicacy?",
     "options": [
-      "Simulan ang pareho; kapag natapos ang 4-minuto, baligtarin ito; kapag natapos ang 7-minuto (1 minuto na lang ang natitira sa 4-minuto), baligtarin ang 7-minuto; kapag natapos ang 4-minuto (8 minuto), baligtarin ang 7-minuto upang umabot sa 9.",
+      "Simulan ang pareho; kapag natapos ang 4-minuto, baligtarin ito; kapag natapos ang 7-minuto, baligtarin ang 7-minuto; kapag natapos ang 4-minuto, baligtarin ang 7-minuto upang umabot sa 9.",
       "Patakbuhin ang 7-minuto ng dalawang beses.",
       "Hulaan ang gitna ng 7-minuto.",
       "Patakbuhin ang 4-minuto ng dalawang beses."
     ],
-    "correctAnswer": "Simulan ang pareho; kapag natapos ang 4-minuto, baligtarin ito; kapag natapos ang 7-minuto (1 minuto na lang ang natitira sa 4-minuto), baligtarin ang 7-minuto; kapag natapos ang 4-minuto (8 minuto), baligtarin ang 7-minuto upang umabot sa 9.",
+    "correctAnswer": "Simulan ang pareho; kapag natapos ang 4-minuto, baligtarin ito; kapag natapos ang 7-minuto, baligtarin ang 7-minuto; kapag natapos ang 4-minuto, baligtarin ang 7-minuto upang umabot sa 9.",
     "explanation": "Ang staggered na agos ng buhangin ay nag-iisa ng mga minutong increment upang bumuo ng kabuuang 9 na minuto."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Apat na manlalakbay ang kailangang tumawid sa isang makitid na tulay na lubid sa gabi gamit ang 1 sulo na umiilaw ng 17 minuto. Ang bilis nila ay 1, 2, 5, at 10 minuto. Pinakamataas na dalawa ang maaaring lumipat nang magkasama. Paano makakatawid ang apat sa loob ng 17 minuto?",
     "options": [
-      "1 at 2 ang tumawid (2 min), 1 ang bumalik (3 min), 5 at 10 ang tumawid (13 min), 2 ang bumalik (15 min), 1 at 2 ang tumawid (17 min)",
+      "1 at 2 ang tumawid, 1 ang bumalik, 5 at 10 ang tumawid, 2 ang bumalik, 1 at 2 ang tumawid",
       "Ginagabayan ni 1 ang bawat isa sa paglipat nang paisa-isa",
       "Ang pinakamabilis ang tumatawid dala-dala ang iba",
       "Tumatawid sila nang walang sulo"
     ],
-    "correctAnswer": "1 at 2 ang tumawid (2 min), 1 ang bumalik (3 min), 5 at 10 ang tumawid (13 min), 2 ang bumalik (15 min), 1 at 2 ang tumawid (17 min)",
+    "correctAnswer": "1 at 2 ang tumawid, 1 ang bumalik, 5 at 10 ang tumawid, 2 ang bumalik, 1 at 2 ang tumawid",
     "explanation": "Ang pagpangkat ng dalawang pinakamabagal na manlalakbay (5 at 10) nang magkasama ay nakakaiwas sa pag-aaksaya ng mabilis na pagbalik sa sulo."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "Sa isang koridor ng paaralan na may 100 nakasarang locker, dumadaan ang 100 estudyante. Binuksan ni Estudyante 1 ang lahat. Sinara ni Estudyante 2 ang bawat pangalawa. Binago ni Estudyante 3 ang bawat pangatlo, hanggang sa Estudyante 100. Aling mga locker ang nanatiling bukas?",
     "options": [
-      "Tanging ang mga locker na may perpektong parisukat na numero (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Tanging ang mga locker na may perpektong parisukat na numero",
       "Lahat ng locker na may prime na numero",
       "Lahat ng locker na may even na numero",
       "Lahat ng locker na may odd na numero"
     ],
-    "correctAnswer": "Tanging ang mga locker na may perpektong parisukat na numero (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Tanging ang mga locker na may perpektong parisukat na numero",
     "explanation": "Tanging ang mga perpektong parisukat ang may ganap na kakaibang bilang ng mga factor; ang lahat ng iba pang numero ay may mga pares ng factor na nagreresulta sa pagsasara."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Sa isang stage ng telebisyon, pinili mo ang Door 1 sa 3. Binuksan ng host ang Door 3, na nagpapakita ng isang kambing, at inaalok kang lumipat sa Door 2. Ano ang nagbibigay sa iyo ng pinakamataas na matematikal na posibilidad na manalo ng sports car?",
     "options": [
-      "Lumipat sa Door 2 (2/3 tsansa na manalo)",
-      "Manatili sa Door 1 (2/3 tsansa)",
+      "Lumipat sa Door 2",
+      "Manatili sa Door 1",
       "Ito ay mahigpit na 50/50, walang kaibahan",
       "Magbato ng barya"
     ],
-    "correctAnswer": "Lumipat sa Door 2 (2/3 tsansa na manalo)",
+    "correctAnswer": "Lumipat sa Door 2",
     "explanation": "Ang iyong unang pagpili ay may 1/3 tsansa; ang hindi pa nabubuksanang natitirang pinto ay namamana ang buong 2/3 probabilidad ng iba pang dalawang pintuan."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Isang saksi ang nagsasabing habang naghuhugas ng pinggan sa kusina, tiningnan niya ang salamin sa dingding at nakita ang suspek na sinaksak ang biktima sa katabing kainan. Paano pinabulaanan siya ng imbestigador?",
     "options": [
-      "Ang batas ng repleksyon (ang anggulo ng pagdating ay katumbas ng anggulo ng pag-reflect) ay nagpapatunay na ang katingad ng kainan ay nasa labas ng linya ng paningin",
+      "Ang batas ng repleksyon ay nagpapatunay na ang katingad ng kainan ay nasa labas ng linya ng paningin",
       "Marumi ang salamin",
       "Hindi makareplek ang mga salamin ng krimen",
       "Madilim ang kusina"
     ],
-    "correctAnswer": "Ang batas ng repleksyon (ang anggulo ng pagdating ay katumbas ng anggulo ng pag-reflect) ay nagpapatunay na ang katingad ng kainan ay nasa labas ng linya ng paningin",
+    "correctAnswer": "Ang batas ng repleksyon ay nagpapatunay na ang katingad ng kainan ay nasa labas ng linya ng paningin",
     "explanation": "Ang geometric optics ay nag-uutos na ang anggulo ng pagdating at ang nag-reflect ay dapat tumutugma sa mata ng tagamasid upang maipakita ang target na lugar."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Isinusuri ng isang forensic coroner ang sugat na dulot ng putok ng baril na napapalibutan ng makapal na bilog na marka ng pulbura at hindi nasunog na butil ng pulbura na nakatatak sa dermis. Ano ang pinatutunayan nito tungkol sa distansya ng pagpapaputok?",
     "options": [
-      "Ang baril ay pinaputok sa malapitang distansya (karaniwan sa loob ng isa hanggang tatlong talampakan mula sa target)",
+      "Ang baril ay pinaputok sa malapitang distansya",
       "Ang putok ay nagmula sa malayong sniper rifle",
       "Ang sandata ay pinaputok sa isang vacuum",
       "Ang bala ay walang pulbura"
     ],
-    "correctAnswer": "Ang baril ay pinaputok sa malapitang distansya (karaniwan sa loob ng isa hanggang tatlong talampakan mula sa target)",
+    "correctAnswer": "Ang baril ay pinaputok sa malapitang distansya",
     "explanation": "Ang nasusunog na piraso ng pulbura at volatilized na tingga ay naglalakbay lamang ng ilang talampakan bago mawala sa karaniwang hangin."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Bakit ang malinaw na tatsulok na salamin na prisma ay hinahati ang sinag ng puting sikat ng araw sa isang spectrum ng kulay ng bahaghari?",
     "options": [
-      "Ang iba't ibang haba ng alon ng liwanag ay nababaluktot sa iba't ibang anggulo dahil sa kromatikong dispersyon (ang asul ay mas nababaluktot kaysa pula)",
+      "Ang iba't ibang haba ng alon ng liwanag ay nababaluktot sa iba't ibang anggulo dahil sa kromatikong dispersyon",
       "Ang prisma ay may kulay na bahaghari",
       "Pinapainit ng puting liwanag ang salamin",
       "Inaabalik ng mga prisma ang liwanag sa mga bilog"
     ],
-    "correctAnswer": "Ang iba't ibang haba ng alon ng liwanag ay nababaluktot sa iba't ibang anggulo dahil sa kromatikong dispersyon (ang asul ay mas nababaluktot kaysa pula)",
+    "correctAnswer": "Ang iba't ibang haba ng alon ng liwanag ay nababaluktot sa iba't ibang anggulo dahil sa kromatikong dispersyon",
     "explanation": "Ang indeks ng refraksyon ng salamin ay nag-iiba nang salungat sa haba ng alon; ang maiikling asul na alon ay bumabagal at mas matalas na nagrerefract kaysa sa pulang alon."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Bakit umaasa ang mga komersyal na barko sa dagat sa umiikot na mga gyrocompass kaysa sa tradisyunal na mga magnetic compass?",
     "options": [
-      "Ang isang motorisadong umiikot na gyroscope ay naaayon sa heograpikong aksis ng pag-ikot ng Daigdig (tunay na hilaga), hindi naapektuhan ng mga magnetic field ng hull",
+      "Ang isang motorisadong umiikot na gyroscope ay naaayon sa heograpikong aksis ng pag-ikot ng Daigdig, hindi naapektuhan ng mga magnetic field ng hull",
       "Gumagana ang mga gyrocompass kahit walang kuryente",
       "Ang mga magnetic compass ay natitigil sa tubig-alat",
       "Ang mga gyrocompass ay lumulutang sa tubig"
     ],
-    "correctAnswer": "Ang isang motorisadong umiikot na gyroscope ay naaayon sa heograpikong aksis ng pag-ikot ng Daigdig (tunay na hilaga), hindi naapektuhan ng mga magnetic field ng hull",
+    "correctAnswer": "Ang isang motorisadong umiikot na gyroscope ay naaayon sa heograpikong aksis ng pag-ikot ng Daigdig, hindi naapektuhan ng mga magnetic field ng hull",
     "explanation": "Ang precession na dulot ng pang-araw-araw na aksis ng pag-ikot ng Daigdig ay pumipilit sa spin axis ng pendular na gyroscope na maging matatag sa linya ng heograpikong totoong meridiyano."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Bago opisyal na sinuri at nasukat ang Mount Everest ng Great Trigonometrical Survey noong 1856, ano ang pinakamataas na bundok sa Mundo?",
     "options": [
-      "Mount Everest (ito ay isa pa ring pisikal na pinakamataas na bundok, kahit bago pa matuklasan ng tao)",
+      "Mount Everest",
       "Mount Kilimanjaro",
       "K2",
       "Mount Blanc"
     ],
-    "correctAnswer": "Mount Everest (ito ay isa pa ring pisikal na pinakamataas na bundok, kahit bago pa matuklasan ng tao)",
+    "correctAnswer": "Mount Everest",
     "explanation": "Ang geolohikal na pisikal na taas ay umiiral nang hiwalay sa pagkilala o pagsukat ng tao sa kartograpiya."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Isang suspek na madalas maglakbay sa iba't ibang bansa ay nagsabing natutulog siya sa kanyang apartment sa London noong 3:00 AM lokal na oras. Anong nakita sa kanyang mekanikal na relo sa pulso ang nagpapakita na kakalapag lang niya mula Tokyo?",
     "options": [
-      "Ang kanyang relo sa pulso ay itinakda nang eksaktong siyam na oras na mas maaga, na tumutugma sa lokal na oras ng araw sa Tokyo (12:00 PM)",
+      "Ang kanyang relo sa pulso ay itinakda nang eksaktong siyam na oras na mas maaga, na tumutugma sa lokal na oras ng araw sa Tokyo",
       "Sira ang kanyang relo",
       "Gawa ang relo sa Switzerland",
       "Basa ang strap"
     ],
-    "correctAnswer": "Ang kanyang relo sa pulso ay itinakda nang eksaktong siyam na oras na mas maaga, na tumutugma sa lokal na oras ng araw sa Tokyo (12:00 PM)",
+    "correctAnswer": "Ang kanyang relo sa pulso ay itinakda nang eksaktong siyam na oras na mas maaga, na tumutugma sa lokal na oras ng araw sa Tokyo",
     "explanation": "Madalas panatilihin ng mga manlalakbay ang oras ng pinanggalingang time zone sa analog na relo, na isinasalamin ang mga kamakailang biyahe sa ibang kontinente."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "Sa isang bulwagan ng paaralan na may 100 saradong locker, dumadaan ang 100 estudyante. Binuksan ni Estudyante 1 ang lahat. Sinara ni Estudyante 2 ang bawat pangalawa. Binago ni Estudyante 3 ang bawat pangatlo, hanggang sa Estudyante 100. Aling mga locker ang mananatiling bukas?",
     "options": [
-      "Tanging ang mga locker na may perpektong parisukat na numero (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Tanging ang mga locker na may perpektong parisukat na numero",
       "Lahat ng locker na may prime na numero",
       "Lahat ng locker na may even na numero",
       "Lahat ng locker na may odd na numero"
     ],
-    "correctAnswer": "Tanging ang mga locker na may perpektong parisukat na numero (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Tanging ang mga locker na may perpektong parisukat na numero",
     "explanation": "Tanging ang mga perpektong parisukat ang may ganap na bilang ng mga salik; ang lahat ng ibang numero ay may mga pares ng salik na nagreresulta sa pagiging sarado."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "Sa isang game show, pinili mo ang Pinto 1 mula sa 3. Binuksan ng host ang Pinto 3, na nagpapakita ng isang kambing, at inalok ka ng Pinto 2. Ano ang nagbibigay sa iyo ng pinakamataas na matematikal na posibilidad na manalo ng kotse?",
     "options": [
-      "Lumipat sa Pinto 2 (2/3 na tsansa na manalo)",
-      "Manatili sa Pinto 1 (2/3 na tsansa)",
+      "Lumipat sa Pinto 2",
+      "Manatili sa Pinto 1",
       "Ito ay tiyak na 50/50, walang kaibahan",
       "Pumalo ng barya"
     ],
-    "correctAnswer": "Lumipat sa Pinto 2 (2/3 na tsansa na manalo)",
+    "correctAnswer": "Lumipat sa Pinto 2",
     "explanation": "Ang iyong orihinal na pagpili ay may 1/3 na tsansa; ang natitirang nakasarang pinto ay nagmamana ng buong 2/3 na probabilidad ng iba pang dalawang pinto."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Ang isang baseball bat at bola ay nagkakahalaga ng $1.10 sa kabuuan. Ang bat ay $1.00 na mas mahal kaysa sa bola. Magkano ang halaga ng bola?",
     "options": [
-      "$0.05 (5 sentimo)",
-      "$0.10 (10 sentimo)",
-      "$0.01 (1 sentimo)",
-      "$0.50 (50 sentimo)"
+      "$0.05",
+      "$0.10",
+      "$0.01",
+      "$0.50"
     ],
-    "correctAnswer": "$0.05 (5 sentimo)",
+    "correctAnswer": "$0.05",
     "explanation": "Bat + Bola = 1.10; Bat = Bola + 1.00; kaya 2*Bola + 1.00 = 1.10, kaya ang Bola = $0.05 at Bat = $1.05."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Ang isang doktor ay binigyan ka ng tatlong gamot na tableta at inutusan kang uminom ng isang tableta bawat 30 minuto. Gaano katagal tatagal ang mga tableta?",
     "options": [
-      "60 minuto (1 oras)",
+      "60 minuto",
       "90 minuto",
       "30 minuto",
       "120 minuto"
     ],
-    "correctAnswer": "60 minuto (1 oras)",
+    "correctAnswer": "60 minuto",
     "explanation": "Iginulo mo ang tableta 1 sa minuto 0, tableta 2 sa minuto 30, at tableta 3 sa minuto 60; ang kabuuang oras na lumipas ay 60 minuto."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Paano makapaghahati ng patas ang dalawang magkapatid ng isang cake na may frosting upang walang isa man sa kanila ang maniwala na mas malaki ang nakuha ng isa?",
     "options": [
-      "Isang kapatid ang hahati ng cake sa dalawang piraso, at ang isa pang kapatid ang pipili ng kanilang piraso muna ('Ako ang hahati, ikaw ang pipili')",
+      "Isang kapatid ang hahati ng cake sa dalawang piraso, at ang isa pang kapatid ang pipili ng kanilang piraso muna",
       "Timbangin ang bawat piraso sa timbangan ng koreo",
       "Hayaan ang magulang ang humati habang nakapiring ang mata",
       "Kainin ang buong cake nang magkasama"
     ],
-    "correctAnswer": "Isang kapatid ang hahati ng cake sa dalawang piraso, at ang isa pang kapatid ang pipili ng kanilang piraso muna ('Ako ang hahati, ikaw ang pipili')",
+    "correctAnswer": "Isang kapatid ang hahati ng cake sa dalawang piraso, at ang isa pang kapatid ang pipili ng kanilang piraso muna",
     "explanation": "Ang naghati ay may motibasyon na gawing kasing-pareho ng maaari ang dalawang kalahati, habang ang pumipili ay tinitiyak ang kanilang nais na piraso."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Sa Russian roulette gamit ang 6-chamber revolver na may 2 magkatabing bala, hinila ng player 1 ang trigger sa isang bakanteng chamber. Dapat bang paikutin ni player 2 ang cylinder o hilahin agad ang trigger?",
     "options": [
-      "Hilain agad ang trigger nang hindi iniikot (1/4 tsansa ng pagputok kumpara sa 2/6 = 1/3 kung iikot)",
+      "Hilain agad ang trigger nang hindi iniikot",
       "Paikutin ang cylinder upang pag-ibahin ang mga chamber",
       "Walang pinagkaiba sa matematika",
       "Tanggalin ang mga bala"
     ],
-    "correctAnswer": "Hilain agad ang trigger nang hindi iniikot (1/4 tsansa ng pagputok kumpara sa 2/6 = 1/3 kung iikot)",
+    "correctAnswer": "Hilain agad ang trigger nang hindi iniikot",
     "explanation": "Apat na bakanteng chamber ang natitira sa sunod-sunod; sa 4 na chamber na sumusunod sa bakante, isa lamang ang humahantong sa bala (25% kumpara sa 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Bakit nagiging malabo at bahagyang solid ang dalisay na langis ng oliba kapag inilagay sa karaniwang refrigerator sa bahay?",
     "options": [
-      "Ang mga monounsaturated fatty acids na may mas mataas na melting point ay nagkikristal sa temperatura ng refrigerator (mga 4°C)",
+      "Ang mga monounsaturated fatty acids na may mas mataas na melting point ay nagkikristal sa temperatura ng refrigerator",
       "Ang tubig sa langis ay nagyeyelo at nagiging frost",
       "Ang malamig na hangin ay nag-oksida ng mga triglycerides",
       "Ang mga protina ay namumuo dahil sa aksyon ng bakterya"
     ],
-    "correctAnswer": "Ang mga monounsaturated fatty acids na may mas mataas na melting point ay nagkikristal sa temperatura ng refrigerator (mga 4°C)",
+    "correctAnswer": "Ang mga monounsaturated fatty acids na may mas mataas na melting point ay nagkikristal sa temperatura ng refrigerator",
     "explanation": "Ang oleic acid at triacylglycerols ay may freezing point sa pagitan ng 0°C at 5°C, na nagiging sanhi ng kanilang pagtigas nang hindi nasisira ang langis."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Bakit may mga front crumple zones ang mga modernong sasakyan na madaling mabuo sa panahon ng matinding banggaan?",
     "options": [
-      "Ang pagpapahaba ng tagal ng epekto ng banggaan ay nagpapababa ng pinakamataas na puwersa ng pagbagal na naipapasa sa mga pasahero (F = dp/dt)",
+      "Ang pagpapahaba ng tagal ng epekto ng banggaan ay nagpapababa ng pinakamataas na puwersa ng pagbagal na naipapasa sa mga pasahero",
       "Para gawing mas mura ang paggawa ng mga sasakyan",
       "Para maiwasang lumipad ang mga parte ng makina",
       "Para ligtas na masipsip ang mga tulo ng gasolina"
     ],
-    "correctAnswer": "Ang pagpapahaba ng tagal ng epekto ng banggaan ay nagpapababa ng pinakamataas na puwersa ng pagbagal na naipapasa sa mga pasahero (F = dp/dt)",
+    "correctAnswer": "Ang pagpapahaba ng tagal ng epekto ng banggaan ay nagpapababa ng pinakamataas na puwersa ng pagbagal na naipapasa sa mga pasahero",
     "explanation": "Sa pamamagitan ng unti-unting pag-deform, ang mga crumple zones ay sumisipsip ng enerhiyang kinetiko sa mas mahabang panahon, na nagbabawas ng matinding spike sa pagbagal na nakamamatay."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Bakit binabaligtad ng salamin ang kaliwa at kanan mula sa ating pananaw, ngunit hindi kailanman binabaligtad ang itaas at ibaba?",
     "options": [
-      "Ang salamin ay aktwal na binabaligtad ang harap-pabalik (axis ng lalim), na nakikita ng ating utak bilang pagpapalit ng kaliwa at kanan",
+      "Ang salamin ay aktwal na binabaligtad ang harap-pabalik, na nakikita ng ating utak bilang pagpapalit ng kaliwa at kanan",
       "Ang grabidad ay naghahanay ng mga photon nang patayo",
       "Ang mga mata ng tao ay nakahiwalay nang pahalang",
       "Ang salamin na salamin ay may pahalang na polarity"
     ],
-    "correctAnswer": "Ang salamin ay aktwal na binabaligtad ang harap-pabalik (axis ng lalim), na nakikita ng ating utak bilang pagpapalit ng kaliwa at kanan",
+    "correctAnswer": "Ang salamin ay aktwal na binabaligtad ang harap-pabalik, na nakikita ng ating utak bilang pagpapalit ng kaliwa at kanan",
     "explanation": "Binabaligtad ng mga repleksyon ang z-axis (perpendicular sa eroplano ng salamin). Mental nating iniimagine na iikot ng 180 degrees upang harapin ang sarili natin, na nagreresulta sa tila pagpapalit sa gilid."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Bakit mas madaling maputol ang hilaw na gulay gamit ang matalim na kutsilyo sa kusina kumpara sa mapurol na kutsilyo?",
     "options": [
-      "Ang napakaliit na ibabaw ng talim ay nagtutuon ng puwersang pababa sa mas mataas na presyon ng paggupit (P = F/A)",
+      "Ang napakaliit na ibabaw ng talim ay nagtutuon ng puwersang pababa sa mas mataas na presyon ng paggupit",
       "Ang matalim na bakal ay may mas mataas na densidad",
       "Ang mga mapurol na talim ay nagdudulot ng init mula sa alitan",
       "Ang mga gulay ay kemikal na naaakit sa matalim na gilid"
     ],
-    "correctAnswer": "Ang napakaliit na ibabaw ng talim ay nagtutuon ng puwersang pababa sa mas mataas na presyon ng paggupit (P = F/A)",
+    "correctAnswer": "Ang napakaliit na ibabaw ng talim ay nagtutuon ng puwersang pababa sa mas mataas na presyon ng paggupit",
     "explanation": "Ang presyon ay baligtad na proporsyonal sa lugar. Ang mikroskopikong talim na parang labaha ay lumilikha ng libu-libong pounds ng presyon bawat pulgadang parisukat."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Bakit kapag budburan ng tuyong sodium chloride na asin ang mga nagyeyelong bangketa ay natutunaw ang solidong yelo sa mga temperatura na mas mababa sa zero?",
     "options": [
-      "Ang natunaw na mga ions ng asin ay nagpapababa ng punto ng pagyeyelo ng tubig sa ilalim ng zero degrees Celsius (pagbaba ng punto ng pagyeyelo)",
+      "Ang natunaw na mga ions ng asin ay nagpapababa ng punto ng pagyeyelo ng tubig sa ilalim ng zero degrees Celsius",
       "Kimikal na sinusunog ng asin ang yelo gamit ang exothermic acid",
       "Ina-absorb ng asin ang sikat ng araw at umiinit hanggang sa 50 degrees",
       "Ginirada ng mga kristal ng asin ang yelo mekanikal"
     ],
-    "correctAnswer": "Ang natunaw na mga ions ng asin ay nagpapababa ng punto ng pagyeyelo ng tubig sa ilalim ng zero degrees Celsius (pagbaba ng punto ng pagyeyelo)",
+    "correctAnswer": "Ang natunaw na mga ions ng asin ay nagpapababa ng punto ng pagyeyelo ng tubig sa ilalim ng zero degrees Celsius",
     "explanation": "Ang mga ions ng solute ay nakakaistorbo sa thermodynamic equilibrium ng pagbuo ng yelo, pinipilit ang tubig na manatiling likido hanggang sa humigit-kumulang -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Bakit nabubuo ang mga bula sa ilalim ng isang palayok na may tubig bago pa umabot ng 100 degrees Celsius ang tubig?",
     "options": [
-      "Ang mga natunaw na gas mula sa hangin sa paligid (nitrogen at oxygen) ay lumalabas mula sa solusyon habang tumataas ang temperatura ng tubig",
+      "Ang mga natunaw na gas mula sa hangin sa paligid ay lumalabas mula sa solusyon habang tumataas ang temperatura ng tubig",
       "Ang mga molekula ng tubig ay naghihiwalay sa hydrogen gas",
       "Ang metal na ilalim ay natutunaw patungo sa singaw",
       "Ang hangin ay pumapasok sa pamamagitan ng stainless steel"
     ],
-    "correctAnswer": "Ang mga natunaw na gas mula sa hangin sa paligid (nitrogen at oxygen) ay lumalabas mula sa solusyon habang tumataas ang temperatura ng tubig",
+    "correctAnswer": "Ang mga natunaw na gas mula sa hangin sa paligid ay lumalabas mula sa solusyon habang tumataas ang temperatura ng tubig",
     "explanation": "Ang kapasidad ng tubig na tunawin ang gas ay bumababa nang malinaw kapag pinainit, kaya ang mga dating natunaw na hangin ay bumubuo ng makikitang bula sa 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Bakit ang tubig na dumadaloy nang maayos mula sa gripo sa kusina ay humihililit at nagiging mas manipis na agos habang bumabagsak pababa?",
     "options": [
-      "Pinapataas ng gravitational acceleration ang bilis ng tubig, kaya kailangan ng mas maliit na cross-sectional area upang mapanatili ang volumetric flow rate (A1*v1 = A2*v2)",
+      "Pinapataas ng gravitational acceleration ang bilis ng tubig, kaya kailangan ng mas maliit na cross-sectional area upang mapanatili ang volumetric flow rate",
       "Pinipiga ng presyon ng hangin ang agos",
       "Hinahatak ng surface tension ang tubig papasok",
       "Pinapaikli ng evaporation ang dami"
     ],
-    "correctAnswer": "Pinapataas ng gravitational acceleration ang bilis ng tubig, kaya kailangan ng mas maliit na cross-sectional area upang mapanatili ang volumetric flow rate (A1*v1 = A2*v2)",
+    "correctAnswer": "Pinapataas ng gravitational acceleration ang bilis ng tubig, kaya kailangan ng mas maliit na cross-sectional area upang mapanatili ang volumetric flow rate",
     "explanation": "Ipinag-uutos ng continuity equation para sa mga incompressible fluids na habang tumataas ang bilis dahil sa gravity, dapat bumaba ang cross-sectional area."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Bakit mas mabilis umikot ang isang ice skater kapag kanyang hinaling pasikip ang kanyang mga nakabuka na braso papunta sa kanyang dibdib?",
     "options": [
-      "Ang konserbasyon ng angular momentum ay nagsasaad na ang pagbabawas ng moment of inertia ay nagpapataas ng rotational angular velocity (L = I * omega)",
+      "Ang konserbasyon ng angular momentum ay nagsasaad na ang pagbabawas ng moment of inertia ay nagpapataas ng rotational angular velocity",
       "Ang alitan sa hangin ay bumababa laban sa kanyang mga braso",
       "Ang puwersang sentripugal ay nagtutulak sa kanya paikutin",
       "Ang kanyang mga kalamnan ay gumagawa ng torque sa pag-ikot"
     ],
-    "correctAnswer": "Ang konserbasyon ng angular momentum ay nagsasaad na ang pagbabawas ng moment of inertia ay nagpapataas ng rotational angular velocity (L = I * omega)",
+    "correctAnswer": "Ang konserbasyon ng angular momentum ay nagsasaad na ang pagbabawas ng moment of inertia ay nagpapataas ng rotational angular velocity",
     "explanation": "Kapag walang panlabas na torque, nananatiling constant ang angular momentum. Ang paglapit ng masa sa rotational axis ay nagpapababa ng moment of inertia."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Bakit ang tunog ay naglalakbay ng halos apat na beses na mas mabilis sa matibay na bakal na riles kaysa sa bukas na hangin sa atmospera?",
     "options": [
-      "Ang bakal ay may napakataas na elastic modulus (kabuuang tigas) na mabilis na nagbabalik sa mga napalipat na atom kahit na mas mataas ang densidad",
+      "Ang bakal ay may napakataas na elastic modulus na mabilis na nagbabalik sa mga napalipat na atom kahit na mas mataas ang densidad",
       "Ang bakal ay nagdadala ng mga elektrikong alon ng tunog",
       "Ang mga molekula ng hangin ay masyadong mabigat para umalimpuyo",
       "Ang tunog sa bakal ay naglalakbay bilang mga alon ng ilaw"
     ],
-    "correctAnswer": "Ang bakal ay may napakataas na elastic modulus (kabuuang tigas) na mabilis na nagbabalik sa mga napalipat na atom kahit na mas mataas ang densidad",
+    "correctAnswer": "Ang bakal ay may napakataas na elastic modulus na mabilis na nagbabalik sa mga napalipat na atom kahit na mas mataas ang densidad",
     "explanation": "Ang bilis ng tunog ay nakadepende sa ratio ng elastic stiffness sa densidad: c = sqrt(E / rho). Namamayani ang napakalaking tigas ng bakal."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Bakit nagiging maliwanag na pula-kahel ang init ng kawad ng isang electric toaster habang ang kordon ng kuryente na nakasaksak sa saksakan ay nananatiling malamig?",
     "options": [
-      "Ang kawad na Nichrome ay may mas mataas na elektrikal na resistensya kaysa tanso, kaya naglalabas ito ng malaking init mula sa Joule (P = I^2 * R)",
+      "Ang kawad na Nichrome ay may mas mataas na elektrikal na resistensya kaysa tanso, kaya naglalabas ito ng malaking init mula sa Joule",
       "Ang mga kordon ng kuryente ay may laman na refrigerant fluid",
       "Ang mga saksakan ay nagf-filter ng init",
       "Ang mga kawad na tanso ay nagtataboy ng enerhiyang elektrikal"
     ],
-    "correctAnswer": "Ang kawad na Nichrome ay may mas mataas na elektrikal na resistensya kaysa tanso, kaya naglalabas ito ng malaking init mula sa Joule (P = I^2 * R)",
+    "correctAnswer": "Ang kawad na Nichrome ay may mas mataas na elektrikal na resistensya kaysa tanso, kaya naglalabas ito ng malaking init mula sa Joule",
     "explanation": "Ang kuryente I ay pareho sa buong serye ng circuit. Ang mababang resistensya ng tanso ay nagreresulta sa halos walang init, habang ang mataas na resistensya ng nichrome ay nagliliwanag."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Bakit iniipit ng isang manlalangoy ang kanilang mga tuhod nang mahigpit sa kanilang dibdib kapag nagsasagawa ng multi-rotation na salto mula sa mataas na platforma?",
     "options": [
-      "Ang pagpapaliit ng radius ng pag-ikot ay nagpapababa ng moment of inertia, na lubos na nagpapabilis ng bilis ng pag-ikot (Conservation of Angular Momentum)",
+      "Ang pagpapaliit ng radius ng pag-ikot ay nagpapababa ng moment of inertia, na lubos na nagpapabilis ng bilis ng pag-ikot",
       "Upang labanan ang presyon ng hangin sa mukha",
       "Upang manatiling mainit sa mataas na pagbagsak",
       "Upang lumambot ang impact sa tubig"
     ],
-    "correctAnswer": "Ang pagpapaliit ng radius ng pag-ikot ay nagpapababa ng moment of inertia, na lubos na nagpapabilis ng bilis ng pag-ikot (Conservation of Angular Momentum)",
+    "correctAnswer": "Ang pagpapaliit ng radius ng pag-ikot ay nagpapababa ng moment of inertia, na lubos na nagpapabilis ng bilis ng pag-ikot",
     "explanation": "Dahil ang angular momentum ay naipapangalaga kapag nasa free flight, ang pagbabawas ng rotational inertia ay nagpapataas ng angular velocity."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Bakit ang isang patak ng tubig sa mainit na kawali ay tumitilaok at gumugulong sa metal nang hindi agad kumukulo kung ang kawali ay sobrang init?",
     "options": [
-      "May manipis na patong ng singaw na nag-iinsulate sa ilalim ng patak, na pinipigilan itong direktang madala ng init (Leidenfrost effect)",
+      "May manipis na patong ng singaw na nag-iinsulate sa ilalim ng patak, na pinipigilan itong direktang madala ng init",
       "Ang tubig ay nagiging solidong dry ice",
       "Ang metal ay kumakapal at itinataboy ang tubig gamit ang magnetismo",
       "Ang matinding init ay nagfa-freeze sa ibabaw ng tubig"
     ],
-    "correctAnswer": "May manipis na patong ng singaw na nag-iinsulate sa ilalim ng patak, na pinipigilan itong direktang madala ng init (Leidenfrost effect)",
+    "correctAnswer": "May manipis na patong ng singaw na nag-iinsulate sa ilalim ng patak, na pinipigilan itong direktang madala ng init",
     "explanation": "Sa ibabaw ng Leidenfrost point, ang ilalim na bahagi ng tubig ay biglang nagiging singaw na may mahinang thermal conductivity, na nito’y pinapaloob ang patak."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Bakit gumagawa ng kuryente ang isang electric generator kapag pinaikot ang metal na wire coil nito sa loob ng magnetic field?",
     "options": [
-      "Ang pagbabago ng magnetic flux sa umiikot na coil ay nagdudulot ng electromotive force (Batas ni Faraday ng Electromagnetic Induction)",
+      "Ang pagbabago ng magnetic flux sa umiikot na coil ay nagdudulot ng electromotive force",
       "Pinapainit ng magnet ang wire hanggang sa sumabog ang mga spark",
       "Ang alitan sa pagitan ng tanso at bakal ay gumagawa ng kuryente",
       "Pinapagana ng ionization ng hangin ang sirkito"
     ],
-    "correctAnswer": "Ang pagbabago ng magnetic flux sa umiikot na coil ay nagdudulot ng electromotive force (Batas ni Faraday ng Electromagnetic Induction)",
+    "correctAnswer": "Ang pagbabago ng magnetic flux sa umiikot na coil ay nagdudulot ng electromotive force",
     "explanation": "Ipinag-uutos ng Batas ni Faraday na ang pagbabago ng magnetic field sa paglipas ng panahon ay nagbibigay ng Lorentz forces sa malayang electron, na nagbubunga ng boltahe elektrikal."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Bakit nararamdaman ng isang tao na mas mahirap ipush pababa ang isang ordinaryong hand pump habang ang gulong ng bisikleta ay ganap nang naiinflato?",
     "options": [
-      "Mas mataas na panloob na presyon ng gulong ang nagtutulak pabalik laban sa mukha ng plunger ng pump gamit ang mas malakas na puwersang pneumatikal (F = P * A)",
+      "Mas mataas na panloob na presyon ng gulong ang nagtutulak pabalik laban sa mukha ng plunger ng pump gamit ang mas malakas na puwersang pneumatikal",
       "Ang metal ng pump ay lumalawak mula sa init",
       "Ang goma ng gulong ay sumisipsip ng langis ng pump",
       "Nagiging solidong alitan ang hangin"
     ],
-    "correctAnswer": "Mas mataas na panloob na presyon ng gulong ang nagtutulak pabalik laban sa mukha ng plunger ng pump gamit ang mas malakas na puwersang pneumatikal (F = P * A)",
+    "correctAnswer": "Mas mataas na panloob na presyon ng gulong ang nagtutulak pabalik laban sa mukha ng plunger ng pump gamit ang mas malakas na puwersang pneumatikal",
     "explanation": "Upang buksan ang balbula ng gulong, ang presyon sa silindro ng pump ay dapat mas mataas kaysa sa presyon ng gulong; ang pagtulak laban sa mataas na backpressure ay nangangailangan ng mas malaking puwersa."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Isang barko ang umaalis sa pantalan sa Japan tuwing Martes ng umaga at naglalayag patungong silangan sa buong Karagatang Pasipiko sa loob ng 24 na oras. Pagdating nito sa destinasyon, anong araw ng linggo ito sa lokal na kalendaryo?",
     "options": [
-      "Martes ng umaga (o Lunes)",
+      "Martes ng umaga",
       "Miyerkules ng umaga",
       "Huwebes ng umaga",
       "Biyernes ng umaga"
     ],
-    "correctAnswer": "Martes ng umaga (o Lunes)",
+    "correctAnswer": "Martes ng umaga",
     "explanation": "Ang pagtawid sa International Date Line pa-silangan ay nagbabawas ng isang buong araw sa kalendaryo (24 na oras), na nagiging dahilan upang ulitin ng barko ang parehong petsa sa kalendaryo."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "May isang ligtas na may 3-dial na kombinasyong kandado, bawat dial ay may bilang mula 0 hanggang 9. Alam ng isang magnanakaw na ang tamang kombinasyon ay ang kabuuan ng mga numero ay 25 at ang tatlong numero ay pawang mga kakaibang bilang. Ilang posibleng kombinasyon ang kailangan niyang subukan?",
     "options": [
-      "Tatlumpung kombinasyon lamang (9-9-7, 9-7-9, 7-9-9)",
+      "Tatlumpung kombinasyon lamang",
       "10 kombinasyon",
       "27 kombinasyon",
       "1 kombinasyon"
     ],
-    "correctAnswer": "Tatlumpung kombinasyon lamang (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Tatlumpung kombinasyon lamang",
     "explanation": "Ang mga solong-digit na kakaibang bilang ay 1, 3, 5, 7, 9. Ang pinakamataas na kabuuan ng tatlong kakaibang single-digit na bilang ay 9+9+9=27. Ang tanging paraan para ang tatlong kakaibang single-digit na bilang ay magkaroon ng kabuuang 25 ay {9, 9, 7} sa tatlong permutations."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Bakit nagdudulot ng makabuluhang pag-aatubili sa mga tao na basahin ang salitang 'BLUE' na nakalimbag sa maliwanag na pulang tinta bago sabihin nang malakas ang kulay ng tinta?",
     "options": [
-      "Mas mabilis pinoproseso ng utak ang awtomatikong pagbasa ng salita kaysa sa pananaw ng kulay, na nagdudulot ng kognitibong sagabal (Ang Epekto ni Stroop)",
+      "Mas mabilis pinoproseso ng utak ang awtomatikong pagbasa ng salita kaysa sa pananaw ng kulay, na nagdudulot ng kognitibong sagabal",
       "Pula at asul ay magkakatugmating kulay",
       "Ina-invert ng optic nerve ang pulang ilaw",
       "Naantala ang mga sentro ng motor ng pagsasalita ng tao dahil sa mga kulay"
     ],
-    "correctAnswer": "Mas mabilis pinoproseso ng utak ang awtomatikong pagbasa ng salita kaysa sa pananaw ng kulay, na nagdudulot ng kognitibong sagabal (Ang Epekto ni Stroop)",
+    "correctAnswer": "Mas mabilis pinoproseso ng utak ang awtomatikong pagbasa ng salita kaysa sa pananaw ng kulay, na nagdudulot ng kognitibong sagabal",
     "explanation": "Nakakaistorbo ang awtomatikong semantikong pagproseso ng teksto sa mas mabagal na sensoryong gawain ng pagtukoy ng kulay ng pigmento, na nagpapabagal ng oras ng reaksyon."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Isang detektib ang nakatuklas ng isang sirang relo sa isang crime scene. Ang orasang kamay ay ganap na naputol, ngunit ang minutong kamay ay nakaturo nang tumpak sa 48 minuto lampas ng oras. Ano ang eksaktong posisyon ng nawawalang orasang kamay?",
     "options": [
-      "Apat na-kalima ng daan sa pagitan ng dalawang numero (tumpak na 288 degrees ng orasang siklo)",
+      "Apat na-kalima ng daan sa pagitan ng dalawang numero",
       "Direkta sa numero 9",
       "Kalahati sa pagitan ng dalawang numero",
       "Direkta sa numero 10"
     ],
-    "correctAnswer": "Apat na-kalima ng daan sa pagitan ng dalawang numero (tumpak na 288 degrees ng orasang siklo)",
+    "correctAnswer": "Apat na-kalima ng daan sa pagitan ng dalawang numero",
     "explanation": "Ang 48 minuto ay kumakatawan sa 48/60 = 4/5 (0.8) ng isang kumpletong oras; ang orasang kamay ay gumagalaw nang proporsyonal na 4/5 ng anggular na distansya patungo sa susunod na oras."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Isang bilanggo ang ipinakita sa dalawang magkaparehong urn at 50 puting marmol at 50 itim na marmol. Pipiliin ng tagapatay ng random ang isang urn, at pagkatapos ay random na huhugutin ang isang marmol. Kung puti, palalayain ang bilanggo; kung itim, papatayin. Paano dapat hatiin ng bilanggo ang mga marmol upang mapalaki ang kanyang tsansa na mabuhay?",
     "options": [
-      "Ilagay ang 1 puting marmol sa Urn A, at ang natitirang 99 marmol (49 puti, 50 itim) sa Urn B",
+      "Ilagay ang 1 puting marmol sa Urn A, at ang natitirang 99 marmol sa Urn B",
       "Ilagay ang 25 puti at 25 itim sa bawat urn",
       "Ilagay lahat ng 50 puti sa Urn A at lahat ng 50 itim sa Urn B",
       "Ilagay 50 itim sa Urn A at 50 puti sa Urn B"
     ],
-    "correctAnswer": "Ilagay ang 1 puting marmol sa Urn A, at ang natitirang 99 marmol (49 puti, 50 itim) sa Urn B",
+    "correctAnswer": "Ilagay ang 1 puting marmol sa Urn A, at ang natitirang 99 marmol sa Urn B",
     "explanation": "Ito ay nagbibigay: 0.5 * (1/1) + 0.5 * (49/99) = 0.5 + 0.247 = ~74.7% na tsansa ng kaligtasan, kumpara sa 50% para sa pantay na paghahati."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Isang barya ang itinatapon ng 9 na beses at bawat isa ay lumalabas sa ulo. Ano ang eksaktong matematikal na probabilidad na ang ika-10 na itapon ay lalabas sa ulo, kung ipagpapalagay na patas at totoong barya ito?",
     "options": [
-      "Eksaktong 50 porsyento (1 sa 2)",
+      "Eksaktong 50 porsyento",
       "Mas mababa sa 1 porsyento",
       "90 porsyento",
       "75 porsyento"
     ],
-    "correctAnswer": "Eksaktong 50 porsyento (1 sa 2)",
+    "correctAnswer": "Eksaktong 50 porsyento",
     "explanation": "Ang Pagkakamali ng Gambler ay nagtutulak sa mga tao na maniwala na ang buntot ay 'nararapat na lumabas'. Ang mga independiyenteng random na pagsubok ay walang memorya; bawat itapon ay nananatiling 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Isang detektib ang nagsasagawa ng interbyu sa tatlong saksi tungkol sa isang hit-and-run na aksidente. Sinabi ni Saksi A na asul ang kotse; sinabi ni Saksi B na madilim na abo ang kotse; sinabi ni Saksi C na madilim na asul ang kotse. Nangyari ang banggaan noong 2:00 AM sa ilalim ng malabong dilaw na ilaw ng kalye mula sa low-pressure sodium. Ano ang tunay na kulay ng kotse?",
     "options": [
-      "Asul (ang purong asul ay nagmumukhang napakadilim o abo sa ilalim ng monochromatic na dilaw na ilaw ng sodium)",
+      "Asul",
       "Maliwanag na dilaw",
       "Puti",
       "Maliwanag na pula"
     ],
-    "correctAnswer": "Asul (ang purong asul ay nagmumukhang napakadilim o abo sa ilalim ng monochromatic na dilaw na ilaw ng sodium)",
+    "correctAnswer": "Asul",
     "explanation": "Ang mga low-pressure sodium vapor lamp ay naglalabas ng makitid na monochromatic na ilaw sa paligid ng 589 nm; ang mga asul na pigment ay hindi nagre-reflect ng dilaw na ilaw, kaya nagmumukhang halos itim o madilim na abo."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Bakit ang mga ibon na nakaupo sa mga linya ng kuryente ay sabay-sabay lumilipad ilang segundo bago maramdaman ng mga tao sa lupa ang pag-alog ng lindol?",
     "options": [
-      "Natukoy ng mga mekanoreceptor sa mga paa ng ibon (Herbst corpuscles) ang mabilis na mataas na dalas na primary P-waves bago pa dumating ang nakasisirang S-waves",
+      "Natukoy ng mga mekanoreceptor sa mga paa ng ibon ang mabilis na mataas na dalas na primary P-waves bago pa dumating ang nakasisirang S-waves",
       "Nakikita ng mga ibon ang radyasyon ng elektromagnetiko mula sa mga fault",
       "Naamoy ng mga ibon ang ozone na nailalabas ng pumutok na lupa",
       "Naririnig ng mga ibon ang infrasound mula sa core ng Earth"
     ],
-    "correctAnswer": "Natukoy ng mga mekanoreceptor sa mga paa ng ibon (Herbst corpuscles) ang mabilis na mataas na dalas na primary P-waves bago pa dumating ang nakasisirang S-waves",
+    "correctAnswer": "Natukoy ng mga mekanoreceptor sa mga paa ng ibon ang mabilis na mataas na dalas na primary P-waves bago pa dumating ang nakasisirang S-waves",
     "explanation": "Ang mga pangunahing compressive seismic P-waves ay bumibiyahe nang halos doble ang bilis kaysa sa shearing S-waves, na nagti-trigger ng alerto na mga kilos sa mga sensitibong sensor ng hayop."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Ang isang kuriyero ay naatasang maghatid ng isang pakete sa disyerto sa loob ng 4 na araw. Isang tao lamang ang makakakarga ng 3 araw na suplay ng tubig. Ilang tao ang pinakamababa na kailangan upang maihatid ng ligtas ang pakete at makabalik ang lahat nang buhay?",
     "options": [
-      "2 tao (ang katulong ay lalakad palabas ng 1 araw, ililipat ang 1 araw na suplay sa kuriyero, itatabi ang 1 araw para makabalik)",
+      "2 tao",
       "3 tao",
       "1 tao",
       "4 na tao"
     ],
-    "correctAnswer": "2 tao (ang katulong ay lalakad palabas ng 1 araw, ililipat ang 1 araw na suplay sa kuriyero, itatabi ang 1 araw para makabalik)",
+    "correctAnswer": "2 tao",
     "explanation": "Araw 1: Parehong kakain ng 1 araw na tubig. Ililipat ng katulong ang 1 suplay sa kuriyero (punong-puno na ang kuriyero ng 3). Gagamitin ng katulong ang natitirang 1 para makabalik. Tatawirin ng kuriyero ang natitirang 3 araw."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Isang kimiko ang naglagay ng isang hindi pa nabubuksang lata ng diet cola at isang hindi pa nabubuksang lata ng regular na matatamis na cola sa isang balde ng tubig. Ang diet cola ay lumulutang, habang ang regular na cola ay lumulubog sa ilalim. Bakit?",
     "options": [
-      "Ang regular na cola ay naglalaman ng mataas na densidad na natunaw na high-fructose corn syrup (humigit-kumulang 39 gramo ng asukal), na nagpapataas ng kabuuang densidad ng lata higit sa tubig",
+      "Ang regular na cola ay naglalaman ng mataas na densidad na natunaw na high-fructose corn syrup, na nagpapataas ng kabuuang densidad ng lata higit sa tubig",
       "Ang diet cola ay naglalaman ng helium gas",
       "Ang mga lata ng regular na cola ay gumagamit ng mas makapal na aluminyo",
       "Ang mga lata ng diet ay naglalaman ng mas kaunting dami ng likido"
     ],
-    "correctAnswer": "Ang regular na cola ay naglalaman ng mataas na densidad na natunaw na high-fructose corn syrup (humigit-kumulang 39 gramo ng asukal), na nagpapataas ng kabuuang densidad ng lata higit sa tubig",
+    "correctAnswer": "Ang regular na cola ay naglalaman ng mataas na densidad na natunaw na high-fructose corn syrup, na nagpapataas ng kabuuang densidad ng lata higit sa tubig",
     "explanation": "Ang asukal ay nagdaragdag ng humigit-kumulang 39 g ng masikip na masa nang hindi pinapalawak ang dami ng lata, kaya mas mataas ang kabuuang densidad ng regular na cola kaysa 1.0 g/cm^3."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Isang naglalakad na naligaw sa kagubatan sa maulap na araw ay tumpak na natutukoy ang hilaga nang walang compass o nakikitang araw. Sinusuri niya ang lumot sa mga puno at natagpuan itong pantay-pantay ang pagkakabahagi, ngunit napansin na ang paglaki ng mga sanga ng puno ay palaging mas makapal sa isang bahagi. Aling bahagi ito?",
     "options": [
-      "Timog (sa Hilagang Hemispero, ang mga puno ay tumatanggap ng mas direktang sikat ng araw mula sa timog, na nagpapalakas sa paglago ng dahon)",
+      "Timog",
       "Hilaga",
       "Silangan",
       "Kanluran"
     ],
-    "correctAnswer": "Timog (sa Hilagang Hemispero, ang mga puno ay tumatanggap ng mas direktang sikat ng araw mula sa timog, na nagpapalakas sa paglago ng dahon)",
+    "correctAnswer": "Timog",
     "explanation": "Ang photosynthetic heliotropism ay nagtutulak sa mga sanga at kapal ng dahon na sumunod sa landas ng araw, na nasa timog sa mga latitude ng hilagang temperate."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Bakit kumakapit nang mahigpit ang isang ordinaryong magnet ng refrigerator sa pintuan ng refrigerator na bakal, ngunit dahan-dahan itong gumugulong pababa kung isang sheet ng mabigat na karton ang ilalagay sa pagitan nila?",
     "options": [
-      "Ang lakas ng magnetic field ay bumababa nang mabilis sa distansya (inversely na halos nasa cube o ikaapat na kapangyarihan ng pagitan)",
+      "Ang lakas ng magnetic field ay bumababa nang mabilis sa distansya",
       "Ang karton ay nagde-demagnetize sa magnet",
       "Ang karton ay lumilikha ng electromagnetic shielding",
       "Tumataas ang grabidad sa karton"
     ],
-    "correctAnswer": "Ang lakas ng magnetic field ay bumababa nang mabilis sa distansya (inversely na halos nasa cube o ikaapat na kapangyarihan ng pagitan)",
+    "correctAnswer": "Ang lakas ng magnetic field ay bumababa nang mabilis sa distansya",
     "explanation": "Ang atraksyon ng dipole magnetic ay mabilis na bumabagsak sa distansya (F ~ 1/r^4); ang pagtaas ng kapal ng pagitan ng hangin ay lubos na nagpapababa sa puwersang humahawak ng magnet."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Bakit mas malaki ang pagkakaiba ng tunog ng acoustic guitar kapag hinahaplos malapit sa tulay kumpara sa paghahaplos sa ibabaw ng soundhole?",
     "options": [
-      "Ang paghahaplos malapit sa matigas na tulay ay nagpapalakas ng mataas na dalas ng mga harmonic mode (treble), habang ang paghahaplos sa gitna ay nagpapalakas ng mainit na pangunahing dalas",
+      "Ang paghahaplos malapit sa matigas na tulay ay nagpapalakas ng mataas na dalas ng mga harmonic mode, habang ang paghahaplos sa gitna ay nagpapalakas ng mainit na pangunahing dalas",
       "Mas makapal ang mga kuwerdas malapit sa tulay",
       "Pinapaliguan ng mga daliri ang mga kuwerdas sa tulay",
       "Ang paghahaplos sa tulay ay gumagamit lamang ng magnetic pickup"
     ],
-    "correctAnswer": "Ang paghahaplos malapit sa matigas na tulay ay nagpapalakas ng mataas na dalas ng mga harmonic mode (treble), habang ang paghahaplos sa gitna ay nagpapalakas ng mainit na pangunahing dalas",
+    "correctAnswer": "Ang paghahaplos malapit sa matigas na tulay ay nagpapalakas ng mataas na dalas ng mga harmonic mode, habang ang paghahaplos sa gitna ay nagpapalakas ng mainit na pangunahing dalas",
     "explanation": "Ang paunang displacement ng geometry ng kuwerdas ang nagtatakda ng Fourier harmonic coefficients; pabor ang lapit sa hangganan sa maiikling wavelength (maliwanag, tunog na parang lata)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Bakit ang isang lumang orasan na may pendulum ay sumusubra sa oras at tumatakbo nang mabilis kapag dinala sa tuktok ng mataas na bundok?",
     "options": [
-      "Sa katotohanan, ito ay tumatakbo nang mas mabagal sa mataas na altitud ng bundok dahil ang pabilisin na dulot ng grabidad g ay bumababa sa distansya mula sa sentro ng Daigdig (T = 2*pi*sqrt(L/g))",
+      "Sa katotohanan, ito ay tumatakbo nang mas mabagal sa mataas na altitud ng bundok dahil ang pabilisin na dulot ng grabidad g ay bumababa sa distansya mula sa sentro ng Daigdig)",
       "Tumatakbo ito nang mabilis dahil mas manipis ang hangin",
       "Ang malamig na hangin sa bundok ay nagpapaliit sa mga gears",
       "Ang presyon ng atmospera ay hinihila ang pendulum"
     ],
-    "correctAnswer": "Sa katotohanan, ito ay tumatakbo nang mas mabagal sa mataas na altitud ng bundok dahil ang pabilisin na dulot ng grabidad g ay bumababa sa distansya mula sa sentro ng Daigdig (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Sa katotohanan, ito ay tumatakbo nang mas mabagal sa mataas na altitud ng bundok dahil ang pabilisin na dulot ng grabidad g ay bumababa sa distansya mula sa sentro ng Daigdig)",
     "explanation": "Humihina ang puwersa ng grabidad g sa mataas na lugar; dahil ang period T ay baligtad na proporsyonal sa sqrt(g), ang haba ng period ay humahaba, nagpapabagal sa orasan."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Bakit ang isang tsunami sa karagatan ay naglalakbay sa malalim na bukas na dagat sa kamangha-manghang bilis ng isang jet airliner (500 mph) na halos walang nakikitang taas ng alon?",
     "options": [
-      "Ang mga tsunami ay mga alon sa mababaw na tubig kaugnay ng kanilang napakalawak na haba ng alon (daan-daang milya), kung saan ang bilis ng alon ay katumbas ng sqrt(g * lalim)",
+      "Ang mga tsunami ay mga alon sa mababaw na tubig kaugnay ng kanilang napakalawak na haba ng alon, kung saan ang bilis ng alon ay katumbas ng sqrt",
       "Pinapabilis sila ng mga hangin sa karagatan sa sobrang bilis",
       "Pinapasingaw nito ang tubig pasulong mula sa init ng ilalim ng bulkan",
       "Iniikling ng lindol ang basin ng karagatan"
     ],
-    "correctAnswer": "Ang mga tsunami ay mga alon sa mababaw na tubig kaugnay ng kanilang napakalawak na haba ng alon (daan-daang milya), kung saan ang bilis ng alon ay katumbas ng sqrt(g * lalim)",
+    "correctAnswer": "Ang mga tsunami ay mga alon sa mababaw na tubig kaugnay ng kanilang napakalawak na haba ng alon, kung saan ang bilis ng alon ay katumbas ng sqrt",
     "explanation": "Dahil ang haba ng alon ay umaabot hanggang 200 km, ang lalim ng karagatan (4 km) ay bahagyang mababaw. Bilis ng alon v = sqrt(9.8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Bakit ang ordinaryong tambutso ng sasakyan ay tumutulo ng likidong patak ng tubig sa malamig na umaga agad pagkatapos simulan ang malamig na makina?",
     "options": [
-      "Ang pagkasunog ng hydrocarbon na gasolina ay natural na nagpo-produce ng singaw ng tubig (H2O) at carbon dioxide, na kumukondensa sa malamig na metal ng tambutso",
+      "Ang pagkasunog ng hydrocarbon na gasolina ay natural na nagpo-produce ng singaw ng tubig at carbon dioxide, na kumukondensa sa malamig na metal ng tambutso",
       "Ang radiator ay tumatagas patungo sa tambutso",
       "Ang gasolina ay hinaluan ng tubig gripo",
       "Ang catalytic converter ay lumilikha ng ulan"
     ],
-    "correctAnswer": "Ang pagkasunog ng hydrocarbon na gasolina ay natural na nagpo-produce ng singaw ng tubig (H2O) at carbon dioxide, na kumukondensa sa malamig na metal ng tambutso",
+    "correctAnswer": "Ang pagkasunog ng hydrocarbon na gasolina ay natural na nagpo-produce ng singaw ng tubig at carbon dioxide, na kumukondensa sa malamig na metal ng tambutso",
     "explanation": "Kumpletong reaksyon ng pagkasunog: C_n H_2n+2 + O2 -> CO2 + H2O. Kapag malamig ang tambutso, ang mainit na singaw ng tambutso ay kumukondensa sa patak ng likido."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Bakit ang isang manlalangoy sa malalalim na bahagi ng karagatan ay nakikita ang lahat na naliligo sa malalim na asul at turkesa na kulay, habang ang matingkad na pula ay ganap na wala?",
     "options": [
-      "Ang mga molekula ng tubig ay sumisipsip ng mga mahabang wavelength ng liwanag (pula, kahel, dilaw) sa unang 10-15 metro ng lalim.",
+      "Ang mga molekula ng tubig ay sumisipsip ng mga mahabang wavelength ng liwanag sa unang 10-15 metro ng lalim.",
       "Ang mga salaming pang-ilalim ng tubig ay nagsasala ng pulang liwanag.",
       "Kinakain ng mga isda ang mga photon ng pulang liwanag.",
       "Ang malalim na tubig-dagat ay naglalabas ng asul na liwanag."
     ],
-    "correctAnswer": "Ang mga molekula ng tubig ay sumisipsip ng mga mahabang wavelength ng liwanag (pula, kahel, dilaw) sa unang 10-15 metro ng lalim.",
+    "correctAnswer": "Ang mga molekula ng tubig ay sumisipsip ng mga mahabang wavelength ng liwanag sa unang 10-15 metro ng lalim.",
     "explanation": "Ang hindi pantay na pagsipsip ng electromagnetic spectrum ng likidong tubig ay mabilis na nagpapahina sa mga pulang wavelength; tanging ang mataas na enerhiyang asul ang nakaka-penetrate sa ganap na lalim."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Bakit ang dry ice (solidong carbon dioxide) ay direktang nagiging singaw nang hindi nag-iiwan ng anumang puddle ng likido sa mesa?",
     "options": [
-      "Ang presyon ng atmospera sa antas ng dagat (1 atm) ay mas mababa kaysa sa triple-point pressure ng carbon dioxide (5.1 atm), na nagdudulot ng direktang sublimasyon.",
+      "Ang presyon ng atmospera sa antas ng dagat ay mas mababa kaysa sa triple-point pressure ng carbon dioxide, na nagdudulot ng direktang sublimasyon.",
       "Ang dry ice ay gawa sa compressed air.",
       "Ang likido ay naglalaho sa loob ng nanosegundo.",
       "Ang init ng kuwarto ay sumisira sa likidong carbon."
     ],
-    "correctAnswer": "Ang presyon ng atmospera sa antas ng dagat (1 atm) ay mas mababa kaysa sa triple-point pressure ng carbon dioxide (5.1 atm), na nagdudulot ng direktang sublimasyon.",
+    "correctAnswer": "Ang presyon ng atmospera sa antas ng dagat ay mas mababa kaysa sa triple-point pressure ng carbon dioxide, na nagdudulot ng direktang sublimasyon.",
     "explanation": "Ang mga substansiya ay maaaring umiiral lamang sa likidong yugto sa itaas ng kanilang triple-point pressure. Sa karaniwang presyon, ang solidong CO2 ay direktang nagiging gas sa -78.5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Bakit ang isang tao na gumagamit ng karaniwang gunting ay madaling makaputol ng matibay na tela malapit sa gitna ng bisagra, ngunit nahihirapan kapag pinuputol sa mismong dulo ng mga talim?",
     "options": [
-      "Mas maikling distansya mula sa bisagra ay nagbibigay ng mas malaking mekanikal na bentahe at mas mataas na clamping shear force (Torque = Lakas * Distansya)",
+      "Mas maikling distansya mula sa bisagra ay nagbibigay ng mas malaking mekanikal na bentahe at mas mataas na clamping shear force",
       "Mas matalim ang mga talim malapit sa bisagra",
       "Mas mataas ang alitan sa mga dulo",
       "Humahaba ang tela sa mga dulo"
     ],
-    "correctAnswer": "Mas maikling distansya mula sa bisagra ay nagbibigay ng mas malaking mekanikal na bentahe at mas mataas na clamping shear force (Torque = Lakas * Distansya)",
+    "correctAnswer": "Mas maikling distansya mula sa bisagra ay nagbibigay ng mas malaking mekanikal na bentahe at mas mataas na clamping shear force",
     "explanation": "Ang gunting ay kumikilos bilang isang class-1 lever. Ang load arm ay pinakamaikli malapit sa fulcrum, na nagreresulta sa pinakamataas na mekanikal na ratio ng puwersa sa pagputol."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Bakit ang loob ng eroplano ay pakiramdam tuyot at nagdudulot ng mabilis na pagkauhaw ng lalamunan at balat ng mga pasahero sa mahabang interkontinental na biyahe?",
     "options": [
-      "Ang hangin mula sa labas na hinihila papasok sa cabin sa cruising altitude (-50°C) ay halos walang absolute humidity, na nananatiling tuyot kapag pinainit",
+      "Ang hangin mula sa labas na hinihila papasok sa cabin sa cruising altitude ay halos walang absolute humidity, na nananatiling tuyot kapag pinainit",
       "Sinasala ng air conditioning ang likidong mula sa katawan ng tao",
       "Ang pagsunog ng jet fuel ay nagpapatuyo sa hangin",
       "Ang presyon ng hangin sa cabin ay agad na nagpapatuyo sa pawis"
     ],
-    "correctAnswer": "Ang hangin mula sa labas na hinihila papasok sa cabin sa cruising altitude (-50°C) ay halos walang absolute humidity, na nananatiling tuyot kapag pinainit",
+    "correctAnswer": "Ang hangin mula sa labas na hinihila papasok sa cabin sa cruising altitude ay halos walang absolute humidity, na nananatiling tuyot kapag pinainit",
     "explanation": "Sa taas na 35,000 talampakan, ang ambient air ay napakalamig at hindi makapaghawak ng tubig; ang pagpainit nito sa 22°C ay nagpapababa sa relative cabin humidity sa ilalim ng 10-15%, mas tuyo kaysa sa karamihan ng mga disyerto."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Ang dial ng kumbinasyon ng vault ng bangko ay may 40 numero. Ilan ang posibleng kumbinasyon para sa isang standard na 3-number lock?",
     "options": [
-      "64,000 kumbinasyon (40 * 40 * 40)",
+      "64,000 kumbinasyon",
       "120 kumbinasyon",
       "400 kumbinasyon",
       "1,600 kumbinasyon"
     ],
-    "correctAnswer": "64,000 kumbinasyon (40 * 40 * 40)",
+    "correctAnswer": "64,000 kumbinasyon",
     "explanation": "Bawat isa sa 3 independyenteng posisyon ay may 40 posibilidad: 40^3 = 64,000 natatanging kumbinasyon."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Isang kumander ng submarino ang nagna-navigate sa ilalim ng dagat ng tatlong buwan nang hindi lumalabas sa ibabaw. Paano nakakagawa ng sariwang hangin na maaaring malanghap ang mga submarino na atomic para sa tripulante mula sa tubig-dagat?",
     "options": [
-      "Ang electrolysis ng desalinated na tubig ay hinahati ang mga molekula ng H2O sa hangin na maaaring malanghap at inilalabas na hydrogen (2 H2O -> 2 H2 + O2)",
+      "Ang electrolysis ng desalinated na tubig ay hinahati ang mga molekula ng H2O sa hangin na maaaring malanghap at inilalabas na hydrogen",
       "Nagdadala lamang sila ng mga tanke ng compressed air",
       "Kinokontrol ng chemical algae ang CO2",
       "Sinasala nila ang oxygen na natutunaw sa isda"
     ],
-    "correctAnswer": "Ang electrolysis ng desalinated na tubig ay hinahati ang mga molekula ng H2O sa hangin na maaaring malanghap at inilalabas na hydrogen (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Ang electrolysis ng desalinated na tubig ay hinahati ang mga molekula ng H2O sa hangin na maaaring malanghap at inilalabas na hydrogen",
     "explanation": "Ang kuryente mula sa nuclear reactor ay nagpapatakbo ng mga electrolytic cells, hinahati ang mga molekula ng tubig upang magbigay ng walang limitasyong suplay ng purong oxygen."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Bakit ang mga ibon na nakaupo sa mga kawad ng telepono ay nagtatakda ng kanilang sarili sa halos pantay na distansya mula sa isa't isa?",
     "options": [
-      "Ang indibidwal na biswal na personal na espasyo (indibidwal na distansya) ay bumabalanse sa sosyal na instinct ng pagtipon-tipon ng mga ibon at sa teritoryal na margin na iniiwasan ang bawat kuwit.",
+      "Ang indibidwal na biswal na personal na espasyo ay bumabalanse sa sosyal na instinct ng pagtipon-tipon ng mga ibon at sa teritoryal na margin na iniiwasan ang bawat kuwit.",
       "Ang elektrikal na pagtutulak ay naghihiwalay sa kanilang mga balahibo.",
       "Ang mga kawad ay may pantay na magnetikong mga uka.",
       "Upang balansehin ang pisikal na bigat ng kawad."
     ],
-    "correctAnswer": "Ang indibidwal na biswal na personal na espasyo (indibidwal na distansya) ay bumabalanse sa sosyal na instinct ng pagtipon-tipon ng mga ibon at sa teritoryal na margin na iniiwasan ang bawat kuwit.",
+    "correctAnswer": "Ang indibidwal na biswal na personal na espasyo ay bumabalanse sa sosyal na instinct ng pagtipon-tipon ng mga ibon at sa teritoryal na margin na iniiwasan ang bawat kuwit.",
     "explanation": "Tinitiyak ng ethological na indibidwal na distansya na ang bawat ibon ay nananatili sa labas ng abot ng pagkakakiskis ng kanyang kapitbahay habang pinananatili ang kaligtasan ng kawan."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Bakit ang mga likas na paikot-ikot na ilog ay natural na nagkakaroon ng paikot-ikot na kurba (meanders) sa halip na dumaloy nang tuwid sa patag na kapatagan?",
     "options": [
-      "Ang tubig ay dumadaloy nang pinakamabilis sa labas ng kurba ng ilog, na nagdudulot ng pagguho sa labas na pampang habang nagtatambak ng sediment sa mabagal na loob na kurba (helical flow)",
+      "Ang tubig ay dumadaloy nang pinakamabilis sa labas ng kurba ng ilog, na nagdudulot ng pagguho sa labas na pampang habang nagtatambak ng sediment sa mabagal na loob na kurba",
       "Ang mga ugat ng puno ay nagiging daan sa pagbabago ng daloy ng ilog",
       "Ang mga lindol ay nagpapakurbada sa ilalim ng ilog",
       "Ang mga pugad ng isda ay humaharang sa tuwid na daloy"
     ],
-    "correctAnswer": "Ang tubig ay dumadaloy nang pinakamabilis sa labas ng kurba ng ilog, na nagdudulot ng pagguho sa labas na pampang habang nagtatambak ng sediment sa mabagal na loob na kurba (helical flow)",
+    "correctAnswer": "Ang tubig ay dumadaloy nang pinakamabilis sa labas ng kurba ng ilog, na nagdudulot ng pagguho sa labas na pampang habang nagtatambak ng sediment sa mabagal na loob na kurba",
     "explanation": "Ang pangalawang helical flow ay nagdudulot ng paglipat sa kabila ng kanal: ang labas na pampang ay nakararanas ng centrifugal na pagguho (cut bank), habang ang loob na pampang ay nangongolekta ng putik ng point-bar."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Bakit hindi nagbabanggaan ang mga paniki na naglalakbay sa ganap na kadiliman sa manipis na mga pisi ng pangisda na nakatali sa isang silid?",
     "options": [
-      "Nagpapalabas sila ng mataas na dalas na ultrasonic clicks (20-100 kHz) at pinoproseso ang maliliit na pagkaantala ng Doppler echo sa mataas na resolusyon na 3D acoustic na imahe.",
+      "Nagpapalabas sila ng mataas na dalas na ultrasonic clicks at pinoproseso ang maliliit na pagkaantala ng Doppler echo sa mataas na resolusyon na 3D acoustic na imahe.",
       "May night vision infrared na mga mata ang mga paniki.",
       "Nagre-reflect ang mga pisi sa mga magnetic field.",
       "Nararamdaman ng mga paniki ang mga agos ng hangin gamit ang kanilang balahibo."
     ],
-    "correctAnswer": "Nagpapalabas sila ng mataas na dalas na ultrasonic clicks (20-100 kHz) at pinoproseso ang maliliit na pagkaantala ng Doppler echo sa mataas na resolusyon na 3D acoustic na imahe.",
+    "correctAnswer": "Nagpapalabas sila ng mataas na dalas na ultrasonic clicks at pinoproseso ang maliliit na pagkaantala ng Doppler echo sa mataas na resolusyon na 3D acoustic na imahe.",
     "explanation": "May millimeter-scale na acoustic na wavelength ang mga laryngeal echolocation pulses, na nagpapahintulot sa auditory cortex ng paniki na buuin ang detalyadong mga hadlang."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Sa forensic ballistics, paano pinapatunayan ng mga imbestigador na dalawang pumutok na bala ay galing sa parehong bariles ng riple?",
     "options": [
-      "Ang mikroskopikong marka ng kasangkapan sa striation (lands at grooves) na nai-imprinta sa malambot na bala ay tumutugma sa natatanging mikroskopikong indibidwal na mga katangian",
+      "Ang mikroskopikong marka ng kasangkapan sa striation na nai-imprinta sa malambot na bala ay tumutugma sa natatanging mikroskopikong indibidwal na mga katangian",
       "Magkapareho ang serial numbers ng mga bala",
       "Parehong tumitimbang ang dalawang bala ng eksaktong zero gramo",
       "Ang kemikal na formula ng pulbura ay natatangi sa bawat bala"
     ],
-    "correctAnswer": "Ang mikroskopikong marka ng kasangkapan sa striation (lands at grooves) na nai-imprinta sa malambot na bala ay tumutugma sa natatanging mikroskopikong indibidwal na mga katangian",
+    "correctAnswer": "Ang mikroskopikong marka ng kasangkapan sa striation na nai-imprinta sa malambot na bala ay tumutugma sa natatanging mikroskopikong indibidwal na mga katangian",
     "explanation": "Ang rifling broaches ay nag-iiwan ng mikroskopikong imperpeksyon ng marka ng kasangkapan sa bakal ng bariles; ang mga natatanging gasgas na ito ay nag-iiwan ng tumutugmang striations sa bawat jacket ng bala."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Bakit ang butas ng bala sa salamin ng bintana ay nagdudulot ng magkakasunod na bilog na bitak sa paligid ng butas sa panig ng labasan kaysa sa panig ng pasukan?",
     "options": [
-      "Ang mga shock wave mula sa tama ay binabaluktot ang malutong na salamin palabas sa tensiyon sa likurang ibabaw, na lumilikha ng mas malawak na cone spalling (Hertzian cone fracture)",
+      "Ang mga shock wave mula sa tama ay binabaluktot ang malutong na salamin palabas sa tensiyon sa likurang ibabaw, na lumilikha ng mas malawak na cone spalling",
       "Natutunaw ang salamin mula sa init ng bala",
       "Sinasipsip ng presyon ng hangin ang salamin papasok",
       "Umiikot lamang nang pakanan ang mga bala"
     ],
-    "correctAnswer": "Ang mga shock wave mula sa tama ay binabaluktot ang malutong na salamin palabas sa tensiyon sa likurang ibabaw, na lumilikha ng mas malawak na cone spalling (Hertzian cone fracture)",
+    "correctAnswer": "Ang mga shock wave mula sa tama ay binabaluktot ang malutong na salamin palabas sa tensiyon sa likurang ibabaw, na lumilikha ng mas malawak na cone spalling",
     "explanation": "Ang salamin ay pumapalya sa ilalim ng tensiyon kaysa compressor. Ang tama ay nililiko ang likurang mukha sa tensiyon, na nagiging sanhi ng pagkalat ng konikong bitak palabas."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Bakit ang isang diesel engine ay gumagana na may pambihirang kahusayan sa pagkonsumo ng gasolina nang hindi nangangailangan ng anumang spark plug sa mga silindro ng pagsunog?",
     "options": [
-      "Ang mataas na compression ratio (16:1 hanggang 22:1) ay nagpapainit sa hangin sa silindro lampas sa 550°C, na nagdudulot sa injected na gasolina na kusang mag-apoy",
+      "Ang mataas na compression ratio ay nagpapainit sa hangin sa silindro lampas sa 550°C, na nagdudulot sa injected na gasolina na kusang mag-apoy",
       "Ang diesel na gasolina ay naglalaman ng mga radioaktibong particle",
       "Ang mga piston ay lumilikha ng walang patid na elektrikal na spark",
       "Ang mga diesel engine ay walang exhaust valve"
     ],
-    "correctAnswer": "Ang mataas na compression ratio (16:1 hanggang 22:1) ay nagpapainit sa hangin sa silindro lampas sa 550°C, na nagdudulot sa injected na gasolina na kusang mag-apoy",
+    "correctAnswer": "Ang mataas na compression ratio ay nagpapainit sa hangin sa silindro lampas sa 550°C, na nagdudulot sa injected na gasolina na kusang mag-apoy",
     "explanation": "Ang adiabatic na compression ng hangin ay nagtataas ng temperatura lampas sa auto-ignition threshold ng diesel; ang direktang fuel injection ay nagsisimula ng instant combustion nang walang elektrikal na pag-apoy."
   },
   {
@@ -8129,12 +8129,12 @@
     "difficulty": "normal",
     "question": "Bakit kapag tinitingnan ang ilalim ng isang malinaw na swimming pool, ang tubig ay tila mga 25 porsiyento na mas mababaw kaysa sa aktwal na lalim nito?",
     "options": [
-      "Ang pagbaliko ng liwanag (refraction) ay nagtataboy sa mga sinag ng liwanag mula sa ilalim ng pool palayo sa normal habang pumapasok ang mga ito sa hangin, na nagtataas sa virtual na imahe",
+      "Ang pagbaliko ng liwanag ay nagtataboy sa mga sinag ng liwanag mula sa ilalim ng pool palayo sa normal habang pumapasok ang mga ito sa hangin, na nagtataas sa virtual na imahe",
       "Umaabsorb ng mga wavelength ng liwanag ang tubig",
       "Ang mga tiles ng pool ay nagkakurbang sa paningin",
       "Ang alon sa ibabaw nito ay lumilikha ng optical na lense"
     ],
-    "correctAnswer": "Ang pagbaliko ng liwanag (refraction) ay nagtataboy sa mga sinag ng liwanag mula sa ilalim ng pool palayo sa normal habang pumapasok ang mga ito sa hangin, na nagtataas sa virtual na imahe",
+    "correctAnswer": "Ang pagbaliko ng liwanag ay nagtataboy sa mga sinag ng liwanag mula sa ilalim ng pool palayo sa normal habang pumapasok ang mga ito sa hangin, na nagtataas sa virtual na imahe",
     "explanation": "Ang Batas ni Snell (n1 * sin theta1 = n2 * sin theta2) ay nagdudulot sa mga sinag ng liwanag na lumalabas mula sa mas matingkad na tubig (n=1.33) papunta sa hangin (n=1.0) na yumuko palayo sa normal, na nagtataas ng ipinakitang lalim: d' = d / n."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Bakit lumulutang ang isang iceberg sa karagatan na halos 90 porsyento ng malaking bahagi nito ay nakalubog na nakatago sa ilalim ng linya ng tubig?",
     "options": [
-      "Ang dalisay na densidad ng yelong glacier (0.917 g/cm^3) ay humigit-kumulang siyam na ikasampu ng densidad ng malamig na tubig dagat (1.025 g/cm^3)",
+      "Ang dalisay na densidad ng yelong glacier ay humigit-kumulang siyam na ikasampu ng densidad ng malamig na tubig dagat",
       "Ang mga iceberg ay magnetisado sa seabed ng karagatan",
       "Ang mga agos sa ilalim ng tubig ang nagtutulak sa mga iceberg pababa",
       "Ang itaas ay sumisingaw sa malamig na hangin"
     ],
-    "correctAnswer": "Ang dalisay na densidad ng yelong glacier (0.917 g/cm^3) ay humigit-kumulang siyam na ikasampu ng densidad ng malamig na tubig dagat (1.025 g/cm^3)",
+    "correctAnswer": "Ang dalisay na densidad ng yelong glacier ay humigit-kumulang siyam na ikasampu ng densidad ng malamig na tubig dagat",
     "explanation": "Prinsipyo ni Archimedes: ang bahagi ng volume na nakalubog ay katumbas ng ratio ng densidad ng yelo sa densidad ng tubig dagat (0.917 / 1.025 = ~89.5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Bakit pinapahina ng cabin crew ng eroplano ang mga ilaw sa loob ng eroplano tuwing pag-alis o paglapag sa gabi?",
     "options": [
-      "Upang payagan ang mga mata ng mga pasahero at crew na mag-adapt sa kadiliman (rhodopsin rod adaptation) sakaling magkaroon ng emergency evacuation sa dilim",
+      "Upang payagan ang mga mata ng mga pasahero at crew na mag-adapt sa kadiliman sakaling magkaroon ng emergency evacuation sa dilim",
       "Upang makatipid ng kuryente ng baterya ng eroplano",
       "Upang matulungan ang mga pasahero na makatulog",
       "Upang maiwasan ang pagtuklas ng radar sa lupa"
     ],
-    "correctAnswer": "Upang payagan ang mga mata ng mga pasahero at crew na mag-adapt sa kadiliman (rhodopsin rod adaptation) sakaling magkaroon ng emergency evacuation sa dilim",
+    "correctAnswer": "Upang payagan ang mga mata ng mga pasahero at crew na mag-adapt sa kadiliman sakaling magkaroon ng emergency evacuation sa dilim",
     "explanation": "Ang dark adaptation ay tumatagal ng 20-30 minuto; ang pagpapahina ng ilaw sa cabin ay nagsisiguro ng agarang night vision kung gagalaw ang mga ilaw sa biglaang pagbagsak sa gabi."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Sa isang liblib na baryo, nililinis ng barbero ang lahat ng kalalakihan, at tanging ang mga kalalakihang hindi nag-aahit ng kanilang sarili. Sino ang naghuhubad sa barbero?",
     "options": [
-      "Ito ay isang lohikal na imposibleng paradoha (Russell's Paradox)",
+      "Ito ay isang lohikal na imposibleng paradoha",
       "Nahuhubad ang barbero ng kanyang sarili",
       "Nahuhubad siya ng alkalde ng bayan",
       "Nahuhubad siya ng kanyang aprendiz"
     ],
-    "correctAnswer": "Ito ay isang lohikal na imposibleng paradoha (Russell's Paradox)",
+    "correctAnswer": "Ito ay isang lohikal na imposibleng paradoha",
     "explanation": "Kung siya mismo ang naghuhubad ng kanyang sarili, nilalabag niya ang patakaran sa pamamagitan ng paghuhubad sa isang lalaking naghuhubad ng kanyang sarili. Kung hindi niya ito gagawin, dapat niyang hubarin ang kanyang sarili. Ang panimulang pahayag ay magkakasalungat."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Pumutok ang kable ng elevator sa ika-40 na palapag. Maaari bang mabuhay ang isang pasahero sa matinding banggaan sa pamamagitan ng pagtalon pataas sa parehong sandali na tumatama ang kab sa ground floor?",
     "options": [
-      "Hindi, ang bilis ng pagtalon ng tao (2-3 m/s) ay halos hindi nakakapigil sa sakunang bilis pababa (30+ m/s)",
+      "Hindi, ang bilis ng pagtalon ng tao ay halos hindi nakakapigil sa sakunang bilis pababa",
       "Oo, ang pagtalon ay ganap na nakakansela sa momentum",
       "Kung ang elevator ay may foam padding lamang",
       "Oo, kung sila ay tutalon nang pahalang"
     ],
-    "correctAnswer": "Hindi, ang bilis ng pagtalon ng tao (2-3 m/s) ay halos hindi nakakapigil sa sakunang bilis pababa (30+ m/s)",
+    "correctAnswer": "Hindi, ang bilis ng pagtalon ng tao ay halos hindi nakakapigil sa sakunang bilis pababa",
     "explanation": "Ang free fall mula ika-40 na palapag ay nagpapabilis sa kab at pasahero hanggang ~35 m/s. Ang pataas na pagtalon na 3 m/s ay nag-iiwan ng nakamamatay na netong bilis ng banggaan na 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Kung magpapailaw ka ng flashlight pasulong mula sa harap na bumper ng isang spaceship na bumibiyahe sa 99 porsyento ng bilis ng liwanag, gaano kabilis ang paglalakbay ng sinag ng liwanag?",
     "options": [
-      "Sa bilis ng liwanag (c) sa lahat ng inertial reference frames",
+      "Sa bilis ng liwanag sa lahat ng inertial reference frames",
       "Sa 1.99 na beses ng bilis ng liwanag",
       "Sa 0.99 na beses ng bilis ng liwanag",
       "Sa dobleng bilis ng tunog"
     ],
-    "correctAnswer": "Sa bilis ng liwanag (c) sa lahat ng inertial reference frames",
+    "correctAnswer": "Sa bilis ng liwanag sa lahat ng inertial reference frames",
     "explanation": "Postulado ng Espesyal na Teorya ng Relativity ni Einstein: ang vacuum speed ng liwanag c (300,000 km/s) ay pareho sa lahat ng inertial frames of reference."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang core ng isang nuclear reactor ay kumikislap ng kakaibang, hindi pangkaraniwang asul na ilaw sa ilalim ng tubig (Cherenkov radiation)?",
     "options": [
-      "Ang mga charged beta particle ay bumibiyahe sa tubig nang mas mabilis kaysa sa phase velocity ng liwanag sa medium na iyon (c / 1.33)",
+      "Ang mga charged beta particle ay bumibiyahe sa tubig nang mas mabilis kaysa sa phase velocity ng liwanag sa medium na iyon",
       "Naglalabas ang Uranium ng asul na ilaw ng laser",
       "Ang tubig ay nagiging radioactive at kumikislap",
       "Ang lead shielding ay gumagawa ng sparks sa ilalim ng tubig"
     ],
-    "correctAnswer": "Ang mga charged beta particle ay bumibiyahe sa tubig nang mas mabilis kaysa sa phase velocity ng liwanag sa medium na iyon (c / 1.33)",
+    "correctAnswer": "Ang mga charged beta particle ay bumibiyahe sa tubig nang mas mabilis kaysa sa phase velocity ng liwanag sa medium na iyon",
     "explanation": "Sa tubig, ang liwanag ay bumibiyahe sa bilis na 0.75c (~225,000 km/s). Ang mga relativistic na electron na lumalampas sa lokal na bilis na ito ay nagbubunga ng optical shockwave na katulad ng sonic boom."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang mga astronaut sa loob ng International Space Station ay lumulutang sa kawalang-timbang, kahit na ang grabidad ng Earth sa kanilang taas (400 km) ay humigit-kumulang 90 porsyento ng grabidad sa ibabaw?",
     "options": [
-      "Ang space station at ang mga astronaut ay patuloy na bumabagsak patungo sa Earth habang gumagalaw pahalang sa orbital speed (17,500 mph)",
+      "Ang space station at ang mga astronaut ay patuloy na bumabagsak patungo sa Earth habang gumagalaw pahalang sa orbital speed",
       "Ang grabidad ng Earth ay humihinto sa 100 km",
       "Patuloy na itinutulak ng rocket thrusters laban sa grabidad",
       "Pinipigilan ng mga shield ng space station ang grabidad"
     ],
-    "correctAnswer": "Ang space station at ang mga astronaut ay patuloy na bumabagsak patungo sa Earth habang gumagalaw pahalang sa orbital speed (17,500 mph)",
+    "correctAnswer": "Ang space station at ang mga astronaut ay patuloy na bumabagsak patungo sa Earth habang gumagalaw pahalang sa orbital speed",
     "explanation": "Ang centripetal acceleration ay katumbas ng lokal na gravitational acceleration (v^2 / R = g). Ang spacecraft ay patuloy na bumabagsak sa paligid ng Earth, na nagdudulot ng tila zero-G."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Paano nakakasuntok ang maliit na mantis shrimp na may sapat na bilis sa ilalim ng tubig upang mabasag ang mabibigat na pader ng salamin ng aquarium?",
     "options": [
-      "Ang kanyang pamalo ay nagpapabilis nang mas mabilis kaysa bala ng baril (10,000 Gs), na bumubuo ng mga cavitation bubble na kapag bumagsak ay naglilikha ng napakalakas na alon ng tunog at temperaturang 4,000°C",
+      "Ang kanyang pamalo ay nagpapabilis nang mas mabilis kaysa bala ng baril, na bumubuo ng mga cavitation bubble na kapag bumagsak ay naglilikha ng napakalakas na alon ng tunog at temperaturang 4,000°C",
       "Ito ay may mga organo para sa kuryenteng pangpamanhid tulad ng isang eel",
       "Ito ay nagpapaputok ng mga karayom na may presyur na may lason",
       "Ito ay pumuputol ng salamin gamit ang mga ngiping diyamante"
     ],
-    "correctAnswer": "Ang kanyang pamalo ay nagpapabilis nang mas mabilis kaysa bala ng baril (10,000 Gs), na bumubuo ng mga cavitation bubble na kapag bumagsak ay naglilikha ng napakalakas na alon ng tunog at temperaturang 4,000°C",
+    "correctAnswer": "Ang kanyang pamalo ay nagpapabilis nang mas mabilis kaysa bala ng baril, na bumubuo ng mga cavitation bubble na kapag bumagsak ay naglilikha ng napakalakas na alon ng tunog at temperaturang 4,000°C",
     "explanation": "Ang mga spring-loaded na biological dactyl clubs ay naglalabas ng naiimbak na elastikong enerhiya sa loob ng microseconds; ang pagbagsak ng cavitation vacuum bubble sa ilalim ng tubig ay lumilikha ng pangalawang nakasisirang shockwaves."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang isang kutsara na ang nakabaluktot na gilid ay inilagay sa ilalim ng isang maayos na daloy ng tumatakbong gripo ay mas malakas na hinahataw papasok sa daloy ng tubig kaysa itulak palayo?",
     "options": [
-      "Dumidikit ang likido sa konveks na ibabaw, at ang naitatabaging daloy ay lumilikha ng lugar na mababa ang presyon na humihila sa kutsara papasok (Epekto ng Coandă)",
+      "Dumidikit ang likido sa konveks na ibabaw, at ang naitatabaging daloy ay lumilikha ng lugar na mababa ang presyon na humihila sa kutsara papasok",
       "Nagmamanipis ng magnet ang tubig sa stainless steel",
       "Pina-push ng surface tension ang kutsara",
       "Pina-push ng presyon ng hangin ang tubig palabas"
     ],
-    "correctAnswer": "Dumidikit ang likido sa konveks na ibabaw, at ang naitatabaging daloy ay lumilikha ng lugar na mababa ang presyon na humihila sa kutsara papasok (Epekto ng Coandă)",
+    "correctAnswer": "Dumidikit ang likido sa konveks na ibabaw, at ang naitatabaging daloy ay lumilikha ng lugar na mababa ang presyon na humihila sa kutsara papasok",
     "explanation": "Ang epekto ng Coandă ay naglalarawan ng pagdikit ng likido sa banayad na baluktot na ibabaw; ayon sa Ikatlong Batas ni Newton, ang paglihis ng likido palabas ay nagbibigay ng pantay na puwersa papasok sa kutsara."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang curveball ng isang baseball pitcher ay kumikiling nang malaki sa tabi habang nasa ere kapag itinatapon na may mataas na topspin o sidespin?",
     "options": [
-      "Mas mabilis ang pagdaloy ng hangin sa gilid na umiikot sa direksyon ng lipad, na nagpapababa ng presyon at lumilikha ng lateral aerodynamic na puwersa (Magnus effect)",
+      "Mas mabilis ang pagdaloy ng hangin sa gilid na umiikot sa direksyon ng lipad, na nagpapababa ng presyon at lumilikha ng lateral aerodynamic na puwersa",
       "Pinapadulas ng mga daliri ng pitcher ang bola",
       "Sinasundan ng mga agos ng hangin ang tahi",
       "Binabaluktot ng grabidad ng mundo ang bola sa gilid"
     ],
-    "correctAnswer": "Mas mabilis ang pagdaloy ng hangin sa gilid na umiikot sa direksyon ng lipad, na nagpapababa ng presyon at lumilikha ng lateral aerodynamic na puwersa (Magnus effect)",
+    "correctAnswer": "Mas mabilis ang pagdaloy ng hangin sa gilid na umiikot sa direksyon ng lipad, na nagpapababa ng presyon at lumilikha ng lateral aerodynamic na puwersa",
     "explanation": "Ang Magnus effect: ang umiikot na ibabaw ay hinahatak ang manipis na air boundary layer, pinapabilis ang daloy ng hangin sa isang gilid at pinabagal ito sa kabilang gilid, lumilikha ng net lateral pressure imbalance."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang isang halo ng cornstarch at tubig (Oobleck) ay kumikilos na parang malabnaw na likido kapag hinahalo nang dahan-dahan, ngunit nagiging matigas na parang bato kapag hinampas ng kamao?",
     "options": [
-      "Ang mataas na shear stress ay pinipilit ang mga starch granules na magsama-sama nang mekanikal sa isang matigas na naka-interlock na kristalin na network (shear-thickening dilatant fluid)",
+      "Ang mataas na shear stress ay pinipilit ang mga starch granules na magsama-sama nang mekanikal sa isang matigas na naka-interlock na kristalin na network",
       "Agad na nawawala ang tubig sa ilalim ng presyon",
       "Pinapainit ng alitan ang starch hanggang maging glue",
       "Lumalaki ang mga bula ng hangin sa ilalim ng impact"
     ],
-    "correctAnswer": "Ang mataas na shear stress ay pinipilit ang mga starch granules na magsama-sama nang mekanikal sa isang matigas na naka-interlock na kristalin na network (shear-thickening dilatant fluid)",
+    "correctAnswer": "Ang mataas na shear stress ay pinipilit ang mga starch granules na magsama-sama nang mekanikal sa isang matigas na naka-interlock na kristalin na network",
     "explanation": "Sa mga non-Newtonian dilatant fluids, ang mataas na strain rates ay pinipilit ang lubricating water layer na lumabas mula sa pagitan ng mga suspendidong micro-particles, na nagdudulot ng physical particle jamming."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Bakit patuloy na naglilipat ng likido ang isang ordinaryong flexible na plastik na hose ng siphon kahit na may mataas na hadlang at nasa loob ng isang evacuated na vacuum chamber?",
     "options": [
-      "Hinahatak ng cohesive na intermolecular na ugnayan (tensyon ng likido) ang likido pataas sa hose tulad ng tuloy-tuloy na gumagalaw na kadena",
+      "Hinahatak ng cohesive na intermolecular na ugnayan ang likido pataas sa hose tulad ng tuloy-tuloy na gumagalaw na kadena",
       "Itinutulak ng presyon ng hangin ang likido pataas",
       "Hinahatak ng grabidad ang reserbware pababa",
       "Ang capillary action lamang ang nagtutulak sa siphon"
     ],
-    "correctAnswer": "Hinahatak ng cohesive na intermolecular na ugnayan (tensyon ng likido) ang likido pataas sa hose tulad ng tuloy-tuloy na gumagalaw na kadena",
+    "correctAnswer": "Hinahatak ng cohesive na intermolecular na ugnayan ang likido pataas sa hose tulad ng tuloy-tuloy na gumagalaw na kadena",
     "explanation": "Habang tumutulong ang presyon ng hangin sa mga siphon sa hangin, pinatutunayan ng mga eksperimento na gumagana ang mga siphon sa high vacuum sa pamamagitan ng cohesion ng likido at imbalance ng grabidad."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Bakit kapag humihinga ng matinding gas na sulfur hexafluoride (SF6) ay nagiging napakababa, baritone, at demonic ang boses ng isang tao?",
     "options": [
-      "Ang tunog ay mas mabagal na kumakalat sa mabigat na gas na SF6 (mga 150 m/s), na naglilipat sa mga resonant formant ng vocal tract pababa sa malalim na bass na rehistro",
+      "Ang tunog ay mas mabagal na kumakalat sa mabigat na gas na SF6, na naglilipat sa mga resonant formant ng vocal tract pababa sa malalim na bass na rehistro",
       "Pinapara-lisa ng SF6 ang mga vocal cords sa bukas na posisyon",
       "Pinapalamig ng SF6 ang larynx hanggang sa nagyeyelo",
       "Naglalaman ang SF6 ng mga enzyme na nagpapatahimik ng tunog"
     ],
-    "correctAnswer": "Ang tunog ay mas mabagal na kumakalat sa mabigat na gas na SF6 (mga 150 m/s), na naglilipat sa mga resonant formant ng vocal tract pababa sa malalim na bass na rehistro",
+    "correctAnswer": "Ang tunog ay mas mabagal na kumakalat sa mabigat na gas na SF6, na naglilipat sa mga resonant formant ng vocal tract pababa sa malalim na bass na rehistro",
     "explanation": "Ang SF6 ay limang beses na mas mabigat kaysa hangin; ang mas mababang bilis ng tunog ay nagpapaliit sa mga wavelength ng tunog, na nagpapababa sa mga resonant formant ng frequency nang higit sa isang octave."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Anong natatanging termodinamikong estado ang nagpapahintulot sa purong tubig na sabay na umiiral sa pisikal na balanse bilang solidong yelo, likidong tubig, at singaw ng tubig sa parehong bote?",
     "options": [
-      "Ang Triple Point ng tubig (0.01°C sa 611.65 Pa)",
+      "Ang Triple Point ng tubig",
       "Ang Critical Point ng tubig",
       "Temperatura na Absolute zero",
       "Ang Leidenfrost threshold"
     ],
-    "correctAnswer": "Ang Triple Point ng tubig (0.01°C sa 611.65 Pa)",
+    "correctAnswer": "Ang Triple Point ng tubig",
     "explanation": "Ayon sa patakaran ng phase ni Gibbs, tatlong phase ng isang purong sangkap ang maaari lamang magtagpo sa balanse sa eksaktong zero degrees of freedom: 273.16 K at 0.006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Bakit kapag dinudurog ang isang wintergreen Lifesaver candy o tuyong kristal ng asukal gamit ang pliers sa kumpletong kadiliman ay nagbubunga ng maliwanag na asul-berdeng liwanag na nakikita?",
     "options": [
-      "Ang pagbabasag sa mga asymmetric na kristal ay naghihiwalay ng mga kargang elektrikal na nag-i-ionize sa nitrogen sa hangin, na nagiging sanhi ng fluorescence (triboluminescence).",
+      "Ang pagbabasag sa mga asymmetric na kristal ay naghihiwalay ng mga kargang elektrikal na nag-i-ionize sa nitrogen sa hangin, na nagiging sanhi ng fluorescence.",
       "Ang pagkikiskisan ay nagpapaliyab ng maliliit na pagsabog ng asukal.",
       "Ang pliers ay nagkikislap mula sa static na induksiyon.",
       "Ang asukal ay nagiging radioaktibong posporus."
     ],
-    "correctAnswer": "Ang pagbabasag sa mga asymmetric na kristal ay naghihiwalay ng mga kargang elektrikal na nag-i-ionize sa nitrogen sa hangin, na nagiging sanhi ng fluorescence (triboluminescence).",
+    "correctAnswer": "Ang pagbabasag sa mga asymmetric na kristal ay naghihiwalay ng mga kargang elektrikal na nag-i-ionize sa nitrogen sa hangin, na nagiging sanhi ng fluorescence.",
     "explanation": "Ang triboluminescence ay nangyayari kapag ang mekanikal na pagkabasag ay naghihiwalay sa asymmetric na mga crystal plane, na bumubuo ng mataas na boltahe na naglalabas ng kuryente na parang micro-kidlat, na nagpapasiklab sa nitrogen emission."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Bakit nanalo si Albert Einstein ng 1921 Nobel Prize sa Physics para sa pagpapaliwanag ng Photoelectric Effect sa halip na sa kanyang kilalang Theory of Relativity?",
     "options": [
-      "Ipinakita niya na ang liwanag ay naghahatid ng enerhiya sa hiwalay na quantized na mga pakete (photons), na nagpasimula sa modernong quantum mechanics",
+      "Ipinakita niya na ang liwanag ay naghahatid ng enerhiya sa hiwalay na quantized na mga pakete, na nagpasimula sa modernong quantum mechanics",
       "Inisip ng Nobel committee na ang Relativity ay isang optical illusion",
       "Ang Photoelectric Effect ang lumikha ng atomic bombs",
       "Napanalunan na ang Relativity noon"
     ],
-    "correctAnswer": "Ipinakita niya na ang liwanag ay naghahatid ng enerhiya sa hiwalay na quantized na mga pakete (photons), na nagpasimula sa modernong quantum mechanics",
+    "correctAnswer": "Ipinakita niya na ang liwanag ay naghahatid ng enerhiya sa hiwalay na quantized na mga pakete, na nagpasimula sa modernong quantum mechanics",
     "explanation": "Ipinakita ni Einstein na ang paglabas ng electron ay nakadepende sa dalas ng incident photon (E = hf), hindi sa intensity ng alon, na nagtatag ng wave-particle duality."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Bakit ipinapahayag ng Uncertainty Principle ni Werner Heisenberg na hindi mo maaaring sabay na malaman ang eksaktong posisyon at eksaktong momentum ng isang subatomic na particle?",
     "options": [
-      "Ang posisyon at momentum ay Fourier-transform conjugate na mga variable na pinamamahalaan ng mga quantum operator na hindi nagko-commute (Delta x * Delta p >= h-bar / 2)",
+      "Ang posisyon at momentum ay Fourier-transform conjugate na mga variable na pinamamahalaan ng mga quantum operator na hindi nagko-commute",
       "Hindi pa sapat na matalas ang mga mikroskopyo na nagagawa",
       "Ang liwanag at init ay nagtutulak sa particle palayo",
       "Sinisira ng mga subatomic na particle ang mga kasangkapan sa pagsukat"
     ],
-    "correctAnswer": "Ang posisyon at momentum ay Fourier-transform conjugate na mga variable na pinamamahalaan ng mga quantum operator na hindi nagko-commute (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Ang posisyon at momentum ay Fourier-transform conjugate na mga variable na pinamamahalaan ng mga quantum operator na hindi nagko-commute",
     "explanation": "Ang prinsipyo ng kawalang-katiyakan ay hindi isang limitasyon ng mga instrumento sa pagsukat, kundi isang likas na katangian ng alon ng materya: ang isang localized wave packet ay naglalaman ng malawak na hanay ng wavelengths."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Bakit madilim ang kalangitan sa gabi kaysa sa kasing ningning ng ibabaw ng Araw, kahit na may trilyon-trilyong bituin sa bawat direksyon (Paradox ni Olbers)?",
     "options": [
-      "Ang uniberso ay may hangganang edad (13.8 bilyong taon) at patuloy na lumalawak, na nagiging sanhi ng redshift ng liwanag at naglilimita sa nakikitang abot-tanaw",
+      "Ang uniberso ay may hangganang edad at patuloy na lumalawak, na nagiging sanhi ng redshift ng liwanag at naglilimita sa nakikitang abot-tanaw",
       "Ang alikabok sa kalawakan ay humaharang sa 100 porsyento ng liwanag ng mga bituin",
       "Ang mga bituin ay nagniningning lamang sa oras ng araw",
       "Ang madilim na bagay ay sumisipsip ng lahat ng malalayong liwanag"
     ],
-    "correctAnswer": "Ang uniberso ay may hangganang edad (13.8 bilyong taon) at patuloy na lumalawak, na nagiging sanhi ng redshift ng liwanag at naglilimita sa nakikitang abot-tanaw",
+    "correctAnswer": "Ang uniberso ay may hangganang edad at patuloy na lumalawak, na nagiging sanhi ng redshift ng liwanag at naglilimita sa nakikitang abot-tanaw",
     "explanation": "Kung ang uniberso ay static, walang hanggan ang edad, at walang hanggan sa sukat, bawat linya ng paningin ay magtatapos sa isang bituin. Ang hangganang edad at kosmolohikal na redshift ang naglutas sa paradokso."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang eksaktong parehong mukha ng Buwan ay palaging nakaharap sa Lupa, na ang malayong bahagi ay palaging nakatago mula sa mga tagamasid sa Lupa?",
     "options": [
-      "Ang pwersa ng gravitational tidal friction ay nagpalabo ng enerhiya ng pag-ikot hanggang ang panahon ng pag-ikot ng Buwan ay umayon sa kanyang panahon ng pag-orbita (tidal locking)",
+      "Ang pwersa ng gravitational tidal friction ay nagpalabo ng enerhiya ng pag-ikot hanggang ang panahon ng pag-ikot ng Buwan ay umayon sa kanyang panahon ng pag-orbita",
       "Ang malayong bahagi ay masyadong mabigat para umikot",
       "Ang magnetic pole ng Lupa ang pumipigil sa Buwan",
       "Ang Buwan ay hindi umiikot sa kanyang axis"
     ],
-    "correctAnswer": "Ang pwersa ng gravitational tidal friction ay nagpalabo ng enerhiya ng pag-ikot hanggang ang panahon ng pag-ikot ng Buwan ay umayon sa kanyang panahon ng pag-orbita (tidal locking)",
+    "correctAnswer": "Ang pwersa ng gravitational tidal friction ay nagpalabo ng enerhiya ng pag-ikot hanggang ang panahon ng pag-ikot ng Buwan ay umayon sa kanyang panahon ng pag-orbita",
     "explanation": "Ang mga tidal bulge ng Lupa ay nagkaroon ng gravitational torque sa Buwan sa loob ng bilyun-bilyong taon, na nagpapabagal ng pag-ikot nito hanggang ang panahon ng pag-orbita nito ay umabot sa kanyang axial spin (1:1 resonance)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang Aerogel (pinatuyong usok)—na binubuo ng higit sa 99 porsyentong walang lamang hangin—ay kayang protektahan ang balat ng tao mula sa direktang apoy ng blowtorch nang hindi umiinit?",
     "options": [
-      "Ang kumplikadong network ng silica nanopore nito ay humahadlang sa pagpapadala ng init, habang ang diameter ng butas (20 nm) ay mas maliit kaysa sa mean free path ng hangin (Knudsen effect).",
+      "Ang kumplikadong network ng silica nanopore nito ay humahadlang sa pagpapadala ng init, habang ang diameter ng butas ay mas maliit kaysa sa mean free path ng hangin.",
       "Ang Aerogel ay gawa sa solidong yelo.",
       "Ang apoy ng blowtorch ay tumatambol sa aerogel.",
       "Ang hangin sa loob ng aerogel ay nagiging likidong helium."
     ],
-    "correctAnswer": "Ang kumplikadong network ng silica nanopore nito ay humahadlang sa pagpapadala ng init, habang ang diameter ng butas (20 nm) ay mas maliit kaysa sa mean free path ng hangin (Knudsen effect).",
+    "correctAnswer": "Ang kumplikadong network ng silica nanopore nito ay humahadlang sa pagpapadala ng init, habang ang diameter ng butas ay mas maliit kaysa sa mean free path ng hangin.",
     "explanation": "Ang Knudsen effect: ang mga molekula ng gas sa 20-nm na mga butas ay bumabangga sa mga pader ng butas sa halip na sa isa't isa, na ganap na humahadlang sa konduktibo at konvektibong paglipat ng init ng gas."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Bakit matematikal na napatunayan na ang One-Time Pad (Vernam cipher) ay 100 porsyentong hindi masisira kahit sa isang kalaban na may walang hanggang kapangyarihang pang-compute?",
     "options": [
-      "Kapag gumagamit ng tunay na random na susi na kasinghaba ng plaintext at ginagamit lamang nang isang beses, ang ciphertext ay hindi naglalaman ng anumang Shannon na impormasyon (perpektong lihim)",
+      "Kapag gumagamit ng tunay na random na susi na kasinghaba ng plaintext at ginagamit lamang nang isang beses, ang ciphertext ay hindi naglalaman ng anumang Shannon na impormasyon",
       "Ang susi ay isinulat sa quantum ink",
       "Ang code ay sumisira sa mga computer",
       "Gumagamit ito ng mga prime number na mas malaki kaysa sa uniberso"
     ],
-    "correctAnswer": "Kapag gumagamit ng tunay na random na susi na kasinghaba ng plaintext at ginagamit lamang nang isang beses, ang ciphertext ay hindi naglalaman ng anumang Shannon na impormasyon (perpektong lihim)",
+    "correctAnswer": "Kapag gumagamit ng tunay na random na susi na kasinghaba ng plaintext at ginagamit lamang nang isang beses, ang ciphertext ay hindi naglalaman ng anumang Shannon na impormasyon",
     "explanation": "Pinatunayan ni Claude Shannon ang sikreto ayon sa teorya ng impormasyon: H(M | C) = H(M). Dahil anumang plaintext na may parehong haba ay pantay-pantay ang posibilidad, ang brute-force na pagsira ay maglalahad ng lahat ng posibleng teksto."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "Sa teorya ng probabilidad, bakit kailangan mo lamang ng 23 tao sa isang silid upang magkaroon ng higit sa 50 porsyentong pagkakataon na dalawa sa kanila ay may parehong eksaktong kaarawan (ang Birthday Paradox)?",
     "options": [
-      "Ikinukumpara mo ang mga pares ng tao (253 natatanging pagpapareha) kaysa ikumpara ang indibidwal sa isang solong petsa.",
+      "Ikinukumpara mo ang mga pares ng tao kaysa ikumpara ang indibidwal sa isang solong petsa.",
       "Ang mga leap year ay may 366 na araw.",
       "Karamihan sa mga tao ay ipinanganak sa tag-init.",
       "Nakakalimot ang mga tao sa kanilang aktwal na kaarawan."
     ],
-    "correctAnswer": "Ikinukumpara mo ang mga pares ng tao (253 natatanging pagpapareha) kaysa ikumpara ang indibidwal sa isang solong petsa.",
+    "correctAnswer": "Ikinukumpara mo ang mga pares ng tao kaysa ikumpara ang indibidwal sa isang solong petsa.",
     "explanation": "Sa 23 indibidwal, ang bilang ng natatanging kombinasyon ng pagpapareha ay 23*22/2 = 253. Ang komplementaryong probabilidad na walang tugma ay bumababa sa ilalim ng 0.5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Sa Problema ng Sleeping Beauty, pina-tulog si Beauty at ginising noong Lunes (at pati na rin Martes kung ang barya ay lumapag sa Tails, na may buradong alaala). Pag paggising, ano ang kanyang subhetibong paniniwala na ang barya ay lumapag sa Heads?",
     "options": [
-      "Sinasabi ng mga 'Halfers' na nananatili ang unang probabilidad na 1/2, habang sinasabi ng mga 'Thirders' na siya ay nasa isa sa 3 pantay na posibleng paggising na kaganapan (1/3).",
+      "Sinasabi ng mga 'Halfers' na nananatili ang unang probabilidad na 1/2, habang sinasabi ng mga 'Thirders' na siya ay nasa isa sa 3 pantay na posibleng paggising na kaganapan.",
       "Tuwirang kinuwenta niya na ito ay 3/4.",
       "Ang kanyang paniniwala ay bumaba sa zero.",
       "Ipinagbabawal ang pag-toss ng barya."
     ],
-    "correctAnswer": "Sinasabi ng mga 'Halfers' na nananatili ang unang probabilidad na 1/2, habang sinasabi ng mga 'Thirders' na siya ay nasa isa sa 3 pantay na posibleng paggising na kaganapan (1/3).",
+    "correctAnswer": "Sinasabi ng mga 'Halfers' na nananatili ang unang probabilidad na 1/2, habang sinasabi ng mga 'Thirders' na siya ay nasa isa sa 3 pantay na posibleng paggising na kaganapan.",
     "explanation": "Itinuturo ng mga Thirders na mayroong tatlong hindi maihahambing na senaryo ng paggising (Lun/Heads, Lun/Tails, Mar/Tails), kaya ang Heads ay 1/3. Sinasabi ng mga Halfers na walang bagong mahalagang ebidensya ang nakamit."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Sa Paradox ng Di Inaasahang Pagbitay, pinaparusahan ng isang hukom ang isang bilanggo na bitayin sa kalagitnaan ng linggo sa tanghali, ngunit ipinapangako na magiging ganap na sorpresa ang araw. Bakit nabigo ang backward induction na iligtas ang bilanggo?",
     "options": [
-      "Ang sorpresa ay isang epistemolohikal na estado; ang lohikal na pangangatwiran ng bilanggo na hindi ito maaaring mangyari ay ginagawang tunay na sorpresa ang Biyernes (o anumang araw)",
+      "Ang sorpresa ay isang epistemolohikal na estado; ang lohikal na pangangatwiran ng bilanggo na hindi ito maaaring mangyari ay ginagawang tunay na sorpresa ang Biyernes",
       "Kinansela ng hukom ang pagbitay",
       "Tatlong araw lamang ang kulungan",
       "Hindi makapag-isip ng malinaw ang mga bilanggo"
     ],
-    "correctAnswer": "Ang sorpresa ay isang epistemolohikal na estado; ang lohikal na pangangatwiran ng bilanggo na hindi ito maaaring mangyari ay ginagawang tunay na sorpresa ang Biyernes (o anumang araw)",
+    "correctAnswer": "Ang sorpresa ay isang epistemolohikal na estado; ang lohikal na pangangatwiran ng bilanggo na hindi ito maaaring mangyari ay ginagawang tunay na sorpresa ang Biyernes",
     "explanation": "Napag-isipan ng bilanggo na hindi ito maaaring mangyari sa Biyernes, saka Huwebes, at iba pa, hanggang sa napagpasyahan niyang imposible ito. Nang siya ay bitayin sa Miyerkules, siya ay lubos na nagulat, na nagpapatunay sa kautusan ng hukom."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Sa Wason Selection Task, bakit mahigit 80 porsyento ng mga tao ang nabibigo sa pagsubok ng patakaran na 'Kung ang isang card ay nagpapakita ng patinig sa isang gilid, dapat itong magpakita ng pantay na bilang sa kabila' gamit ang mga card na [A, K, 4, 7]?",
     "options": [
-      "Pagpapatunay ng kinikilingan: iniikot ng mga tao ang card na '4' upang kumpirmahin ang patakaran sa halip na iikot ang '7' upang subukang pasinungalingan ito (modus tollens)",
+      "Pagpapatunay ng kinikilingan: iniikot ng mga tao ang card na '4' upang kumpirmahin ang patakaran sa halip na iikot ang '7' upang subukang pasinungalingan ito",
       "Naguguluhan ang mga tao sa mga letra at numero",
       "May blangkong likod ang mga card",
       "Maswerte ang mga pantay na numero"
     ],
-    "correctAnswer": "Pagpapatunay ng kinikilingan: iniikot ng mga tao ang card na '4' upang kumpirmahin ang patakaran sa halip na iikot ang '7' upang subukang pasinungalingan ito (modus tollens)",
+    "correctAnswer": "Pagpapatunay ng kinikilingan: iniikot ng mga tao ang card na '4' upang kumpirmahin ang patakaran sa halip na iikot ang '7' upang subukang pasinungalingan ito",
     "explanation": "Ang patakaran ay P -> Q. Upang subukan ito, dapat suriin ang P (card na 'A') at hindi-Q (card na '7'). Ang pag-ikot ng '4' (Q) ay nagsasagawa ng pagpapatunay ng kahihinatnan at hindi makakapasinungaling sa patakaran."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Bakit kayang ituro ng mga pasyente na may Cortical Blindness (Blindsight) nang tama ang gumagalaw na ilaw sa isang silid habang nag-aangking nakikita nila ang ganap na dilim?",
     "options": [
-      "Ang mga subcortical na visual na daanan (superior colliculus) ay nagpoproseso ng lokasyon sa espasyo nang independyente sa kamalayan ng pangunahing visual cortex (V1)",
+      "Ang mga subcortical na visual na daanan ay nagpoproseso ng lokasyon sa espasyo nang independyente sa kamalayan ng pangunahing visual cortex",
       "Ang ilaw ay dumadaan sa balat ng noo",
       "Naririnig ng mga pasyente ang humming ng mga photon",
       "Muling nililikha ng memorya ang mga ilaw"
     ],
-    "correctAnswer": "Ang mga subcortical na visual na daanan (superior colliculus) ay nagpoproseso ng lokasyon sa espasyo nang independyente sa kamalayan ng pangunahing visual cortex (V1)",
+    "correctAnswer": "Ang mga subcortical na visual na daanan ay nagpoproseso ng lokasyon sa espasyo nang independyente sa kamalayan ng pangunahing visual cortex",
     "explanation": "Ang mga lesions sa V1 ay nagpapawalang-bisa sa kamalayan sa paningin, ngunit ang mga sinaunang retinotectal na daanan ay lumalampas sa V1 diretso sa midbrain, na nagpapahintulot sa walang kamalayang paggalaw sa pag-navigate."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "Sa Delayed-Choice Experiment ni John Archibald Wheeler, paano ang pagpili kung paano susukatin ang isang photon sa kasalukuyan ay tila nakakaapekto sa nakaraang kasaysayan nito bilyong taon na ang nakalipas?",
     "options": [
-      "Ang photon ay hindi nagkakaroon ng tiyak na nakaraang kasaysayan (daan ng alon o particle) hanggang sa mapili ang panghuling macroscopic na pagsasaayos sa pagsukat",
+      "Ang photon ay hindi nagkakaroon ng tiyak na nakaraang kasaysayan hanggang sa mapili ang panghuling macroscopic na pagsasaayos sa pagsukat",
       "Ang photon ay naglalakbay pabalik sa oras nang pisikal",
       "Ang mga hinaharap na detector ay naglalabas ng mga alon ng tachyon",
       "Ang mga lente ay nag-iimbak ng mga photon sa mga crystal cavities"
     ],
-    "correctAnswer": "Ang photon ay hindi nagkakaroon ng tiyak na nakaraang kasaysayan (daan ng alon o particle) hanggang sa mapili ang panghuling macroscopic na pagsasaayos sa pagsukat",
+    "correctAnswer": "Ang photon ay hindi nagkakaroon ng tiyak na nakaraang kasaysayan hanggang sa mapili ang panghuling macroscopic na pagsasaayos sa pagsukat",
     "explanation": "Ipinakita ni Wheeler na ang mga photon mula sa malalayong quasar na nabaluktot ng gravitational lensing ay nananatiling nasa superposisyon ng mga daanan hanggang sa piliin ng astronomo kung magpapasok ba ng beam splitter ngayon."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang Hall resistance sa Quantum Hall Effect ay nakaka-quantize nang may ekstremong katumpakan sa eksaktong mga plato ng h / (n * e^2)?",
     "options": [
-      "Pinoprotektahan ng mga topological invariants (Chern numbers) ang mga chiral edge conduction channels laban sa lahat ng mga impurities at mga geometric imperfections.",
+      "Pinoprotektahan ng mga topological invariants ang mga chiral edge conduction channels laban sa lahat ng mga impurities at mga geometric imperfections.",
       "Ina-calibrate ng mga laboratoryo ang mga instrumento sa mga nakapirming constants.",
       "Awtomatikong nire-round off ng mga voltmeter ang mga numero.",
       "Pinapalamig ng liquid nitrogen ang mga depekto sa copper."
     ],
-    "correctAnswer": "Pinoprotektahan ng mga topological invariants (Chern numbers) ang mga chiral edge conduction channels laban sa lahat ng mga impurities at mga geometric imperfections.",
+    "correctAnswer": "Pinoprotektahan ng mga topological invariants ang mga chiral edge conduction channels laban sa lahat ng mga impurities at mga geometric imperfections.",
     "explanation": "Ipinakita nina Thouless, Kohmoto, Nightingale, at den Nijs (TKNN) na ang Hall conductance ay direktang proporsyonal sa unang Chern number, isang topological integer na immune sa tuluy-tuloy na pagbabago at kaguluhan."
   },
   {
@@ -10380,7 +10380,7 @@
     "options": [
       "Anyons: kolektibong topolohikal na eksitasyon na nabubuo mula sa mga electron na nakakabit sa mga vortex ng quantized na magnetic flux",
       "Mga libreng quark na tumatakas mula sa mga atomic nucleus",
-      "Maliit na butas na itim (microscopic black holes)",
+      "Maliit na butas na itim",
       "Neutral na dark matter condensates"
     ],
     "correctAnswer": "Anyons: kolektibong topolohikal na eksitasyon na nabubuo mula sa mga electron na nakakabit sa mga vortex ng quantized na magnetic flux",
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Sa Problema ng Baryon Asymmetry, bakit ang ating uniberso ay halos ganap na binubuo ng materya kaysa pantay na bahagi ng materya at antimateri?",
     "options": [
-      "Mga kundisyon ni Sakharov: CP-violation, paglabag sa baryon number, at paglayo mula sa thermal equilibrium ay nagbigay-daan sa kaunting labis na materya (1 sa isang bilyon)",
+      "Mga kundisyon ni Sakharov: CP-violation, paglabag sa baryon number, at paglayo mula sa thermal equilibrium ay nagbigay-daan sa kaunting labis na materya",
       "Ang antimateri ay may negatibong gravitational mass at lumayo",
       "Ang antimateri ay na-evaporate sa pamamagitan ng mga itim na butas",
       "Ang antimateri ay hindi kailanman umiiral"
     ],
-    "correctAnswer": "Mga kundisyon ni Sakharov: CP-violation, paglabag sa baryon number, at paglayo mula sa thermal equilibrium ay nagbigay-daan sa kaunting labis na materya (1 sa isang bilyon)",
+    "correctAnswer": "Mga kundisyon ni Sakharov: CP-violation, paglabag sa baryon number, at paglayo mula sa thermal equilibrium ay nagbigay-daan sa kaunting labis na materya",
     "explanation": "Sa maagang baryogenesis, para sa bawat 1,000,000,000 antimateri na partikulo na na-annihilate sa materya, 1,000,000,001 materya na partikulo ang nabuo, na nag-iiwan sa natitirang materya na bumubuo sa ating mga galaksiya."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Bakit ginagawang hanggang 1,000 beses na mas maliwanag ng relativistic beaming ang isang astrophysical jet na diretsong nakaturo patungong Earth kumpara sa kaparehong jet na nakaturo palayo?",
     "options": [
-      "Pinapokus ng Lorentz transformations ang photon emission sa isang makitid na cone na nakaharap pasulong at pinapabilis ang frequency (Doppler boosting)",
+      "Pinapokus ng Lorentz transformations ang photon emission sa isang makitid na cone na nakaharap pasulong at pinapabilis ang frequency",
       "Ang papalapit na jet ay sinusunog ang malinis na hydrogen",
       "Ang kontra-jet ay pumapasok sa madilim na nebula",
       "Pinapalaki ng gravity ang papalapit na cone"
     ],
-    "correctAnswer": "Pinapokus ng Lorentz transformations ang photon emission sa isang makitid na cone na nakaharap pasulong at pinapabilis ang frequency (Doppler boosting)",
+    "correctAnswer": "Pinapokus ng Lorentz transformations ang photon emission sa isang makitid na cone na nakaharap pasulong at pinapabilis ang frequency",
     "explanation": "Dahil sa relativistic aberration at Doppler shift, ang obserbadong flux density ay sumusukat bilang S_obs = S_0 * delta^(3 + alpha), na pinapalakas ang radiation patungo sa tagamasid habang pinapahina ang papalayo na jet."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Paano maaaring manatiling likido ang ultra-pure distilled water sa -10°C o -15°C nang hindi nagyeyelo (Supercooling)?",
     "options": [
-      "Kailangan ng tubig ng mikroskopikong nucleation seed (alikabok o nucleus ng yelo) upang simulan ang crystal lattice phase transition.",
+      "Kailangan ng tubig ng mikroskopikong nucleation seed upang simulan ang crystal lattice phase transition.",
       "Ang distilled water ay walang mga hydrogen atom.",
       "Ang sobrang lamig ay nagiging sanhi ng tubig na maging heavy water.",
       "Ang purong tubig ay may zero freezing point."
     ],
-    "correctAnswer": "Kailangan ng tubig ng mikroskopikong nucleation seed (alikabok o nucleus ng yelo) upang simulan ang crystal lattice phase transition.",
+    "correctAnswer": "Kailangan ng tubig ng mikroskopikong nucleation seed upang simulan ang crystal lattice phase transition.",
     "explanation": "Ang pagyeyelo ay isang first-order phase transition na nangangailangan ng kritikal na nucleation radius upang malampasan ang surface energy penalties. Kung walang mga dumi, ang homogeneous nucleation ay nangyayari lamang sa ilalim ng -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Paano gumagawa ng elektrikal na boltahe ang isang thermocouple kapag pinagsama ang dalawang magkakaibang metal na kawad at ang kanilang mga dulo ay nasa magkaibang temperatura (ang Seebeck Effect)?",
     "options": [
-      "Ang mga tagadala ng karga (mga elektron o butas) ay kumakalat mula sa mainit na dulo patungo sa malamig na dulo, na lumilikha ng isang thermoelectric na potensyal na pagkakaiba.",
+      "Ang mga tagadala ng karga ay kumakalat mula sa mainit na dulo patungo sa malamig na dulo, na lumilikha ng isang thermoelectric na potensyal na pagkakaiba.",
       "Ang init ay natutunaw ang tanso sa bateryang asido",
       "Ang malamig na metal ay nagpo-produce ng static na alitan",
       "Ang thermal na pagpapalawak ay nagko-compress ng mga elektron"
     ],
-    "correctAnswer": "Ang mga tagadala ng karga (mga elektron o butas) ay kumakalat mula sa mainit na dulo patungo sa malamig na dulo, na lumilikha ng isang thermoelectric na potensyal na pagkakaiba.",
+    "correctAnswer": "Ang mga tagadala ng karga ay kumakalat mula sa mainit na dulo patungo sa malamig na dulo, na lumilikha ng isang thermoelectric na potensyal na pagkakaiba.",
     "explanation": "Natuklasan ni Thomas Johann Seebeck na ang isang temperatura gradient na nabla T ay nagtutulak sa diffusion ng thermal carrier, na lumilikha ng isang electric field E = -S * nabla T, kung saan ang S ay ang Seebeck coefficient ng materyal."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang isang high-temperature superconductor na inilagay sa ibabaw ng permanenteng magnet ay hindi lamang nito itinataboy, kundi nananatiling matatag na nakalutang sa hangin sa anumang oryentasyon (Flux Pinning)?",
     "options": [
-      "Ang mga linya ng magnetic field ay sumasagi sa mga mikroskopikong channel ng depekto (vortices) sa Type-II superconductors, na pinipirmi ang mga linya ng magnetic flux sa kanilang lugar.",
+      "Ang mga linya ng magnetic field ay sumasagi sa mga mikroskopikong channel ng depekto sa Type-II superconductors, na pinipirmi ang mga linya ng magnetic flux sa kanilang lugar.",
       "Ang static na kargang elektrikal ang nagdudugtong sa magnet.",
       "Ang malamig na nitrogen ay lumilikha ng mga suction cup.",
       "Ang gravity ay kinakansela ng vacuum."
     ],
-    "correctAnswer": "Ang mga linya ng magnetic field ay sumasagi sa mga mikroskopikong channel ng depekto (vortices) sa Type-II superconductors, na pinipirmi ang mga linya ng magnetic flux sa kanilang lugar.",
+    "correctAnswer": "Ang mga linya ng magnetic field ay sumasagi sa mga mikroskopikong channel ng depekto sa Type-II superconductors, na pinipirmi ang mga linya ng magnetic flux sa kanilang lugar.",
     "explanation": "Sa Type-II superconductors sa pagitan ng H_c1 at H_c2, ang magnetic flux ay pumapasok bilang mga quantized Abrikosov vortices. Ang mga dumi o impurities ng materyal ay pinipirmi ang mga vortex cores, na mahigpit na nagla-lock sa spatial separation."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang isang patak ng tubig ay bumubuo ng halos perpektong perlas na hugis bilog sa dahon ng lotus at gumugulong palayo kasama ang lahat ng mga particle ng dumi (ang Lotus Effect)?",
     "options": [
-      "Ang mga mikroskopikong epidermal papillae na may balat na may hydrophobic na waks ay humuhuli ng mga bulsa ng hangin sa ilalim ng patak (ang Cassie-Baxter na estado ng basang ibabaw)",
+      "Ang mga mikroskopikong epidermal papillae na may balat na may hydrophobic na waks ay humuhuli ng mga bulsa ng hangin sa ilalim ng patak",
       "Naglalabas ng likidong Teflon ang mga dahon ng lotus",
       "Ang dahon ay nanginginig sa ultrasonic na frequency",
       "Ang tubig ay kemikal na nakikipag-reaksyon sa mga protina ng dahon"
     ],
-    "correctAnswer": "Ang mga mikroskopikong epidermal papillae na may balat na may hydrophobic na waks ay humuhuli ng mga bulsa ng hangin sa ilalim ng patak (ang Cassie-Baxter na estado ng basang ibabaw)",
+    "correctAnswer": "Ang mga mikroskopikong epidermal papillae na may balat na may hydrophobic na waks ay humuhuli ng mga bulsa ng hangin sa ilalim ng patak",
     "explanation": "Ang hierarchical micro- at nano-textured na ibabaw ay humuhuli ng mga air cushion sa ilalim ng likido (Cassie-Baxter na estado). Ang mga contact angle ay lumalagpas sa 160 degrees, na nagpapahintulot sa mga gumugulong na patak na mangolekta ng dumi sa pamamagitan ng adhesion sa ibabaw."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Bakit maaaring manatiling hindi nasusunog at sariwa ang isang bulaklak na nakapatong sa tuktok ng 2-millimeter na slab ng silica Aerogel habang ang 1,000°C na blowtorch ay direktang nakaturo sa ilalim nito?",
     "options": [
-      "Ang nanoporous silica skeleton ng Aerogel ay binubuo ng 99.8 porsyento na hangin, na humahawak ng gas sa mga pores na mas maliit kaysa sa mean free path ng mga molekula ng hangin (Knudsen Effect).",
+      "Ang nanoporous silica skeleton ng Aerogel ay binubuo ng 99.8 porsyento na hangin, na humahawak ng gas sa mga pores na mas maliit kaysa sa mean free path ng mga molekula ng hangin.",
       "Inaapaw ng Aerogel ang init tulad ng salamin na pilak.",
       "Sinasipsip ng gel ang mga thermal photons sa pamamagitan ng fotosintesis.",
       "Ang init ng blowtorch ay naiko-convert sa kuryente."
     ],
-    "correctAnswer": "Ang nanoporous silica skeleton ng Aerogel ay binubuo ng 99.8 porsyento na hangin, na humahawak ng gas sa mga pores na mas maliit kaysa sa mean free path ng mga molekula ng hangin (Knudsen Effect).",
+    "correctAnswer": "Ang nanoporous silica skeleton ng Aerogel ay binubuo ng 99.8 porsyento na hangin, na humahawak ng gas sa mga pores na mas maliit kaysa sa mean free path ng mga molekula ng hangin.",
     "explanation": "Sa mga sukat ng pore (~20 nm) na mas maliit kaysa sa mean free path ng mga molekula ng hangin (~70 nm), hindi maaaring magbanggaan ang mga molekula ng gas upang mailipat ang enerhiya sa kilos. Kapag pinagsama sa paliko-likong silica network, ang thermal conductivity ay ~0.015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Paano maaaring baluktutin ng artipisyal na optical Metamaterials ang liwanag sa ganap na 'mali' na direksyon, na nagpapahintulot sa teoretikal na mga invisibility cloak?",
     "options": [
-      "Mayroon silang sabay na negatibong elektrikal na permittivity (epsilon) at magnetic permeability (mu), na nagreresulta sa negatibong index ng refraksyon",
+      "Mayroon silang sabay na negatibong elektrikal na permittivity at magnetic permeability, na nagreresulta sa negatibong index ng refraksyon",
       "Gumagamit sila ng libu-libong micro-mirror na sumasalamin ng mga laser",
       "Sinasipsip nila ang liwanag at muling inilalabas ang mga alon ng radyo",
       "Pinapainit nila ang hangin upang lumikha ng mga mirage"
     ],
-    "correctAnswer": "Mayroon silang sabay na negatibong elektrikal na permittivity (epsilon) at magnetic permeability (mu), na nagreresulta sa negatibong index ng refraksyon",
+    "correctAnswer": "Mayroon silang sabay na negatibong elektrikal na permittivity at magnetic permeability, na nagreresulta sa negatibong index ng refraksyon",
     "explanation": "Ipinahayag ni Victor Veselago na ang mga negatibong index na materyales (NIMs) ay binabaligtad ang batas ni Snell: ang liwanag ay yumuyuko sa parehong panig ng normal sa pagpapaling. Ang mga sub-wavelength split-ring resonator ay maayos na ginagabayan ang mga wavefront sa paligid ng mga bagay."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Bakit kapag pinapadaan ang sinag ng tuwirang polarized na liwanag sa salamin na inilagay sa malakas na magnetic field ay umiikot ang eroplano ng polarization (ang Faraday Effect)?",
     "options": [
-      "Hinahati ng magnetic field ang mga antas ng enerhiya ng atom (Zeeman effect), na nagiging sanhi upang ang kaliwa at kanang circularly polarized na liwanag ay maglakbay sa iba't ibang bilis ng phase",
+      "Hinahati ng magnetic field ang mga antas ng enerhiya ng atom, na nagiging sanhi upang ang kaliwa at kanang circularly polarized na liwanag ay maglakbay sa iba't ibang bilis ng phase",
       "Pisikal na binabaluktot ng magnetic field ang salamin",
       "Nagiging electrically conductive ang liwanag",
       "Nagbabanggaan ang mga photon sa magnetic na ion"
     ],
-    "correctAnswer": "Hinahati ng magnetic field ang mga antas ng enerhiya ng atom (Zeeman effect), na nagiging sanhi upang ang kaliwa at kanang circularly polarized na liwanag ay maglakbay sa iba't ibang bilis ng phase",
+    "correctAnswer": "Hinahati ng magnetic field ang mga antas ng enerhiya ng atom, na nagiging sanhi upang ang kaliwa at kanang circularly polarized na liwanag ay maglakbay sa iba't ibang bilis ng phase",
     "explanation": "Natuklasan ni Michael Faraday ang magneto-optics: ang longitudinal na magnetic field B ay nagdudulot ng circular birefringence. Ang anggulo ng pag-ikot ay theta = V * B * L, kung saan ang V ay ang Verdet constant."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang isang mikroskopyo na may ordinaryong salamin na optika ay umaabot sa isang pangunahing, hindi malalagpasan na hangganan ng resolusyon na humigit-kumulang 200 nanometro (ang Abbe Diffraction Limit)?",
     "options": [
-      "Difraksiyon: ang mga alon ng ilaw na dumaraan sa isang hangganang puwang ay kumakalat, bumubuo ng mga Airy disk na nagiging malabo kapag mas malapit kaysa lambda / (2 * NA)",
+      "Difraksiyon: ang mga alon ng ilaw na dumaraan sa isang hangganang puwang ay kumakalat, bumubuo ng mga Airy disk na nagiging malabo kapag mas malapit kaysa lambda /",
       "Ang mga lente ng salamin ay natutunaw sa ilalim ng mga ilaw ng mikroskopyo",
       "Ang mga slide ng mikroskopyo ay nanginginig dahil sa ingay sa silid",
       "Ang mga retina ng tao ay kulang sa sapat na mga rods"
     ],
-    "correctAnswer": "Difraksiyon: ang mga alon ng ilaw na dumaraan sa isang hangganang puwang ay kumakalat, bumubuo ng mga Airy disk na nagiging malabo kapag mas malapit kaysa lambda / (2 * NA)",
+    "correctAnswer": "Difraksiyon: ang mga alon ng ilaw na dumaraan sa isang hangganang puwang ay kumakalat, bumubuo ng mga Airy disk na nagiging malabo kapag mas malapit kaysa lambda /",
     "explanation": "Pinatunayan ni Ernst Abbe na ang pag-difract ng alon ay nagtatakda ng pinakamaliit na layo na maaaring ma-resolba d = lambda / (2 * n * sin alpha). Ang mga tampok na mas maliit kaysa kalahati ng haba ng alon ng nakikitang ilaw ay hindi maaaring ma-resolba gamit ang far-field optics."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang isang atomic clock sa mga GPS satellite ay umaagos ng humigit-kumulang 38 microseconds bawat araw kumpara sa mga orasan sa ibabaw ng Daigdig kung hindi ito itinatama?",
     "options": [
-      "Ang Espesyal na Relativity ay nagpapabagal sa mga orasan ng satellite ng 7 microseconds (bilis), habang ang Pangkalahatang Relativity ay nagpapabilis sa kanila ng 45 microseconds (mas mahina ang gravity)",
+      "Ang Espesyal na Relativity ay nagpapabagal sa mga orasan ng satellite ng 7 microseconds, habang ang Pangkalahatang Relativity ay nagpapabilis sa kanila ng 45 microseconds",
       "Pumipisil ang solar wind sa mga circuit ng satellite",
       "Nauubos ang baterya ng mga satellite",
       "Ipinagsasalpukan ng cosmic rays ang mga bilang ng cesium"
     ],
-    "correctAnswer": "Ang Espesyal na Relativity ay nagpapabagal sa mga orasan ng satellite ng 7 microseconds (bilis), habang ang Pangkalahatang Relativity ay nagpapabilis sa kanila ng 45 microseconds (mas mahina ang gravity)",
+    "correctAnswer": "Ang Espesyal na Relativity ay nagpapabagal sa mga orasan ng satellite ng 7 microseconds, habang ang Pangkalahatang Relativity ay nagpapabilis sa kanila ng 45 microseconds",
     "explanation": "Ang kinematic time dilation ay nagpapabagal sa gumagalaw na orasan: -7 microseconds/bawat araw. Ang gravitational blueshift ay nagpapabilis sa orasan sa mataas na altitude: +45 microseconds/bawat araw. Ang net drift ay +38 microseconds/bawat araw, na nagdudulot ng 11 km na araw-araw na pagkakamali sa nabigasyon kung hindi ito pinansin."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Paano kayang awtonomong isarado ng 'self-healing concrete' ang sariling mga bitak sa loob kapag pumapasok ang tubig-ulan sa mga siwang ng gusali?",
     "options": [
-      "Ang mga natutulog na spora ng bakterya (Bacillus pseudofirmus) ay kumakain ng nutrisyon at oxygen upang magbunga ng solidong kaltsyum karbonat na limestone.",
+      "Ang mga natutulog na spora ng bakterya ay kumakain ng nutrisyon at oxygen upang magbunga ng solidong kaltsyum karbonat na limestone.",
       "Naglalaman ang konkreto ng microscopic na pandikit na pang-hidrauliko",
       "Natutunaw ang bakal na rebar upang pag-samahin ang mga bitak",
       "Ang tubig-ulan ay nagpapalawak ng semento ng konkreto"
     ],
-    "correctAnswer": "Ang mga natutulog na spora ng bakterya (Bacillus pseudofirmus) ay kumakain ng nutrisyon at oxygen upang magbunga ng solidong kaltsyum karbonat na limestone.",
+    "correctAnswer": "Ang mga natutulog na spora ng bakterya ay kumakain ng nutrisyon at oxygen upang magbunga ng solidong kaltsyum karbonat na limestone.",
     "explanation": "Hinalo ni Henk Jonkers ang mga alkali-resistant na spora ng bakterya at calcium lactate sa konkreto. Pinukaw ng papasok na tubig ang bakterya, na nagbubunga ng limestone (CaCO3) na nagsasara sa mga siwang hanggang 0.8 mm ang lapad."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Bakit ginagamit ang Brewster's Angle sa mataas na kapangyarihang gas lasers upang makamit ang 100 porsyentong transmisyon ng liwanag sa pamamagitan ng mga bintana ng tubo nang walang pagkawala sa repleksyon?",
     "options": [
-      "Ang liwanag na polarisa parallel sa eroplano ng insidente (p-polarized) ay walang repleksyon sa Brewster's angle, na naglilipat ng 100 porsyento papasok sa medium.",
+      "Ang liwanag na polarisa parallel sa eroplano ng insidente ay walang repleksyon sa Brewster's angle, na naglilipat ng 100 porsyento papasok sa medium.",
       "Ang salamin ng laser ay may patong na di-nakikitang mga diyamante.",
       "Sa Brewster's angle, ang bilis ng liwanag ay tumataas hanggang sa kawalang-hanggan.",
       "Sina-sipsip ng salamin ang mga nabaling sinag."
     ],
-    "correctAnswer": "Ang liwanag na polarisa parallel sa eroplano ng insidente (p-polarized) ay walang repleksyon sa Brewster's angle, na naglilipat ng 100 porsyento papasok sa medium.",
+    "correctAnswer": "Ang liwanag na polarisa parallel sa eroplano ng insidente ay walang repleksyon sa Brewster's angle, na naglilipat ng 100 porsyento papasok sa medium.",
     "explanation": "Sa theta_B = arctan(n2/n1), ang mga nagniningning at nabaling sinag ay perpendicular (90 degrees). Ang mga electric dipoles na kumikilos sa ibabaw ay hindi makakalikha ng sinag sa kahabaan ng kanilang axis ng pagkilos, kaya walang repleksyon."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Bakit pinatunayan ni Alan Turing na mathematically imposible na sumulat ng isang master computer program na maaaring tukuyin kung ang anumang arbitrary program ay tatapusin ang pagtakbo o tatakbo magpakailanman (ang Halting Problem)?",
     "options": [
-      "Self-referential na kontradiksyon: ang pagpapakain ng isang inverted na programa sa sarili nito ay lumilikha ng hindi maiiwasang lohikal na paradoks (diagonalization)",
+      "Self-referential na kontradiksyon: ang pagpapakain ng isang inverted na programa sa sarili nito ay lumilikha ng hindi maiiwasang lohikal na paradoks",
       "Ang mga memory chip ng computer ay nag-ooverheat",
       "Ang mga compiler ay hindi makakabasa ng while loops",
       "Ang mga Turing machine ay kulang sa sapat na bilis ng orasan"
     ],
-    "correctAnswer": "Self-referential na kontradiksyon: ang pagpapakain ng isang inverted na programa sa sarili nito ay lumilikha ng hindi maiiwasang lohikal na paradoks (diagonalization)",
+    "correctAnswer": "Self-referential na kontradiksyon: ang pagpapakain ng isang inverted na programa sa sarili nito ay lumilikha ng hindi maiiwasang lohikal na paradoks",
     "explanation": "Gumamit si Turing ng Cantor's diagonalization: ipagpalagay na ang program H(P, i) ay nagdedesisyon tungkol sa halting. Bumuo ng program D na humihinto kung sinasabi ng H na umiikot, at umiikot kung sinasabi ng H na hihinto. Ang pagpapatakbo ng D(D) ay nagbubunga ng direktang kontradiksyon."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Sa teoretikal na agham pangkompyuter, ano ang pangunahing tanong na ipinapahayag ng problemang Millennium Prize na nagkakahalaga ng isang milyong dolyar na 'P laban sa NP'?",
     "options": [
-      "Kung ang bawat problemang pampanukat na ang iminungkahing solusyon ay madaling ma-verify (sa polynomial na oras) ay maaari ring malutas nang mabilis",
+      "Kung ang bawat problemang pampanukat na ang iminungkahing solusyon ay madaling ma-verify ay maaari ring malutas nang mabilis",
       "Kung ang mga kompyuter ay makakapag-isip tulad ng mga tao",
       "Kung ang mga quantum computer ay maaaring makabasag ng salamin",
       "Kung ang bilis ng internet ay maaaring lumampas sa liwanag"
     ],
-    "correctAnswer": "Kung ang bawat problemang pampanukat na ang iminungkahing solusyon ay madaling ma-verify (sa polynomial na oras) ay maaari ring malutas nang mabilis",
+    "correctAnswer": "Kung ang bawat problemang pampanukat na ang iminungkahing solusyon ay madaling ma-verify ay maaari ring malutas nang mabilis",
     "explanation": "Ang P ay ang uri ng mga problema na malulutas sa polynomial na oras; ang NP ay ang uri na maaaring ma-verify sa polynomial na oras. Kung P = NP, ang paghahanap ng karayom sa isang dayami ay kasing dali sa komputasyon gaya ng pagkilala sa karayom kapag nahanap na."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Sa 'Mary's Room' na eksperimento ng pagiisip ni Frank Jackson, anong pilosopikal na rebelasyon ang nangyayari nang si Mary—isang neuroscientist na alam ang lahat ng pisikal na kaalaman tungkol sa kulay mula sa isang itim-at-puting silid—ay lumabas at nakakita ng pulang rosas?",
     "options": [
-      "Nakakakuha siya ng hindi-pisikal na karanasan ng kaalaman (qualia), na nagpapakita na ang physicalism ay hindi ganap na makapaglalarawan ng kamalayan na karanasan",
+      "Nakakakuha siya ng hindi-pisikal na karanasan ng kaalaman, na nagpapakita na ang physicalism ay hindi ganap na makapaglalarawan ng kamalayan na karanasan",
       "Natuklasan niya na ang mga rosas ay gawa sa waks",
       "Ang kanyang mga optic nerve ay namatay mula sa sikat ng araw",
       "Napagtanto niya na ang pula ay isang pandinig na ilusyon"
     ],
-    "correctAnswer": "Nakakakuha siya ng hindi-pisikal na karanasan ng kaalaman (qualia), na nagpapakita na ang physicalism ay hindi ganap na makapaglalarawan ng kamalayan na karanasan",
+    "correctAnswer": "Nakakakuha siya ng hindi-pisikal na karanasan ng kaalaman, na nagpapakita na ang physicalism ay hindi ganap na makapaglalarawan ng kamalayan na karanasan",
     "explanation": "Ang Knowledge Argument ay nagsasabing sa kabila ng pag-alam sa lahat ng layuning pisikal na katotohanan (wavelengths, neural firing), ang pagtingin sa pula ay nagbibigay kay Mary ng bagong karanasan ng kaalaman kung 'ano ang pakiramdam' ng makita ang pula (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Bakit yumanig sa mga pundasyon ng teorya ng set ang kilalang paradoks ni Bertrand Russell tungkol sa 'set ng lahat ng set na hindi naglalaman ng kanilang sarili'?",
     "options": [
-      "Kung ang set ay kabilang sa kanyang sarili, nilalabag nito ang kanyang depinisyon; kung hindi ito kabilang sa kanyang sarili, dapat itong kabilang sa kanyang sarili (R sa R <=> R hindi sa R)",
+      "Kung ang set ay kabilang sa kanyang sarili, nilalabag nito ang kanyang depinisyon; kung hindi ito kabilang sa kanyang sarili, dapat itong kabilang sa kanyang sarili",
       "Masyadong mabigat ang mga set para sa matematika",
       "Nabasag ang mga lapis ni Cantor habang nagkakalkula",
       "Ang zero ay hindi pinapayagang number sa matematika"
     ],
-    "correctAnswer": "Kung ang set ay kabilang sa kanyang sarili, nilalabag nito ang kanyang depinisyon; kung hindi ito kabilang sa kanyang sarili, dapat itong kabilang sa kanyang sarili (R sa R <=> R hindi sa R)",
+    "correctAnswer": "Kung ang set ay kabilang sa kanyang sarili, nilalabag nito ang kanyang depinisyon; kung hindi ito kabilang sa kanyang sarili, dapat itong kabilang sa kanyang sarili",
     "explanation": "Pinayagan ng naive set theory ang walang limitasyong pag-unawa {x : P(x)}. Pinatunayan ng paradoks ni Russell na ang naive na pag-unawa ay nagdudulot ng nakamamatay na mga kontradiksyon, kaya kinakailangan ang axiomatic Zermelo-Fraenkel set theory na may mga hierarchy ng uri."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Paano nilutas ni Rolf Landauer ang tila thermodynamic paradox ni Maxwell's Demon (Prinsipyo ni Landauer)?",
     "options": [
-      "Ang pagbura o pagrereset ng 1 bit ng pisikal na impormasyon sa memorya ng computer ay naglalabas ng hindi bababa sa k_B * T * ln(2) na init sa kapaligiran",
+      "Ang pagbura o pagrereset ng 1 bit ng pisikal na impormasyon sa memorya ng computer ay naglalabas ng hindi bababa sa k_B * T * ln na init sa kapaligiran",
       "Namamatay ang Demon dahil sa gutom",
       "Nagyeyelo ang mga trapdoor mula sa alitan ng hangin",
       "May dalang magnetic na mga password ang mga molekula"
     ],
-    "correctAnswer": "Ang pagbura o pagrereset ng 1 bit ng pisikal na impormasyon sa memorya ng computer ay naglalabas ng hindi bababa sa k_B * T * ln(2) na init sa kapaligiran",
+    "correctAnswer": "Ang pagbura o pagrereset ng 1 bit ng pisikal na impormasyon sa memorya ng computer ay naglalabas ng hindi bababa sa k_B * T * ln na init sa kapaligiran",
     "explanation": "Ang impormasyon ay pisikal. Habang kayang ayusin ng Demon ang mga molekula nang walang trabaho, ang pagbura ng internal na memorya nito kung aling mga molekula ang dumaan ay nagpapataas ng entropy ng kapaligiran, ganap na pinapanatili ang Ikalawang Batas."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Bakit lohikal na pinatutunayan ng Paradox ng Knowability ni Fitch na kung lahat ng katotohanan ay potensyal na maaaring malaman, ang bawat isa sa mga katotohanan ay dapat na alam na ngayon?",
     "options": [
-      "Ang pag-aakalang may umiiral na hindi alam na katotohanan (p at hindi-Kp) ay nagdudulot ng lohikal na kontradiksyon kapag inilapat ang knowability operator",
+      "Ang pag-aakalang may umiiral na hindi alam na katotohanan ay nagdudulot ng lohikal na kontradiksyon kapag inilapat ang knowability operator",
       "Ang kaalaman ng tao ay nakaimbak sa mga quantum computer",
       "Ang mga libro ay naglalaman ng lahat ng unibersal na katotohanan",
       "Ang utak ay hindi makakaproseso ng maling pahayag"
     ],
-    "correctAnswer": "Ang pag-aakalang may umiiral na hindi alam na katotohanan (p at hindi-Kp) ay nagdudulot ng lohikal na kontradiksyon kapag inilapat ang knowability operator",
+    "correctAnswer": "Ang pag-aakalang may umiiral na hindi alam na katotohanan ay nagdudulot ng lohikal na kontradiksyon kapag inilapat ang knowability operator",
     "explanation": "Ipinakita ni Frederic Fitch na kung 'para sa lahat ng p: p -> Posibilidad(Kp)', ang paglalagay ng hindi alam na katotohanan 'p at hindi-Kp' ay nagbubunga ng imposibleng konklusyon na maaaring malaman ng isang tao ang parehong p at ang katotohanang hindi niya alam ang p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Bakit pinapayagan ng Curry's Paradox ang isang tao na lohikal na patunayan ang anumang arbitraryong kabalintunaan (tulad ng 'Ang Buwan ay gawa sa berdeng keso') gamit ang sariling reperensya nang walang anumang negatibong pahayag?",
     "options": [
-      "Ang isang self-referential na kondisyunal na pahayag ('Kung totoo ang pangungusap na ito, kung gayon si X ay totoo') ay nagpapatunay sa sarili nito sa pamamagitan ng natural na deduksyon.",
+      "Ang isang self-referential na kondisyunal na pahayag ay nagpapatunay sa sarili nito sa pamamagitan ng natural na deduksyon.",
       "Ang mga pangungusap tungkol sa keso ay nakakalaktaw sa mga patakaran ng gramatika.",
       "Ang buwan ay nagre-reflect ng dilaw na ilaw.",
       "Ang mga kasinungalingan ay nagiging katotohanan sa taglamig."
     ],
-    "correctAnswer": "Ang isang self-referential na kondisyunal na pahayag ('Kung totoo ang pangungusap na ito, kung gayon si X ay totoo') ay nagpapatunay sa sarili nito sa pamamagitan ng natural na deduksyon.",
+    "correctAnswer": "Ang isang self-referential na kondisyunal na pahayag ay nagpapatunay sa sarili nito sa pamamagitan ng natural na deduksyon.",
     "explanation": "Ipinakita ni Haskell Curry na sa pamamagitan ng pagdeklara ng pangungusap C = 'C -> B' ay maaaring makuha ang B sa pamamagitan ng kondisyunal na patunay at modus ponens nang hindi kailanman gumagamit ng lohikal na negatibo (~), na nagpapakita ng mga paradoha sa naive na lohika."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Ayon sa 'Rare Earth Hypothesis' nina Peter Ward at Donald Brownlee, bakit maaaring sobrang bihira ang kumplikadong multicellular na buhay ng hayop sa kalawakan ng Milky Way?",
     "options": [
-      "Habang ang simpleng buhay ng mikrobyo ay maaaring karaniwan, ang komplikadong buhay ay nangangailangan ng maselang kalakip ng mga pagkakataon na astropisikal at heolohikal (paggalaw ng mga plato, malaking Buwan, kalasag na Jupiter)",
+      "Habang ang simpleng buhay ng mikrobyo ay maaaring karaniwan, ang komplikadong buhay ay nangangailangan ng maselang kalakip ng mga pagkakataon na astropisikal at heolohikal",
       "Ang ating kalawakan ay masyadong mainit para sa DNA",
       "Ang mga dayuhang sibilisasyon ay kolonisado ang lahat ng mga planeta",
       "Ang mga bituin ay naglalabas ng nakalalasong antimatter"
     ],
-    "correctAnswer": "Habang ang simpleng buhay ng mikrobyo ay maaaring karaniwan, ang komplikadong buhay ay nangangailangan ng maselang kalakip ng mga pagkakataon na astropisikal at heolohikal (paggalaw ng mga plato, malaking Buwan, kalasag na Jupiter)",
+    "correctAnswer": "Habang ang simpleng buhay ng mikrobyo ay maaaring karaniwan, ang komplikadong buhay ay nangangailangan ng maselang kalakip ng mga pagkakataon na astropisikal at heolohikal",
     "explanation": "Ipinagpapalagay ng hipotesis na ang matalinong buhay ay nangangailangan ng makitid na Galactic Habitable Zone, isang stabilizing na Buwan para sa pag-aayos ng aksis, plate tectonics para sa pag-ikot ng karbon, at isang gas giant tulad ng Jupiter upang ilihis ang mga banggaan ng kometa."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Sa Nikolai Kardashev na iskala ng mga sibilisasyon sa kosmos, ano ang nagpapakilala sa isang Type II na sibilisasyon mula sa isang Type I na sibilisasyon?",
     "options": [
-      "Ang isang Type II na sibilisasyon ay nagpapakinabangan sa kabuuang enerhiya ng kanilang pangunahing bituin (10^26 Watts), samantalang ang Type I ay kinukuha lamang ang enerhiya ng kanilang planeta",
+      "Ang isang Type II na sibilisasyon ay nagpapakinabangan sa kabuuang enerhiya ng kanilang pangunahing bituin, samantalang ang Type I ay kinukuha lamang ang enerhiya ng kanilang planeta",
       "Ang mga Type II na sibilisasyon ay naninirahan sa ilalim ng lupa",
       "Ang mga Type II na sibilisasyon ay may dalawang araw",
       "Ang mga Type II na sibilisasyon ay gumagamit ng karbon sa halip na langis"
     ],
-    "correctAnswer": "Ang isang Type II na sibilisasyon ay nagpapakinabangan sa kabuuang enerhiya ng kanilang pangunahing bituin (10^26 Watts), samantalang ang Type I ay kinukuha lamang ang enerhiya ng kanilang planeta",
+    "correctAnswer": "Ang isang Type II na sibilisasyon ay nagpapakinabangan sa kabuuang enerhiya ng kanilang pangunahing bituin, samantalang ang Type I ay kinukuha lamang ang enerhiya ng kanilang planeta",
     "explanation": "Inuri ni Kardashev ang mga sibilisasyon ayon sa paggamit ng kapangyarihan: Ang Type I ay gumagamit ng lahat ng enerhiya ng planeta (~10^16 W), ang Type II ay kinukuha ang kabuuang ningning ng kanilang bituin (~10^26 W sa pamamagitan ng mga Dyson sphere), at ang Type III ay kinukuha ang enerhiya ng buong kalawakan (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Sa pisika ng paglalakbay sa oras, paano nilulutas ng Novikov Self-Consistency Principle ang Grandfather Paradox nang hindi lumilikha ng mga parallel na timeline?",
     "options": [
-      "Tanging mga kwento na self-consistent at walang lohikal na kontradiksyon ang maaaring mangyari sa mga closed timelike curves (ang posibilidad ng kontradiksyon ay mahigpit na zero)",
+      "Tanging mga kwento na self-consistent at walang lohikal na kontradiksyon ang maaaring mangyari sa mga closed timelike curves",
       "Nauubos ang chroniton fuel ng mga time machine",
       "Nagiging bulletproof ang mga lolo sa nakaraan",
       "Nawawala ang mga alaala ng mga manlalakbay sa oras"
     ],
-    "correctAnswer": "Tanging mga kwento na self-consistent at walang lohikal na kontradiksyon ang maaaring mangyari sa mga closed timelike curves (ang posibilidad ng kontradiksyon ay mahigpit na zero)",
+    "correctAnswer": "Tanging mga kwento na self-consistent at walang lohikal na kontradiksyon ang maaaring mangyari sa mga closed timelike curves",
     "explanation": "Ipinanukala ni Igor Novikov na ang mga lokal na batas pisikal ay naaangkop sa buong closed timelike curves. Ang anumang aksyon ng isang manlalakbay sa oras ay dapat na bahagi na ng nakaraang kasaysayan na integrated at walang kontradiksyon."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang isang mataas na enerhiyang gamma-ray photon ay maaaring tuluyang mawala at maging isang pares ng electron at positron malapit sa isang atomic nucleus (Pair Production)?",
     "options": [
-      "Pinapayagan ng mass-energy equivalence ni Einstein (E = mc^2) ang enerhiya ng photon na lumampas sa 1.022 MeV na maging rest mass ng particle sa isang Coulomb field.",
+      "Pinapayagan ng mass-energy equivalence ni Einstein ang enerhiya ng photon na lumampas sa 1.022 MeV na maging rest mass ng particle sa isang Coulomb field.",
       "Hinahati ng photons ang sarili nang mekanikal.",
       "Gumaganap ang atomic nuclei bilang mga pabrika ng particle.",
       "Ang gamma rays ay naglalaman ng mga nahuling electron."
     ],
-    "correctAnswer": "Pinapayagan ng mass-energy equivalence ni Einstein (E = mc^2) ang enerhiya ng photon na lumampas sa 1.022 MeV na maging rest mass ng particle sa isang Coulomb field.",
+    "correctAnswer": "Pinapayagan ng mass-energy equivalence ni Einstein ang enerhiya ng photon na lumampas sa 1.022 MeV na maging rest mass ng particle sa isang Coulomb field.",
     "explanation": "Itinatakda ng Dirac equation na ang isang photon na may enerhiya E >= 2 * m_e * c^2 (1.022 MeV) ay maaaring mag-transform sa isang electron at positron. Isang spectator nucleus ang sumisipsip ng recoil momentum upang masunod ang mga batas ng konserbasyon."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Sa teoretikal na astrophysics, ano ang isang 'Kugelblitz'?",
     "options": [
-      "Isang itim na butas na nabuo nang buo mula sa matinding konsentrasyon ng pinokusang elektromagnetikong radyasyon (ilaw) sa halip na materya",
+      "Isang itim na butas na nabuo nang buo mula sa matinding konsentrasyon ng pinokusang elektromagnetikong radyasyon sa halip na materya",
       "Isang kidlat na nagyelo sa likidong helium",
       "Isang sandatang plasma na ginagamit ng mga barkong pandagat",
       "Isang asteroid na binubuo ng uranium"
     ],
-    "correctAnswer": "Isang itim na butas na nabuo nang buo mula sa matinding konsentrasyon ng pinokusang elektromagnetikong radyasyon (ilaw) sa halip na materya",
+    "correctAnswer": "Isang itim na butas na nabuo nang buo mula sa matinding konsentrasyon ng pinokusang elektromagnetikong radyasyon sa halip na materya",
     "explanation": "Sa Pangkalahatang Relatibidad, ang enerhiya ay bumabaluktot sa spacetime sa pamamagitan ng stress-energy tensor na T_munu. Ang pagtutok ng sapat na radyasyon sa isang napakaliit na dami ay nakakahuli ng ilaw sa loob ng sariling gravitatasyonal na Schwarzschild radius nito, na bumubuo ng isang Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang pagsabog ng makina ng rocket ay nagbubunga ng mas malaking kabuuang kinetic energy kapag pinaputok sa periapsis (pinakamalapit na lapit at pinakamataas na bilis ng orbit) kaysa sa apoapsis (ang Oberth Effect)?",
     "options": [
-      "Ang kinetic energy na nakukuha ay umaayon sa kasalukuyang bilis ng sasakyan: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+      "Ang kinetic energy na nakukuha ay umaayon sa kasalukuyang bilis ng sasakyan: Delta KE = m * v * Delta v + 0.5 * m *^2",
       "Ang periapsis ay walang paglaban mula sa hangin ng atmospera",
       "Ang grabidad ng planeta ay kumikilos bilang gasolina ng rocket",
       "Ang mga nozzle ng rocket ay lumalawak sa mataas na bilis"
     ],
-    "correctAnswer": "Ang kinetic energy na nakukuha ay umaayon sa kasalukuyang bilis ng sasakyan: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+    "correctAnswer": "Ang kinetic energy na nakukuha ay umaayon sa kasalukuyang bilis ng sasakyan: Delta KE = m * v * Delta v + 0.5 * m *^2",
     "explanation": "Natuklasan ni Hermann Oberth na dahil ang kinetic energy ay proporsyonal sa v^2, ang pagpapatupad ng Delta v sa mas mataas na bilis v ay nagko-convert ng potensyal ng chemical propellant sa kinetic energy ng sasakyan nang mas epektibo."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Bakit ang mga Deep Space ion thrusters ay naglalabas lamang ng banayad na pagtutulak na katumbas ng bigat ng isang pahina ng papel, ngunit napapabilis ang mga probe patungo sa malalayong planeta kaysa sa mga kemikal na raketa?",
     "options": [
-      "Ang mga ion thruster ay nakakamit ng pambihirang tiyak na impuls at bilis ng tambutso (30 hanggang 50 km/s), na patuloy na gumagana sa loob ng maraming taon",
+      "Ang mga ion thruster ay nakakamit ng pambihirang tiyak na impuls at bilis ng tambutso, na patuloy na gumagana sa loob ng maraming taon",
       "Ipinagbabawal ang mga kemikal na rocket sa malalim na kalawakan",
       "Gumagamit ang mga ion engine ng mga solar panel upang i-reflect ang sikat ng araw",
       "Ang vacuum ng kalawakan ay natutunaw ang gas na xenon"
     ],
-    "correctAnswer": "Ang mga ion thruster ay nakakamit ng pambihirang tiyak na impuls at bilis ng tambutso (30 hanggang 50 km/s), na patuloy na gumagana sa loob ng maraming taon",
+    "correctAnswer": "Ang mga ion thruster ay nakakamit ng pambihirang tiyak na impuls at bilis ng tambutso, na patuloy na gumagana sa loob ng maraming taon",
     "explanation": "Habang ang thrust F = m_dot * v_e ay maliit dahil sa mababang mass flow rate m_dot, ang exhaust velocity v_e ay 10 beses na mas mataas kaysa sa kemikal na pagsunog. Ang tuloy-tuloy na pagpapaputok sa loob ng 10,000 na oras ay nag-aakumula ng napakalaking kabuuang Delta v."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Paano mapapagalaw ng isang Solar Sail ang isang spacecraft sa kalawakan nang hindi nagdadala ng kahit isang patak ng gasolina?",
     "options": [
-      "Ang mga nagpapakita ng photon ay naglilipat ng dalawang ulit ng kanilang momentum (p = 2E/c) sa reflective sail sa pamamagitan ng presyon ng elektromagnetikong radyasyon.",
+      "Ang mga nagpapakita ng photon ay naglilipat ng dalawang ulit ng kanilang momentum sa reflective sail sa pamamagitan ng presyon ng elektromagnetikong radyasyon.",
       "Hinahampas ng solar wind ang sail gaya ng hangin ng dagat sa telang lona.",
       "Ang sail ay bumubuo ng mga electrostatic na kidlat.",
       "Sinisigla ng liwanag ng araw ang mga solar battery upang patakbuhin ang mga bentilador."
     ],
-    "correctAnswer": "Ang mga nagpapakita ng photon ay naglilipat ng dalawang ulit ng kanilang momentum (p = 2E/c) sa reflective sail sa pamamagitan ng presyon ng elektromagnetikong radyasyon.",
+    "correctAnswer": "Ang mga nagpapakita ng photon ay naglilipat ng dalawang ulit ng kanilang momentum sa reflective sail sa pamamagitan ng presyon ng elektromagnetikong radyasyon.",
     "explanation": "Ang mga photon ay may momentum na p = E/c. Ang perpektong reflective na salamin ay bumabalik sa mga photon, na nagbibigay ng momentum na Delta p = 2 * E / c. Ang tuloy-tuloy na presyon ng radyasyon (~9 micro-Newtons/m^2 malapit sa Earth) ay patuloy na nagpapabilis sa spacecraft."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Paano pinapayagan ng rebolusyonaryong Optogenetics ang mga neuroscientist na i-on at i-off ang mga partikular na alaala at kilos gamit ang mga pulso ng asul na sinag ng laser?",
     "options": [
-      "Ang mga light-sensitive microbial opsin ion channels (Channelrhodopsin-2) ay genetikal na ipinapasok sa mga partikular na neuron, na nagiging sanhi upang mag-fire ang mga ito kapag na-expose sa asul na ilaw",
+      "Ang mga light-sensitive microbial opsin ion channels ay genetikal na ipinapasok sa mga partikular na neuron, na nagiging sanhi upang mag-fire ang mga ito kapag na-expose sa asul na ilaw",
       "Ang ilaw ay sinusunog ang masamang alaala sa pamamagitan ng init",
       "Pinapainit ng mga asul na laser ang mga neuron upang ma-trigger ang neurotransmitters",
       "Ang mga photon ay pumapalit sa mga selula ng dugo sa mga ugat sa utak"
     ],
-    "correctAnswer": "Ang mga light-sensitive microbial opsin ion channels (Channelrhodopsin-2) ay genetikal na ipinapasok sa mga partikular na neuron, na nagiging sanhi upang mag-fire ang mga ito kapag na-expose sa asul na ilaw",
+    "correctAnswer": "Ang mga light-sensitive microbial opsin ion channels ay genetikal na ipinapasok sa mga partikular na neuron, na nagiging sanhi upang mag-fire ang mga ito kapag na-expose sa asul na ilaw",
     "explanation": "Ipinakilala nina Ed Boyden at Karl Deisseroth ang mga ChR2 gene sa pamamagitan ng viral vectors. Binubuksan ng asul na ilaw (470 nm) ang opsin ion channel, na nagtutulak ng mabilis na inward Na+ flux na nagde-depolarize sa target na neuron sa loob ng ilang millisecond."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Paano nakakaligtas ang mga mikroskopikong Tardigrades (Water Bears) sa kumpletong pagtutuyo, vacuum ng outer space, at libu-libong beses na higit na radyasyon kaysa sa mga tao (Cryptobiosis)?",
     "options": [
-      "Pinapalitan nila ang tubig sa katawan ng mga espesyal na intrinsically disordered na proteksiyon na glass proteins (TDPs), na pumapasok sa isang vitrified na estado ng suspended animation.",
+      "Pinapalitan nila ang tubig sa katawan ng mga espesyal na intrinsically disordered na proteksiyon na glass proteins, na pumapasok sa isang vitrified na estado ng suspended animation.",
       "Lumalaki sila ng mabigat na titanium armor scales.",
       "Nahahati sila sa duplicate na mga spore.",
       "Sinasipsip nila ang cosmic radiation bilang pagkain."
     ],
-    "correctAnswer": "Pinapalitan nila ang tubig sa katawan ng mga espesyal na intrinsically disordered na proteksiyon na glass proteins (TDPs), na pumapasok sa isang vitrified na estado ng suspended animation.",
+    "correctAnswer": "Pinapalitan nila ang tubig sa katawan ng mga espesyal na intrinsically disordered na proteksiyon na glass proteins, na pumapasok sa isang vitrified na estado ng suspended animation.",
     "explanation": "Nagpapahayag ang Tardigrades ng tardigrade-disordered proteins (TDPs) at trehalose. Ang dehydration ay nagvitrify sa kanilang cellular interior sa biological glass, na nag-iimmobilize sa mga macromolecule at humihinto sa metabolic activity (tun state) nang walang katapusan."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Bakit namumukadkad ang malalaking tubo ng bulate na naninirahan sa paligid ng malalim na hydrothermal vents sa dagat sa 2,500 metro na lalim sa ganap na kadiliman nang walang anumang sikat ng araw?",
     "options": [
-      "Ang symbiotic chemotrophic bacteria ay nag-oxidize ng nakalalasong hydrogen sulfide mula sa mga bulkan na vent upang makagawa ng organikong nutrisyon (Chemosynthesis)",
+      "Ang symbiotic chemotrophic bacteria ay nag-oxidize ng nakalalasong hydrogen sulfide mula sa mga bulkan na vent upang makagawa ng organikong nutrisyon",
       "Ang mga tubo ng bulate ay kumakain lamang ng mga bumagsak na patay na balyena",
       "Naglalabas ang mga bulkan na vent ng ultraviolet na liwanag para sa potosintesis",
       "Sinasala ng mga bulate ang thermal na enerhiya mula sa magma sa pamamagitan ng mga hasang"
     ],
-    "correctAnswer": "Ang symbiotic chemotrophic bacteria ay nag-oxidize ng nakalalasong hydrogen sulfide mula sa mga bulkan na vent upang makagawa ng organikong nutrisyon (Chemosynthesis)",
+    "correctAnswer": "Ang symbiotic chemotrophic bacteria ay nag-oxidize ng nakalalasong hydrogen sulfide mula sa mga bulkan na vent upang makagawa ng organikong nutrisyon",
     "explanation": "Ang Riftia pachyptila ay walang sistemang pantunaw. Sila ay nagho-host ng bilyong endosymbiont bacteria sa isang organo na tinatawag na trophosome na nagfi-fix ng inorganic carbon sa pamamagitan ng sulfide oxidation: H2S + 2O2 -> SO4^2- + 2H+ + enerhiya, na nagpapatuloy ng mga ekosistema na independyente sa enerhiya ng araw."
   },
   {
@@ -12848,12 +12848,12 @@
     "difficulty": "tricky",
     "question": "Bakit nakararanas ang isang pasahero sa isang bangka ng matinding pagkahilo sa dagat kahit na nakahiga nang kumpletong hindi gumagalaw sa isang kumportableng kama sa kuwarto ng barko?",
     "options": [
-      "Teorya ng Sensory Conflict: ang mga organo ng balanse sa loob ng tainga (vestibular) ay nagpapadala ng senyales ng patuloy na pag-uga habang nakikita ng mga mata ang nakapirming, static na kuwarto",
+      "Teorya ng Sensory Conflict: ang mga organo ng balanse sa loob ng tainga ay nagpapadala ng senyales ng patuloy na pag-uga habang nakikita ng mga mata ang nakapirming, static na kuwarto",
       "Ang hangin sa kuwarto ay naglalaman ng carbon monoxide",
-      "Ang mga alon ng dagat ay naglalabas ng mga pababang frequency ng tunog (infrasound)",
+      "Ang mga alon ng dagat ay naglalabas ng mga pababang frequency ng tunog",
       "Ang tubig-dagat ay nagpapataas ng asido sa tiyan"
     ],
-    "correctAnswer": "Teorya ng Sensory Conflict: ang mga organo ng balanse sa loob ng tainga (vestibular) ay nagpapadala ng senyales ng patuloy na pag-uga habang nakikita ng mga mata ang nakapirming, static na kuwarto",
+    "correctAnswer": "Teorya ng Sensory Conflict: ang mga organo ng balanse sa loob ng tainga ay nagpapadala ng senyales ng patuloy na pag-uga habang nakikita ng mga mata ang nakapirming, static na kuwarto",
     "explanation": "Ang pagkahilo sa paggalaw ay nangyayari kapag nadedetect ng vestibular semicircular canals ang pagbilis, ngunit ang mga visual cues mula sa nakapirming mga dingding ng kuwarto ay nagpapakita ng walang galaw. Ini-interpret ng utak ang ganitong hindi pagtutugma ng mga sensorya bilang halusinasyon ng neurotoxin, na nag-trigger ng pagsusuka."
   },
   {

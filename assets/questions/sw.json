@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Jinsi gani kangaroo mwekundu aliyepumzika anasimama wima kwa miguu yake ya nyuma bila kuanguka nyuma?",
     "options": [
-      "Kutumia mkia wake wenye misuli na uzito kama mguu wa tatu wa kuunga mkono (msimamo wa tripod)",
+      "Kutumia mkia wake wenye misuli na uzito kama mguu wa tatu wa kuunga mkono",
       "Kufunga viuno vya goti kwa pini",
       "Kuchomeka kwa kuchupa ardhini",
       "Kujitegemea kwenye vichaka vya eucalyptus"
     ],
-    "correctAnswer": "Kutumia mkia wake wenye misuli na uzito kama mguu wa tatu wa kuunga mkono (msimamo wa tripod)",
+    "correctAnswer": "Kutumia mkia wake wenye misuli na uzito kama mguu wa tatu wa kuunga mkono",
     "explanation": "Mkia mnene wenye misuli unabeba uzito mkubwa wa mwili kutokana na nguvu ya mvutano, ukiunda msingi wa tripod wenye pointi tatu wa kuunga mkono."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Ni umbo gani la kipekee la kianatomia linalowekwa na chembe nyekundu za damu za ngamia dromedary ili kustahimili ukame mkali?",
     "options": [
-      "Umbo la mviringo (elliptical) linalopeleka vizuri kupitia damu yenye unyevunyevu mdogo na mnene",
+      "Umbo la mviringo linalopeleka vizuri kupitia damu yenye unyevunyevu mdogo na mnene",
       "Umbo la mraba",
       "Umbo la nyota",
       "Umbo la pete tupu"
     ],
-    "correctAnswer": "Umbo la mviringo (elliptical) linalopeleka vizuri kupitia damu yenye unyevunyevu mdogo na mnene",
+    "correctAnswer": "Umbo la mviringo linalopeleka vizuri kupitia damu yenye unyevunyevu mdogo na mnene",
     "explanation": "Erythrocytes za elliptical zinaelekea na mtiririko wa damu ya microvascular, zikikabiliana na uvimbe wa osmotic wakati ngamia anakunywa galoni 30 za maji."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Je, mwendo wa juu wa kudumu wa mbio za ardhini ambao tai wa porini wa Afrika anaweza kufikia kwenye nyasi za savanna ni upi?",
     "options": [
-      "Hadi maili 43 kwa saa (km 70/h)",
+      "Hadi maili 43 kwa saa",
       "Kiwango cha maili 15 kwa saa",
       "Zaidi ya maili 90 kwa saa",
       "Kiholela maili 25 kwa saa"
     ],
-    "correctAnswer": "Hadi maili 43 kwa saa (km 70/h)",
+    "correctAnswer": "Hadi maili 43 kwa saa",
     "explanation": "Mnyanyaso wa tendon unaopinda na urefu mrefu wa hatua wa futi 15 hufanya tai kuwa mnyama wa miguu miwili wa haraka zaidi duniani."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Una saa ya mchanga ya dakika 7 na saa ya mchanga ya dakika 4. Unawezaje kupima dakika 9 kamili kupika chakula kitamu?",
     "options": [
-      "Anza zote mbili; wakati dakika 4 zinaisha, zigeuze; wakati dakika 7 zinaisha (dakika 1 imebaki kwenye ya 4), geuza ya dakika 7; wakati dakika 4 zinaisha (dakika 8), geuza ya dakika 7 kufikia dakika 9",
+      "Anza zote mbili; wakati dakika 4 zinaisha, zigeuze; wakati dakika 7 zinaisha, geuza ya dakika 7; wakati dakika 4 zinaisha, geuza ya dakika 7 kufikia dakika 9",
       "Kimbia dakika 7 mara mbili",
       "Kisia katikati ya 7-dakika",
       "Kimbia kwa dakika 4 mara mbili"
     ],
-    "correctAnswer": "Anza zote mbili; wakati dakika 4 zinaisha, zigeuze; wakati dakika 7 zinaisha (dakika 1 imebaki kwenye ya 4), geuza ya dakika 7; wakati dakika 4 zinaisha (dakika 8), geuza ya dakika 7 kufikia dakika 9",
+    "correctAnswer": "Anza zote mbili; wakati dakika 4 zinaisha, zigeuze; wakati dakika 7 zinaisha, geuza ya dakika 7; wakati dakika 4 zinaisha, geuza ya dakika 7 kufikia dakika 9",
     "explanation": "Vipindi vya mtiririko wa mchanga vinavyopishana vinatenga dakika moja kwa jumla ya dakika 9."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Wasafiri wanne wanahitaji kuvuka daraja nyembamba la kamba usiku akiwa na mwongozo mmoja unaoiwaka kwa dakika 17. Kasi zao ni dakika 1, 2, 5, na 10. Zaidi ya 2 hawawezi kuvuka pamoja. Jinsi gani wote wanne wanavyoweza kuvuka ndani ya dakika 17?",
     "options": [
-      "1 na 2 wanavuka (dakika 2), 1 anarudi (dakika 3), 5 na 10 wanavuka (dakika 13), 2 anarudi (dakika 15), 1 na 2 wanavuka (dakika 17)",
+      "1 na 2 wanavuka, 1 anarudi, 5 na 10 wanavuka, 2 anarudi, 1 na 2 wanavuka",
       "1 anampeleka kila mtu mmoja baada ya mwingine",
       "Mwalifu wa haraka anavyukia akibeba wengine",
       "Wanavuka bila mwongozo"
     ],
-    "correctAnswer": "1 na 2 wanavuka (dakika 2), 1 anarudi (dakika 3), 5 na 10 wanavuka (dakika 13), 2 anarudi (dakika 15), 1 na 2 wanavuka (dakika 17)",
+    "correctAnswer": "1 na 2 wanavuka, 1 anarudi, 5 na 10 wanavuka, 2 anarudi, 1 na 2 wanavuka",
     "explanation": "Kuwachanganya wasafiri wawili wa polepole (5 na 10) pamoja kunazuia kupoteza safari za haraka kurudi mwongozo."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "Katika korido la shule lenye makabati 100 yaliyofungwa, wanafunzi 100 wanapita. Mwanafunzi wa 1 anafungua yote. Mwanafunzi wa 2 anafunga kila wa pili. Mwanafunzi wa 3 hubadilisha kila wa tatu, hadi mwanafunzi wa 100. Ni makabati gani yanayobaki wazi?",
     "options": [
-      "Ni makabati yenye nambari za mraba kamili tu (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Ni makabati yenye nambari za mraba kamili tu",
       "Makabati yote yenye nambari kuu",
       "Makabati yote yenye nambari shufwa",
       "Makabati yote yenye nambari witiri"
     ],
-    "correctAnswer": "Ni makabati yenye nambari za mraba kamili tu (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Ni makabati yenye nambari za mraba kamili tu",
     "explanation": "Ni mraba kamili tu unaohave idadi isiyo ya jozi ya vipengele; nambari zote nyingine zina jozi za vipengele zinazosababisha kufungwa."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Kwenye jukwaa la televisheni, unachagua Mlango wa 1 kati ya 3. Mwendesha shoo anaifungua Mlango wa 3, akionyesha mbuzi, na anatoa kubadilisha kwenda Mlango wa 2. Nini kinakupa uwezekano wa kisayansi wa juu zaidi wa kushinda gari la michezo?",
     "options": [
-      "Kubadilisha kwenda Mlango wa 2 (uwezekano wa 2/3 wa kushinda)",
-      "Kushikilia na Mlango wa 1 (uwezekano wa 2/3)",
+      "Kubadilisha kwenda Mlango wa 2",
+      "Kushikilia na Mlango wa 1",
       "Ni 50/50 tu, hakuna tofauti",
       "Kutupa sarafu"
     ],
-    "correctAnswer": "Kubadilisha kwenda Mlango wa 2 (uwezekano wa 2/3 wa kushinda)",
+    "correctAnswer": "Kubadilisha kwenda Mlango wa 2",
     "explanation": "Chaguo lako la awali lilikuwa na uwezekano wa 1/3; mlango mwingine usioufunguwa unachukua uwezekano wa 2/3 wa milango mingine miwili."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Shahidi anadai kwamba wakati akisafisha vyombo jikoni, alitazama kwenye kioo kilicho kwenye ukuta na kuangalia mshitakiwa akimpiga waathirika katika pembe ya chakula iliyo karibu. Mchunguzi anamkataa. Vipi?",
     "options": [
-      "Sheria ya tafakari (kona ya kuingia sawa na kona ya kutafakari) inaonyesha pembe ya chakula iko nje ya mstari wa kuona",
+      "Sheria ya tafakari inaonyesha pembe ya chakula iko nje ya mstari wa kuona",
       "Kioo kilikuwa kimechafu",
       "Mioo haiwezi kutafakari uhalifu",
       "Jikoni lilikuwa giza"
     ],
-    "correctAnswer": "Sheria ya tafakari (kona ya kuingia sawa na kona ya kutafakari) inaonyesha pembe ya chakula iko nje ya mstari wa kuona",
+    "correctAnswer": "Sheria ya tafakari inaonyesha pembe ya chakula iko nje ya mstari wa kuona",
     "explanation": "Optriki ya kijiometri inaelekeza kwamba pembe za kuingia na za kutafakari lazima ziwe sambamba na jicho la mtazamaji ili kutafakari eneo lengwa."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Mdokezi wa kisheria anaangalia kidonda cha kuingizwa risasi kilichozungukwa na alama za rangi ya risasi ya punde na chembe zisizochomwa za risasi zilizopakwa kwenye ngozi. Hii inathibitisha nini kuhusu umbali wa kupiga risasi?",
     "options": [
-      "Silaha ilipigwa kwa umbali mfupi (kawaida ndani ya miguu moja hadi mitatu kutoka kwenye lengo)",
+      "Silaha ilipigwa kwa umbali mfupi",
       "Risasi ilitoka kwenye bunduki ya mpuu wa mbali",
       "Silaha ilipigwa katika anga la utupu",
       "Risasi haikuwa na risasi"
     ],
-    "correctAnswer": "Silaha ilipigwa kwa umbali mfupi (kawaida ndani ya miguu moja hadi mitatu kutoka kwenye lengo)",
+    "correctAnswer": "Silaha ilipigwa kwa umbali mfupi",
     "explanation": "Vichafuko vya risasi vilivyochomwa na risasi iliyoyeyuka huvuka miguu michache tu kabla ya kutoweka katika hewa ya kawaida."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Kwa nini prisma ya glasi ya pembetatu wazi hugawanya miale ya mwangaza wa jua mweupe kuwa rangi za upinde wa mvua?",
     "options": [
-      "Mawimbi tofauti ya mwangaza hugongana kwa pembe tofauti kutokana na usambazaji wa rangi (bluu hugongana zaidi kuliko nyekundu)",
+      "Mawimbi tofauti ya mwangaza hugongana kwa pembe tofauti kutokana na usambazaji wa rangi",
       "Prisma ina rangi ya upinde wa mvua",
       "Mwangaza mweupe unasababisha kuwasha kwa glasi",
       "Prisms hurudisha mwangaza katika mizunguko"
     ],
-    "correctAnswer": "Mawimbi tofauti ya mwangaza hugongana kwa pembe tofauti kutokana na usambazaji wa rangi (bluu hugongana zaidi kuliko nyekundu)",
+    "correctAnswer": "Mawimbi tofauti ya mwangaza hugongana kwa pembe tofauti kutokana na usambazaji wa rangi",
     "explanation": "Wigo wa refractive wa glasi hubadilika kinyume na urefu wa wimbi; mawimbi mafupi ya buluu hughairi mwendo na kupinda zaidi kuliko mawimbi ya nyekundu."
   },
   {
@@ -4346,12 +4346,12 @@
     "difficulty": "normal",
     "question": "Kwa nini taasisi za taifa nzima za umeme zinapeleka umeme kupitia milima kwa volts 500,000 badala ya volts 220 za kawaida?",
     "options": [
-      "Voltage ya juu hupunguza kwa uwiano sasa wa usambazaji, kupunguza upotevu wa nishati ya joto ya upinzani katika nyaya (I^2*R)",
+      "Voltage ya juu hupunguza kwa uwiano sasa wa usambazaji, kupunguza upotevu wa nishati ya joto ya upinzani katika nyaya",
       "Voltage ya juu husafiri haraka kuliko mwanga",
       "500 kV hufanya nyaya kuwa nyepesi",
       "Voltage ya juu hurudisha ndege"
     ],
-    "correctAnswer": "Voltage ya juu hupunguza kwa uwiano sasa wa usambazaji, kupunguza upotevu wa nishati ya joto ya upinzani katika nyaya (I^2*R)",
+    "correctAnswer": "Voltage ya juu hupunguza kwa uwiano sasa wa usambazaji, kupunguza upotevu wa nishati ya joto ya upinzani katika nyaya",
     "explanation": "Upotevu wa nguvu kwenye mistari ni sawa na nguvu ya sasa mraba mara upinzani (P_loss = I^2 * R); kuongeza voltage hupunguza sasa kwa kipimo kilekile."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Kwa nini meli za usafirishaji wa baharini hutegemea gyroskopi zinazozunguka badala ya kompas za sumaku za kawaida?",
     "options": [
-      "Gyroskopi inayozunguka yenye motor inalingana na mhimili wa kuzunguka wa Dunia (kaskazini halisi), isiyoathiriwa na nyanja za sumaku za meli",
+      "Gyroskopi inayozunguka yenye motor inalingana na mhimili wa kuzunguka wa Dunia, isiyoathiriwa na nyanja za sumaku za meli",
       "Gyroskopi hufanya kazi bila nguvu",
       "Kompas za sumaku huzuia katika maji ya chumvi",
       "Gyroskopi hubariki juu ya maji"
     ],
-    "correctAnswer": "Gyroskopi inayozunguka yenye motor inalingana na mhimili wa kuzunguka wa Dunia (kaskazini halisi), isiyoathiriwa na nyanja za sumaku za meli",
+    "correctAnswer": "Gyroskopi inayozunguka yenye motor inalingana na mhimili wa kuzunguka wa Dunia, isiyoathiriwa na nyanja za sumaku za meli",
     "explanation": "Precession inayosababishwa na mzunguko wa kila siku wa mhimili wa Dunia inalazimisha mhimili wa kuzunguka wa gyroskopi ya pendulum kudumu kando ya mistari halisi ya meridiani ya kijiografia."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Kabla ya Mlima Everest kutazamwa na kupimwa rasmi na Kihesabu Kikubwa cha Trigonometri mnamo 1856, ni mlima gani mrefu zaidi duniani?",
     "options": [
-      "Mlima Everest (ulikuwa bado kifizi mrefu zaidi, hata kabla ya kugunduliwa na binadamu)",
+      "Mlima Everest",
       "Mlima Kilimanjaro",
       "K2",
       "Mlima Blanc"
     ],
-    "correctAnswer": "Mlima Everest (ulikuwa bado kifizi mrefu zaidi, hata kabla ya kugunduliwa na binadamu)",
+    "correctAnswer": "Mlima Everest",
     "explanation": "Urefu wa kijiolojia kipo bila kujali utambuzi au upimaji wa ramani za binadamu."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Mshukiwa anayesafiri duniani kote anadai alikuwa amelala kwenye nyumba yake ya London saa 3:00 usiku, saa za eneo husika. Ni kipi kilichofunuliwa kwenye saa yake ya mkononi ya mekaniki kinachoonyesha alipeleka tu kutoka Tokyo?",
     "options": [
-      "Saa yake ya mkononi ilipangwa saa tisa mbele kabisa, ikilingana na saa ya jua ya Tokyo (12:00 PM)",
+      "Saa yake ya mkononi ilipangwa saa tisa mbele kabisa, ikilingana na saa ya jua ya Tokyo",
       "Saa yake ilivunjika",
       "Saa hiyo ilitengenezwa Uswisi",
       "Mshipi ulikuwa umejaa maji"
     ],
-    "correctAnswer": "Saa yake ya mkononi ilipangwa saa tisa mbele kabisa, ikilingana na saa ya jua ya Tokyo (12:00 PM)",
+    "correctAnswer": "Saa yake ya mkononi ilipangwa saa tisa mbele kabisa, ikilingana na saa ya jua ya Tokyo",
     "explanation": "Wasafiri mara nyingi hushikilia nyakati za eneo la kuondoka kwenye saa za analogi, wakithibitisha ndege za hivi karibuni za kimataifa."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "Katika ukumbi wa shule wenye maboksi 100 yaliyofungwa, wanafunzi 100 wanapita. Mwanafunzi 1 anaifungua yote. Mwanafunzi 2 anafunga kila ya pili. Mwanafunzi 3 anabadilisha kila ya tatu, hadi mwanafunzi wa 100. Ni maboksi gani yanayobaki wazi?",
     "options": [
-      "Ni maboksi yenye namba za mraba kamili tu (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Ni maboksi yenye namba za mraba kamili tu",
       "Maboksi yote yenye namba za msingi",
       "Maboksi yote yenye namba za jozi",
       "Maboksi yote yenye namba zisizo jozi"
     ],
-    "correctAnswer": "Ni maboksi yenye namba za mraba kamili tu (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Ni maboksi yenye namba za mraba kamili tu",
     "explanation": "Ni mraba kamili tu unao namba zisizo jozi za vipengele; namba nyingine zote zina jozi za vipengele ambazo husababisha kufungwa."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "Katika onesho la michezo, unachagua Mlango 1 kati ya 3. Mwenyeji anafungua Mlango 3, akionyesha mbuzi, na anakupa Mlango 2. Ni nini kinachokupa uwezekano wa juu zaidi wa kupata gari?",
     "options": [
-      "Kubadilisha kwenda Mlango 2 (uwezekano wa 2/3 wa kushinda)",
-      "Kubaki na Mlango 1 (uwezekano wa 1/3)",
+      "Kubadilisha kwenda Mlango 2",
+      "Kubaki na Mlango 1",
       "Ni sawa 50/50, hakuna tofauti",
       "Kutoa sarafu"
     ],
-    "correctAnswer": "Kubadilisha kwenda Mlango 2 (uwezekano wa 2/3 wa kushinda)",
+    "correctAnswer": "Kubadilisha kwenda Mlango 2",
     "explanation": "Chaguo lako la awali lili na uwezekano wa 1/3; mlango mwingine usiofunguliwa unachukua uwezekano wote wa 2/3 wa milango mingine miwili."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Mpira wa baseball na mpira mmoja jumla yake ni $1.10. Mpira una gharama zaidi ya $1.00 kuliko mpira. Kwa hiyo mpira unagharimu kiasi gani?",
     "options": [
-      "$0.05 (senti 5)",
-      "$0.10 (senti 10)",
-      "$0.01 (senti 1)",
-      "$0.50 (senti 50)"
+      "$0.05",
+      "$0.10",
+      "$0.01",
+      "$0.50"
     ],
-    "correctAnswer": "$0.05 (senti 5)",
+    "correctAnswer": "$0.05",
     "explanation": "Mpira + Mpira = 1.10; Mpira = Mpira + 1.00; kwa hivyo 2*Mpira + 1.00 = 1.10, hivyo Mpira = $0.05 na Mpira mwingine = $1.05."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Daktari anakupa vidonge vitatu vya dawa na anakuelekeza kuchukua kidonge kimoja kila dakika 30. Vidonge hivyo vitadumu kwa dakika ngapi?",
     "options": [
-      "Dakika 60 (saa 1)",
+      "Dakika 60",
       "Dakika 90",
       "Dakika 30",
       "Dakika 120"
     ],
-    "correctAnswer": "Dakika 60 (saa 1)",
+    "correctAnswer": "Dakika 60",
     "explanation": "Unakunywa kidonge cha 1 katika dakika 0, kidonge cha 2 katika dakika 30, na kidonge cha 3 katika dakika 60; jumla ya muda uliofanyika ni dakika 60."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Je, ni jinsi gani ndugu wawili wanaweza kugawanya keki ya siku ya kuzaliwa yenye frosting kwa haki ili hakuna mmoja awe na imani kuwa mwingine alipata kipande kikubwa zaidi?",
     "options": [
-      "Ndugu mmoja anakata keki hiyo kuwa vipande viwili, na ndugu mwingine anachagua kipande chake kwanza ('Mimi nakata, wewe unachagua')",
+      "Ndugu mmoja anakata keki hiyo kuwa vipande viwili, na ndugu mwingine anachagua kipande chake kwanza",
       "Pima kila kipande kwa kutumia mizania ya posta",
       "Wazazi wakakata mradi bila kuona",
       "Kula keki yote pamoja"
     ],
-    "correctAnswer": "Ndugu mmoja anakata keki hiyo kuwa vipande viwili, na ndugu mwingine anachagua kipande chake kwanza ('Mimi nakata, wewe unachagua')",
+    "correctAnswer": "Ndugu mmoja anakata keki hiyo kuwa vipande viwili, na ndugu mwingine anachagua kipande chake kwanza",
     "explanation": "Mkataji ana motisha ya kufanya nusu zote ziwe za kimoja kadri iwezekanavyo, wakati mchagaji anahakikisha kipande cha anachokipenda."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Katika roulette ya Kirusi yenye bastola ya mirija 6 iliyojazwa risasi 2 zilizo karibu, mchezaji 1 anapulizia kibadiliko kwenye shimo tupu. Je, mchezaji 2 anapaswa kuzungusha silinda au kubadilisha kibadiliko moja kwa moja?",
     "options": [
-      "Piga kibadiliko moja kwa moja bila kuzungusha (uwezekano wa 1/4 wa kutoa risasi dhidi ya 2/6 = 1/3 ikiwa imezungushwa)",
+      "Piga kibadiliko moja kwa moja bila kuzungusha",
       "Zungusha silinda ili kuchanganya mirija",
       "Haibadilishi tofauti za kihisabati",
       "Ondoa risasi"
     ],
-    "correctAnswer": "Piga kibadiliko moja kwa moja bila kuzungusha (uwezekano wa 1/4 wa kutoa risasi dhidi ya 2/6 = 1/3 ikiwa imezungushwa)",
+    "correctAnswer": "Piga kibadiliko moja kwa moja bila kuzungusha",
     "explanation": "Kuna mirija 4 tupu inayobaki mfululizo; kati ya mirija 4 inayofuata shimo tupu, ni 1 tu inayosababisha risasi (25% dhidi ya 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Kwa nini mafuta safi ya zeituni hubadilika kuwa ukungu na nusu-gumu wakati yakiwekwa ndani ya friji ya kawaida ya nyumbani?",
     "options": [
-      "Asidi za mafuta zisizo na nguvu nyingi zenye pointi za kuganda zilizo juu huganda katika viwango vya joto vya friji (takriban 4°C)",
+      "Asidi za mafuta zisizo na nguvu nyingi zenye pointi za kuganda zilizo juu huganda katika viwango vya joto vya friji",
       "Maji ndani ya mafuta huganda kuwa barafu",
       "Hewa baridi huharibu triglisaidi",
       "Protini huganda kutokana na shughuli za bakteria"
     ],
-    "correctAnswer": "Asidi za mafuta zisizo na nguvu nyingi zenye pointi za kuganda zilizo juu huganda katika viwango vya joto vya friji (takriban 4°C)",
+    "correctAnswer": "Asidi za mafuta zisizo na nguvu nyingi zenye pointi za kuganda zilizo juu huganda katika viwango vya joto vya friji",
     "explanation": "Asidi ya oleiki na triacylglycerols zina pointi za kuganda kati ya 0°C na 5°C, na kusababisha kuganda bila kuharibu mafuta."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Kwa nini magari ya abiria ya kisasa yana sehemu za mbele zinazopinda ambazo zimeundwa kupindika kwa urahisi wakati wa ajali mbaya?",
     "options": [
-      "Kukaa muda mrefu wa mgongano kunapunguza nguvu ya kiwango cha juu ya kupungua kwa kasi inayosambazwa kwa abiria (F = dp/dt)",
+      "Kukaa muda mrefu wa mgongano kunapunguza nguvu ya kiwango cha juu ya kupungua kwa kasi inayosambazwa kwa abiria",
       "Kufanya magari kuwa ya bei nafuu kutengeneza",
       "Kuzuia sehemu za injini kuwasha mbali",
       "Kumavuta moto wa gesi kwa usalama"
     ],
-    "correctAnswer": "Kukaa muda mrefu wa mgongano kunapunguza nguvu ya kiwango cha juu ya kupungua kwa kasi inayosambazwa kwa abiria (F = dp/dt)",
+    "correctAnswer": "Kukaa muda mrefu wa mgongano kunapunguza nguvu ya kiwango cha juu ya kupungua kwa kasi inayosambazwa kwa abiria",
     "explanation": "Kwa kupindika hatua kwa hatua, sehemu zinazopinda huchukua nishati ya kimiti kwa muda mrefu, kupunguza kuongezeka kwa kasi kwa hatari ya kifo."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Kwa nini kioo kinabadilisha kushoto na kulia kutoka mtazamo wetu, lakini hakibadilishi juu na chini?",
     "options": [
-      "Kioo kweli kinabadilisha mbele-na-nyuma (mhimili wa kina), ambacho ubongo wetu unaona kama kubadilika kushoto-kulia",
+      "Kioo kweli kinabadilisha mbele-na-nyuma, ambacho ubongo wetu unaona kama kubadilika kushoto-kulia",
       "Mvuto unalinganisha fotoni wima",
       "Macho ya binadamu yamepagawanyika kwa usawa",
       "Glasi ya kioo ina upekee wa usawa"
     ],
-    "correctAnswer": "Kioo kweli kinabadilisha mbele-na-nyuma (mhimili wa kina), ambacho ubongo wetu unaona kama kubadilika kushoto-kulia",
+    "correctAnswer": "Kioo kweli kinabadilisha mbele-na-nyuma, ambacho ubongo wetu unaona kama kubadilika kushoto-kulia",
     "explanation": "Mikaso hubadilisha mhimili wa z (mlalo kwa ndege ya kioo). Kiwazo tunafikiria kuzungusha digrii 180 ili tukaone wenyewe, hivyo kutoa kubadilika kwa upande unaoonekana."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Kwa nini kisu chenye ncha kali cha jikoni kinakata mboga mbichi kwa urahisi zaidi ukilinganisha na kisu kisicho na ncha kali?",
     "options": [
-      "Eneo dogo sana la ncha linaloelekea chini linakulisha nguvu inayoletwa chini kuwa shinikizo la juu sana la kukata (P = F/A)",
+      "Eneo dogo sana la ncha linaloelekea chini linakulisha nguvu inayoletwa chini kuwa shinikizo la juu sana la kukata",
       "Chuma chenye ncha kali kina msongamano wa juu",
       "Macheche yasiyo na ncha kali huzalisha moto wa msuguano",
       "Mboga huvutwa kimaumbile na ncha kali"
     ],
-    "correctAnswer": "Eneo dogo sana la ncha linaloelekea chini linakulisha nguvu inayoletwa chini kuwa shinikizo la juu sana la kukata (P = F/A)",
+    "correctAnswer": "Eneo dogo sana la ncha linaloelekea chini linakulisha nguvu inayoletwa chini kuwa shinikizo la juu sana la kukata",
     "explanation": "Shinikizo linahusiana kinyume na eneo. Ncha ya razaa ya kipimo kidogo huunda mamia ya pauni ya shinikizo kwa inchi za mraba."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Kwa nini kuwisambaza chumvi kavu ya klorini ya sodiamu kwenye barabara zenye theluji husababisha barafu imtoire chini ya joto la sifuri?",
     "options": [
-      "Ioni za chumvi zilizoyeyushwa hupunguza kiwango cha kufungika kwa maji chini ya sifuri Celsius (kupungua kwa kiwango cha kufungika)",
+      "Ioni za chumvi zilizoyeyushwa hupunguza kiwango cha kufungika kwa maji chini ya sifuri Celsius",
       "Chumvi huchoma barafu kimikemikali kwa asidi inayotoa joto",
       "Chumvi hunyonya mwanga wa jua na kuongezeka hadi nyuzi 50",
       "Kristali za chumvi huponda barafu kimitambo"
     ],
-    "correctAnswer": "Ioni za chumvi zilizoyeyushwa hupunguza kiwango cha kufungika kwa maji chini ya sifuri Celsius (kupungua kwa kiwango cha kufungika)",
+    "correctAnswer": "Ioni za chumvi zilizoyeyushwa hupunguza kiwango cha kufungika kwa maji chini ya sifuri Celsius",
     "explanation": "Ioni za wazi huelekeza uwiano wa thermodinamiki wa uundaji wa kristali za barafu, zikilazimisha maji kubaki kuwa kioevu hadi takriban -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Kwa nini batuli huzalishwa kwenye sehemu ya chini ya sufuria ya maji muda mrefu kabla maji hayafikii kipimo cha kuwa kimechemka cha nyuzi 100 Celsius?",
     "options": [
-      "Gesini zilizoyeyuka za anga (nitrojeni na oksijeni) hutokeza kwenye suluhisho kadri joto la maji linavyoongezeka",
+      "Gesini zilizoyeyuka za anga hutokeza kwenye suluhisho kadri joto la maji linavyoongezeka",
       "Molekuli za maji hugawanyika kuwa gesi ya hidrojeni",
       "Chini ya chuma kinakanyaga kuwa mvuke",
       "Hewa inavuta kupitia chuma kisichoweza kutu"
     ],
-    "correctAnswer": "Gesini zilizoyeyuka za anga (nitrojeni na oksijeni) hutokeza kwenye suluhisho kadri joto la maji linavyoongezeka",
+    "correctAnswer": "Gesini zilizoyeyuka za anga hutokeza kwenye suluhisho kadri joto la maji linavyoongezeka",
     "explanation": "Utanatoshi wa gesi hupungua kwa kasi inapokuwa moto, na kusababisha hewa iliyoyeyushwa hapo awali kuunda mabaki kama buluu zinazoweza kuonekana kwa nyuzi 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Kwa nini maji yanapopita kwa urahisi kutoka kwenye bomba la jikoni yanapobubujika yanasukumwa kuwa mnyororo mwembamba zaidi yanapopungua chini?",
     "options": [
-      "Kuongeza kasi kwa mvuto kunakuza kasi ya maji, na kuhitaji eneo dogo la msalaba ili kuhifadhi kiwango cha mtiririko wa ujazo (A1*v1 = A2*v2)",
+      "Kuongeza kasi kwa mvuto kunakuza kasi ya maji, na kuhitaji eneo dogo la msalaba ili kuhifadhi kiwango cha mtiririko wa ujazo",
       "Shinikizo la hewa linashinikiza mnyororo pamoja",
       "Mvuto wa uso unavuta maji ndani",
       "Upepo hupunguza ujazo"
     ],
-    "correctAnswer": "Kuongeza kasi kwa mvuto kunakuza kasi ya maji, na kuhitaji eneo dogo la msalaba ili kuhifadhi kiwango cha mtiririko wa ujazo (A1*v1 = A2*v2)",
+    "correctAnswer": "Kuongeza kasi kwa mvuto kunakuza kasi ya maji, na kuhitaji eneo dogo la msalaba ili kuhifadhi kiwango cha mtiririko wa ujazo",
     "explanation": "Mlinganyo wa kuendelea kwa vinywaji visivyopungika unasema kuwa kadri kasi inavyoongezeka kutokana na mvuto, eneo la msalaba lazima lipungue."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Kwa nini mchezaji wa kuteleza kwenye barafu anageuka kwa kasi zaidi wakati anapokuncia mikono yake iliyopenyezeka karibu na kifua chake?",
     "options": [
-      "Hifadhisho la mwendo wa pembe linaamuru kwamba kupunguza kipenyo cha inataongeza kasi ya kuzunguka kwa pembe (L = I * omega)",
+      "Hifadhisho la mwendo wa pembe linaamuru kwamba kupunguza kipenyo cha inataongeza kasi ya kuzunguka kwa pembe",
       "Mvutano wa hewa unapungua dhidi ya mikono yake",
       "Nguvu ya centrifugal inamsukuma mradi",
       "Misuli yake inazalisha torque ya kuzunguka"
     ],
-    "correctAnswer": "Hifadhisho la mwendo wa pembe linaamuru kwamba kupunguza kipenyo cha inataongeza kasi ya kuzunguka kwa pembe (L = I * omega)",
+    "correctAnswer": "Hifadhisho la mwendo wa pembe linaamuru kwamba kupunguza kipenyo cha inataongeza kasi ya kuzunguka kwa pembe",
     "explanation": "Ukiwa na torque ya nje sifuri, mwendo wa pembe unabaki thabiti. Kuleta wingi karibu na mhimili wa kuzunguka kunapunguza kipenyo cha in."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Kwa nini sauti husafiri takriban mara nne haraka zaidi kupitia reli thabiti za chuma kuliko kupitia hewa ya anga wazi?",
     "options": [
-      "Chuma kina kiwango kikubwa sana cha unene wa unene (ukomavu wa jumla) ambacho hurudisha atomi zilizohamishwa haraka licha ya unyeti wake zaidi",
+      "Chuma kina kiwango kikubwa sana cha unene wa unene ambacho hurudisha atomi zilizohamishwa haraka licha ya unyeti wake zaidi",
       "Chuma hufuata wimbi za sauti za umeme",
       "Molekuli za hewa ni nzito sana kupepesa",
       "Sauti katika chuma husafiri kama mawimbi ya mwanga"
     ],
-    "correctAnswer": "Chuma kina kiwango kikubwa sana cha unene wa unene (ukomavu wa jumla) ambacho hurudisha atomi zilizohamishwa haraka licha ya unyeti wake zaidi",
+    "correctAnswer": "Chuma kina kiwango kikubwa sana cha unene wa unene ambacho hurudisha atomi zilizohamishwa haraka licha ya unyeti wake zaidi",
     "explanation": "Kasi ya sauti inategemea uwiano wa ukomavu wa unene hadi unyeti: c = sqrt(E / rho). Ukomavu mkubwa wa chuma unatawala."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Kwa nini waya wa joto wa toaster ya umeme unamulika rangi nyekundu-na-chungwa wakati waya wa nguvu uliowekwa kwenye soketi ya ukuta unabaki baridi?",
     "options": [
-      "Waya wa nichrome una upinzani mkubwa zaidi wa umeme kuliko shaba, ukitengeneza joto kubwa la Joule (P = I^2 * R)",
+      "Waya wa nichrome una upinzani mkubwa zaidi wa umeme kuliko shaba, ukitengeneza joto kubwa la Joule",
       "Waya za nguvu zina maji ya baridi",
       "Soketi za ukuta zinatambaa joto nje",
       "Waya za shaba zinakandamiza nguvu ya umeme"
     ],
-    "correctAnswer": "Waya wa nichrome una upinzani mkubwa zaidi wa umeme kuliko shaba, ukitengeneza joto kubwa la Joule (P = I^2 * R)",
+    "correctAnswer": "Waya wa nichrome una upinzani mkubwa zaidi wa umeme kuliko shaba, ukitengeneza joto kubwa la Joule",
     "explanation": "Mzunguko I ni sawa kote kwenye mzunguko wa mlolongo. Upinzani mdogo wa shaba huzalisha joto kidogo sana, wakati upinzani mkubwa wa nichrome unasababisha mwanga."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Kwa nini mchoraji wa michezo ya kuogelea hujikunja magoti yake vizuri karibu na kifua chake anapofanya misururu ya kuzunguka mara nyingi kutoka jukwaa la juu?",
     "options": [
-      "Kupunguza kipenyo cha gyration hupunguza kipenyo cha mwendo wa mzunguko, kuongeza kasi ya mzunguko kwa kiasi kikubwa (Uhifadhi wa Mwendo wa Angular)",
+      "Kupunguza kipenyo cha gyration hupunguza kipenyo cha mwendo wa mzunguko, kuongeza kasi ya mzunguko kwa kiasi kikubwa",
       "Kupinga shinikizo la upepo dhidi ya uso",
       "Kukaa moto wakati wa kunyooka kwa kiwango kikubwa",
       "Kupunguza athari ya maji"
     ],
-    "correctAnswer": "Kupunguza kipenyo cha gyration hupunguza kipenyo cha mwendo wa mzunguko, kuongeza kasi ya mzunguko kwa kiasi kikubwa (Uhifadhi wa Mwendo wa Angular)",
+    "correctAnswer": "Kupunguza kipenyo cha gyration hupunguza kipenyo cha mwendo wa mzunguko, kuongeza kasi ya mzunguko kwa kiasi kikubwa",
     "explanation": "Kwa sababu mwendo wa pembe unahifadhiwa mara tu kwenye ndege huru, kupunguza upinzani wa mzunguko huongeza kasi ya pembe."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Kwa nini tone la maji kwenye sufuria ya moto linaanzisha na kusafiri juu ya chuma bila kuchemka mara moja ikiwa sufuria ni moto sana?",
     "options": [
-      "Tabaka nyembamba la mvuke linalotenga hupatikana chini ya tone, likililinda kutokana na uhamisho wa joto wa moja kwa moja (athari ya Leidenfrost)",
+      "Tabaka nyembamba la mvuke linalotenga hupatikana chini ya tone, likililinda kutokana na uhamisho wa joto wa moja kwa moja",
       "Maji hubadilika kuwa barafu kavu",
       "Chuma kinapanuka na kuzuia maji kwa kutumia sumaku",
       "Moto mkali unagandamiza uso wa maji"
     ],
-    "correctAnswer": "Tabaka nyembamba la mvuke linalotenga hupatikana chini ya tone, likililinda kutokana na uhamisho wa joto wa moja kwa moja (athari ya Leidenfrost)",
+    "correctAnswer": "Tabaka nyembamba la mvuke linalotenga hupatikana chini ya tone, likililinda kutokana na uhamisho wa joto wa moja kwa moja",
     "explanation": "Juu ya kiwango cha Leidenfrost, maji ya chini hubadilika mara moja kuwa mvuke wenye uhamisho mdogo wa joto, likiiweka tone juu."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Kwa nini jenereta ya umeme hutoa umeme wakati coil yake ya waya ya chuma inazungushwa ndani ya shamba la sumaku?",
     "options": [
-      "Kubadilisha mtiririko wa sumaku kupitia coil inayozunguka husababisha nguvu ya umeme (Sheria ya Faraday ya Usababishaji wa Umeme na Sumaku)",
+      "Kubadilisha mtiririko wa sumaku kupitia coil inayozunguka husababisha nguvu ya umeme",
       "Sumaku hupasha waya hadi cheche zinapopulizwa",
       "Msuguano kati ya shaba na chuma husababisha umeme",
       "Ionization ya hewa inatoa nguvu kwa mzunguko"
     ],
-    "correctAnswer": "Kubadilisha mtiririko wa sumaku kupitia coil inayozunguka husababisha nguvu ya umeme (Sheria ya Faraday ya Usababishaji wa Umeme na Sumaku)",
+    "correctAnswer": "Kubadilisha mtiririko wa sumaku kupitia coil inayozunguka husababisha nguvu ya umeme",
     "explanation": "Sheria ya Faraday inaamuru kwamba uwanja wa sumaku unaobadilika kwa wakati hutoa nguvu za Lorentz kwenye elektroni zinazohama, zikizalisha voltage ya umeme."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Kwa nini mtu anayetumia pampu ya mkono wa kawaida anahisi kuwa inazidi kuwa ngumu kusukuma wakiwa wanapofanya mpira wa baiskeli ujaze hewa?",
     "options": [
-      "Shinikizo la juu ndani ya taya linapinga uso wa pistoni ya pampu kwa nguvu ya anga zaidi (F = P * A)",
+      "Shinikizo la juu ndani ya taya linapinga uso wa pistoni ya pampu kwa nguvu ya anga zaidi",
       "Chuma cha pampu kinapanuka kutokana na joto",
       "Mpira wa taya unay absorbing mafuta ya pampu",
       "Hewa inageuka kuwa msuguano wa kioo"
     ],
-    "correctAnswer": "Shinikizo la juu ndani ya taya linapinga uso wa pistoni ya pampu kwa nguvu ya anga zaidi (F = P * A)",
+    "correctAnswer": "Shinikizo la juu ndani ya taya linapinga uso wa pistoni ya pampu kwa nguvu ya anga zaidi",
     "explanation": "Ili kufungua valve ya taya, shinikizo la silinda ya pampu lazima liwe juu kuliko shinikizo la taya; kusukuma dhidi ya shinikizo kubwa linalorudiana kunahitaji nguvu zaidi."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Meli inaondoka bandari nchini Japan Jumanne asubuhi na kusafiri kuelekea mashariki kupitia Bahari ya Pasifiki kwa muda wa saa 24. Inapofika kwenye marudio yake, ni siku gani ya juma kwenye kalenda ya eneo hilo?",
     "options": [
-      "Jumanne asubuhi (au Jumatatu)",
+      "Jumanne asubuhi",
       "Jumatano asubuhi",
       "Alhamisi asubuhi",
       "Ijumaa asubuhi"
     ],
-    "correctAnswer": "Jumanne asubuhi (au Jumatatu)",
+    "correctAnswer": "Jumanne asubuhi",
     "explanation": "Kupita Kiwango cha Tarehe cha Kimataifa kuelekea mashariki kunapunguza siku nzima ya kalenda (saa 24), na kusababisha meli kurudia tarehe ile ile ya kalenda."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Sehemu salama ina kufuli la mchanganyiko wa dial tatu, kila dial ikiwa na nambari kutoka 0 hadi 9. Mizi anajua kwamba tarakimu sahihi za mchanganyiko hujumlisha hadi 25 na tarakimu zote tatu ni nambari zisizo za jozi. Anapaswa kujaribu mchanganyiko ngapi tofauti?",
     "options": [
-      "Kuna mchanganyiko 3 tu (9-9-7, 9-7-9, 7-9-9)",
+      "Kuna mchanganyiko 3 tu",
       "Mchanganyiko 10",
       "Mchanganyiko 27",
       "Mchanganyiko 1"
     ],
-    "correctAnswer": "Kuna mchanganyiko 3 tu (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Kuna mchanganyiko 3 tu",
     "explanation": "Nambari zisizo za jozi za tarakimu moja ni 1, 3, 5, 7, 9. Jumla ya juu zaidi ya tarakimu tatu zisizo za jozi ni 9+9+9=27. Njia pekee ambayo tarakimu tatu zisizo za jozi zinajumlisha hadi 25 ni {9, 9, 7} katika mizunguko tatu."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Kwa nini kusoma neno 'BULEU' lililochapishwa kwa wino nyekundu angavu husababisha watu wategemee sana kabla ya kusema rangi ya wino kwa sauti?",
     "options": [
-      "Ubongo hughusu kusoma neno otomatiki haraka zaidi kuliko mtazamaji wa rangi, na kusababisha mshikamano wa akili (Athari ya Stroop)",
+      "Ubongo hughusu kusoma neno otomatiki haraka zaidi kuliko mtazamaji wa rangi, na kusababisha mshikamano wa akili",
       "Nyekundu na buluu ni rangi za nyongeza",
       "Uzi wa macho hubadilisha mwanga mwekundu",
       "Vituo vya misuli ya hotuba ya binadamu huchelewa na rangi"
     ],
-    "correctAnswer": "Ubongo hughusu kusoma neno otomatiki haraka zaidi kuliko mtazamaji wa rangi, na kusababisha mshikamano wa akili (Athari ya Stroop)",
+    "correctAnswer": "Ubongo hughusu kusoma neno otomatiki haraka zaidi kuliko mtazamaji wa rangi, na kusababisha mshikamano wa akili",
     "explanation": "Usindikaji wa maandishi ya maana wa otomatiki huhusisha na kazi ya hisi ya polepole ya kubaini rangi ya wino, ukichelewesha muda wa mwitikio."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Mdetecktivu anagundua saa ya mkononi iliyovunjika kwenye eneo la uhalifu. Mkono wa saa umevunjika kabisa, lakini mkono wa dakika unaonyesha kwa usahihi dakika 48 kuwapo baada ya saa. Nafasi halisi ya mkono wa saa uliopotea ilikuwa ipi?",
     "options": [
-      "Nne-kutoka-tano kati ya nambari mbili (kwa usahihi 288 digrii za mzunguko wa saa)",
+      "Nne-kutoka-tano kati ya nambari mbili",
       "Moja kwa moja kwenye nambari 9",
       "Nusu kati ya nambari mbili",
       "Moja kwa moja kwenye nambari 10"
     ],
-    "correctAnswer": "Nne-kutoka-tano kati ya nambari mbili (kwa usahihi 288 digrii za mzunguko wa saa)",
+    "correctAnswer": "Nne-kutoka-tano kati ya nambari mbili",
     "explanation": "Dakika 48 zinawakilisha 48/60 = 4/5 (0.8) ya saa kamili; mkono wa saa unasogea kwa uwiano wa 4/5 wa umbali wa pembe hadi saa inayofuata."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Mfungwa anatolewa mbele ya mifuko miwili yenye lebo sawa na maribau 50 meupe na maribau 50 meusi. Mtenda wazi kifo ataichagua mfuko mmoja kwa bahati nasibu, kisha ataivuta hekta moja kwa bahati nasibu. Ikiwa nyeupe, mfungwa ataachiliwa huru; ikiwa nyeusi, atatekwa. Mfungwa anapaswa kugawa maribau vipi ili kuongeza uwezekano wake wa kuishi?",
     "options": [
-      "Weka hekta 1 nyeupe katika Mfuko A, na mabaki yote 99 (hekta 49 nyeupe, 50 nyeusi) katika Mfuko B",
+      "Weka hekta 1 nyeupe katika Mfuko A, na mabaki yote 99 katika Mfuko B",
       "Weka hekta 25 nyeupe na 25 nyeusi katika kila mfuko",
       "Weka zote hekta 50 nyeupe katika Mfuko A na zote hekta 50 nyeusi katika Mfuko B",
       "Weka hekta 50 nyeusi katika Mfuko A na zote hekta 50 nyeupe katika Mfuko B"
     ],
-    "correctAnswer": "Weka hekta 1 nyeupe katika Mfuko A, na mabaki yote 99 (hekta 49 nyeupe, 50 nyeusi) katika Mfuko B",
+    "correctAnswer": "Weka hekta 1 nyeupe katika Mfuko A, na mabaki yote 99 katika Mfuko B",
     "explanation": "Hii inatoa: 0.5 * (1/1) + 0.5 * (49/99) = 0.5 + 0.247 = ~Uwezekano wa kuishi 74.7%, ikilinganishwa na 50% kwa mgawanyo sawa."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Sarafu inatidimwa mara 9 na kushuka juu ya vichwa kila wakati. Je, uwezekano halisi wa kihisabati kwamba terenyejo la 10 litashuka juu ya kichwa ni kiasi gani, ikizingatiwa kuwa sarafu ni ya kweli na ya haki?",
     "options": [
-      "Hasa 50 asilimia (1 kati ya 2)",
+      "Hasa 50 asilimia",
       "Chini ya 1 asilimia",
       "90 asilimia",
       "75 asilimia"
     ],
-    "correctAnswer": "Hasa 50 asilimia (1 kati ya 2)",
+    "correctAnswer": "Hasa 50 asilimia",
     "explanation": "Udanganyifu wa Mcheza Kamari husababisha watu kuamini kuwa manyoya 'yanatarajiwa'. Majaribio huru ya nasibu hayana kumbukumbu; kila terenyejo bado ni 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Mkaguzi anahoji mashahidi watatu juu ya ajali ya gari lililopoteza udhibiti. Shahidi A anasema gari lilikuwa buluu; Shahidi B anasema lilikuwa kijivu kizito; Shahidi C anasema lilikuwa buluu giza. Ajali ilitokea saa 8:00 usiku chini ya taa za mji za manjano zenye shinikizo la chini za sodiamu. Rangi halisi ya gari ilikuwa ipi?",
     "options": [
-      "Buluu (taa za manjano za sodiamu hutoa rangi ya buluu safi kama giza sana au kijivu cha makaa)",
+      "Buluu",
       "Manjano angavu",
       "Nyeupe",
       "Nyekundu angavu"
     ],
-    "correctAnswer": "Buluu (taa za manjano za sodiamu hutoa rangi ya buluu safi kama giza sana au kijivu cha makaa)",
+    "correctAnswer": "Buluu",
     "explanation": "Taa za mvuke wa sodiamu zenye shinikizo la chini hutoa mwanga wa rangi moja karibu na 589 nm; rangi za buluu hazirudishi mwanga wa manjano, zikionekana karibu nyeusi au kijivu kizito."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Kwanini ndege zinazokaa kwenye nyaya za umeme huruka pamoja sekunde chache kabla ya kutetemeka kwa tetemeko la nchi kusikika na wanadamu ardhini?",
     "options": [
-      "Vihisi vya mekaniki vya miguu ya ndege (Herbst corpuscles) vinagundua mawimbi ya P ya mzunguko wa juu kwa kasi kabla ya mawimbi ya S yanayoharibu kufika",
+      "Vihisi vya mekaniki vya miguu ya ndege vinagundua mawimbi ya P ya mzunguko wa juu kwa kasi kabla ya mawimbi ya S yanayoharibu kufika",
       "Ndege zinaona miale ya umeme kutoka kwenye nyufa za ardhi",
       "Ndege wanusa ozoni inayotolewa na udongo uliovunjika",
       "Ndege wanasikia wimbi la chini sana kutoka kwenye kiini cha Dunia"
     ],
-    "correctAnswer": "Vihisi vya mekaniki vya miguu ya ndege (Herbst corpuscles) vinagundua mawimbi ya P ya mzunguko wa juu kwa kasi kabla ya mawimbi ya S yanayoharibu kufika",
+    "correctAnswer": "Vihisi vya mekaniki vya miguu ya ndege vinagundua mawimbi ya P ya mzunguko wa juu kwa kasi kabla ya mawimbi ya S yanayoharibu kufika",
     "explanation": "Mawimbi ya P ya msuguano ya awali husafiri karibu mara mbili kasi kuliko mawimbi ya S ya kukokota, yakiwasha tabia za tahadhari kwenye vihisi vya wanyama nyeti."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Kurieri amepewa jukumu la kupeleka kifurushi kwenye jangwa ndani ya siku 4. Mtu mmoja anaweza kubeba tu chakula cha maji cha siku 3. Ni watu wangapi angalau wanahitajika kupeleka kifurushi kwa usalama huku kila mtu akirudi hai?",
     "options": [
-      "Watu 2 (msaidizi anatembea kwa siku 1, anahamisha chakula cha siku 1 kwa kurieri, anabaki na siku 1 kurudi)",
+      "Watu 2",
       "Watu 3",
       "Mtu 1",
       "Watu 4"
     ],
-    "correctAnswer": "Watu 2 (msaidizi anatembea kwa siku 1, anahamisha chakula cha siku 1 kwa kurieri, anabaki na siku 1 kurudi)",
+    "correctAnswer": "Watu 2",
     "explanation": "Siku ya 1: Wote wanakunywa maji ya siku 1. Msaidizi anahamisha chakula cha zile siku kwa kurieri (kurieri ana chakula cha siku 3). Msaidizi anatumia kilichobaki cha siku 1 kurudi. Kurieri anapita zile siku 3 zilizobaki."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Mchemist anapoweka kikombe kisichofunguliwa cha cola ya lishe na kikombe kisichofunguliwa cha cola ya kawaida yenye sukari ndani ya ndoo ya maji. Cola ya lishe inaning'inia juu, wakati cola ya kawaida inapita chini kabisa. Kwa nini?",
     "options": [
-      "Cola ya kawaida ina sukari ya sirapu nzito ya nafaka ya mahindi (takriban gramu 39 za sukari) zilizoyeyuka, ikiongeza wingi wa jumla wa kikombe juu ya ule wa maji",
+      "Cola ya kawaida ina sukari ya sirapu nzito ya nafaka ya mahindi zilizoyeyuka, ikiongeza wingi wa jumla wa kikombe juu ya ule wa maji",
       "Cola ya lishe ina gesi ya heliamu",
       "Vikombe vya cola ya kawaida vinatumia alumini nene zaidi",
       "Vikombe vya cola ya lishe vina kiasi kidogo cha kioevu"
     ],
-    "correctAnswer": "Cola ya kawaida ina sukari ya sirapu nzito ya nafaka ya mahindi (takriban gramu 39 za sukari) zilizoyeyuka, ikiongeza wingi wa jumla wa kikombe juu ya ule wa maji",
+    "correctAnswer": "Cola ya kawaida ina sukari ya sirapu nzito ya nafaka ya mahindi zilizoyeyuka, ikiongeza wingi wa jumla wa kikombe juu ya ule wa maji",
     "explanation": "Sukari inaongeza takriban 39g ya wingi mzito bila kupanua kiasi cha kikombe, kufanya wingi wa jumla wa cola ya kawaida kuwa zaidi ya 1.0 g/cm^3."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Mpanda mlima aliyepotea msituni katika siku yenye mawingu anapata mwelekeo wa kaskazini kwa usahihi bila kutumia kompasu au jua linaloonekana. Anakagua moss kwenye miili ya miti na kugundua kuwa imeenea sawa, lakini anakiona tunda la matawi la mti linakua kwa unene zaidi upande mmoja. Ni upande gani?",
     "options": [
-      "Kusini (katika Ncha Kaskazini, miti hupokea mwanga wa jua moja kwa moja kutoka kusini, unaochochea ukuaji wa majani wenye nguvu)",
+      "Kusini",
       "Kaskazini",
       "Mashariki",
       "Magharibi"
     ],
-    "correctAnswer": "Kusini (katika Ncha Kaskazini, miti hupokea mwanga wa jua moja kwa moja kutoka kusini, unaochochea ukuaji wa majani wenye nguvu)",
+    "correctAnswer": "Kusini",
     "explanation": "Heliotropism ya photosynthetic inayoendesha matawi na msongamano wa majani kuelekea njia ya jua, ambayo ipo kusini katika sehemu za kilele kaskazini za joto la wastani."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Kwa nini kipande cha kawaida cha sumaku kwenye friji kinashikilia kwa nguvu kwenye mlango wa chuma wa friji, lakini hugongana polepole ikiwa karatasi moja nzito ya kabati itawekwa kati yao?",
     "options": [
-      "Nguvu ya uwanja wa sumaku hupungua kwa kasi na umbali (kinyume na takriban nguvu ya tatu au ya nne ya umbali)",
+      "Nguvu ya uwanja wa sumaku hupungua kwa kasi na umbali",
       "Kabati inatoa sumaku kutoka kwenye sumaku",
       "Kabati huunda kinga ya umeme na sumaku",
       "Mvuto huongezeka kwenye kabati"
     ],
-    "correctAnswer": "Nguvu ya uwanja wa sumaku hupungua kwa kasi na umbali (kinyume na takriban nguvu ya tatu au ya nne ya umbali)",
+    "correctAnswer": "Nguvu ya uwanja wa sumaku hupungua kwa kasi na umbali",
     "explanation": "Mvuto wa sumaku wa dipole hupungua kwa haraka na umbali (F ~ 1/r^4); kuongeza unene wa pengo la hewa hupunguza sana nguvu ya kushikilia sumaku."
   },
   {
@@ -7363,7 +7363,7 @@
     "question": "Kwa nini picha ya mafuta ya kale huunda mitandao mirefu ya nyuzi kama hariri ya nyufa ndogo ndogo (craquelure) kwenye uso wake kwa miongo kadhaa?",
     "options": [
       "Msingi wa mbao au ubao wa kitambaa huinuka na kushuka kutokana na unyevu ilhali tabaka la rangi ya mafuta iliyokauka na ambayo imezeeka haliwezi kunyoosha",
-      "Uchunguzi wa tokeo la rangi (paint binder) na sisal",
+      "Uchunguzi wa tokeo la rangi na sisal",
       "Hewa hubadilisha kitambaa kuwa vumbi",
       "Mwanga wa jua huondoa rangi nyeupe ya risasi"
     ],
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Kwa nini gitaa ya acoustic inasikika kwa tofauti kubwa wakati inapotapuliwa karibu na daraja ikilinganishwa na tapuliwa juu ya shimo la sauti?",
     "options": [
-      "Kutapulia karibu na daraja imara kunachochea mbinu za muziki za mfuatano wa juu (treble), wakati kutapulia katikati kunachochea mfuatano wa msingi wenye joto",
+      "Kutapulia karibu na daraja imara kunachochea mbinu za muziki za mfuatano wa juu, wakati kutapulia katikati kunachochea mfuatano wa msingi wenye joto",
       "Nyaya ni nene karibu na daraja",
       "Vidole hujenga joto kwenye nyaya karibu na daraja",
       "Kutapulia daraja kunatumia kipokea cha sumaku tu"
     ],
-    "correctAnswer": "Kutapulia karibu na daraja imara kunachochea mbinu za muziki za mfuatano wa juu (treble), wakati kutapulia katikati kunachochea mfuatano wa msingi wenye joto",
+    "correctAnswer": "Kutapulia karibu na daraja imara kunachochea mbinu za muziki za mfuatano wa juu, wakati kutapulia katikati kunachochea mfuatano wa msingi wenye joto",
     "explanation": "Mchoro wa awali wa kupindua nyaya unaamua viambajengo vya muundo wa Fourier; ukaribu na mpaka unapendelea wimbi fupi (sauti angavu, kidogo chungu)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Kwa nini saa ya mpendanu ya zamani huongeza muda na kuendesha haraka inapobebwa kwenye kilele cha mlima mrefu?",
     "options": [
-      "Kimsingi, huendesha polepole kwenye urefu wa mlima kwa sababu kasi ya mvutano wa mvutano g hupungua kadri unavyokua umbali kutoka katikati ya Dunia (T = 2*pi*sqrt(L/g))",
+      "Kimsingi, huendesha polepole kwenye urefu wa mlima kwa sababu kasi ya mvutano wa mvutano g hupungua kadri unavyokua umbali kutoka katikati ya Dunia)",
       "Inakimbia haraka kwa sababu hewa ni nyembamba",
       "Hewa baridi ya mlima hupunguza gia",
       "Shinikizo la anga linavutia mpendanu"
     ],
-    "correctAnswer": "Kimsingi, huendesha polepole kwenye urefu wa mlima kwa sababu kasi ya mvutano wa mvutano g hupungua kadri unavyokua umbali kutoka katikati ya Dunia (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Kimsingi, huendesha polepole kwenye urefu wa mlima kwa sababu kasi ya mvutano wa mvutano g hupungua kadri unavyokua umbali kutoka katikati ya Dunia)",
     "explanation": "Mvutano wa graviti g unapungua kwa urefu; kwa sababu kipindi T kinakisi kwa inversi ya sqrt(g), kipindi kinakua, na kuchelewesha saa."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Kwa nini tsunami ya bahari inasafiri across bahari kuu ya kina kwa kasi ya kushangaza ya ndege ya jet (500 mph) huku kizingiti cha mawimbi kikiwa kidogo sana?",
     "options": [
-      "Tsunami ni mawimbi ya maji mepesi ikilinganishwa na urefu wao mkubwa (mamia ya maili), ambapo kasi ya wimbi ni sawa na sqrt(g * kina)",
+      "Tsunami ni mawimbi ya maji mepesi ikilinganishwa na urefu wao mkubwa, ambapo kasi ya wimbi ni sawa na sqrt",
       "Upepo wa baharini unayasukuma kwa kasi ya sauti",
       "Joto la volkano chini ya maji hulungua maji mbele",
       "Tremu za dunia hubadilisha mteremko wa bwawa la bahari"
     ],
-    "correctAnswer": "Tsunami ni mawimbi ya maji mepesi ikilinganishwa na urefu wao mkubwa (mamia ya maili), ambapo kasi ya wimbi ni sawa na sqrt(g * kina)",
+    "correctAnswer": "Tsunami ni mawimbi ya maji mepesi ikilinganishwa na urefu wao mkubwa, ambapo kasi ya wimbi ni sawa na sqrt",
     "explanation": "Kwa kuwa urefu wa wimbi unashughulikia hadi 200 km, kina cha bahari (4 km) ni kidogo sehemu. Kasi ya wimbi v = sqrt(9.8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Kwa nini bomba la moshi la gari la kawaida linadondosha matone ya maji baridi asubuhi ya baridi mara tu baada ya kuanzisha injini baridi?",
     "options": [
-      "Uchomaji wa mafuta ya hydrocarbon kwa asili huunda mvuke wa maji (H2O) na dioksidi kaboni, ambao huganda kwenye kuta za chuma baridi za moshi",
+      "Uchomaji wa mafuta ya hydrocarbon kwa asili huunda mvuke wa maji na dioksidi kaboni, ambao huganda kwenye kuta za chuma baridi za moshi",
       "Radiator inavuja kwenye moshi",
       "Benzini imechanganywa na maji ya bomba",
       "Kirekebishaji cha kataliti kinaunda mvua"
     ],
-    "correctAnswer": "Uchomaji wa mafuta ya hydrocarbon kwa asili huunda mvuke wa maji (H2O) na dioksidi kaboni, ambao huganda kwenye kuta za chuma baridi za moshi",
+    "correctAnswer": "Uchomaji wa mafuta ya hydrocarbon kwa asili huunda mvuke wa maji na dioksidi kaboni, ambao huganda kwenye kuta za chuma baridi za moshi",
     "explanation": "Mmenyuko kamili wa uchomaji: C_n H_2n+2 + O2 -> CO2 + H2O. Wakati bomba la moshi bado baridi, unyevu wa moshi moto huganda kuwa matone ya maji."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Kwa nini mvuvi katika maji ya kina ya bahari anaona kila kitu kikiwa kimejawa na rangi za buluu na kijani-bluu, huku nyekundu ikikosekana kabisa?",
     "options": [
-      "Molekuli za maji hunyonya wimbi ndefu za mwanga (nyekundu, machungwa, manjano) ndani ya mita 10-15 za kina",
+      "Molekuli za maji hunyonya wimbi ndefu za mwanga ndani ya mita 10-15 za kina",
       "Miwani ya kuogelea inatoa mradi wa mwanga mwekundu",
       "Samahani hula fotoni za mwanga mwekundu",
       "Maji ya kina ya bahari hutoa mwanga wa buluu"
     ],
-    "correctAnswer": "Molekuli za maji hunyonya wimbi ndefu za mwanga (nyekundu, machungwa, manjano) ndani ya mita 10-15 za kina",
+    "correctAnswer": "Molekuli za maji hunyonya wimbi ndefu za mwanga ndani ya mita 10-15 za kina",
     "explanation": "Kunyonya tofauti kwa wigo wa umeme na maji yanaficha wimbi nyekundu haraka; ni buluu yenye nishati kubwa pekee inayopenya kwa kina."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Kwanini barafu kavu (dioksidi kaboni iliyogandishwa) hubadilika moja kwa moja kuwa mvuke bila kuacha mto wowote wa kioevu mezani?",
     "options": [
-      "Shinikizo la anga katika kiwango cha bahari (1 atm) liko mbali chini ya shinikizo la nukta-tatu la dioksidi kaboni (5.1 atm), hivyo kusababisha sublimation moja kwa moja.",
+      "Shinikizo la anga katika kiwango cha bahari liko mbali chini ya shinikizo la nukta-tatu la dioksidi kaboni, hivyo kusababisha sublimation moja kwa moja.",
       "Barafu kavu imetengenezwa kwa hewa iliyokandishwa.",
       "Kioevu hukaukana ndani ya nanosekund.",
       "Joto la chumba linaharibu kaboni ya kioevu."
     ],
-    "correctAnswer": "Shinikizo la anga katika kiwango cha bahari (1 atm) liko mbali chini ya shinikizo la nukta-tatu la dioksidi kaboni (5.1 atm), hivyo kusababisha sublimation moja kwa moja.",
+    "correctAnswer": "Shinikizo la anga katika kiwango cha bahari liko mbali chini ya shinikizo la nukta-tatu la dioksidi kaboni, hivyo kusababisha sublimation moja kwa moja.",
     "explanation": "Dutu zinaweza kuwepo katika kiwango cha kioevu tu pale shinikizo lao limezidi shinikizo la nukta-tatu. Kwa shinikizo la kawaida, CO2 gumu hubadilika moja kwa moja kuwa gesi kwenye -78.5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Kwa nini mtu anayetumia jozi ya kisu cha kawaida anakata kitambaa kigumu kwa urahisi karibu na kiini cha hingi, lakini anashindwa wakati anakata kwenye vidokeo vya kisu?",
     "options": [
-      "Umbali mfupi kutoka kwa kisukuma unasababisha faida ya mitambo kubwa na nguvu ya shinikizo ya kuweka sehemu zaidi (Torque = Nguvu * Umbali)",
+      "Umbali mfupi kutoka kwa kisukuma unasababisha faida ya mitambo kubwa na nguvu ya shinikizo ya kuweka sehemu zaidi",
       "Pembe ni kali karibu na kiwiko",
       "Vishauri vina msuguano mkubwa",
       "Kitambaa kinakanyuka kwenye vidokezo"
     ],
-    "correctAnswer": "Umbali mfupi kutoka kwa kisukuma unasababisha faida ya mitambo kubwa na nguvu ya shinikizo ya kuweka sehemu zaidi (Torque = Nguvu * Umbali)",
+    "correctAnswer": "Umbali mfupi kutoka kwa kisukuma unasababisha faida ya mitambo kubwa na nguvu ya shinikizo ya kuweka sehemu zaidi",
     "explanation": "Mikasi hufanya kazi kama kinyanyua darasa-1. Mkono wa mzigo ni mfupi zaidi karibu na kiini, ikitoa uwiano mkubwa zaidi wa nguvu ya kukata kimekani."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Kwa nini kabati ya ndege inahisi kavu na kusababisha koo na ngozi ya abiria kuweka kavu kwa haraka wakati wa ndege ndefu za kimataifa?",
     "options": [
-      "Hewa ya nje inayovutwa ndani ya kabini katika kimo cha kuruka (-50°C) ina unyevu wa kitambo karibu sifuri, ambao unabaki kavu inapopashwa joto",
+      "Hewa ya nje inayovutwa ndani ya kabini katika kimo cha kuruka ina unyevu wa kitambo karibu sifuri, ambao unabaki kavu inapopashwa joto",
       "Hali ya hewa hunyonya unyevu wa binadamu",
       "Uchomaji wa mafuta ya ndege unakauka hewa",
       "Shinikizo la hewa la kabini hufuta jasho mara moja"
     ],
-    "correctAnswer": "Hewa ya nje inayovutwa ndani ya kabini katika kimo cha kuruka (-50°C) ina unyevu wa kitambo karibu sifuri, ambao unabaki kavu inapopashwa joto",
+    "correctAnswer": "Hewa ya nje inayovutwa ndani ya kabini katika kimo cha kuruka ina unyevu wa kitambo karibu sifuri, ambao unabaki kavu inapopashwa joto",
     "explanation": "Katika futi 35,000, hewa ya kawaida ni baridi sana na haiwezi kushika unyevu; kuipasha hadi 22°C kunapunguza unyevu wa jumba la ndege chini ya 10-15%, kavu kuliko sehemu nyingi za jangwa."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Kituo cha mchanganyiko cha benki kina nambari 40. Kuna mchanganyiko mingapi inayowezekana kwa kufungwa kwa namba 3 kawaida?",
     "options": [
-      "Mchanganyiko 64,000 (40 * 40 * 40)",
+      "Mchanganyiko 64,000",
       "Mchanganyiko 120",
       "Mchanganyiko 400",
       "Mchanganyiko 1,600"
     ],
-    "correctAnswer": "Mchanganyiko 64,000 (40 * 40 * 40)",
+    "correctAnswer": "Mchanganyiko 64,000",
     "explanation": "Kila nafasi 3 huru ina uwezekano 40: 40^3 = mchanganyiko 64,000 tofauti."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Kamanda wa meli ya chini ya maji anaendesha chini ya maji kwa miezi mitatu bila kuibuka. Submarine za atomiki huzalisha vazi safi la hewa ya kupumua kwa wafanyakazi kutoka kwa maji ya bahari vipi?",
     "options": [
-      "Umeme wa maji yaliyochanganywa hugawanya molekuli za H2O kuwa gesi ya oksijeni ya kupumua na hidrojeni iliyotolewa (2 H2O -> 2 H2 + O2)",
+      "Umeme wa maji yaliyochanganywa hugawanya molekuli za H2O kuwa gesi ya oksijeni ya kupumua na hidrojeni iliyotolewa",
       "Wanaabeba mitungi ya hewa iliyoshinikwa tu",
       "Algae ya kemikali huh absorbing CO2",
       "Huchuja oksijeni iliyoyeyushwa kwenye samaki"
     ],
-    "correctAnswer": "Umeme wa maji yaliyochanganywa hugawanya molekuli za H2O kuwa gesi ya oksijeni ya kupumua na hidrojeni iliyotolewa (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Umeme wa maji yaliyochanganywa hugawanya molekuli za H2O kuwa gesi ya oksijeni ya kupumua na hidrojeni iliyotolewa",
     "explanation": "Umeme wa reactor ya nyuklia unaendesha seli za electrolysis, kugawanya molekuli za maji kutoa wingi usio na kikomo wa oksijeni safi."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Kwa nini ndege zinazokaa kwenye nyaya za simu hujipanga kwa umbali wa takriban sawa kati yao?",
     "options": [
-      "Umbali wa kibinafsi wa kuona (umbali wa mtu binafsi) unalinganisha hisia ya kijamii ya kukusanyika pamoja na kingo za kuepuka kukunja",
+      "Umbali wa kibinafsi wa kuona unalinganisha hisia ya kijamii ya kukusanyika pamoja na kingo za kuepuka kukunja",
       "Uchochezi wa umeme unawagawa manyoya yao",
       "Nyaya zina noti za sumaku za kuwalingania",
       "Ili kulinganisha mzigo wa kimwili wa waya"
     ],
-    "correctAnswer": "Umbali wa kibinafsi wa kuona (umbali wa mtu binafsi) unalinganisha hisia ya kijamii ya kukusanyika pamoja na kingo za kuepuka kukunja",
+    "correctAnswer": "Umbali wa kibinafsi wa kuona unalinganisha hisia ya kijamii ya kukusanyika pamoja na kingo za kuepuka kukunja",
     "explanation": "Umbali wa kibinafsi wa etholojia unahakikisha kila ndege inabaki nje ya ufikiaji wa kukunja wa jirani yake huku ikihifadhi usalama wa kundi."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Kwa nini mito yenye kuzunguka asili hubuni mizunguko ya kuzunguka (meanders) badala ya kuendelea kwa mstari moja juu ya tambarare?",
     "options": [
-      "Maji hutiririka kwa kasi zaidi kuzunguka kona ya nje ya mto, yanaharibu benki ya nje huku yakikusanya mchanga kwenye kona ya ndani yenye mwendo mdogo (mtiririko wa helicoidal)",
+      "Maji hutiririka kwa kasi zaidi kuzunguka kona ya nje ya mto, yanaharibu benki ya nje huku yakikusanya mchanga kwenye kona ya ndani yenye mwendo mdogo",
       "Mizizi ya miti hubadilisha njia za mito",
       "Tremu za ardhi hubacksona mito",
       "Mashimo ya samaki yanazuia mikondo ya moja kwa moja"
     ],
-    "correctAnswer": "Maji hutiririka kwa kasi zaidi kuzunguka kona ya nje ya mto, yanaharibu benki ya nje huku yakikusanya mchanga kwenye kona ya ndani yenye mwendo mdogo (mtiririko wa helicoidal)",
+    "correctAnswer": "Maji hutiririka kwa kasi zaidi kuzunguka kona ya nje ya mto, yanaharibu benki ya nje huku yakikusanya mchanga kwenye kona ya ndani yenye mwendo mdogo",
     "explanation": "Mtiririko wa pili wa helicoidal husababisha usafirishaji wa kuvuka kwenye mto: benki ya nje huningana na mchakato wa kutoweka kwa centrifugal (benki ya kukata), huku benki ya ndani ikiwa ikikusanya matope ya point-bar."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Kwa nini popo wanaoelea katika giza kamili hawawagusi nyuzi nyembamba za uvuvi zilizowekwa katika chumba?",
     "options": [
-      "Wanatolewa klik za ultrasonic zenye frekuesi ya juu (20-100 kHz) na kusindika ucheleweshaji mdogo wa matokeo ya Doppler kuwa picha ya sauti ya 3D yenye azimio la juu",
+      "Wanatolewa klik za ultrasonic zenye frekuesi ya juu na kusindika ucheleweshaji mdogo wa matokeo ya Doppler kuwa picha ya sauti ya 3D yenye azimio la juu",
       "Popo wana macho ya mradi wa infrared kwa kuona usiku",
       "Nyuzi zinakazia mashamba ya sumaku",
       "Popo wanahisi mitiririko ya hewa kwa manyoya yao"
     ],
-    "correctAnswer": "Wanatolewa klik za ultrasonic zenye frekuesi ya juu (20-100 kHz) na kusindika ucheleweshaji mdogo wa matokeo ya Doppler kuwa picha ya sauti ya 3D yenye azimio la juu",
+    "correctAnswer": "Wanatolewa klik za ultrasonic zenye frekuesi ya juu na kusindika ucheleweshaji mdogo wa matokeo ya Doppler kuwa picha ya sauti ya 3D yenye azimio la juu",
     "explanation": "Piga za echolocation za koo zina urefu wa wimbi wa sauti wa milimita, unaowawezesha ukingo wa kusikia kwa popo kujenga upya vikwazo vidogo."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Katika balisitiki ya kesi za jinai, wasimamizi wa uchunguzi huonyesha vipi kwamba risasi mbili zilizopigwa zilitoka kwenye mabati sawa ya bunduki?",
     "options": [
-      "Alama za zana za microscopic (ardhi na midomo) zilizopindishwa kwenye jaketi laini la risasi zilingana na sifa za kipekee za microscopic",
+      "Alama za zana za microscopic zilizopindishwa kwenye jaketi laini la risasi zilingana na sifa za kipekee za microscopic",
       "Risasi zina nambari za serial zinazofanana",
       "Risasi zote zinapima gramu sifuri kwa usahihi",
       "Fomula ya kemikali ya risasi ni ya kipekee kwa kila risasi"
     ],
-    "correctAnswer": "Alama za zana za microscopic (ardhi na midomo) zilizopindishwa kwenye jaketi laini la risasi zilingana na sifa za kipekee za microscopic",
+    "correctAnswer": "Alama za zana za microscopic zilizopindishwa kwenye jaketi laini la risasi zilingana na sifa za kipekee za microscopic",
     "explanation": "Bros za rifling huacha kasoro za zana za microscopic kwenye chuma cha shina; mikunjo hii ya kipekee huekewa mfululizo wa alama zinazoendana kwenye jaketi ya kila risasi."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Kwa nini shimo la risasi kupitia dirisha hutoa pete za kuvunjika zinazozunguka shimo upande wa kutoka badala ya upande wa kuingilia?",
     "options": [
-      "Mawimbi ya mshtuko kutoka kwenye mgongano yanapinda glasi nene nje kwa mvutano kwenye uso wa nyuma, na kuunda kuvunjika kwa koni pana (uvunjiko wa koni wa Hertzian)",
+      "Mawimbi ya mshtuko kutoka kwenye mgongano yanapinda glasi nene nje kwa mvutano kwenye uso wa nyuma, na kuunda kuvunjika kwa koni pana",
       "Glasi inayeyuka kutokana na joto la risasi",
       "Shinikizo la anga linavuta glasi ndani",
       "Risasi zinazunguka kwa upande wa saa tu"
     ],
-    "correctAnswer": "Mawimbi ya mshtuko kutoka kwenye mgongano yanapinda glasi nene nje kwa mvutano kwenye uso wa nyuma, na kuunda kuvunjika kwa koni pana (uvunjiko wa koni wa Hertzian)",
+    "correctAnswer": "Mawimbi ya mshtuko kutoka kwenye mgongano yanapinda glasi nene nje kwa mvutano kwenye uso wa nyuma, na kuunda kuvunjika kwa koni pana",
     "explanation": "Glasi inashindwa chini ya mvutano badala ya us pressure. Mgongano unakuza uso wa nyuma kwa mvutano, ukieneza kuvunjika kwa koni kinachozunguka nje."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Kwa nini injini ya dizeli inafanya kazi kwa ufanisi mkubwa wa mafuta bila hitaji la plagi za umeme kwenye chumba zake za kuchoma?",
     "options": [
-      "Kiwango kikubwa cha msongamano (16:1 hadi 22:1) kinapoongeza joto la hewa kwenye silinda zaidi ya 550°C, kusababisha mafuta yaliyoingizwa kuchoma kiotomatiki kiasili.",
+      "Kiwango kikubwa cha msongamano kinapoongeza joto la hewa kwenye silinda zaidi ya 550°C, kusababisha mafuta yaliyoingizwa kuchoma kiotomatiki kiasili.",
       "Mafuta ya dizeli yana chembe za mionzi.",
       "Vituo vya pistoni vinazalisha marushano ya umeme kwa daima.",
       "Injini za dizeli haina valvu za moshi."
     ],
-    "correctAnswer": "Kiwango kikubwa cha msongamano (16:1 hadi 22:1) kinapoongeza joto la hewa kwenye silinda zaidi ya 550°C, kusababisha mafuta yaliyoingizwa kuchoma kiotomatiki kiasili.",
+    "correctAnswer": "Kiwango kikubwa cha msongamano kinapoongeza joto la hewa kwenye silinda zaidi ya 550°C, kusababisha mafuta yaliyoingizwa kuchoma kiotomatiki kiasili.",
     "explanation": "Usongamano wa adiabatic wa hewa unaongeza joto juu ya kiwango cha kuchoma kiotomatiki cha dizeli; sindikizo moja kwa moja la mafuta huchochea moto mara moja bila taa ya umeme."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Kwa nini kifriza cha baharini kinaelea huku takriban asilimia 90 ya kiasi chake kikubwa kikiwa kimezama chini ya mstari wa maji?",
     "options": [
-      "Unyeti wa barafu safi ya kifiriza (0.917 g/cm^3) ni takriban tisa kumi ya unyeti wa maji baridi ya bahari (1.025 g/cm^3)",
+      "Unyeti wa barafu safi ya kifiriza ni takriban tisa kumi ya unyeti wa maji baridi ya bahari",
       "Vifriza vya bahari vimevutiwa na sakafu ya bahari",
       "Mito ya chini ya maji huvuta vifriza vya bahari chini",
       "Juu hubadilika kuwa mvuke katika hewa baridi"
     ],
-    "correctAnswer": "Unyeti wa barafu safi ya kifiriza (0.917 g/cm^3) ni takriban tisa kumi ya unyeti wa maji baridi ya bahari (1.025 g/cm^3)",
+    "correctAnswer": "Unyeti wa barafu safi ya kifiriza ni takriban tisa kumi ya unyeti wa maji baridi ya bahari",
     "explanation": "Kanuni ya Archimedes: sehemu iliyozama ya kiasi inalingana na uwiano wa unyeti wa barafu na unyeti wa maji ya bahari (0.917 / 1.025 = ~89.5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Kwa nini wafanyakazi wa ndege hudimisha taa za ndani wakati wa kuruka au kutua usiku?",
     "options": [
-      "Ili kuruhusu macho ya abiria na wafanyakazi kuzoea giza (urekebishaji wa rod ya rhodopsin) kwa kesi ya uokoaji wa dharura gizani",
+      "Ili kuruhusu macho ya abiria na wafanyakazi kuzoea giza kwa kesi ya uokoaji wa dharura gizani",
       "Ili kuokoa nguvu ya betri ya ndege",
       "Ili kusaidia abiria kulala",
       "Ili kuzuia kugundulika na rada ya ardhini"
     ],
-    "correctAnswer": "Ili kuruhusu macho ya abiria na wafanyakazi kuzoea giza (urekebishaji wa rod ya rhodopsin) kwa kesi ya uokoaji wa dharura gizani",
+    "correctAnswer": "Ili kuruhusu macho ya abiria na wafanyakazi kuzoea giza kwa kesi ya uokoaji wa dharura gizani",
     "explanation": "Urekebishaji wa giza huchukua hadi dakika 20-30; kudimisha taa za kabini huhakikisha kuona mara moja usiku iwapo taa zitashindikana wakati wa kutua ghafla usiku."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Kijijini mbali, mpiga nywele hunyoosha nywele za wanaume wote, na ni wale wanaume tu, ambao hawaonyeshi nywele zao wenyewe. Nani humnyesha nywele mpiga nywele?",
     "options": [
-      "Ni paradoksi isiyowezekana kimaakili (Paradoksi ya Russell)",
+      "Ni paradoksi isiyowezekana kimaakili",
       "Mpiga nywele hunyoosha nywele zake mwenyewe",
       "Meya wa mji humnyesha nywele",
       "Mwanafunzi wake humnyesha nywele"
     ],
-    "correctAnswer": "Ni paradoksi isiyowezekana kimaakili (Paradoksi ya Russell)",
+    "correctAnswer": "Ni paradoksi isiyowezekana kimaakili",
     "explanation": "Iwapo hunyoosha nywele zake mwenyewe, anavunja kanuni kwa kumnyoosha nywele mwanaume anayenyoosha nywele zake mwenyewe. Ikiwa hatanyoshea, lazima anyoshee nywele zake mwenyewe. Ibda hiyo inapingana yenyewe."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Kamba ya lifti inavunjika kwenye ghorofa la 40. Je, abiria anaweza kuishi mgongano wa mwisho kwa kuruka juu wakati kabini inafika ghorofa la chini?",
     "options": [
-      "Hapana, kasi ya kuruka ya binadamu (2-3 m/s) haiwezi kufidia kasi mbaya ya mgongano wa kushuka chini (30+ m/s)",
+      "Hapana, kasi ya kuruka ya binadamu haiwezi kufidia kasi mbaya ya mgongano wa kushuka chini",
       "Ndiyo, kuruka kunaondoa mwendo kabisa",
       "Ni kama tu lifti imewekwa na povu za kupunguza mgongano",
       "Ndiyo, kama wataruka wakiwa wamesogeza upande wa usawa"
     ],
-    "correctAnswer": "Hapana, kasi ya kuruka ya binadamu (2-3 m/s) haiwezi kufidia kasi mbaya ya mgongano wa kushuka chini (30+ m/s)",
+    "correctAnswer": "Hapana, kasi ya kuruka ya binadamu haiwezi kufidia kasi mbaya ya mgongano wa kushuka chini",
     "explanation": "Kuanguka bure kutoka ghorofa la 40 kunakongeza kasi ya kabini na abiria hadi ~35 m/s. Kuruka juu kwa kasi ya 3 m/s kunaacha kasi ya mgongano hatari ya 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Iwapo utamulisha tochi mbele kutoka kifuniko cha mbele cha ndege ya anga inayosafiri kwa asilimia 99 ya mwendo wa mwanga, mwendo gani miale ya mwanga inaposafiri?",
     "options": [
-      "Kwa mwendo wa mwanga (c) katika mfumo wowote wa kumbukumbu wa kistahiki",
+      "Kwa mwendo wa mwanga katika mfumo wowote wa kumbukumbu wa kistahiki",
       "Kwa 1.99 mara ya mwendo wa mwanga",
       "Kwa 0.99 mara ya mwendo wa mwanga",
       "Kwa mara mbili ya mwendo wa sauti"
     ],
-    "correctAnswer": "Kwa mwendo wa mwanga (c) katika mfumo wowote wa kumbukumbu wa kistahiki",
+    "correctAnswer": "Kwa mwendo wa mwanga katika mfumo wowote wa kumbukumbu wa kistahiki",
     "explanation": "Kauli ya Nadharia Maalum ya Uhusiano ya Einstein: mwendo wa mwanga katika utupu c (300,000 km/s) haukubaliki tofauti katika mifumo yote ya kumbukumbu ya kistahiki."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Kwanini kiini cha kiakisi cha nyuklia kinaangaza kwa nuru ya buluu isiyo ya duniani ndani ya maji (mionzi ya Cherenkov)?",
     "options": [
-      "Sehemu zenye chaji za beta husafiri kupitia maji kwa kasi zaidi ya kasi ya awamu ya mwanga katika mazingira hayo (c / 1.33)",
+      "Sehemu zenye chaji za beta husafiri kupitia maji kwa kasi zaidi ya kasi ya awamu ya mwanga katika mazingira hayo",
       "Uranium hutoa nuru buluu inayofanana na laser",
       "Maji hubadilika kuwa ya mionzi na kung'aa",
       "Ulinzi wa risasi huchoma chini ya maji"
     ],
-    "correctAnswer": "Sehemu zenye chaji za beta husafiri kupitia maji kwa kasi zaidi ya kasi ya awamu ya mwanga katika mazingira hayo (c / 1.33)",
+    "correctAnswer": "Sehemu zenye chaji za beta husafiri kupitia maji kwa kasi zaidi ya kasi ya awamu ya mwanga katika mazingira hayo",
     "explanation": "Katika maji, mwanga husafiri kwa 0.75c (~225,000 km/s). Elektroni za relativisti zinazozidi kasi hii ya ndani hutoa wimbi la mshtuko wa kuona linalofanana na bomu la sauti."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Kwanini wanahabari walioko ndani ya Kituo cha Kimataifa cha Anga cha Kizungu wanaruka kwa uzito hafifu, ingawa mvutano wa dunia katika urefu wao (km 400) ni takriban asilimia 90 ya mvutano wa uso wa dunia?",
     "options": [
-      "Kituo cha anga na wanahabari wako katika kuanguka huru mara kwa mara kuelekea Dunia huku wakisafiri upande kwa upande kwa kasi ya angani (mph 17,500)",
+      "Kituo cha anga na wanahabari wako katika kuanguka huru mara kwa mara kuelekea Dunia huku wakisafiri upande kwa upande kwa kasi ya angani",
       "Mvutano wa Dunia hauishii kwa km 100",
       "Roketi zinapaswa kuendelea kusukuma dhidi ya mvutano",
       "Vizuizi vya kituo cha anga vinazuia mvutano"
     ],
-    "correctAnswer": "Kituo cha anga na wanahabari wako katika kuanguka huru mara kwa mara kuelekea Dunia huku wakisafiri upande kwa upande kwa kasi ya angani (mph 17,500)",
+    "correctAnswer": "Kituo cha anga na wanahabari wako katika kuanguka huru mara kwa mara kuelekea Dunia huku wakisafiri upande kwa upande kwa kasi ya angani",
     "explanation": "Kuongeza kasi kwa mzunguko kunalingana na kuongeza kasi ya mvutano wa eneo hilo (v^2 / R = g). Anga ya anga inaanguka kuzunguka Dunia kwa kuendelea, ikizalisha hali ya uzito sifuri iliyoonekana."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Je, kwanini kamba mdogo wa mantis anaweza kugonga kwa kasi ya mlipuko chini ya maji ili kuvunja kuta nzito za glasi za aquarium?",
     "options": [
-      "Club yake inaongeza kasi zaidi ya risasi ya bunduki (10,000 G), ikizalisha mabonge ya cavitation ambayo yanaposhuka huunda mawimbi makubwa ya sauti na joto la 4,000°C.",
+      "Club yake inaongeza kasi zaidi ya risasi ya bunduki, ikizalisha mabonge ya cavitation ambayo yanaposhuka huunda mawimbi makubwa ya sauti na joto la 4,000°C.",
       "Ina viungo vya umeme vya kutishia kama nyoka wa baharini.",
       "Inapiga sindano za sumu zenye shinikizo.",
       "Inachonga glasi kwa meno ya almasi."
     ],
-    "correctAnswer": "Club yake inaongeza kasi zaidi ya risasi ya bunduki (10,000 G), ikizalisha mabonge ya cavitation ambayo yanaposhuka huunda mawimbi makubwa ya sauti na joto la 4,000°C.",
+    "correctAnswer": "Club yake inaongeza kasi zaidi ya risasi ya bunduki, ikizalisha mabonge ya cavitation ambayo yanaposhuka huunda mawimbi makubwa ya sauti na joto la 4,000°C.",
     "explanation": "Vikundi vya dactyl vya kibaolojia vinavyolipishwa na spring hutoa nishati iliyohifadhiwa kwa mikrosekunde; kuanguka kwa bonge la kavitation la hydrodynamic kunaunda mawimbi ya pili ya uharibifu."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini kijiko kilicho na uso ulionyooka kikiwa kimewekwa chini ya mtiririko laini wa maji yanayotiririka hupomolewa kwa nguvu kuingia kwenye mtiririko wa maji badala ya kusukumwa mbali?",
     "options": [
-      "Maji hugusa uso wa konvex, na mtiririko uliopunguzwa huunda eneo la shinikizo la chini linalovuta kijiko ndani (athari ya Coandă)",
+      "Maji hugusa uso wa konvex, na mtiririko uliopunguzwa huunda eneo la shinikizo la chini linalovuta kijiko ndani",
       "Maji huhimili chuma kisicho na pua",
       "Mvuto wa uso husukuma kijiko",
       "Shinikizo la hewa husukuma maji nje"
     ],
-    "correctAnswer": "Maji hugusa uso wa konvex, na mtiririko uliopunguzwa huunda eneo la shinikizo la chini linalovuta kijiko ndani (athari ya Coandă)",
+    "correctAnswer": "Maji hugusa uso wa konvex, na mtiririko uliopunguzwa huunda eneo la shinikizo la chini linalovuta kijiko ndani",
     "explanation": "Athari ya Coandă inaelezea uambatisho wa kioo au kioevu kwenye uso ulionyooka; kwa Sheria ya Tatu ya Newton, kioevu kinapopunguzwa kuelea nje hutoa nguvu sawa inayovutisha kijiko ndani."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini curveball ya mpiga baseball inageuka upande kwa kiwango kikali katikati ya hewa inapopigwa kwa topspin au sidespin kubwa?",
     "options": [
-      "Hewa husafiri haraka zaidi juu ya upande unaozunguka katika mwelekeo wa ndege, kupunguza shinikizo na kuunda nguvu ya aerodynamic upande (athari ya Magnus)",
+      "Hewa husafiri haraka zaidi juu ya upande unaozunguka katika mwelekeo wa ndege, kupunguza shinikizo na kuunda nguvu ya aerodynamic upande",
       "Vidole vya mpiga hutafuta mafuta kwenye mpira",
       "Miale ya upepo inafuata seams",
       "Mvuto wa dunia unaleta mpira upande"
     ],
-    "correctAnswer": "Hewa husafiri haraka zaidi juu ya upande unaozunguka katika mwelekeo wa ndege, kupunguza shinikizo na kuunda nguvu ya aerodynamic upande (athari ya Magnus)",
+    "correctAnswer": "Hewa husafiri haraka zaidi juu ya upande unaozunguka katika mwelekeo wa ndege, kupunguza shinikizo na kuunda nguvu ya aerodynamic upande",
     "explanation": "Athari ya Magnus: uso unaozunguka huvuta safu nyembamba ya mipaka ya hewa, kuharakisha mtiririko hewa upande mmoja na kuupunguza kwa upande mwingine, kuunda usawa wa shinikizo wa upande."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini mchanganyiko wa unga wa mahindi na maji (Oobleck) huonekana kama kioo kinachoelea kinapochanganywa kwa upole, lakini hubadilika kuwa uso mgumu kama jiwe unapo pepeshwa kwa ngumi?",
     "options": [
-      "Mikazo ya shear ya juu inayofanya chembechembe za unga kujipenyekea kimfumo ndani ya mtandao thabiti wa kriistali uliofungana (kinywaji kinachokithiri kwa shear)",
+      "Mikazo ya shear ya juu inayofanya chembechembe za unga kujipenyekea kimfumo ndani ya mtandao thabiti wa kriistali uliofungana",
       "Maji huungua mara moja chini ya shinikizo",
       "Mkondo huhisi unga kuwa gundi",
       "Hewa za hewa huzidiwa na msukumo"
     ],
-    "correctAnswer": "Mikazo ya shear ya juu inayofanya chembechembe za unga kujipenyekea kimfumo ndani ya mtandao thabiti wa kriistali uliofungana (kinywaji kinachokithiri kwa shear)",
+    "correctAnswer": "Mikazo ya shear ya juu inayofanya chembechembe za unga kujipenyekea kimfumo ndani ya mtandao thabiti wa kriistali uliofungana",
     "explanation": "Katika vinywaji visivyo vya Newtonian vya dilatant, viwango vya mwingiliano wa juu vinasukuma safu ya maji ya lubrication kutoka kati ya chembechembe zilizobebwa, na kusababisha kushindwa kwa kimwili kwa chembechembe."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini hose ya kawaida ya siphon yenye unyumbulifu ya plastiki inaendelea kuhamisha kioevu juu ya kizuizi kikubwa hata ndani ya chumba kilichopeanwa hewa?",
     "options": [
-      "Mabano ya molekuli yanayoshikamana (nguvu ya mvutano wa kioevu) huvuta kioevu juu ndani ya hose kama minyororo inayohama mfululizo",
+      "Mabano ya molekuli yanayoshikamana huvuta kioevu juu ndani ya hose kama minyororo inayohama mfululizo",
       "Shinikizo la anga-lakini hulipukiza kioevu juu",
       "Mvuto huvuta hazina chini",
       "Nguvu ya capillary pekee ndiyo inayoendesha siphon"
     ],
-    "correctAnswer": "Mabano ya molekuli yanayoshikamana (nguvu ya mvutano wa kioevu) huvuta kioevu juu ndani ya hose kama minyororo inayohama mfululizo",
+    "correctAnswer": "Mabano ya molekuli yanayoshikamana huvuta kioevu juu ndani ya hose kama minyororo inayohama mfululizo",
     "explanation": "Wakati shinikizo la anga-lakini linasaidia siphon katika hewa, majaribio yanaonyesha siphon zinafanya kazi katika vumbi lenye shinikizo kali kupitia kushikamana kwa kioevu na kutozingatia mwingiliano wa mvuto."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini kupumua gesi nzito ya sulfa hekisaiflaidi (SF6) kunafanya sauti ya mtu kusikika kwa kina sana, kama baritone, na yenye kidhulumu?",
     "options": [
-      "Sauti husafiri kwa kasi ndogo zaidi katika gesi nzito ya SF6 (takriban 150 m/s), ikihamisha formanti za kirutubisho cha mlomo chini kuelekea rejista za bass zilizopindika",
+      "Sauti husafiri kwa kasi ndogo zaidi katika gesi nzito ya SF6, ikihamisha formanti za kirutubisho cha mlomo chini kuelekea rejista za bass zilizopindika",
       "SF6 inajaza nyuzi za sauti katika nafasi ya wazi",
       "SF6 inapooza kimauso hadi kufa.",
       "SF6 ina enzymes zinazopunguza sauti"
     ],
-    "correctAnswer": "Sauti husafiri kwa kasi ndogo zaidi katika gesi nzito ya SF6 (takriban 150 m/s), ikihamisha formanti za kirutubisho cha mlomo chini kuelekea rejista za bass zilizopindika",
+    "correctAnswer": "Sauti husafiri kwa kasi ndogo zaidi katika gesi nzito ya SF6, ikihamisha formanti za kirutubisho cha mlomo chini kuelekea rejista za bass zilizopindika",
     "explanation": "SF6 ni mara tano mnene kuliko hewa; kasi ya chini ya sauti inabana wimbi za sauti, kupunguza mara ya mawimbi yenye mwendo wa resonansi kwa zaidi ya okta."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Hali gani ya thermodynamiki ya kipekee inaruhusu maji safi kuwepo kwa wakati mmoja katika usawa wa kimwili kama barafu gumu, maji ya mvuke, na mvuke wa maji kwenye chupa moja?",
     "options": [
-      "Kiwango cha Triple cha maji (0.01°C katika 611.65 Pa)",
+      "Kiwango cha Triple cha maji",
       "Kiwango cha Kikomo cha maji",
       "Joto la sifuri kamili",
       "Kiwango cha Leidenfrost"
     ],
-    "correctAnswer": "Kiwango cha Triple cha maji (0.01°C katika 611.65 Pa)",
+    "correctAnswer": "Kiwango cha Triple cha maji",
     "explanation": "Kwa kanuni ya awamu ya Gibbs, awamu tatu za dutu safi zinaweza kuwepo kwa usawa kwa uhakika kwa huru sifuri: 273.16 K na 0.006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Kwanini kubamshwa keki ya Lifesaver ya wintergreen au kristali kavu ya sukari kwa pliazi gizani kabisa kunatoa mwanga wa buluu-kijani unaoonekana?",
     "options": [
-      "Kupasuka kwa kristali zisizo sawa kunatenganisha malipo ya umeme ambayo husababisha ionization ya nitrojeni hewani, ikichochea fluorescence (triboluminescence)",
+      "Kupasuka kwa kristali zisizo sawa kunatenganisha malipo ya umeme ambayo husababisha ionization ya nitrojeni hewani, ikichochea fluorescence",
       "Msuguano unasababisha milipuko midogo ya sukari",
       "Pliazi huchoma kutokana na induction ya static",
       "Sukari hubadilika kuwa fosforasi yenye mionzi"
     ],
-    "correctAnswer": "Kupasuka kwa kristali zisizo sawa kunatenganisha malipo ya umeme ambayo husababisha ionization ya nitrojeni hewani, ikichochea fluorescence (triboluminescence)",
+    "correctAnswer": "Kupasuka kwa kristali zisizo sawa kunatenganisha malipo ya umeme ambayo husababisha ionization ya nitrojeni hewani, ikichochea fluorescence",
     "explanation": "Triboluminescence hutokea wakati kuvunjwa kwa mitambo kunakatwa kwenye ndege za kristali zisizo sawa, kuzalisha voltage za juu zinazojirusha kama radi ya umeme mdogo, zikichochea utoaji wa nitrojeni."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini Albert Einstein alishinda Tuzo ya Nobel ya Fizikia ya 1921 kwa kuelezea Athari ya Picha za Umeme badala ya Nadharia yake maarufu ya Uhusiano?",
     "options": [
-      "Alithibitisha kwamba mwanga hutoa nishati katika vifurushi vilivyopangwa (fotoni), kuanzisha mekaniki ya kisasa ya quantum",
+      "Alithibitisha kwamba mwanga hutoa nishati katika vifurushi vilivyopangwa, kuanzisha mekaniki ya kisasa ya quantum",
       "Kamati ya Nobel iliweza kufikiria kwamba Uhusiano ilikuwa udanganyifu wa kuona",
       "Athari ya Picha za Umeme ilisababisha mabomu ya atomiki",
       "Uhusiano tayari ulikuwa umeishinda awali"
     ],
-    "correctAnswer": "Alithibitisha kwamba mwanga hutoa nishati katika vifurushi vilivyopangwa (fotoni), kuanzisha mekaniki ya kisasa ya quantum",
+    "correctAnswer": "Alithibitisha kwamba mwanga hutoa nishati katika vifurushi vilivyopangwa, kuanzisha mekaniki ya kisasa ya quantum",
     "explanation": "Einstein aliaonyesha kwamba utoaji wa elektron unategemea wigo wa fotoni inayopitia (E = hf), si wingi wa wimbi, na kuanzisha wimbi-kwa-particuli duality."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini Kanuni ya Kutokuwa na Hakika ya Werner Heisenberg inaamuru kwamba huwezi kamwe kujua kwa wakati mmoja nafasi halisi na mwendo halisi wa chembe ndogo?",
     "options": [
-      "Nafasi na mwendo ni vigezo vinavyobadilishwa kwa Fourier vinavyosimamiwa na vigezo vya quantum visivyoingiliana (Delta x * Delta p >= h-bar / 2)",
+      "Nafasi na mwendo ni vigezo vinavyobadilishwa kwa Fourier vinavyosimamiwa na vigezo vya quantum visivyoingiliana",
       "Mikroskopu bado haijajengwa kuwa na msharifu wa kutosha",
       "Mwangaza na joto huvuta chembe mbali",
       "Chembe ndogo hubomoa vyombo vya kupima"
     ],
-    "correctAnswer": "Nafasi na mwendo ni vigezo vinavyobadilishwa kwa Fourier vinavyosimamiwa na vigezo vya quantum visivyoingiliana (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Nafasi na mwendo ni vigezo vinavyobadilishwa kwa Fourier vinavyosimamiwa na vigezo vya quantum visivyoingiliana",
     "explanation": "Kanuni ya kutokuwa na uhakika si kikomo cha vyombo vya kupima, bali ni mali ya wimbi la asili ya nyenzo: kifurushi cha wimbi kilicho na eneo fulani kina wigo mpana wa mawimbi."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Kwanini anga la usiku ni giza badala ya kung'aa kama uso wa Jua, licha ya kuwa na nyota trilioni katika kila mwelekeo (Kontradiksheni ya Olbers)?",
     "options": [
-      "Ulimwengu una umri wa kikomo (miongo 13.8 ya miaka bilioni) na unaenea, ukipeleka mwanga kuwa mwekundu na kutoa kikomo kwa upeo unaoweza kuonekana",
+      "Ulimwengu una umri wa kikomo na unaenea, ukipeleka mwanga kuwa mwekundu na kutoa kikomo kwa upeo unaoweza kuonekana",
       "Vumbi vya kati ya nyota vinazuia asilimia 100 ya mwanga wa nyota",
       "Nyota zing'aa tu wakati wa mchana",
       "Nyenzo nyeusi hunyonya mwanga wote wa mbali"
     ],
-    "correctAnswer": "Ulimwengu una umri wa kikomo (miongo 13.8 ya miaka bilioni) na unaenea, ukipeleka mwanga kuwa mwekundu na kutoa kikomo kwa upeo unaoweza kuonekana",
+    "correctAnswer": "Ulimwengu una umri wa kikomo na unaenea, ukipeleka mwanga kuwa mwekundu na kutoa kikomo kwa upeo unaoweza kuonekana",
     "explanation": "Kama ulimwengu ungekuwa wa statiki, wa zamani sana, na usio na mwisho, kila mstari wa macho ungeishia kwenye nyota. Umri wa kikomo na mabadiliko ya kikosmo ya rangi nyekundu yanatatua paradoksi."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini uso huo huo wa mwezi daima unaangalia kuelekea Dunia, ukiwaacha upande wa mbali ufichwa kabisa kutokana na watazamaji wa dunia?",
     "options": [
-      "Mvutano wa mawimbi ya mvuto ulimwaga nishati ya kuzunguka hadi kipindi cha kuzunguka kwa mwezi kilingana na kipindi chake cha mzunguko (kufungwa kiasili kwa tidal)",
+      "Mvutano wa mawimbi ya mvuto ulimwaga nishati ya kuzunguka hadi kipindi cha kuzunguka kwa mwezi kilingana na kipindi chake cha mzunguko",
       "Upande wa mbali ni mzito sana kugeuka",
       "Poli ya sumaku ya Dunia inashikilia Mwezi",
       "Mwezi hauzunguki kabisa kwenye mhimili wake"
     ],
-    "correctAnswer": "Mvutano wa mawimbi ya mvuto ulimwaga nishati ya kuzunguka hadi kipindi cha kuzunguka kwa mwezi kilingana na kipindi chake cha mzunguko (kufungwa kiasili kwa tidal)",
+    "correctAnswer": "Mvutano wa mawimbi ya mvuto ulimwaga nishati ya kuzunguka hadi kipindi cha kuzunguka kwa mwezi kilingana na kipindi chake cha mzunguko",
     "explanation": "Minara ya mawimbi ya mvuto ya Dunia ilitumia torque ya mvuto juu ya Mwezi kwa mabilioni ya miaka, ikapunguza mzunguko wake hadi kipindi chake cha mzunguko kingalingana na mzunguko wa mhimili wake (mguso 1:1)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini Aerogel (ucha wa barafu)—unaojumuisha zaidi ya asilimia 99 ya hewa tupu—unaweza kulinda ngozi ya binadamu dhidi ya moto wa moja kwa moja wa blowtorch bila kuwa moto?",
     "options": [
-      "Mtandao wake wa nanopore wa silika wenye mizunguko mingi hupunguza uhamishaji wa joto, huku kipenyo cha pore (20 nm) kikiwa kidogo kuliko njia ya wastani ya hewa (athari ya Knudsen).",
+      "Mtandao wake wa nanopore wa silika wenye mizunguko mingi hupunguza uhamishaji wa joto, huku kipenyo cha pore kikiwa kidogo kuliko njia ya wastani ya hewa.",
       "Aerogel imetengenezwa kutoka kwa barafu imara.",
       "Blowtorch inarudishwa na aerogel.",
       "Hewa ndani ya aerogel inageuka kuwa heliamu ya kioevu."
     ],
-    "correctAnswer": "Mtandao wake wa nanopore wa silika wenye mizunguko mingi hupunguza uhamishaji wa joto, huku kipenyo cha pore (20 nm) kikiwa kidogo kuliko njia ya wastani ya hewa (athari ya Knudsen).",
+    "correctAnswer": "Mtandao wake wa nanopore wa silika wenye mizunguko mingi hupunguza uhamishaji wa joto, huku kipenyo cha pore kikiwa kidogo kuliko njia ya wastani ya hewa.",
     "explanation": "Athari ya Knudsen: molekuli za gesi katika pore za 20 nm hukutana na kuta za pore badala ya kukutana kati yao, zikizuia kabisa usafirishaji wa joto wa konduktivu na konvekshi wa gesi."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini One-Time Pad (Vernam cipher) imethibitishwa kihisabati kuwa haiwezi kuvunjika hata kwa adui mwenye nguvu za kompyuta zisizo na kikomo?",
     "options": [
-      "Wakati unapotumia ufunguo wa kweli wa nasibu lenye urefu sawa na maandishi ya kawaida na kutumika mara moja tu, maandishi ya siri hayatoa habari yoyote ya Shannon (siri kamili)",
+      "Wakati unapotumia ufunguo wa kweli wa nasibu lenye urefu sawa na maandishi ya kawaida na kutumika mara moja tu, maandishi ya siri hayatoa habari yoyote ya Shannon",
       "Ufunguo unaandikwa kwa wino wa quantum",
       "Kanuni inaharibu kompyuta",
       "Inatumia nambari za msingi kubwa kuliko ulimwengu"
     ],
-    "correctAnswer": "Wakati unapotumia ufunguo wa kweli wa nasibu lenye urefu sawa na maandishi ya kawaida na kutumika mara moja tu, maandishi ya siri hayatoa habari yoyote ya Shannon (siri kamili)",
+    "correctAnswer": "Wakati unapotumia ufunguo wa kweli wa nasibu lenye urefu sawa na maandishi ya kawaida na kutumika mara moja tu, maandishi ya siri hayatoa habari yoyote ya Shannon",
     "explanation": "Claude Shannon alithibitisha usiri wa nadharia ya taarifa: H(M | C) = H(M). Kwa kuwa maandishi yoyote ya kawaida yenye urefu sawa yana uwezekano sawa, kuvunja kwa nguvu nzima kunatoa maandishi yote yanayowezekana."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "Katika nadharia ya uwezekano, kwa nini unahitaji watu 23 tu katika chumba ili kuwa na uwezekano zaidi ya asilimia 50 kwamba watu wawili wanashiriki siku ile ile ya kuzaliwa (Kitendawili cha Siku ya Kuzaliwa)?",
     "options": [
-      "Unalinganisha jozi za watu (jozi 253 tofauti) badala ya kulinganisha watu binafsi na tarehe moja",
+      "Unalinganisha jozi za watu badala ya kulinganisha watu binafsi na tarehe moja",
       "Miaka ya kuruka ina siku 366",
       "Watu wengi huzaliwa wakati wa majira ya joto",
       "Watu hukosa kukumbuka tarehe zao halisi za kuzaliwa"
     ],
-    "correctAnswer": "Unalinganisha jozi za watu (jozi 253 tofauti) badala ya kulinganisha watu binafsi na tarehe moja",
+    "correctAnswer": "Unalinganisha jozi za watu badala ya kulinganisha watu binafsi na tarehe moja",
     "explanation": "Kwa watu 23, idadi ya mchanganyiko wa jozi tofauti ni 23*22/2 = 253. Uwezekano wa kinyume wa hakuna mechi unaanguka chini ya 0.5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Katika Shida ya Sleeping Beauty, Beauty analala usingizini na kuamshwa Jumatatu (na pia Jumanne ikiwa sarafu itashuka Tails, akiwa amefutwa kumbukumbu yake). Akipoamka, ni jinsi gani anavyojisikia kwamba sarafu ilisalia Heads?",
     "options": [
-      "'Halfers' wana hoja kuwa uwezekano wa awali unabaki 1/2, wakati 'Thirders' wana hoja kuwa yuko katika mojawapo ya matukio matatu ya kuamka yanayoweza kutokea kwa usawa (1/3).",
+      "'Halfers' wana hoja kuwa uwezekano wa awali unabaki 1/2, wakati 'Thirders' wana hoja kuwa yuko katika mojawapo ya matukio matatu ya kuamka yanayoweza kutokea kwa usawa.",
       "Anahesabu hasa 3/4.",
       "Uwezekano wake unashuka hadi sifuri.",
       "Kurusha sarafu kumezuiwa."
     ],
-    "correctAnswer": "'Halfers' wana hoja kuwa uwezekano wa awali unabaki 1/2, wakati 'Thirders' wana hoja kuwa yuko katika mojawapo ya matukio matatu ya kuamka yanayoweza kutokea kwa usawa (1/3).",
+    "correctAnswer": "'Halfers' wana hoja kuwa uwezekano wa awali unabaki 1/2, wakati 'Thirders' wana hoja kuwa yuko katika mojawapo ya matukio matatu ya kuamka yanayoweza kutokea kwa usawa.",
     "explanation": "Thirders wanaonyesha kuna matukio matatu ya kuamka yasiyo ya kutofautiana (Jumatatu/Heads, Jumatatu/Tails, Jumanne/Tails), na kufanya Heads kuwa 1/3. Halfers wana hoja kuwa hakuna ushahidi mpya muhimu uliopatikana."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Katika Dhana ya Kughushiwa Kificho Kiasi, jaji anamhukumu kifungwa kunyongwa siku ya kazi saa sita mchana, lakini anaahidi kuwa siku hiyo itakuwa ya mshangao kabisa. Kwa nini upandaji nyuma haukufaidi kumwokoa mfungwa?",
     "options": [
-      "Mshangao ni hali ya kimaelimisho; ufafanuzi wa kifungwa kiakili kwamba haiwezi kutokea unafanya Ijumaa (au siku yoyote) kuwa mshangao halisi",
+      "Mshangao ni hali ya kimaelimisho; ufafanuzi wa kifungwa kiakili kwamba haiwezi kutokea unafanya Ijumaa kuwa mshangao halisi",
       "Jaji anafuta adhabu ya kifo",
       "Gereza lina siku 3 tu",
       "Wafungwa hawawezi kufikiri kwa uwazi"
     ],
-    "correctAnswer": "Mshangao ni hali ya kimaelimisho; ufafanuzi wa kifungwa kiakili kwamba haiwezi kutokea unafanya Ijumaa (au siku yoyote) kuwa mshangao halisi",
+    "correctAnswer": "Mshangao ni hali ya kimaelimisho; ufafanuzi wa kifungwa kiakili kwamba haiwezi kutokea unafanya Ijumaa kuwa mshangao halisi",
     "explanation": "Kifungwa alihitimisha kuwa haiwezi kutokea Ijumaa, kisha Alhamisi, na kadhalika, akihitimisha kuwa haiwezekani. Aliponyongwa Jumatano, alishangazwa kabisa, kuthibitisha amri ya jaji."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Katika Kazi ya Uchaguzi ya Wason, kwa nini zaidi ya asilimia 80 ya watu wanashindwa kujaribu kanuni 'Iwapo kadi ina herufi ya kiganjani, lazima ionyeshe nambari shufwa upande mwingine' kwa kadi zinazonyesha [A, K, 4, 7]?",
     "options": [
-      "Ukitajia uthibitisho: watu wanageuza kadi '4' kuthibitisha kanuni badala ya kugeuza '7' kujaribu kuipinga (modus tollens)",
+      "Ukitajia uthibitisho: watu wanageuza kadi '4' kuthibitisha kanuni badala ya kugeuza '7' kujaribu kuipinga",
       "Watu wanachanganya herufi na nambari",
       "Kadi zina nyuma tupu",
       "Nambari shufwa ni za bahati"
     ],
-    "correctAnswer": "Ukitajia uthibitisho: watu wanageuza kadi '4' kuthibitisha kanuni badala ya kugeuza '7' kujaribu kuipinga (modus tollens)",
+    "correctAnswer": "Ukitajia uthibitisho: watu wanageuza kadi '4' kuthibitisha kanuni badala ya kugeuza '7' kujaribu kuipinga",
     "explanation": "Kanuni ni P -> Q. Ili kujaribu, lazima ukagague P (kadi 'A') na si-Q (kadi '7'). Kugeuza '4' (Q) ni kudhibitisha matokeo na haiwezi kupinga kanuni."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini wagonjwa wenye Ukimwi wa Cortical (Blindsight) wanaweza kuelekeza mwanga unaotembea ndani ya chumba kwa usahihi huku wakithibitisha wanaona giza ghatia nene?",
     "options": [
-      "Njia za kuona zisizo za cortical (superior colliculus) hufanya kazi za kuwasha nafasi bila kujali ubongo mkuu unaojua kuona (V1)",
+      "Njia za kuona zisizo za cortical hufanya kazi za kuwasha nafasi bila kujali ubongo mkuu unaojua kuona",
       "Mwanga unasafiri kupitia ngozi ya paji la uso",
       "Wagonjwa husikia fotoni kuruma",
       "Kumbukumbu huunda mwanga upya"
     ],
-    "correctAnswer": "Njia za kuona zisizo za cortical (superior colliculus) hufanya kazi za kuwasha nafasi bila kujali ubongo mkuu unaojua kuona (V1)",
+    "correctAnswer": "Njia za kuona zisizo za cortical hufanya kazi za kuwasha nafasi bila kujali ubongo mkuu unaojua kuona",
     "explanation": "Michango kwa V1 huzima ufahamu wa kuona wa makini, lakini njia za kale za retinotectal hupita V1 moja kwa moja kwenda kwenye ubongo wa kati, kuruhusu uratibu wa harakati zisizo za makini."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "Katika Jaribio la Chaguo-chaguo la John Archibald Wheeler, je, kuchagua jinsi ya kupima fotoni sasa inaonekana kuathiri historia yake ya zamani mabilioni ya miaka iliyopita?",
     "options": [
-      "Fotoni haipati historia ya zamani iliyo wazi (njia ya wimbi au chembe) hadi mpangilio wa mwisho wa kipimo cha macroscopic uchaguliwe",
+      "Fotoni haipati historia ya zamani iliyo wazi hadi mpangilio wa mwisho wa kipimo cha macroscopic uchaguliwe",
       "Fotoni inasafiri nyuma kwa wakati kimwili",
       "Virekebishaji vya baadaye hutoza mawimbi ya tachyon",
       "Lensi zinahifadhi fotoni katika visima vya kioo"
     ],
-    "correctAnswer": "Fotoni haipati historia ya zamani iliyo wazi (njia ya wimbi au chembe) hadi mpangilio wa mwisho wa kipimo cha macroscopic uchaguliwe",
+    "correctAnswer": "Fotoni haipati historia ya zamani iliyo wazi hadi mpangilio wa mwisho wa kipimo cha macroscopic uchaguliwe",
     "explanation": "Wheeler alionyesha kuwa fotoni kutoka kwa quasars za mbali zilizoegeshwa na uendeshaji wa kioo cha mvutano zinaendelea kuwa katika mwingiliano wa njia hadi mwanahabari wa anga achague kama kuingiza kigawanyiko cha miale leo."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini upinzani wa Hall katika Athari ya Hall ya Quantum unawekwa kuwa wa nambari kamili kwa usahihi wa hali ya juu hadi vilima kamili vya h / (n * e^2)?",
     "options": [
-      "Vigezo vya kijiometri (nambari za Chern) vinahakikisha njia za mradi wa chiral dhidi ya uchafu wote na kasoro za kijiometri",
+      "Vigezo vya kijiometri vinahakikisha njia za mradi wa chiral dhidi ya uchafu wote na kasoro za kijiometri",
       "Maabara zinapima vyombo kwa misingi ya kudumu",
       "Vikwazo vya volta hukaribisha nambari moja kwa moja",
       "Nitrojeni iliyoyeyuka inapunguza makosa ya shaba"
     ],
-    "correctAnswer": "Vigezo vya kijiometri (nambari za Chern) vinahakikisha njia za mradi wa chiral dhidi ya uchafu wote na kasoro za kijiometri",
+    "correctAnswer": "Vigezo vya kijiometri vinahakikisha njia za mradi wa chiral dhidi ya uchafu wote na kasoro za kijiometri",
     "explanation": "Thouless, Kohmoto, Nightingale, na den Nijs (TKNN) walisema kuwa upitishaji wa Hall una uwiano wa moja kwa moja na nambari ya kwanza ya Chern, nambari ya kijiometri isiyobadilika chini ya mabadiliko endelevu na machafuko."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Katika Shida ya Asymmetry ya Baryon, kwa nini ulimwengu wetu unaoundwa karibu kabisa na chembe badala ya sehemu sawa za chembe na antimatter?",
     "options": [
-      "Masharti ya Sakharov: kuvunjika kwa CP, kukanushwa kwa namba ya baryon, na kuondoka kutoka kwa mlingano wa joto kulipendelea ziada ndogo sana ya chembe (1 katika bilioni)",
+      "Masharti ya Sakharov: kuvunjika kwa CP, kukanushwa kwa namba ya baryon, na kuondoka kutoka kwa mlingano wa joto kulipendelea ziada ndogo sana ya chembe",
       "Antimatter ina uzito hasi wa kizidi cha mvutano na ilidiririka mbali",
       "Antimatter ili hewa kupitia mashimo ya giza",
       "Antimatter kamwe haikuwepo"
     ],
-    "correctAnswer": "Masharti ya Sakharov: kuvunjika kwa CP, kukanushwa kwa namba ya baryon, na kuondoka kutoka kwa mlingano wa joto kulipendelea ziada ndogo sana ya chembe (1 katika bilioni)",
+    "correctAnswer": "Masharti ya Sakharov: kuvunjika kwa CP, kukanushwa kwa namba ya baryon, na kuondoka kutoka kwa mlingano wa joto kulipendelea ziada ndogo sana ya chembe",
     "explanation": "Wakati wa baryogenesis ya mwanzo, kwa kila chembe 1,000,000,000 za antimatter ambazo zilikombolewa na chembe, chembe 1,000,000,001 za chembe ziliundwa, zikiacha chembe zilizo salia ambazo zinaunda galaksi zetu."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini miale ya astrophysical inayolenga moja kwa moja kuelekea Dunia inaonekana kuwa na mwangaza mara 1,000 zaidi kuliko miale ile ile inayolenga mbali?",
     "options": [
-      "Mabadiliko ya Lorentz yanazingatia utoaji wa fotoni ndani ya koni nyembamba inayokabili mbele na kubadilisha mzunguko kuwa wa buluu (kuongezwa kwa Doppler)",
+      "Mabadiliko ya Lorentz yanazingatia utoaji wa fotoni ndani ya koni nyembamba inayokabili mbele na kubadilisha mzunguko kuwa wa buluu",
       "Miale inayokaribia inawaka hidrojeni safi",
       "Miale inayoelekea kinyume inaingia kwenye nebula za giza",
       "Mvuto unaongeza ukubwa wa koni inayokaribia"
     ],
-    "correctAnswer": "Mabadiliko ya Lorentz yanazingatia utoaji wa fotoni ndani ya koni nyembamba inayokabili mbele na kubadilisha mzunguko kuwa wa buluu (kuongezwa kwa Doppler)",
+    "correctAnswer": "Mabadiliko ya Lorentz yanazingatia utoaji wa fotoni ndani ya koni nyembamba inayokabili mbele na kubadilisha mzunguko kuwa wa buluu",
     "explanation": "Kutokana na upotoshwaji wa mwendo na mabadiliko ya Doppler, nguvu ya mwangaza inayotazamwa inalingana na S_obs = S_0 * delta^(3 + alpha), ikiongezea miale kuelekea kwa mtazamaji huku ikipunguza mwangaza wa miale inayotoroka."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Jinsi gani maji safi sana yaliyotolewa kwa njia ya uchimbaji yanaweza kubaki katika hali ya kioevu kwenye -10°C au -15°C bila kuganda (Supercooling)?",
     "options": [
-      "Maji yanahitaji chembe ndogo ndogo ya upangaji (vumbi au kiinitishaji cha barafu) kuanzisha mchakato wa kuwasha lattice ya kioo",
+      "Maji yanahitaji chembe ndogo ndogo ya upangaji kuanzisha mchakato wa kuwasha lattice ya kioo",
       "Maji yaliyotolewa hayana atomi za hidrojeni",
       "Baridi kali hubadilisha maji kuwa maji mazito",
       "Maji safi yana kiwango cha kuganda cha sifuri"
     ],
-    "correctAnswer": "Maji yanahitaji chembe ndogo ndogo ya upangaji (vumbi au kiinitishaji cha barafu) kuanzisha mchakato wa kuwasha lattice ya kioo",
+    "correctAnswer": "Maji yanahitaji chembe ndogo ndogo ya upangaji kuanzisha mchakato wa kuwasha lattice ya kioo",
     "explanation": "Kuganda ni mchakato wa awamu ya kwanza unaohitaji kipenyo cha upangaji cha muhimu ili kushinda adhabu za nishati ya uso. Bila vichafu, upangaji wa homojeni hutokea tu chini ya -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Thermocouple huzalisha voltage ya umeme vipi wakati waya mbili za chuma zisizo sawa zinaunganishwa pamoja na muunganiko wao kuwekwa kwenye joto tofauti (Athari ya Seebeck)?",
     "options": [
-      "Wabeba chaji (electrons au mashimo) husambaa kutoka muunganiko wa moto kuelekea muunganiko wa baridi, na kuunda tofauti ya uwezo wa thermoelectric",
+      "Wabeba chaji husambaa kutoka muunganiko wa moto kuelekea muunganiko wa baridi, na kuunda tofauti ya uwezo wa thermoelectric",
       "Joto linafanya shaba kuyeyuka kuwa asidi ya betri",
       "Chuma baridi kinazalisha msuguano wa kistatic",
       "Upanuzi wa joto unabanua elektroni"
     ],
-    "correctAnswer": "Wabeba chaji (electrons au mashimo) husambaa kutoka muunganiko wa moto kuelekea muunganiko wa baridi, na kuunda tofauti ya uwezo wa thermoelectric",
+    "correctAnswer": "Wabeba chaji husambaa kutoka muunganiko wa moto kuelekea muunganiko wa baridi, na kuunda tofauti ya uwezo wa thermoelectric",
     "explanation": "Thomas Johann Seebeck aligundua kuwa tofauti ya joto nabla T inasababisha mwendo wa usambazaji wa joto, ikizalisha uga wa umeme E = -S * nabla T, ambapo S ni kipengele cha Seebeck cha nyenzo."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini supercondoctor ya joto la juu iliyowekwa juu ya sumaku ya kudumu haingepi tu kuipinga, bali inabaki imefungwa kwa uthabiti hewani katika mwelekeo wowote (Kushikilia Mgando)?",
     "options": [
-      "Mistari ya nguvu za sumaku huingiliana kupitia njia za dosari ndogo sana (vortices) katika superconductors Aina-II, ikishikilia mistari ya nguvu za sumaku mahali pake",
+      "Mistari ya nguvu za sumaku huingiliana kupitia njia za dosari ndogo sana katika superconductors Aina-II, ikishikilia mistari ya nguvu za sumaku mahali pake",
       "Chaji ya umeme ya kudumu inabandua sumaku",
       "Nitrojeni baridi huunda vikombe vya msuge",
       "Mvuto unafutwa na chumba cha hewa"
     ],
-    "correctAnswer": "Mistari ya nguvu za sumaku huingiliana kupitia njia za dosari ndogo sana (vortices) katika superconductors Aina-II, ikishikilia mistari ya nguvu za sumaku mahali pake",
+    "correctAnswer": "Mistari ya nguvu za sumaku huingiliana kupitia njia za dosari ndogo sana katika superconductors Aina-II, ikishikilia mistari ya nguvu za sumaku mahali pake",
     "explanation": "Katika superconductors Aina-II kati ya H_c1 na H_c2, mwingiliano wa nguvu za sumaku huingiliana kama vortices za Abrikosov zilizo kwa kiwango cha hesabu. Uchafu wa nyenzo hushikilia cores hizi za vortex, ukifunga umbali wa nafasi kwa uthabiti."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini tone la maji linaunda lulu karibu kamilifu la mduara kwenye jani la waridi na kuzunguka likibeba chembe zote za vumbi pamoja nalo (Athari ya Waridi)?",
     "options": [
-      "Papillae za epidermal za microscopiki zilizofunikwa na mafuta yanayokata maji zinashikilia mifuko ya hewa chini ya tone (hali ya unyevunyevu ya Cassie-Baxter)",
+      "Papillae za epidermal za microscopiki zilizofunikwa na mafuta yanayokata maji zinashikilia mifuko ya hewa chini ya tone",
       "Majani ya waridi hutoa Teflon ya kioevu",
       "Jani linaruka kwa marudio ya sauti ya juu sana",
       "Maji yanafanya kemikali na protini za jani"
     ],
-    "correctAnswer": "Papillae za epidermal za microscopiki zilizofunikwa na mafuta yanayokata maji zinashikilia mifuko ya hewa chini ya tone (hali ya unyevunyevu ya Cassie-Baxter)",
+    "correctAnswer": "Papillae za epidermal za microscopiki zilizofunikwa na mafuta yanayokata maji zinashikilia mifuko ya hewa chini ya tone",
     "explanation": "Uso wenye muundo wa ngazi na wa nano unashikilia mifuko ya hewa chini ya kioevu (hali ya Cassie-Baxter). Pembe za mguso zinazidi digrii 160, kuruhusu tone linaloizunguka kukusanya vumbi kupitia kunata kwa uso."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini ua unaopumzika juu ya kipande cha 2-milimita cha Aerogel ya silika unaweza kubaki bila kuwaka kabisa na freshi wakati moto wa 1,000°C unawashwa moja kwa moja chini yake?",
     "options": [
-      "Mfumo wa minyonyo ya silika ya Aerogel una asilimia 99.8 hewa, ukishikilia gesi katika pores ndogo kuliko njia ya kawaida ya molekuli za hewa (Athari ya Knudsen)",
+      "Mfumo wa minyonyo ya silika ya Aerogel una asilimia 99.8 hewa, ukishikilia gesi katika pores ndogo kuliko njia ya kawaida ya molekuli za hewa",
       "Aerogel inakandamiza joto kama kioo cha fedha",
       "Gel hupokea fotoni za joto kupitia usanisinikaji mwingi",
       "Joto la blowtorch hubadilishwa kuwa umeme"
     ],
-    "correctAnswer": "Mfumo wa minyonyo ya silika ya Aerogel una asilimia 99.8 hewa, ukishikilia gesi katika pores ndogo kuliko njia ya kawaida ya molekuli za hewa (Athari ya Knudsen)",
+    "correctAnswer": "Mfumo wa minyonyo ya silika ya Aerogel una asilimia 99.8 hewa, ukishikilia gesi katika pores ndogo kuliko njia ya kawaida ya molekuli za hewa",
     "explanation": "Kwa ukubwa wa pores (~20 nm) ndogo kuliko njia ya kawaida ya molekuli za hewa (~70 nm), molekuli za gesi haziwezi kugongana kuhamisha nishati ya kiitikio. Imeunganishwa na mtandao mgumu wa silika, uhubishaji wa joto ni ~0.015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Je, metamateriali za macho za bandia zinaweza kukunja mwanga kwa mwelekeo 'usio sahihi' kabisa, kuruhusu vito vya kuficha vinavyowezekana kihisabati?",
     "options": [
-      "Zina umeme hasi (epsilon) na unyumbufu wa sumaku hasi (mu) kwa wakati mmoja, zikizalisha fahirisi hasi ya kupindika kwa mwanga",
+      "Zina umeme hasi na unyumbufu wa sumaku hasi kwa wakati mmoja, zikizalisha fahirisi hasi ya kupindika kwa mwanga",
       "Zinatumia maelfu ya vioo vidogo vinavyoakisi laser",
       "Zinaingiza mwanga na kutoa tena mawimbi ya redio",
       "Zinaongeza hewa joto ili kuunda maono ya uongo"
     ],
-    "correctAnswer": "Zina umeme hasi (epsilon) na unyumbufu wa sumaku hasi (mu) kwa wakati mmoja, zikizalisha fahirisi hasi ya kupindika kwa mwanga",
+    "correctAnswer": "Zina umeme hasi na unyumbufu wa sumaku hasi kwa wakati mmoja, zikizalisha fahirisi hasi ya kupindika kwa mwanga",
     "explanation": "Victor Veselago alitabiri kwamba vifaa vyenye fahirisi hasi (NIMs) vinabadilisha sheria ya Snell: mwanga unakunja upande huo huo wa normal wakati wa kupindika. Vifaa vinavyogawanywa kwa vipande vidogo chini ya urefu wa wimbi vinakisia mistari ya mawimbi kuzunguka vitu kikamilifu."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini kupitisha miale ya mwanga iliyo na polarisia ya mstari kupitia kioo kilichowekwa katika uwanja wa nguvu wa sumaku kinageuza ndege ya polarisia (Athari ya Faraday)?",
     "options": [
-      "Uwanja wa sumaku unagawa viwango vya nishati za atomu (athari ya Zeeman), hivyo kufanya mwanga ulio na polarisia ya mduara wa kushoto na kulia usafiri kwa kasi tofauti za awamu",
+      "Uwanja wa sumaku unagawa viwango vya nishati za atomu, hivyo kufanya mwanga ulio na polarisia ya mduara wa kushoto na kulia usafiri kwa kasi tofauti za awamu",
       "Uwanja wa sumaku unapenya kioo kimwili",
       "Mwanga unakuwa na uwiano wa umeme",
       "Photon hukutana na ion za sumaku"
     ],
-    "correctAnswer": "Uwanja wa sumaku unagawa viwango vya nishati za atomu (athari ya Zeeman), hivyo kufanya mwanga ulio na polarisia ya mduara wa kushoto na kulia usafiri kwa kasi tofauti za awamu",
+    "correctAnswer": "Uwanja wa sumaku unagawa viwango vya nishati za atomu, hivyo kufanya mwanga ulio na polarisia ya mduara wa kushoto na kulia usafiri kwa kasi tofauti za awamu",
     "explanation": "Michael Faraday aligundua magneto-optics: uwanja wa sumaku wa usawa B unasababisha birefringence ya mduara. Pembe ya mzunguko ni theta = V * B * L, ambapo V ni thamani ya Verdet."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini kipenyo cha macho chenye vioo vya kawaida hufikia kikomo cha msingi cha azimio kisichoweza kushindwa cha takriban nanomita 200 (Kikomo cha Kuelea cha Abbe)?",
     "options": [
-      "Kuelea: mawimbi ya mwanga yanapopita kwenye tundu la kikomo yanapanuka, kuunda diski za Airy ambazo huchanganyika ikiwa ziko karibu kuliko lambda / (2 * NA)",
+      "Kuelea: mawimbi ya mwanga yanapopita kwenye tundu la kikomo yanapanuka, kuunda diski za Airy ambazo huchanganyika ikiwa ziko karibu kuliko lambda /",
       "Lens za kioo huloweka chini ya taa za kipenyo cha macho",
       "Vipeperushi vya kipenyo cha macho vinatetemeka kutokana na sauti ya chumba",
       "Ritina za binadamu hazina rods za kutosha"
     ],
-    "correctAnswer": "Kuelea: mawimbi ya mwanga yanapopita kwenye tundu la kikomo yanapanuka, kuunda diski za Airy ambazo huchanganyika ikiwa ziko karibu kuliko lambda / (2 * NA)",
+    "correctAnswer": "Kuelea: mawimbi ya mwanga yanapopita kwenye tundu la kikomo yanapanuka, kuunda diski za Airy ambazo huchanganyika ikiwa ziko karibu kuliko lambda /",
     "explanation": "Ernst Abbe alithibitisha kwamba kuelea kwa mawimbi kunalazimisha umbali wa chini unaoweza kutambuliwa d = lambda / (2 * n * sin alpha). Vipengele vidogo kuliko nusu ya urefu wa mawimbi ya mwanga unaoonekana haviwezi kutambuliwa kwa kutumia vioo vya mbali."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini saa ya atomiki katika satelaiti za GPS inapoteza kwa takriban microsekunde 38 kwa siku ikilinganishwa na saa zilizopo kwenye uso wa Dunia ikiwa haitasasishwa?",
     "options": [
-      "Uwiano Maalum wa Relativity unapunguza kasi ya saa za satelaiti kwa microsekunde 7 (kwa kasi), wakati Uwiano Mkuu wa Relativity unaziongeza kwa microsekunde 45 (kwa mvuto dhaifu)",
+      "Uwiano Maalum wa Relativity unapunguza kasi ya saa za satelaiti kwa microsekunde 7, wakati Uwiano Mkuu wa Relativity unaziongeza kwa microsekunde 45",
       "Upepo wa jua unasukuma mizunguko ya satelaiti",
       "Satelaiti hukosa betri ya umeme",
       "Miale ya angani inachanganya idadi za cesium"
     ],
-    "correctAnswer": "Uwiano Maalum wa Relativity unapunguza kasi ya saa za satelaiti kwa microsekunde 7 (kwa kasi), wakati Uwiano Mkuu wa Relativity unaziongeza kwa microsekunde 45 (kwa mvuto dhaifu)",
+    "correctAnswer": "Uwiano Maalum wa Relativity unapunguza kasi ya saa za satelaiti kwa microsekunde 7, wakati Uwiano Mkuu wa Relativity unaziongeza kwa microsekunde 45",
     "explanation": "Kudidishwa kwa muda kwa sababu ya kinematic kunapunguza kasi ya saa inayosogea: -7 microsekunde/siku. Pengo la rangi la mvuto linapanga saa iliyo kwenye urefu wa juu: +45 microsekunde/siku. Pengo la jumla ni +38 microsekunde/siku, likisababisha makosa ya navigesheni ya km 11 kila siku ikiwa litasahaulika."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Jinsi gani 'saruji inayojiponya yenyewe' inaweza kufunga autonomously nyufa zake za ndani wakati maji ya mvua yanapopita katika fisha za jengo?",
     "options": [
-      "Spora za bakteria zinazolala (Bacillus pseudofirmus) hula virutubishi na oksijeni ili kutoa chokaa thabiti cha kalisiamu",
+      "Spora za bakteria zinazolala hula virutubishi na oksijeni ili kutoa chokaa thabiti cha kalisiamu",
       "Saruji lina gundi ya majimaji ya kiundani yenye vipimo vidogo",
       "Rebar ya chuma huungua ili kuunganisha nyufa",
       "Maji ya mvua yanapanua saruji"
     ],
-    "correctAnswer": "Spora za bakteria zinazolala (Bacillus pseudofirmus) hula virutubishi na oksijeni ili kutoa chokaa thabiti cha kalisiamu",
+    "correctAnswer": "Spora za bakteria zinazolala hula virutubishi na oksijeni ili kutoa chokaa thabiti cha kalisiamu",
     "explanation": "Henk Jonkers alichanganya spora za bakteria zinazostahimili alkali na calcium lactate kwenye saruji. Maji yanapopita, yanaleta bakteria kuamka, kutoa chokaa (CaCO3) kinachofunga fisha hadi upana wa 0.8 mm."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini Pembe ya Brewster inatumiwa katika lasers za gesi zenye nguvu kubwa kufanikisha upitishaji wa mwanga wa asilimia 100 kupitia madirisha ya bomba bila hasara za kuakisi?",
     "options": [
-      "Mwanga uliopangwa sambamba na ndege ya kujiingiza (ulio-p-lanu) hauna kuakisi kabisa kwenye Pembe ya Brewster, ukipitisha asilimia 100 ndani ya kipenyo",
+      "Mwanga uliopangwa sambamba na ndege ya kujiingiza hauna kuakisi kabisa kwenye Pembe ya Brewster, ukipitisha asilimia 100 ndani ya kipenyo",
       "Kioo cha laser kimefunikwa na almasi zisizoonekana",
       "Kwenye Pembe ya Brewster mwanga huongezeka hadi usio na kikomo",
       "MIRROR hughulumia miali iliyopindishwa"
     ],
-    "correctAnswer": "Mwanga uliopangwa sambamba na ndege ya kujiingiza (ulio-p-lanu) hauna kuakisi kabisa kwenye Pembe ya Brewster, ukipitisha asilimia 100 ndani ya kipenyo",
+    "correctAnswer": "Mwanga uliopangwa sambamba na ndege ya kujiingiza hauna kuakisi kabisa kwenye Pembe ya Brewster, ukipitisha asilimia 100 ndani ya kipenyo",
     "explanation": "Kwa theta_B = arctan(n2/n1), miale iliyokaishwa na iliyopindishwa iko wima (digrii 90). Dipoli za umeme zinazotikisika kwenye uso haziwezi kutoa miale kuelekea mhimili wa kutikisika, hivyo kuleta kuakisi sifuri."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini Alan Turing alithibitisha kuwa haiwezekani kihisabati kuandika mpango mkuu wa kompyuta ambao unaweza kubaini kama mpango wowote ule utaisha kufanya kazi au utaendelea bila mwisho (Tatizo la Kusimama)?",
     "options": [
-      "Mvutano unaojirejelea: kumlisha mpango uliopindishwa ndani yake wenyewe huunda methali ya kimaandishi isiyoweza kuepukika (diagonalization)",
+      "Mvutano unaojirejelea: kumlisha mpango uliopindishwa ndani yake wenyewe huunda methali ya kimaandishi isiyoweza kuepukika",
       "Chipsi za kumbukumbu za kompyuta zinayeyuka kutokana na joto",
       "Violezo vya ukusinizi haviwezi kusoma mizunguko ya while",
       "Mashine za Turing hazina kasi ya kutosha ya saa"
     ],
-    "correctAnswer": "Mvutano unaojirejelea: kumlisha mpango uliopindishwa ndani yake wenyewe huunda methali ya kimaandishi isiyoweza kuepukika (diagonalization)",
+    "correctAnswer": "Mvutano unaojirejelea: kumlisha mpango uliopindishwa ndani yake wenyewe huunda methali ya kimaandishi isiyoweza kuepukika",
     "explanation": "Turing alitumia diagonalization ya Cantor: tuseme mpango H(P, i) unabaini kusimama. Tengeneza mpango D ambao unasimama ikiwa H inasema inazunguka, na unazunguka ikiwa H inasema unasimama. Kukimbia D(D) kunatoa kinyume cha moja kwa moja."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Katika sayansi ya kompyuta ya nadharia, swali kuu linoulizwa na tatizo la tuzo ya Millenium ya dola milioni 'P versus NP' ni lipi?",
     "options": [
-      "Je, kila tatizo la kihesabu ambalo suluhisho lake lililopendekezwa linaweza kuthibitishwa haraka (kwa muda wa polynomial) pia linaweza kutatuliwa haraka",
+      "Je, kila tatizo la kihesabu ambalo suluhisho lake lililopendekezwa linaweza kuthibitishwa haraka pia linaweza kutatuliwa haraka",
       "Je, kompyuta zinaweza kufikiri kama binadamu",
       "Je, kompyuta za quantum zinaweza kuvunja kioo",
       "Je, kasi za intaneti zinaweza kuzidi mwanga"
     ],
-    "correctAnswer": "Je, kila tatizo la kihesabu ambalo suluhisho lake lililopendekezwa linaweza kuthibitishwa haraka (kwa muda wa polynomial) pia linaweza kutatuliwa haraka",
+    "correctAnswer": "Je, kila tatizo la kihesabu ambalo suluhisho lake lililopendekezwa linaweza kuthibitishwa haraka pia linaweza kutatuliwa haraka",
     "explanation": "P ni darasa la matatizo yanayoweza kutatuliwa kwa muda wa polynomial; NP ni darasa linaloweza kuthibitishwa kwa muda wa polynomial. Ikiwa P = NP, basi kupata sindano kwenye majani ni kihesabu rahisi kama kutambua sindano mara tu inapopatikana."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Katika jaribio la mawazo la Frank Jackson la 'Chumba cha Mary', ni ufunuo gani wa kifalsafa unaotokea wakati Mary—a mwanasayansi wa neva ambaye anajua ukweli wote wa kimwili kuhusu rangi kutoka chumba cheusi-na- Nyeupe—anapotoka nje na kuona waridi mwekundu?",
     "options": [
-      "Anapata ujuzi wa kipekee ambao si wa kimwili (qualia), unaoonyesha kwamba uhalisia wa kimwili hauwezi kueleza kabisa uzoefu wa makini",
+      "Anapata ujuzi wa kipekee ambao si wa kimwili, unaoonyesha kwamba uhalisia wa kimwili hauwezi kueleza kabisa uzoefu wa makini",
       "Anagundua waridi yameundwa kwa nta",
       "Nyanya zake za macho zinakosa kuona kutokana na mwangaza wa jua",
       "Anatambua kuwa rangi nyekundu ni mwingiliano wa sauti"
     ],
-    "correctAnswer": "Anapata ujuzi wa kipekee ambao si wa kimwili (qualia), unaoonyesha kwamba uhalisia wa kimwili hauwezi kueleza kabisa uzoefu wa makini",
+    "correctAnswer": "Anapata ujuzi wa kipekee ambao si wa kimwili, unaoonyesha kwamba uhalisia wa kimwili hauwezi kueleza kabisa uzoefu wa makini",
     "explanation": "Hoja ya Ujuzi inadai kwamba licha ya kujua ukweli wote wa kimwili wa kiasili (wavelengths, moto wa neva), kuona rangi nyekundu kunampa Mary ujuzi mpya wa kipekee wa 'kama ilivyo' kuona nyekundu (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini paradoksi maarufu ya Bertrand Russell kuhusu 'seti ya seti zote ambazo hazijijumlishi' iliharibu misingi ya nadharia ya seti?",
     "options": [
-      "Ikiwa seti inajumuika yenyewe, inakiuka ufafanuzi wake; ikiwa haijumuiki yenyewe, lazima ijumuishe yenyewe (R katika R <=> R siyo katika R)",
+      "Ikiwa seti inajumuika yenyewe, inakiuka ufafanuzi wake; ikiwa haijumuiki yenyewe, lazima ijumuishe yenyewe",
       "Seti ni nzito sana kwa hisabati",
       "Penseli za Cantor zilivunjika wakati wa hesabu",
       "Sifuri si namba inayoruhusiwa kihisabati"
     ],
-    "correctAnswer": "Ikiwa seti inajumuika yenyewe, inakiuka ufafanuzi wake; ikiwa haijumuiki yenyewe, lazima ijumuishe yenyewe (R katika R <=> R siyo katika R)",
+    "correctAnswer": "Ikiwa seti inajumuika yenyewe, inakiuka ufafanuzi wake; ikiwa haijumuiki yenyewe, lazima ijumuishe yenyewe",
     "explanation": "Nadharia ya seti ya kawaida iliruhusu uelewa usiozuilika {x : P(x)}. Paradoksi ya Russell ilithibitisha kuwa uelewa wa kawaida unasababisha migongano hatari, ikihitaji nadharia ya seti ya Zermelo-Fraenkel yenye hierarkia za aina."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Rolf Landauer alitatuaje kashfa ya kidhahania ya kisaikolojia ya joto ya Mjuma wa Maxwell (Kanuni ya Landauer)?",
     "options": [
-      "Kufuta au kuweka upya namba 1 ya taarifa ya kimsingi katika kumbukumbu ya kompyuta kunatoa angalau k_B * T * ln(2) ya joto katika mazingira",
+      "Kufuta au kuweka upya namba 1 ya taarifa ya kimsingi katika kumbukumbu ya kompyuta kunatoa angalau k_B * T * ln ya joto katika mazingira",
       "Shetani anakufa kwa njaa",
       "Milango ya kushika inafunga kutokana na msuguano wa hewa",
       "Molekuli zinabeba nenosiri za sumaku"
     ],
-    "correctAnswer": "Kufuta au kuweka upya namba 1 ya taarifa ya kimsingi katika kumbukumbu ya kompyuta kunatoa angalau k_B * T * ln(2) ya joto katika mazingira",
+    "correctAnswer": "Kufuta au kuweka upya namba 1 ya taarifa ya kimsingi katika kumbukumbu ya kompyuta kunatoa angalau k_B * T * ln ya joto katika mazingira",
     "explanation": "Taarifa ni ya kimsingi. Wakati Shetani anaweza kupanga molekuli bila kufanya kazi, kufuta kumbukumbu yake ya ndani ya molekuli zipi zilizopita kunaongeza mpangilio wa mazingira, kuhifadhi Sheria ya Pili kikamilifu."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini Paradoksi ya Fitch ya Uwezekano wa Kujua inathibitisha kihisia kwamba ikiwa ukweli wote ungekuwa unaweza kujulikana, basi kila ukweli mmoja lazima tayari ujulikane sasa hivi?",
     "options": [
-      "Kukisia kwamba ukweli usioufahamu upo (p na si-Kp) kunasababisha kinyume cha kimantiki wakati kiashirio cha uwezekano wa kujua kinatumiwa",
+      "Kukisia kwamba ukweli usioufahamu upo kunasababisha kinyume cha kimantiki wakati kiashirio cha uwezekano wa kujua kinatumiwa",
       "Maarifa ya binadamu huhifadhiwa kwenye kompyuta za quantum",
       "Vitabu vina ukweli wote wa ulimwengu",
       "Ubongo hauwezi kushughulikia taarifa za uwongo"
     ],
-    "correctAnswer": "Kukisia kwamba ukweli usioufahamu upo (p na si-Kp) kunasababisha kinyume cha kimantiki wakati kiashirio cha uwezekano wa kujua kinatumiwa",
+    "correctAnswer": "Kukisia kwamba ukweli usioufahamu upo kunasababisha kinyume cha kimantiki wakati kiashirio cha uwezekano wa kujua kinatumiwa",
     "explanation": "Frederic Fitch alithibitisha kwamba ikiwa 'kwa p zote: p -> Poss(Kp)', basi kuingiza ukweli usiojulikana 'p na si-Kp' kunatoa hitimisho lisilowezekana kwamba mtu anaweza kujua p na kwamba mtu hajui p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Kwanini Paradoxi ya Curry inaruhusu mtu kuthibitisha kimantiki upuuzi wowote wa ajabu (kama 'Mwezi umeundwa kwa jibini la kijani') kwa kutumia marejeleo ya nafsi bila kizuizi chochote cha kikanuni?",
     "options": [
-      "Sentensi ya mradi binafsi ('Kama sentensi hii ni kweli, basi X ni kweli') inajithibitisha yenyewe kupitia hitimisho la asili",
+      "Sentensi ya mradi binafsi inajithibitisha yenyewe kupitia hitimisho la asili",
       "Sentensi kuhusu jibini zinapita wazi yasiyo na sheria za sarufi",
       "Mwezi unaakisi mwanga wa njano",
       "Ubaya hubadilishwa kuwa ukweli wakati wa baridi"
     ],
-    "correctAnswer": "Sentensi ya mradi binafsi ('Kama sentensi hii ni kweli, basi X ni kweli') inajithibitisha yenyewe kupitia hitimisho la asili",
+    "correctAnswer": "Sentensi ya mradi binafsi inajithibitisha yenyewe kupitia hitimisho la asili",
     "explanation": "Haskell Curry alionyesha kuwa kuunda sentensi C = 'C -> B' kunaruhusu kupata B kupitia uthibitisho wa masharti na modus ponens bila kutumia kizuizi cha kikanuni (~), ikionyesha paradoksi katika mantiki dhaifu."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Kulingana na 'Rare Earth Hypothesis' ya Peter Ward na Donald Brownlee, kwa nini maisha ya wanyama changamano wenye seli nyingi yanaweza kuwa nadra sana katika galaksi ya Milky Way?",
     "options": [
-      "Wakati maisha rahisi ya kuwashaweza kuwa ya kawaida, maisha changamano yanahitaji mnyororo nyeti wa bahati za astrophysics na jiolojia (acksoni ya tabaka, Mwezi mkubwa, kinga ya Jupiter)",
+      "Wakati maisha rahisi ya kuwashaweza kuwa ya kawaida, maisha changamano yanahitaji mnyororo nyeti wa bahati za astrophysics na jiolojia",
       "Galaksi yetu ni moto sana kwa DNA",
       "Utu mkubwa wa kigeni umekolonya sayari zote",
       "Nyota zinatolewa antimatter sumu"
     ],
-    "correctAnswer": "Wakati maisha rahisi ya kuwashaweza kuwa ya kawaida, maisha changamano yanahitaji mnyororo nyeti wa bahati za astrophysics na jiolojia (acksoni ya tabaka, Mwezi mkubwa, kinga ya Jupiter)",
+    "correctAnswer": "Wakati maisha rahisi ya kuwashaweza kuwa ya kawaida, maisha changamano yanahitaji mnyororo nyeti wa bahati za astrophysics na jiolojia",
     "explanation": "Nadharia hiyo inadai kwamba maisha yenye akili yanahitaji Kanda Ndogo ya Kutegemea ya Galactic, Mwezi wa kuimarisha mteremko wa mhimili, tundo za tabaka kwa kuzungusha kaboni, na sayari ya gesi kama Jupiter ili kupiga marufuku kushuka kwa kometi."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Kwenye kipimo cha Nikolai Kardashev cha ustaarabu wa anga, ni nini kinachotofautisha ustaarabu wa Aina ya II na ustaarabu wa Aina ya I?",
     "options": [
-      "Ustaarabu wa Aina ya II unatumia jumla ya nishati inayotolewa na nyota yao (10^26 Watts), wakati Aina ya I inatumia tu nishati ya sayari yao ya nyumbani",
+      "Ustaarabu wa Aina ya II unatumia jumla ya nishati inayotolewa na nyota yao, wakati Aina ya I inatumia tu nishati ya sayari yao ya nyumbani",
       "Ustaarabu wa Aina ya II unaishi chini ya ardhi",
       "Ustaarabu wa Aina ya II una nyota mbili",
       "Ustaarabu wa Aina ya II unatumia makaa badala ya mafuta"
     ],
-    "correctAnswer": "Ustaarabu wa Aina ya II unatumia jumla ya nishati inayotolewa na nyota yao (10^26 Watts), wakati Aina ya I inatumia tu nishati ya sayari yao ya nyumbani",
+    "correctAnswer": "Ustaarabu wa Aina ya II unatumia jumla ya nishati inayotolewa na nyota yao, wakati Aina ya I inatumia tu nishati ya sayari yao ya nyumbani",
     "explanation": "Kardashev alipanga ustaarabu kulingana na matumizi ya nguvu: Aina I inatumia nishati yote ya sayari (~10^16 W), Aina II inakamata mwangaza wote wa nyota yake (~10^26 W kupitia mduara wa Dyson), na Aina III inakamata galaksi yote (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Katika fizikia ya usafiri wa wakati, Je, Kanuni ya Ulinganifu wa Novikov inatatuaje Dhana ya Babu bila kuunda mistari mingine ya wakati?",
     "options": [
-      "Ni historia zinazolingana pekee zinazokuwa na bila migongano ya kimaanisha ndiyo zinazoweza kutokea kimwili kwenye mizunguko ya wakati iliyofungwa (uwezekano wa mgongano ni sifuri kabisa)",
+      "Ni historia zinazolingana pekee zinazokuwa na bila migongano ya kimaanisha ndiyo zinazoweza kutokea kimwili kwenye mizunguko ya wakati iliyofungwa",
       "Mashine za wakati hupoteza mafuta ya chroniton",
       "Babu wanakuwa ngumu kama risasi katika zamani",
       "Wasafiri wa wakati hupoteza kumbukumbu zao"
     ],
-    "correctAnswer": "Ni historia zinazolingana pekee zinazokuwa na bila migongano ya kimaanisha ndiyo zinazoweza kutokea kimwili kwenye mizunguko ya wakati iliyofungwa (uwezekano wa mgongano ni sifuri kabisa)",
+    "correctAnswer": "Ni historia zinazolingana pekee zinazokuwa na bila migongano ya kimaanisha ndiyo zinazoweza kutokea kimwili kwenye mizunguko ya wakati iliyofungwa",
     "explanation": "Igor Novikov alipendekeza kwamba sheria za kibaiolojia za ndani zinatumika kwa ujumla kwenye mizunguko ya wakati iliyofungwa. Kila kitendo cha msafiri wa wakati lazima tayari kiwe sehemu iliyounganishwa, isiyopingana, ya historia ya zamani."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini photoni yenye nishati kubwa ya gamma inaweza kuondoka kabisa na kuibuka tena kuwa jozi ya elektroni na positron karibu na nukleasi ya atomi (Uzalishaji wa Jozi)?",
     "options": [
-      "Uwiano wa umasikini-energia wa Einstein (E = mc^2) unaruhusu nishati ya photoni inayozidi 1.022 MeV kubadilika kuwa wingi wa kimsingi wa chembe katika uwanja wa Coulomb",
+      "Uwiano wa umasikini-energia wa Einstein unaruhusu nishati ya photoni inayozidi 1.022 MeV kubadilika kuwa wingi wa kimsingi wa chembe katika uwanja wa Coulomb",
       "Photoni hugawanyika nusu kiasili",
       "Nukleasi za atomu hufanya kama viwanda vya chembe",
       "Miali ya gamma ina elektroni zilizofungwa"
     ],
-    "correctAnswer": "Uwiano wa umasikini-energia wa Einstein (E = mc^2) unaruhusu nishati ya photoni inayozidi 1.022 MeV kubadilika kuwa wingi wa kimsingi wa chembe katika uwanja wa Coulomb",
+    "correctAnswer": "Uwiano wa umasikini-energia wa Einstein unaruhusu nishati ya photoni inayozidi 1.022 MeV kubadilika kuwa wingi wa kimsingi wa chembe katika uwanja wa Coulomb",
     "explanation": "Mlinganyo wa Dirac unaeleza kwamba photoni yenye nishati E >= 2 * m_e * c^2 (1.022 MeV) inaweza kubadilika kuwa elektroni na positron. Nukleasi inayowaangalia inakabiliana na msukumo wa kurudisha ili kutimiza sheria za uhifadhi."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Katika fysiki ya anga ya nadharia, 'Kugelblitz' ni nini?",
     "options": [
-      "Shimo jeusi lililoundwa kabisa kutokana na mkusanyiko mkali wa mionzi ya umeme iliyolengwa (mwanga) badala ya neno",
+      "Shimo jeusi lililoundwa kabisa kutokana na mkusanyiko mkali wa mionzi ya umeme iliyolengwa badala ya neno",
       "Mumunyiko wa umeme uliohifadhiwa kwenye heliamu ya kioevu",
       "Silaha ya plasma inayotumika na meli za majini",
       "Asteroidi iliyoundwa kwa ioni"
     ],
-    "correctAnswer": "Shimo jeusi lililoundwa kabisa kutokana na mkusanyiko mkali wa mionzi ya umeme iliyolengwa (mwanga) badala ya neno",
+    "correctAnswer": "Shimo jeusi lililoundwa kabisa kutokana na mkusanyiko mkali wa mionzi ya umeme iliyolengwa badala ya neno",
     "explanation": "Katika Nadharia ya Ulinganifu ya Jumla, nishati inapopinda nafasi-juu kupitia tensor ya msongo-wa-nishati T_munu. Kuelekeza kiasi cha kutosha cha mionzi ndani ya kiwango kidogo kunashikilia mwanga ndani ya kipenyo chake cha mvutano wa Schwarzschild, kuunda Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini injini ya roketi inayowaka huzalisha nishati ya kineto zaidi sana wakati inawashwa kwenye periapsis (ukaribisho zaidi na kasi ya juu zaidi ya orbital) kuliko kwenye apoapsis (Athari ya Oberth)?",
     "options": [
-      "Nishati ya kineto inayopatikana inalingana na kasi ya papo hapo ya chombo: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+      "Nishati ya kineto inayopatikana inalingana na kasi ya papo hapo ya chombo: Delta KE = m * v * Delta v + 0.5 * m *^2",
       "Periapsis haina upinzani wa hewa hewani",
       "Mvuto wa sayari unafanya kazi kama mafuta ya roketi",
       "Matundu ya roketi yanapanuka kwa kasi kubwa"
     ],
-    "correctAnswer": "Nishati ya kineto inayopatikana inalingana na kasi ya papo hapo ya chombo: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+    "correctAnswer": "Nishati ya kineto inayopatikana inalingana na kasi ya papo hapo ya chombo: Delta KE = m * v * Delta v + 0.5 * m *^2",
     "explanation": "Hermann Oberth aligundua kuwa kwa kuwa nishati ya kineto inalingana na v^2, kutumia Delta v kwa kasi kubwa v hubadilisha uwezo wa kemikali wa propellanti kuwa nishati ya kineto ya chombo kwa ufanisi mkubwa zaidi."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini injini za ion za Anga la Kina hutoa tu msukumo dhaifu sawa na uzito wa karatasi moja, lakini zinaweza kusukuma zana za angani kwenye sayari za mbali haraka kuliko roketi za kemikali?",
     "options": [
-      "Injini za ion zinapata kasi ya ajabu ya maalum na kasi ya kutokwa kwa hewa (30 hadi 50 km/s), zikifanya kazi kwa muda mrefu kwa miaka",
+      "Injini za ion zinapata kasi ya ajabu ya maalum na kasi ya kutokwa kwa hewa, zikifanya kazi kwa muda mrefu kwa miaka",
       "Roketi za kemikali ni haramu katika anga la kina",
       "Injini za ion hutumia paneli za jua kutoa mwangaza wa jua",
       "Vumbi la anga litupu lineyusha gesi ya xenon"
     ],
-    "correctAnswer": "Injini za ion zinapata kasi ya ajabu ya maalum na kasi ya kutokwa kwa hewa (30 hadi 50 km/s), zikifanya kazi kwa muda mrefu kwa miaka",
+    "correctAnswer": "Injini za ion zinapata kasi ya ajabu ya maalum na kasi ya kutokwa kwa hewa, zikifanya kazi kwa muda mrefu kwa miaka",
     "explanation": "Wakati msukumo F = m_dot * v_e ni mdogo kutokana na kiwango kidogo cha mtiririko wa wingi m_dot, kasi ya kutokwa v_e ni mara 10 zaidi kuliko uchomaji wa kemikali. Kupiga bila kuacha kwa masaa 10,000 kunakusanya Delta v kubwa jumla."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Jinsi gani Nguo ya Jua inaweza kusukuma chombo cha anga kwenda katika nafasi za kati ya nyota bila kubeba hata tone moja la mafuta ndani ya boti?",
     "options": [
-      "Fotoni zinazorudishwa husafirisha mara mbili msukumo wao (p = 2E/c) kwenye ngu ya mradi kupitia shinikizo la mionzi ya umeme",
+      "Fotoni zinazorudishwa husafirisha mara mbili msukumo wao kwenye ngu ya mradi kupitia shinikizo la mionzi ya umeme",
       "Upepo wa jua unavuma ngu kama upepo wa baharini kwenye zamani",
       "Ngu huzalisha radi za umeme za umeme",
       "Mwanga wa jua unacharge betri za jua kuendesha feni"
     ],
-    "correctAnswer": "Fotoni zinazorudishwa husafirisha mara mbili msukumo wao (p = 2E/c) kwenye ngu ya mradi kupitia shinikizo la mionzi ya umeme",
+    "correctAnswer": "Fotoni zinazorudishwa husafirisha mara mbili msukumo wao kwenye ngu ya mradi kupitia shinikizo la mionzi ya umeme",
     "explanation": "Fotoni hubeba msukumo p = E/c. Kioo kinachoakisi kikamilifu kinarudisha fotoni, kinatoa msukumo Delta p = 2 * E/c. Shinikizo la mionzi linaloendelea (~9 micro-Newtons/m^2 karibu na Dunia) linasukuma chombo cha anga kuendelea."
   },
   {
@@ -12718,12 +12718,12 @@
     "difficulty": "tricky",
     "question": "Jinsi gani Telescope ya Event Horizon ilivyopata picha ya moja kwa moja ya kihistoria ya shimo giza kubwa katika galaksi ya M87 mnamo 2019?",
     "options": [
-      "Kwa kuunganisha vyombo vya redio vilivyo sanifu kote duniani kutumia Interferometri ya Msingi Mrefu Sana (Very Long Baseline Interferometry) ili kuunda telescope ya kipekee yenye ukubwa wa Dunia",
+      "Kwa kuunganisha vyombo vya redio vilivyo sanifu kote duniani kutumia Interferometri ya Msingi Mrefu Sana ili kuunda telescope ya kipekee yenye ukubwa wa Dunia",
       "Kwa kutuma kidereva cha roboti hadi mpaka wa tukio la M87",
       "Kwa kutumia kioo kikubwa cha laser katika anga",
       "Kwa kupima miale ya X kutoka kwenye visors vya wanahabari"
     ],
-    "correctAnswer": "Kwa kuunganisha vyombo vya redio vilivyo sanifu kote duniani kutumia Interferometri ya Msingi Mrefu Sana (Very Long Baseline Interferometry) ili kuunda telescope ya kipekee yenye ukubwa wa Dunia",
+    "correctAnswer": "Kwa kuunganisha vyombo vya redio vilivyo sanifu kote duniani kutumia Interferometri ya Msingi Mrefu Sana ili kuunda telescope ya kipekee yenye ukubwa wa Dunia",
     "explanation": "Azimio la pembe theta ~ lambda / D. Kwa kusanifisha vyombo vya redio kote Hawaii, Chile, Ulaya, na Polu Kusini kupitia saa za atomiki, EHT iliunda aperture D iliyo sawa na kipenyo cha Dunia, ikitatua 20 microarcseconds."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Je, Optogenetics ya mapinduzi inaruhusu vinasayansi wa neva kuwasha na kuzima kumbukumbu na tabia maalum kwa kutumia miale ya kirusi ya buluu?",
     "options": [
-      "Vituo vya ioni vya opsini vinavyofasika na mwanga vinavyotokana na vimelea (Channelrhodopsin-2) huingizwa kijeni kwenye neva maalum, na kuifanya ianze kutuma ishara wakati wa mwangaza wa buluu",
+      "Vituo vya ioni vya opsini vinavyofasika na mwanga vinavyotokana na vimelea huingizwa kijeni kwenye neva maalum, na kuifanya ianze kutuma ishara wakati wa mwangaza wa buluu",
       "Mwanga unachoma kumbukumbu mbaya kwa njia ya joto",
       "Lasers za buluu hupasha moto neva kusababisha kuachiliwa kwa vinasatoshi vya neva",
       "Photon zinachukua nafasi ya seli za damu katika mishipa ya ubongo"
     ],
-    "correctAnswer": "Vituo vya ioni vya opsini vinavyofasika na mwanga vinavyotokana na vimelea (Channelrhodopsin-2) huingizwa kijeni kwenye neva maalum, na kuifanya ianze kutuma ishara wakati wa mwangaza wa buluu",
+    "correctAnswer": "Vituo vya ioni vya opsini vinavyofasika na mwanga vinavyotokana na vimelea huingizwa kijeni kwenye neva maalum, na kuifanya ianze kutuma ishara wakati wa mwangaza wa buluu",
     "explanation": "Ed Boyden na Karl Deisseroth walitoa vinasaba vya ChR2 kupitia vekta za virusi. Mwanga wa buluu (470 nm) unafungua chaneli ya ion ya opsin, kuendesha mtiririko wa haraka wa Na+ unaoingia ndani unaopandisha nguvu ya seli ya neva inayolengwa ndani ya millisekunde."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Je, Tardigrades wadogo sana (Sungura za Maji) wanawezaje kuishi kukauka kabisa, chimbuko la anga la nje, na mionzi mara elfu zaidi kuliko wanadamu (Cryptobiosis)?",
     "options": [
-      "Wanabadilisha maji mwilini mwao na protini maalumu zisizo na mpangilio wa ndani zinazolinda kama kioo (TDPs), kuingia katika hali ya kuhoshwa ya kioo isiyohamishika",
+      "Wanabadilisha maji mwilini mwao na protini maalumu zisizo na mpangilio wa ndani zinazolinda kama kioo, kuingia katika hali ya kuhoshwa ya kioo isiyohamishika",
       "Wanakua viatu vizito vya chuma cha titani",
       "Wanagawika kuwa spora nakala",
       "Wanalinganisha mionzi ya kosmiki kama chakula"
     ],
-    "correctAnswer": "Wanabadilisha maji mwilini mwao na protini maalumu zisizo na mpangilio wa ndani zinazolinda kama kioo (TDPs), kuingia katika hali ya kuhoshwa ya kioo isiyohamishika",
+    "correctAnswer": "Wanabadilisha maji mwilini mwao na protini maalumu zisizo na mpangilio wa ndani zinazolinda kama kioo, kuingia katika hali ya kuhoshwa ya kioo isiyohamishika",
     "explanation": "Tardigrades huonyesha protini zisizo za mpangilio wa tardigrade (TDPs) na trehalose. Ukame unafanya ndani ya seli zao kuwa kioo cha kibayolojia, kushikilia molekuli kubwa na kuzuia shughuli za kimetaboliki (hali ya tun) bila kikomo."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Kwa nini minyoo mikubwa ya bomba inayokaa karibu na mashimo ya majimaji ya kina sana ya baharini yenye urefu wa mita 2,500 inastawi katika giza zima bila mwanga wowote wa jua?",
     "options": [
-      "Bakteria shirikishi wa kemotrofiki hubadilisha sulfidi ya hidrojeni yenye sumu kutoka kwenye mashimo ya volkano ili kutengeneza virutubisho vya kikaboni (Chemosynthesis)",
+      "Bakteria shirikishi wa kemotrofiki hubadilisha sulfidi ya hidrojeni yenye sumu kutoka kwenye mashimo ya volkano ili kutengeneza virutubisho vya kikaboni",
       "Minyoo ya bomba hula wanyama waliokufa wanaoanguka, hasa nyangumi",
       "Mashimo ya volkano hutoa mwanga wa ultraviolet kwa ajili ya photosynthesis",
       "Minyoo hufyonza nguvu ya joto kutoka magma kupitia kwa mzizi wa kupumua"
     ],
-    "correctAnswer": "Bakteria shirikishi wa kemotrofiki hubadilisha sulfidi ya hidrojeni yenye sumu kutoka kwenye mashimo ya volkano ili kutengeneza virutubisho vya kikaboni (Chemosynthesis)",
+    "correctAnswer": "Bakteria shirikishi wa kemotrofiki hubadilisha sulfidi ya hidrojeni yenye sumu kutoka kwenye mashimo ya volkano ili kutengeneza virutubisho vya kikaboni",
     "explanation": "Riftia pachyptila haina mfumo wa mmeng'enyo. Wanaenzi mamia ya mabilioni ya bakteria wa endosymbiont katika kiungo cha trophosome ambacho hubana kaboni isiyo ya kikaboni kupitia oksidishaji ya sulfidi: H2S + 2O2 -> SO4^2- + 2H+ + nguvu, ikidumisha mifumo ya ikolojia kwa uhuru kutoka kwenye nguvu ya jua."
   },
   {

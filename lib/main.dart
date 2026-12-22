@@ -348,6 +348,7 @@ class GameStorage {
   static const completedChallengesKey = 'challenge_completed_challenges';
   static const stageLevelStarsKey = 'stage_level_stars';
   static const levelResumePointsKey = 'level_resume_points';
+  static const levelPendingWrongAnswersKey = 'level_pending_wrong_answers';
   static const storeLoginDatesKey = 'store_login_dates';
   static const dailyRewardClaimedDateKey = 'daily_reward_claimed_date';
   static const coinBalanceKey = 'store_coin_balance';
@@ -434,6 +435,9 @@ class GameStorage {
 
   /// Question each unfinished level was left at, so it reopens on that one.
   static Map<String, int> levelResumePoints = {};
+
+  /// Pending wrong-answer lock per level so leaving to Home cannot grant free retries.
+  static Map<String, Map<String, dynamic>> levelPendingWrongAnswers = {};
   static Set<String> storeLoginDates = {};
   static String dailyRewardClaimedDate = '';
   static String selectedLanguageCode = '';
@@ -602,6 +606,70 @@ class GameStorage {
     await storage.setString(
       levelResumePointsKey,
       jsonEncode(levelResumePoints),
+    );
+  }
+
+  static Map<String, Map<String, dynamic>> decodePendingWrongAnswers(
+    String encoded,
+  ) {
+    if (encoded.isEmpty) return {};
+    try {
+      final decoded = jsonDecode(encoded);
+      if (decoded is Map) {
+        final result = <String, Map<String, dynamic>>{};
+        for (final entry in decoded.entries) {
+          if (entry.key is String && entry.value is Map) {
+            final v = entry.value as Map;
+            final q = v['q'];
+            final a = v['a'];
+            if (q is num && a is String) {
+              result[entry.key as String] = {'q': q.toInt(), 'a': a};
+            }
+          }
+        }
+        return result;
+      }
+    } catch (error) {
+      debugPrint('Pending wrong answers decode failed: $error');
+    }
+    return {};
+  }
+
+  static Map<String, dynamic>? pendingWrongAnswerFor(
+    int stageIndex,
+    int levelIndex,
+  ) => levelPendingWrongAnswers[_levelResumeKey(stageIndex, levelIndex)];
+
+  static Future<void> savePendingWrongAnswer(
+    int stageIndex,
+    int levelIndex, {
+    required int questionIndex,
+    required String selectedAnswer,
+  }) async {
+    final key = _levelResumeKey(stageIndex, levelIndex);
+    levelPendingWrongAnswers[key] = {
+      'q': questionIndex,
+      'a': selectedAnswer,
+    };
+    final storage = await prefs;
+    await storage.setString(
+      levelPendingWrongAnswersKey,
+      jsonEncode(levelPendingWrongAnswers),
+    );
+  }
+
+  static Future<void> clearPendingWrongAnswer(
+    int stageIndex,
+    int levelIndex,
+  ) async {
+    final key = _levelResumeKey(stageIndex, levelIndex);
+    if (levelPendingWrongAnswers.remove(key) == null) {
+      return;
+    }
+    final storage = await prefs;
+    await storage.setString(
+      levelPendingWrongAnswersKey,
+      jsonEncode(levelPendingWrongAnswers),
     );
   }
 
@@ -858,6 +926,9 @@ class GameStorage {
     stageLevelStars = decodeStageLevelStars(savedStarsJson ?? '');
     levelResumePoints = decodeStageLevelStars(
       savedString(storage, levelResumePointsKey),
+    );
+    levelPendingWrongAnswers = decodePendingWrongAnswers(
+      savedString(storage, levelPendingWrongAnswersKey),
     );
     soundEnabled = savedBool(storage, soundKey);
     musicEnabled = savedBool(storage, musicKey);
@@ -1377,6 +1448,7 @@ class GameStorage {
     completedChallenges = 0;
     stageLevelStars = {};
     levelResumePoints = {};
+    levelPendingWrongAnswers = {};
     coinBalance = 0;
     gemBalance = 0;
     hintBalance = 0;
@@ -1400,6 +1472,7 @@ class GameStorage {
         .toList(growable: false);
     await Future.wait(achievementKeys.map(storage.remove));
     await storage.remove(levelResumePointsKey);
+    await storage.remove(levelPendingWrongAnswersKey);
     await _saveAll(notifyAchievementUnlocks: false);
   }
 
@@ -14819,13 +14892,14 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
   bool hasGameOver = false;
   bool hasRecordedGameResult = false;
   bool _hasSavedThisLevelWin = false;
+  bool _isReviewMode = false;
   String? selectedAnswer;
   bool? resultOverlayWasCorrect;
   int levelRetryCount = 0;
   final Set<String> eliminatedOptions = {};
 
   void _recordAndSaveLevelWin() {
-    if (_hasSavedThisLevelWin) return;
+    if (_hasSavedThisLevelWin || _isReviewMode) return;
     _hasSavedThisLevelWin = true;
     hasRecordedGameResult = true;
 
@@ -14875,11 +14949,17 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
           0,
         ),
       );
+      unawaited(
+        GameStorage.clearPendingWrongAnswer(
+          widget.stageIndex!,
+          widget.levelIndex!,
+        ),
+      );
     }
   }
 
   Future<void> useHint() async {
-    if (isShowingFeedback || hasWon || hasGameOver) return;
+    if (_isReviewMode || isShowingFeedback || hasWon || hasGameOver) return;
     if (GameStorage.hintBalance > 0) {
       final used = await GameStorage.useHint();
       if (used && mounted) {
@@ -15156,38 +15236,98 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
         sessionLevels = sessionLevels.take(5).toList();
       }
     }
-    // An unfinished level continues on the question it was left at; the ones
-    // before it were already answered correctly.
-    currentLevelIndex = widget.isStageMode
-        ? GameStorage.resumeQuestionFor(
+    // Already-cleared stage levels open in read-only Review Mode so players
+    // can inspect solved answers & explanations without farming coins or score.
+    _isReviewMode = widget.isStageMode &&
+        GameStorage.starsForStageLevel(widget.stageIndex!, widget.levelIndex!) > 0;
+
+    final pendingWrong = (widget.isStageMode && !_isReviewMode)
+        ? GameStorage.pendingWrongAnswerFor(
             widget.stageIndex!,
             widget.levelIndex!,
-          ).clamp(0, sessionLevels.length - 1)
-        : 0;
+          )
+        : null;
+
+    if (_isReviewMode) {
+      currentLevelIndex = 0;
+    } else if (pendingWrong != null) {
+      currentLevelIndex =
+          (pendingWrong['q'] as int).clamp(0, sessionLevels.length - 1);
+    } else if (widget.isStageMode) {
+      // An unfinished level continues on the question it was left at; the ones
+      // before it were already answered correctly.
+      currentLevelIndex = GameStorage.resumeQuestionFor(
+        widget.stageIndex!,
+        widget.levelIndex!,
+      ).clamp(0, sessionLevels.length - 1);
+    } else {
+      currentLevelIndex = 0;
+    }
+
     score = GameStorage.runningScore;
     lives = 3;
     correctAnswers = currentLevelIndex;
     totalAnswers = currentLevelIndex;
-    isShowingFeedback = false;
     isShowingResultOverlay = false;
     isShowingLevelCompletePage = false;
-    isShowingWrongAnswerPage = false;
     isDismissingLevelCompletePage = false;
     isDismissingWrongAnswerPage = false;
     isDismissingResultOverlay = false;
     isHandlingNextPuzzle = false;
-    lastAnswerWasCorrect = false;
     feedbackBackgroundWasCorrect = null;
     hasWon = false;
     hasGameOver = false;
     hasRecordedGameResult = false;
     _hasSavedThisLevelWin = false;
-    selectedAnswer = null;
     resultOverlayWasCorrect = null;
+
+    if (_isReviewMode) {
+      isShowingFeedback = true;
+      lastAnswerWasCorrect = true;
+      selectedAnswer = currentLevel.correctAnswer;
+      isShowingWrongAnswerPage = false;
+    } else if (pendingWrong != null) {
+      // Level was left after a wrong answer without unlocking: reopen straight
+      // on the locked WrongAnswerScreen so leaving Home cannot grant free tries.
+      isShowingFeedback = true;
+      lastAnswerWasCorrect = false;
+      selectedAnswer = pendingWrong['a'] as String?;
+      isShowingWrongAnswerPage = true;
+    } else {
+      isShowingFeedback = false;
+      lastAnswerWasCorrect = false;
+      selectedAnswer = null;
+      isShowingWrongAnswerPage = false;
+    }
+  }
+
+  void _reviewNext() {
+    if (!_isReviewMode) return;
+    if (currentLevelIndex < sessionLevels.length - 1) {
+      setState(() {
+        currentLevelIndex++;
+        isShowingFeedback = true;
+        lastAnswerWasCorrect = true;
+        selectedAnswer = currentLevel.correctAnswer;
+      });
+    } else {
+      Navigator.of(context).maybePop();
+    }
+  }
+
+  void _reviewPrevious() {
+    if (!_isReviewMode || currentLevelIndex <= 0) return;
+    setState(() {
+      currentLevelIndex--;
+      isShowingFeedback = true;
+      lastAnswerWasCorrect = true;
+      selectedAnswer = currentLevel.correctAnswer;
+    });
   }
 
   void checkAnswer(String answer) {
-    if (eliminatedOptions.contains(answer) ||
+    if (_isReviewMode ||
+        eliminatedOptions.contains(answer) ||
         isShowingFeedback ||
         isShowingLevelCompletePage ||
         isShowingWrongAnswerPage ||
@@ -15248,6 +15388,23 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
         showLevelCompletePage();
       }
     } else {
+      if (widget.isStageMode) {
+        unawaited(
+          GameStorage.saveResumeQuestion(
+            widget.stageIndex!,
+            widget.levelIndex!,
+            currentLevelIndex,
+          ),
+        );
+        unawaited(
+          GameStorage.savePendingWrongAnswer(
+            widget.stageIndex!,
+            widget.levelIndex!,
+            questionIndex: currentLevelIndex,
+            selectedAnswer: answer,
+          ),
+        );
+      }
       showWrongAnswerPage();
     }
   }
@@ -15570,6 +15727,16 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
                       correctAnswer: currentLevel.correctAnswer,
                       isExiting: isDismissingWrongAnswerPage,
                       continueLabel: widget.isStageMode ? tr('try_again') : tr('continue'),
+                      onAnswerUnlocked: () {
+                        if (widget.isStageMode) {
+                          unawaited(
+                            GameStorage.clearPendingWrongAnswer(
+                              widget.stageIndex!,
+                              widget.levelIndex!,
+                            ),
+                          );
+                        }
+                      },
                       onContinue: dismissWrongAnswerPageThenAdvance,
                       onBackToHome: () {
                         Navigator.of(context).popUntil((route) => route.isFirst);
@@ -15582,6 +15749,16 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
                       explanation: getCorrectAnswerExplanation(currentLevel),
                       isExiting: isDismissingWrongAnswerPage,
                       continueLabel: widget.isStageMode ? tr('try_again') : tr('continue'),
+                      onAnswerUnlocked: () {
+                        if (widget.isStageMode) {
+                          unawaited(
+                            GameStorage.clearPendingWrongAnswer(
+                              widget.stageIndex!,
+                              widget.levelIndex!,
+                            ),
+                          );
+                        }
+                      },
                       onContinue: dismissWrongAnswerPageThenAdvance,
                       onBackToHome: () {
                         Navigator.of(context).popUntil((route) => route.isFirst);
@@ -15603,11 +15780,11 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
           canPop: canPop,
           lives: lives,
           score: score,
-          scoreFeedbackWasCorrect: isShowingFeedback
+          scoreFeedbackWasCorrect: isShowingFeedback && !_isReviewMode
               ? lastAnswerWasCorrect
               : null,
           onBack: () => Navigator.of(context).maybePop(),
-          onHint: useHint,
+          onHint: _isReviewMode ? null : useHint,
         ),
         const SizedBox(height: 20),
         ProgressHeader(
@@ -15628,11 +15805,58 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
   }
 
   Widget buildPuzzleContent() {
+    final isLastReviewQuestion = currentLevelIndex >= sessionLevels.length - 1;
     return SingleChildScrollView(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const SizedBox(height: 6),
+          if (_isReviewMode) ...[
+            Center(
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 7),
+                decoration: BoxDecoration(
+                  color: const Color(0xFF10B981).withAlpha(220),
+                  borderRadius: BorderRadius.circular(999),
+                  border: Border.all(
+                    color: Colors.white.withAlpha(190),
+                    width: 1.4,
+                  ),
+                  boxShadow: const [
+                    BoxShadow(
+                      color: Color(0x3310B981),
+                      blurRadius: 10,
+                      offset: Offset(0, 4),
+                    ),
+                  ],
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Icon(
+                      Icons.verified_rounded,
+                      color: Colors.white,
+                      size: 18,
+                    ),
+                    const SizedBox(width: 7),
+                    Flexible(
+                      child: Text(
+                        tr('review_mode_badge'),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 13,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+          ] else
+            const SizedBox(height: 6),
           PuzzleQuestionCard(
             question: currentLevel.question,
             theme: currentTheme,
@@ -15642,7 +15866,8 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
             Builder(
               builder: (context) {
                 final opt = currentLevel.options[index];
-                final isEliminated = eliminatedOptions.contains(opt);
+                final isEliminated =
+                    !_isReviewMode && eliminatedOptions.contains(opt);
                 return Opacity(
                   opacity: isEliminated ? 0.35 : 1.0,
                   child: PuzzleAnswerButton(
@@ -15655,11 +15880,83 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
                     trailingIcon: isEliminated
                         ? Icons.block_rounded
                         : getAnswerIcon(opt),
-                    onPressed: isEliminated ? () {} : () => checkAnswer(opt),
-                    isEnabled: !isShowingFeedback && !isEliminated,
+                    onPressed: (_isReviewMode || isEliminated)
+                        ? () {}
+                        : () => checkAnswer(opt),
+                    isEnabled: !_isReviewMode && !isShowingFeedback && !isEliminated,
                   ),
                 );
               },
+            ),
+            const SizedBox(height: 14),
+          ],
+          if (_isReviewMode) ...[
+            if (currentLevel.explanation.trim().isNotEmpty) ...[
+              WrongAnswerInfoCard(explanation: currentLevel.explanation),
+              const SizedBox(height: 16),
+            ],
+            Row(
+              children: [
+                if (currentLevelIndex > 0) ...[
+                  Expanded(
+                    child: SizedBox(
+                      height: 54,
+                      child: ElevatedButton.icon(
+                        onPressed: withButtonFeedback(_reviewPrevious),
+                        icon: const Icon(Icons.arrow_back_rounded, size: 22),
+                        label: Text(
+                          tr('review_prev'),
+                          style: const TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.w900,
+                          ),
+                        ),
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: Colors.white.withAlpha(235),
+                          foregroundColor: const Color(0xFF172D56),
+                          elevation: 6,
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(18),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                ],
+                Expanded(
+                  child: SizedBox(
+                    height: 54,
+                    child: ElevatedButton.icon(
+                      onPressed: withButtonFeedback(_reviewNext),
+                      icon: Icon(
+                        isLastReviewQuestion
+                            ? Icons.check_circle_rounded
+                            : Icons.arrow_forward_rounded,
+                        size: 22,
+                      ),
+                      label: Text(
+                        isLastReviewQuestion
+                            ? tr('review_done')
+                            : tr('review_next'),
+                        style: const TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: const Color(0xFF10B981),
+                        foregroundColor: Colors.white,
+                        elevation: 8,
+                        shadowColor: const Color(0x5510B981),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(18),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
             ),
             const SizedBox(height: 14),
           ],
@@ -19447,6 +19744,7 @@ class WrongAnswerScreen extends StatefulWidget {
     required this.explanation,
     required this.isExiting,
     this.continueLabel = 'Continue',
+    this.onAnswerUnlocked,
     required this.onContinue,
     required this.onBackToHome,
   });
@@ -19456,6 +19754,7 @@ class WrongAnswerScreen extends StatefulWidget {
   final String explanation;
   final bool isExiting;
   final String continueLabel;
+  final VoidCallback? onAnswerUnlocked;
   final VoidCallback onContinue;
   final VoidCallback onBackToHome;
 
@@ -19484,6 +19783,7 @@ class _WrongAnswerScreenState extends State<WrongAnswerScreen> {
       final spent = await GameStorage.spendCoins(kRevealAnswerCoinCost);
       if (!mounted) return;
       if (spent) {
+        widget.onAnswerUnlocked?.call();
         playCoinSound();
         triggerSuccessFeedback();
         setState(() {
@@ -19733,6 +20033,7 @@ class TimeOutScreen extends StatefulWidget {
     required this.correctAnswer,
     required this.isExiting,
     this.continueLabel = 'Continue',
+    this.onAnswerUnlocked,
     required this.onContinue,
     required this.onBackToHome,
   });
@@ -19741,6 +20042,7 @@ class TimeOutScreen extends StatefulWidget {
   final String correctAnswer;
   final bool isExiting;
   final String continueLabel;
+  final VoidCallback? onAnswerUnlocked;
   final VoidCallback onContinue;
   final VoidCallback onBackToHome;
 
@@ -19769,6 +20071,7 @@ class _TimeOutScreenState extends State<TimeOutScreen> {
       final spent = await GameStorage.spendCoins(kRevealAnswerCoinCost);
       if (!mounted) return;
       if (spent) {
+        widget.onAnswerUnlocked?.call();
         playCoinSound();
         triggerSuccessFeedback();
         setState(() {
@@ -20266,9 +20569,9 @@ class WrongAnswerInfoCard extends StatelessWidget {
               children: [
                 Row(
                   children: [
-                    const Text(
-                      'Explanation',
-                      style: TextStyle(
+                    Text(
+                      tr('explanation'),
+                      style: const TextStyle(
                         color: Color(0xFF172D56),
                         fontSize: 16,
                         fontWeight: FontWeight.w900,
@@ -20324,26 +20627,26 @@ class WrongAnswerPracticeCard extends StatelessWidget {
           ),
         ],
       ),
-      child: const Row(
+      child: Row(
         children: [
-          Icon(Icons.emoji_events_rounded, color: Color(0xFFE85D75), size: 44),
-          SizedBox(width: 16),
+          const Icon(Icons.emoji_events_rounded, color: Color(0xFFE85D75), size: 44),
+          const SizedBox(width: 16),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Keep Practicing!',
-                  style: TextStyle(
+                  tr('keep_practicing'),
+                  style: const TextStyle(
                     color: Color(0xFF172D56),
                     fontSize: 16,
                     fontWeight: FontWeight.w900,
                   ),
                 ),
-                SizedBox(height: 5),
+                const SizedBox(height: 5),
                 Text(
-                  "You'll get even better.",
-                  style: TextStyle(
+                  tr('youll_get_better'),
+                  style: const TextStyle(
                     color: Color(0xFF223A63),
                     fontSize: 13,
                     fontWeight: FontWeight.w500,

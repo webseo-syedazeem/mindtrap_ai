@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Bagaimana seekor kanggaru merah yang berehat berdiri tegak di atas kaki belakang tanpa jatuh ke belakang?",
     "options": [
-      "Menggunakan ekor yang berotot dan berat sebagai kaki sokongan ketiga yang stabil (berdiri seperti tripod)",
+      "Menggunakan ekor yang berotot dan berat sebagai kaki sokongan ketiga yang stabil",
       "Mengunci sendi lutut dengan pin",
       "Menusuk cakar ke dalam tanah",
       "Bersandar pada semak eucalyptus"
     ],
-    "correctAnswer": "Menggunakan ekor yang berotot dan berat sebagai kaki sokongan ketiga yang stabil (berdiri seperti tripod)",
+    "correctAnswer": "Menggunakan ekor yang berotot dan berat sebagai kaki sokongan ketiga yang stabil",
     "explanation": "Ekor berotot yang tebal menampung sebahagian besar berat badan graviti, mewujudkan asas sokongan tiga titik seperti tripod."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Apakah bentuk anatomi unik sel darah merah unta dromedari untuk menahan dehidrasi yang teruk?",
     "options": [
-      "Bentuk bujur (elips) yang mengalir dengan mudah melalui darah yang kental dan pekat akibat dehidrasi",
+      "Bentuk bujur yang mengalir dengan mudah melalui darah yang kental dan pekat akibat dehidrasi",
       "Bentuk segi empat",
       "Bentuk bintang",
       "Bentuk cincin berongga"
     ],
-    "correctAnswer": "Bentuk bujur (elips) yang mengalir dengan mudah melalui darah yang kental dan pekat akibat dehidrasi",
+    "correctAnswer": "Bentuk bujur yang mengalir dengan mudah melalui darah yang kental dan pekat akibat dehidrasi",
     "explanation": "Sel darah merah elips mengorientasikan dengan aliran darah mikro vaskular, menahan pembengkakan osmotik apabila unta minum 30 gelen air."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Apakah kelajuan larian darat maksimum yang boleh dicapai oleh burung unta Afrika liar di padang rumput savana?",
     "options": [
-      "Sehingga 43 batu per jam (70 km/j)",
+      "Sehingga 43 batu per jam",
       "Sekitar 15 batu per jam",
       "Lebih 90 batu per jam",
       "Lebih kurang 25 batu per jam"
     ],
-    "correctAnswer": "Sehingga 43 batu per jam (70 km/j)",
+    "correctAnswer": "Sehingga 43 batu per jam",
     "explanation": "Tendon elastik yang memantul dan panjang langkah sepanjang 15 kaki menjadikan burung unta haiwan berkaki dua terpantas di Bumi."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Anda mempunyai jam pasir 7 minit dan jam pasir 4 minit. Bagaimana anda mengukur tepat 9 minit untuk memasak satu hidangan istimewa?",
     "options": [
-      "Mula kedua-duanya; apabila 4-min berakhir, terbalikkan ia; apabila 7-min berakhir (1 minit tinggal dalam 4-min), terbalikkan 7-min; apabila 4-min berakhir (8 minit), terbalikkan 7-min untuk mencapai 9",
+      "Mula kedua-duanya; apabila 4-min berakhir, terbalikkan ia; apabila 7-min berakhir, terbalikkan 7-min; apabila 4-min berakhir, terbalikkan 7-min untuk mencapai 9",
       "Lari 7 minit dua kali",
       "Teka tengah-tengah 7-minit",
       "Lari 4 minit dua kali"
     ],
-    "correctAnswer": "Mula kedua-duanya; apabila 4-min berakhir, terbalikkan ia; apabila 7-min berakhir (1 minit tinggal dalam 4-min), terbalikkan 7-min; apabila 4-min berakhir (8 minit), terbalikkan 7-min untuk mencapai 9",
+    "correctAnswer": "Mula kedua-duanya; apabila 4-min berakhir, terbalikkan ia; apabila 7-min berakhir, terbalikkan 7-min; apabila 4-min berakhir, terbalikkan 7-min untuk mencapai 9",
     "explanation": "Selang aliran pasir yang menakjubkan memisahkan kenaikan satu minit kepada jumlah 9 minit."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Empat pengembara perlu menyeberangi jambatan tali yang sempit pada waktu malam dengan 1 lampu suluh yang menyala selama 17 minit. Kelajuan mereka adalah 1, 2, 5, dan 10 minit. Paling banyak 2 orang boleh menyeberang bersama. Bagaimana keempat-empatnya menyeberang dalam 17 minit?",
     "options": [
-      "1 dan 2 menyeberang (2 minit), 1 kembali (3 minit), 5 dan 10 menyeberang (13 minit), 2 kembali (15 minit), 1 dan 2 menyeberang (17 minit)",
+      "1 dan 2 menyeberang, 1 kembali, 5 dan 10 menyeberang, 2 kembali, 1 dan 2 menyeberang",
       "1 mengiringi setiap orang menyeberang seorang demi seorang",
       "Yang terpantas berlari menyeberang sambil membawa orang lain",
       "Mereka menyeberang tanpa lampu suluh"
     ],
-    "correctAnswer": "1 dan 2 menyeberang (2 minit), 1 kembali (3 minit), 5 dan 10 menyeberang (13 minit), 2 kembali (15 minit), 1 dan 2 menyeberang (17 minit)",
+    "correctAnswer": "1 dan 2 menyeberang, 1 kembali, 5 dan 10 menyeberang, 2 kembali, 1 dan 2 menyeberang",
     "explanation": "Memasangkan dua pengembara paling lambat (5 dan 10) bersama-sama mengelakkan pembaziran perjalanan cepat untuk memulangkan lampu suluh."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "Di lorong sekolah dengan 100 loker yang tertutup, 100 pelajar melaluinya. Pelajar 1 membuka semua. Pelajar 2 menutup setiap yang ke-2. Pelajar 3 menukar keadaan setiap yang ke-3, sehingga pelajar 100. Loker mana yang kekal terbuka?",
     "options": [
-      "Hanya loker bernombor kuasa dua sempurna (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Hanya loker bernombor kuasa dua sempurna",
       "Semua loker bernombor perdana",
       "Semua loker bernombor genap",
       "Semua loker bernombor ganjil"
     ],
-    "correctAnswer": "Hanya loker bernombor kuasa dua sempurna (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Hanya loker bernombor kuasa dua sempurna",
     "explanation": "Hanya kuasa dua sempurna mempunyai bilangan faktor ganjil; semua nombor lain mempunyai pasangan faktor yang menyebabkan ia ditutup."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Di atas pentas televisyen, anda memilih Pintu 1 daripada 3. Hos membuka Pintu 3, mendedahkan seekor kambing, dan menawarkan untuk bertukar ke Pintu 2. Apakah yang memberikan anda kebarangkalian matematik tertinggi untuk memenangi kereta sukan?",
     "options": [
-      "Bertukar ke Pintu 2 (peluang menang 2/3)",
-      "Tetap dengan Pintu 1 (peluang 2/3)",
+      "Bertukar ke Pintu 2",
+      "Tetap dengan Pintu 1",
       "Ia betul-betul 50/50, tiada perbezaan",
       "Membalik syiling"
     ],
-    "correctAnswer": "Bertukar ke Pintu 2 (peluang menang 2/3)",
+    "correctAnswer": "Bertukar ke Pintu 2",
     "explanation": "Pilihan awal anda mempunyai peluang 1/3; pintu yang belum dibuka mewarisi keseluruhan peluang 2/3 daripada dua pintu yang lain."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Seorang saksi mendakwa bahawa semasa mencuci pinggan di dapur, dia melihat ke dalam cermin dinding dan melihat suspek menikam mangsa di ruang makan yang bersebelahan. Penyiasat menafikan dakwaannya. Bagaimana?",
     "options": [
-      "Undang-undang pantulan (sudut datang sama dengan sudut pantulan) membuktikan ruang makan itu berada di luar garis penglihatan",
+      "Undang-undang pantulan membuktikan ruang makan itu berada di luar garis penglihatan",
       "Cermin itu kotor",
       "Cermin tidak boleh memantulkan jenayah",
       "Dapur itu gelap"
     ],
-    "correctAnswer": "Undang-undang pantulan (sudut datang sama dengan sudut pantulan) membuktikan ruang makan itu berada di luar garis penglihatan",
+    "correctAnswer": "Undang-undang pantulan membuktikan ruang makan itu berada di luar garis penglihatan",
     "explanation": "Optik geometri menentukan bahawa sudut datang dan pantulan mesti sejajar dengan mata pemerhati untuk memantulkan zon sasaran."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Seorang koroner forensik memeriksa luka masuk tembakan yang dikelilingi oleh titik-titik serbuk peluru pekat berbentuk bulat dan butiran serbuk yang belum terbakar yang tertanam di dermis. Apa yang dapat ditentukan mengenai jarak tembakan?",
     "options": [
-      "Senjata api ditembakkan pada jarak dekat (biasanya dalam satu hingga tiga kaki dari sasaran)",
+      "Senjata api ditembakkan pada jarak dekat",
       "Tembakan berasal dari senapang penembak tepat jarak jauh",
       "Senjata api ditembakkan dalam vakum",
       "Peluru tidak mempunyai serbuk"
     ],
-    "correctAnswer": "Senjata api ditembakkan pada jarak dekat (biasanya dalam satu hingga tiga kaki dari sasaran)",
+    "correctAnswer": "Senjata api ditembakkan pada jarak dekat",
     "explanation": "Kepingan serbuk yang terbakar dan timbal yang menguap hanya bergerak beberapa kaki sebelum lenyap di udara sekeliling."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Mengapa prisma kaca segitiga yang jernih memecahkan sinar cahaya putih matahari menjadi spektrum warna pelangi?",
     "options": [
-      "Panjang gelombang cahaya yang berbeza membengkok pada sudut yang berbeza disebabkan penguraian kromatik (biru membengkok lebih daripada merah)",
+      "Panjang gelombang cahaya yang berbeza membengkok pada sudut yang berbeza disebabkan penguraian kromatik",
       "Prisma mengandungi pewarna pelangi",
       "Cahaya putih memanaskan kaca",
       "Prisma memantulkan cahaya dalam bulatan"
     ],
-    "correctAnswer": "Panjang gelombang cahaya yang berbeza membengkok pada sudut yang berbeza disebabkan penguraian kromatik (biru membengkok lebih daripada merah)",
+    "correctAnswer": "Panjang gelombang cahaya yang berbeza membengkok pada sudut yang berbeza disebabkan penguraian kromatik",
     "explanation": "Indeks bias kaca berbeza songsang dengan panjang gelombang; gelombang biru pendek melambat dan membias lebih tajam daripada gelombang merah."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Mengapa kapal navigasi marin komersial bergantung pada gyrokompas yang berputar daripada kompas magnetik tradisional?",
     "options": [
-      "Sebuah gyroskop berputar bermotor selari dengan paksi putaran geografi Bumi (utara sebenar), tidak terjejas oleh medan magnet badan kapal",
+      "Sebuah gyroskop berputar bermotor selari dengan paksi putaran geografi Bumi, tidak terjejas oleh medan magnet badan kapal",
       "Gyrokompas berfungsi tanpa kuasa",
       "Kompas magnetik membeku dalam air masin",
       "Gyrokompas terapung di atas air"
     ],
-    "correctAnswer": "Sebuah gyroskop berputar bermotor selari dengan paksi putaran geografi Bumi (utara sebenar), tidak terjejas oleh medan magnet badan kapal",
+    "correctAnswer": "Sebuah gyroskop berputar bermotor selari dengan paksi putaran geografi Bumi, tidak terjejas oleh medan magnet badan kapal",
     "explanation": "Presesi yang disebabkan oleh putaran paksi harian Bumi memaksa paksi putaran gyroskop pendular untuk stabil sepanjang garis meridian geografi sebenar."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Sebelum Gunung Everest diukur dan disurvei secara rasmi oleh Tinjauan Trigonometri Besar pada tahun 1856, apakah gunung tertinggi di Bumi?",
     "options": [
-      "Gunung Everest (ia masih secara fizikal merupakan gunung tertinggi, walaupun sebelum penemuan manusia)",
+      "Gunung Everest",
       "Gunung Kilimanjaro",
       "K2",
       "Gunung Blanc"
     ],
-    "correctAnswer": "Gunung Everest (ia masih secara fizikal merupakan gunung tertinggi, walaupun sebelum penemuan manusia)",
+    "correctAnswer": "Gunung Everest",
     "explanation": "Ketinggian fizikal geologi wujud secara bebas daripada pengiktirafan atau ukuran kartografi manusia."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Seorang suspek yang sering mengembara mengaku bahawa dia sedang tidur di pangsapuri London pada pukul 3:00 pagi waktu tempatan. Apakah penemuan pada jam tangan mekanikalnya yang mendedahkan dia baru sahaja terbang dari Tokyo?",
     "options": [
-      "Jam tangannya diset tepat sembilan jam lebih awal, sepadan dengan waktu suria tempatan Tokyo (12:00 tengah hari)",
+      "Jam tangannya diset tepat sembilan jam lebih awal, sepadan dengan waktu suria tempatan Tokyo",
       "Jam tangannya rosak",
       "Jam tangan itu dibuat di Switzerland",
       "Tali jamnya basah"
     ],
-    "correctAnswer": "Jam tangannya diset tepat sembilan jam lebih awal, sepadan dengan waktu suria tempatan Tokyo (12:00 tengah hari)",
+    "correctAnswer": "Jam tangannya diset tepat sembilan jam lebih awal, sepadan dengan waktu suria tempatan Tokyo",
     "explanation": "Pengembara sering mengekalkan zon waktu berlepas pada jam analog mereka, mendedahkan penerbangan antara benua baru-baru ini."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "Di dalam dewan sekolah dengan 100 loker tertutup, 100 pelajar melaluinya. Pelajar 1 membuka semua. Pelajar 2 menutup setiap yang ke-2. Pelajar 3 menukar keadaan setiap yang ke-3, sehingga pelajar 100. Loker mana yang kekal terbuka?",
     "options": [
-      "Hanya loker bernombor kuasa dua sempurna (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Hanya loker bernombor kuasa dua sempurna",
       "Semua loker bernombor perdana",
       "Semua loker bernombor genap",
       "Semua loker bernombor ganjil"
     ],
-    "correctAnswer": "Hanya loker bernombor kuasa dua sempurna (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Hanya loker bernombor kuasa dua sempurna",
     "explanation": "Hanya kuasa dua sempurna mempunyai bilangan faktor ganjil; semua nombor lain mempunyai pasangan faktor yang menyebabkan ia ditutup."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "Dalam rancangan permainan, anda memilih Pintu 1 daripada 3. Hos membuka Pintu 3, mendedahkan seekor kambing, dan menawarkan anda Pintu 2. Apakah yang memberikan kebarangkalian matematik tertinggi untuk memenangi kereta?",
     "options": [
-      "Beralih ke Pintu 2 (peluang menang 2/3)",
-      "Tetap dengan Pintu 1 (2/3 peluang)",
+      "Beralih ke Pintu 2",
+      "Tetap dengan Pintu 1",
       "Ia adalah 50/50, tiada perbezaan",
       "Membaling syiling"
     ],
-    "correctAnswer": "Beralih ke Pintu 2 (peluang menang 2/3)",
+    "correctAnswer": "Beralih ke Pintu 2",
     "explanation": "Pilihan awal anda mempunyai peluang 1/3; pintu yang tidak dibuka yang tinggal mewarisi keseluruhan peluang 2/3 daripada dua pintu yang lain."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Seekarung besbol dan sebiji bola berharga $1.10 keseluruhan. Kayu besbol berharga $1.00 lebih mahal daripada bola. Berapakah harga bola?",
     "options": [
-      "$0.05 (5 sen)",
-      "$0.10 (10 sen)",
-      "$0.01 (1 sen)",
-      "$0.50 (50 sen)"
+      "$0.05",
+      "$0.10",
+      "$0.01",
+      "$0.50"
     ],
-    "correctAnswer": "$0.05 (5 sen)",
+    "correctAnswer": "$0.05",
     "explanation": "Kayu + Bola = 1.10; Kayu = Bola + 1.00; jadi 2*Bola + 1.00 = 1.10, maka Bola = $0.05 dan Kayu = $1.05."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Seorang doktor memberikan anda tiga pil ubat dan mengarahkan anda untuk mengambil satu pil setiap 30 minit. Berapa minit pil itu akan bertahan?",
     "options": [
-      "60 minit (1 jam)",
+      "60 minit",
       "90 minit",
       "30 minit",
       "120 minit"
     ],
-    "correctAnswer": "60 minit (1 jam)",
+    "correctAnswer": "60 minit",
     "explanation": "Anda menelan pil 1 pada minit 0, pil 2 pada minit 30, dan pil 3 pada minit 60; jumlah masa yang telah berlalu adalah 60 minit."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Bagaimana dua adik-beradik boleh membahagikan kek hari jadi yang berlapis aising dengan adil supaya tidak seorang pun berasa yang seorang lagi mendapat potongan yang lebih besar?",
     "options": [
-      "Seorang adik-beradik memotong kek kepada dua bahagian, dan adik-beradik yang lain memilih bahagian mereka terlebih dahulu ('Saya potong, awak pilih')",
+      "Seorang adik-beradik memotong kek kepada dua bahagian, dan adik-beradik yang lain memilih bahagian mereka terlebih dahulu",
       "Timbang setiap bahagian menggunakan penimbang pos",
       "Minta seorang ibu bapa memotongnya dengan mengikat mata",
       "Makan keseluruhan kek bersama-sama"
     ],
-    "correctAnswer": "Seorang adik-beradik memotong kek kepada dua bahagian, dan adik-beradik yang lain memilih bahagian mereka terlebih dahulu ('Saya potong, awak pilih')",
+    "correctAnswer": "Seorang adik-beradik memotong kek kepada dua bahagian, dan adik-beradik yang lain memilih bahagian mereka terlebih dahulu",
     "explanation": "Pemotong terdorong untuk membuat kedua-dua bahagian seidentik mungkin, manakala yang memilih memastikan mereka mendapat potongan yang disukai."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Dalam rolet Rusia dengan revolver 6 ruang yang dimuatkan dengan 2 peluru bersebelahan, pemain 1 menekan picu pada ruang kosong. Haruskah pemain 2 memutar silinder atau menekan picu terus?",
     "options": [
-      "Tekan picu terus tanpa memutar (peluang melepaskan 1/4 berbanding 2/6 = 1/3 jika diputar)",
+      "Tekan picu terus tanpa memutar",
       "Putar silinder untuk mencampur ruang",
       "Ia tidak membuat perbezaan matematik",
       "Keluarkan peluru"
     ],
-    "correctAnswer": "Tekan picu terus tanpa memutar (peluang melepaskan 1/4 berbanding 2/6 = 1/3 jika diputar)",
+    "correctAnswer": "Tekan picu terus tanpa memutar",
     "explanation": "Empat ruang kosong kekal secara berurutan; daripada 4 ruang yang mengikuti ruang kosong, hanya 1 menghala kepada peluru (25% berbanding 33%)"
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Mengapa minyak zaitun tulen menjadi keruh dan separa pepejal apabila disimpan di dalam peti sejuk rumah biasa?",
     "options": [
-      "Asid lemak tak tepu tunggal dengan titik lebur yang lebih tinggi mengkristal pada suhu peti sejuk (sekitar 4°C)",
+      "Asid lemak tak tepu tunggal dengan titik lebur yang lebih tinggi mengkristal pada suhu peti sejuk",
       "Air dalam minyak membeku menjadi ais",
       "Udara sejuk mengoksidakan trigliserida",
       "Protein mengental disebabkan tindakan bakteria"
     ],
-    "correctAnswer": "Asid lemak tak tepu tunggal dengan titik lebur yang lebih tinggi mengkristal pada suhu peti sejuk (sekitar 4°C)",
+    "correctAnswer": "Asid lemak tak tepu tunggal dengan titik lebur yang lebih tinggi mengkristal pada suhu peti sejuk",
     "explanation": "Asid oleik dan triasilglicerol mempunyai titik beku antara 0°C dan 5°C, menyebabkan mereka menjadi pepejal tanpa merosakkan minyak."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Mengapa kereta penumpang moden mempunyai zon remuk depan yang direka untuk mudah remuk semasa kemalangan teruk?",
     "options": [
-      "Memanjangkan tempoh impak kemalangan mengurangkan daya pecutan maksimum yang dipindahkan kepada penumpang (F = dp/dt)",
+      "Memanjangkan tempoh impak kemalangan mengurangkan daya pecutan maksimum yang dipindahkan kepada penumpang",
       "Untuk menjadikan kenderaan lebih murah untuk dihasilkan",
       "Untuk mengelakkan bahagian enjin terbang",
       "Untuk menyerap tumpahan petrol dengan selamat"
     ],
-    "correctAnswer": "Memanjangkan tempoh impak kemalangan mengurangkan daya pecutan maksimum yang dipindahkan kepada penumpang (F = dp/dt)",
+    "correctAnswer": "Memanjangkan tempoh impak kemalangan mengurangkan daya pecutan maksimum yang dipindahkan kepada penumpang",
     "explanation": "Dengan mengalami perubahan bentuk secara berperingkat, zon kemek menyerap tenaga kinetik dalam jangka masa yang lebih panjang, mengurangkan lonjakan pembrekan maut."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Mengapa cermin membalik kiri dan kanan dari perspektif kita, tetapi tidak pernah membalik atas dan bawah?",
     "options": [
-      "Sebenarnya cermin membalik depan-ke-belakang (paksi kedalaman), yang otak kita tafsirkan sebagai pertukaran kiri-kanan",
+      "Sebenarnya cermin membalik depan-ke-belakang, yang otak kita tafsirkan sebagai pertukaran kiri-kanan",
       "Graviti menyelaraskan foton secara menegak",
       "Mata manusia berjarak secara mendatar",
       "Kaca cermin mempunyai polariti mendatar"
     ],
-    "correctAnswer": "Sebenarnya cermin membalik depan-ke-belakang (paksi kedalaman), yang otak kita tafsirkan sebagai pertukaran kiri-kanan",
+    "correctAnswer": "Sebenarnya cermin membalik depan-ke-belakang, yang otak kita tafsirkan sebagai pertukaran kiri-kanan",
     "explanation": "Pantulan membalik paksi z (menegak kepada satah cermin). Kita secara mental membayangkan memutar 180 darjah untuk menghadap diri sendiri, menghasilkan pembalikan sisi yang kelihatan."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Mengapa pisau dapur yang tajam memotong sayur mentah dengan lebih mudah berbanding pisau tumpul yang tumpul?",
     "options": [
-      "Kawasan permukaan tepi yang sangat kecil menumpukan kekuatan ke bawah yang digunakan ke dalam tekanan pemotongan yang jauh lebih tinggi (P = F/A)",
+      "Kawasan permukaan tepi yang sangat kecil menumpukan kekuatan ke bawah yang digunakan ke dalam tekanan pemotongan yang jauh lebih tinggi",
       "Keluli tajam mempunyai ketumpatan yang lebih tinggi",
       "Bilah tumpul menghasilkan haba geseran",
       "Sayur-sayuran secara kimia tertarik kepada tepi yang tajam"
     ],
-    "correctAnswer": "Kawasan permukaan tepi yang sangat kecil menumpukan kekuatan ke bawah yang digunakan ke dalam tekanan pemotongan yang jauh lebih tinggi (P = F/A)",
+    "correctAnswer": "Kawasan permukaan tepi yang sangat kecil menumpukan kekuatan ke bawah yang digunakan ke dalam tekanan pemotongan yang jauh lebih tinggi",
     "explanation": "Tekanan adalah songsang dengan kawasan. Tepi pisau mikro menghasilkan beribu-ribu paun tekanan setiap inci persegi."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Mengapa menabur garam natrium klorida kering ke atas kaki lima yang bersalji menyebabkan ais pepejal cair pada suhu bawah sifar?",
     "options": [
-      "Ion garam yang terlarut menurunkan titik beku air di bawah sifar darjah Celsius (penurunan titik beku)",
+      "Ion garam yang terlarut menurunkan titik beku air di bawah sifar darjah Celsius",
       "Garam secara kimia membakar ais dengan asid eksotermik",
       "Garam menyerap cahaya matahari dan memanas sehingga 50 darjah",
       "Kristal garam mengisar ais secara mekanikal"
     ],
-    "correctAnswer": "Ion garam yang terlarut menurunkan titik beku air di bawah sifar darjah Celsius (penurunan titik beku)",
+    "correctAnswer": "Ion garam yang terlarut menurunkan titik beku air di bawah sifar darjah Celsius",
     "explanation": "Ion terlarut mengganggu keseimbangan termodinamik pembentukan kristal ais, memaksa air tetap cecair sehingga kira-kira -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Mengapa buih terbentuk di dasar periuk air jauh sebelum air mencapai titik didihnya iaitu 100 darjah Celsius?",
     "options": [
-      "Gas atmosfera terlarut (nitrogen dan oksigen) mengendap keluar dari larutan apabila suhu air meningkat",
+      "Gas atmosfera terlarut mengendap keluar dari larutan apabila suhu air meningkat",
       "Molekul air terpisah menjadi gas hidrogen",
       "Bahagian bawah logam mencair menjadi wap",
       "Udara bocor melalui keluli tahan karat"
     ],
-    "correctAnswer": "Gas atmosfera terlarut (nitrogen dan oksigen) mengendap keluar dari larutan apabila suhu air meningkat",
+    "correctAnswer": "Gas atmosfera terlarut mengendap keluar dari larutan apabila suhu air meningkat",
     "explanation": "Kelarutan gas menurun dengan mendadak apabila dipanaskan, menyebabkan udara yang sebelum ini terlarut membentuk inti sebagai buih yang kelihatan pada suhu 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Mengapa air yang mengalir lancar dari paip dapur mengecil menjadi aliran yang lebih nipis semasa ia jatuh ke bawah?",
     "options": [
-      "Pecutan graviti meningkatkan kelajuan air, memerlukan kawasan keratan rentas yang lebih kecil untuk mengekalkan kadar aliran isipadu (A1*v1 = A2*v2)",
+      "Pecutan graviti meningkatkan kelajuan air, memerlukan kawasan keratan rentas yang lebih kecil untuk mengekalkan kadar aliran isipadu",
       "Tekanan udara memampatkan aliran air",
       "Ketegangan permukaan menarik air ke dalam",
       "Penyejatan mengecilkan isipadu"
     ],
-    "correctAnswer": "Pecutan graviti meningkatkan kelajuan air, memerlukan kawasan keratan rentas yang lebih kecil untuk mengekalkan kadar aliran isipadu (A1*v1 = A2*v2)",
+    "correctAnswer": "Pecutan graviti meningkatkan kelajuan air, memerlukan kawasan keratan rentas yang lebih kecil untuk mengekalkan kadar aliran isipadu",
     "explanation": "Persamaan kesinambungan untuk cecair tak mampat menetapkan bahawa apabila kelajuan meningkat akibat graviti, kawasan keratan rentas mesti berkurang."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Mengapa seorang pemecut ais berpusing lebih cepat apabila dia menarik kedua-dua lengannya yang terentang rapat ke dadanya?",
     "options": [
-      "Pemeliharaan momentum sudut menetapkan bahawa mengurangkan momen inersia meningkatkan kelajuan sudut putaran (L = I * omega)",
+      "Pemeliharaan momentum sudut menetapkan bahawa mengurangkan momen inersia meningkatkan kelajuan sudut putaran",
       "Geseran udara berkurangan terhadap lengannya",
       "Daya sentrifugal menolaknya berpusing",
       "Ototnya menghasilkan tork putaran"
     ],
-    "correctAnswer": "Pemeliharaan momentum sudut menetapkan bahawa mengurangkan momen inersia meningkatkan kelajuan sudut putaran (L = I * omega)",
+    "correctAnswer": "Pemeliharaan momentum sudut menetapkan bahawa mengurangkan momen inersia meningkatkan kelajuan sudut putaran",
     "explanation": "Dengan tork luaran sifar, momentum sudut kekal. Mendekatkan jisim kepada paksi putaran mengurangkan momen inersia."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Mengapa bunyi bergerak kira-kira empat kali lebih pantas melalui rel besi pepejal berbanding melalui udara terbuka?",
     "options": [
-      "Besi mempunyai modulus keanjalan (kekakuan pukal) yang jauh lebih tinggi yang mengembalikan atom yang tergelincir dengan cepat walaupun mempunyai ketumpatan yang lebih tinggi",
+      "Besi mempunyai modulus keanjalan yang jauh lebih tinggi yang mengembalikan atom yang tergelincir dengan cepat walaupun mempunyai ketumpatan yang lebih tinggi",
       "Besi mengalirkan gelombang akustik elektrik",
       "Molekul udara terlalu berat untuk bergetar",
       "Bunyi dalam besi bergerak sebagai gelombang cahaya"
     ],
-    "correctAnswer": "Besi mempunyai modulus keanjalan (kekakuan pukal) yang jauh lebih tinggi yang mengembalikan atom yang tergelincir dengan cepat walaupun mempunyai ketumpatan yang lebih tinggi",
+    "correctAnswer": "Besi mempunyai modulus keanjalan yang jauh lebih tinggi yang mengembalikan atom yang tergelincir dengan cepat walaupun mempunyai ketumpatan yang lebih tinggi",
     "explanation": "Kelajuan akustik bergantung pada nisbah kekakuan keanjalan kepada ketumpatan: c = sqrt(E / rho). Kekakuan besi yang sangat tinggi menguasai."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Mengapa wayar pemanas pemanggang roti elektrik bersinar merah jingga terang sementara kabel kuasa yang dipasang ke soket dinding tetap sejuk?",
     "options": [
-      "Wayar Nichrome mempunyai rintangan elektrik yang jauh lebih tinggi daripada tembaga, melepaskan haba Joule yang besar (P = I^2 * R)",
+      "Wayar Nichrome mempunyai rintangan elektrik yang jauh lebih tinggi daripada tembaga, melepaskan haba Joule yang besar",
       "Kord kuasa mengandungi cecair penyejuk",
       "Soket dinding menapis haba keluar",
       "Wayar tembaga menolak tenaga elektrik"
     ],
-    "correctAnswer": "Wayar Nichrome mempunyai rintangan elektrik yang jauh lebih tinggi daripada tembaga, melepaskan haba Joule yang besar (P = I^2 * R)",
+    "correctAnswer": "Wayar Nichrome mempunyai rintangan elektrik yang jauh lebih tinggi daripada tembaga, melepaskan haba Joule yang besar",
     "explanation": "Arus semasa adalah seragam di seluruh litar siri. Rintangan rendah tembaga menghasilkan haba yang minimum, manakala rintangan tinggi nichrome memancarkan cahaya."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Mengapa seorang penyelam melipat lutut rapat terhadap dada mereka ketika melakukan gulingan berganda dari platform tinggi?",
     "options": [
-      "Meminimumkan jejari putaran mengurangkan saat daya inersia, dengan dramatik mempercepat kadar pusingan (Pemeliharaan Momentum Sudut)",
+      "Meminimumkan jejari putaran mengurangkan saat daya inersia, dengan dramatik mempercepat kadar pusingan",
       "Untuk menahan tekanan angin terhadap muka",
       "Untuk kekal hangat semasa jatuhan tinggi",
       "Untuk melembutkan hentakan air"
     ],
-    "correctAnswer": "Meminimumkan jejari putaran mengurangkan saat daya inersia, dengan dramatik mempercepat kadar pusingan (Pemeliharaan Momentum Sudut)",
+    "correctAnswer": "Meminimumkan jejari putaran mengurangkan saat daya inersia, dengan dramatik mempercepat kadar pusingan",
     "explanation": "Kerana momentum sudut dikekalkan apabila dalam penerbangan bebas, mengurangkan inersia putaran meningkatkan kelajuan sudut."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Mengapa setitis air pada kuali yang panas berbunyi mendesis dan meluncur di atas logam tanpa mendidih serta-merta jika kuali itu sangat panas?",
     "options": [
-      "Lapisan wap penebat nipis terbentuk di bawah titisan itu, mengasingkannya daripada penghantaran haba terus (kesan Leidenfrost)",
+      "Lapisan wap penebat nipis terbentuk di bawah titisan itu, mengasingkannya daripada penghantaran haba terus",
       "Air bertukar menjadi ais kering pepejal",
       "Logam mengembang dan menolak air secara magnetik",
       "Haba yang melampau membekukan permukaan air"
     ],
-    "correctAnswer": "Lapisan wap penebat nipis terbentuk di bawah titisan itu, mengasingkannya daripada penghantaran haba terus (kesan Leidenfrost)",
+    "correctAnswer": "Lapisan wap penebat nipis terbentuk di bawah titisan itu, mengasingkannya daripada penghantaran haba terus",
     "explanation": "Di atas titik Leidenfrost, air di bahagian bawah berubah menjadi wap dengan cepat tetapi mempunyai konduktiviti haba yang rendah, menahan titisan itu."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Mengapa penjana elektrik menghasilkan elektrik apabila gegelung wayar logamnya dipusingkan di dalam medan magnet?",
     "options": [
-      "Perubahan fluks magnet melalui gegelung yang berputar akan menimbulkan daya gerak elektrik (Undang-undang Faraday tentang Induksi Elektromagnetik)",
+      "Perubahan fluks magnet melalui gegelung yang berputar akan menimbulkan daya gerak elektrik",
       "Magnet memanaskan wayar sehingga percikan api terhasil",
       "Geseran antara tembaga dan besi menghasilkan elektrik",
       "Ionisasi udara menggerakkan litar"
     ],
-    "correctAnswer": "Perubahan fluks magnet melalui gegelung yang berputar akan menimbulkan daya gerak elektrik (Undang-undang Faraday tentang Induksi Elektromagnetik)",
+    "correctAnswer": "Perubahan fluks magnet melalui gegelung yang berputar akan menimbulkan daya gerak elektrik",
     "explanation": "Undang-undang Faraday menetapkan bahawa medan magnet yang berubah mengikut masa memberikan daya Lorentz ke atas elektron yang bergerak, menghasilkan voltan elektrik."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Mengapa seseorang yang menggunakan pam tangan biasa merasakan ia menjadi lebih sukar untuk ditekan apabila tayar basikal menjadi penuh udara?",
     "options": [
-      "Tekanan dalaman tayar yang lebih tinggi menolak kembali terhadap permukaan plunger pam dengan daya pneumatik bertentangan yang lebih besar (F = P * A)",
+      "Tekanan dalaman tayar yang lebih tinggi menolak kembali terhadap permukaan plunger pam dengan daya pneumatik bertentangan yang lebih besar",
       "Logam pam mengembang akibat haba",
       "Getah tayar menyerap minyak pam",
       "Air berubah menjadi geseran pepejal"
     ],
-    "correctAnswer": "Tekanan dalaman tayar yang lebih tinggi menolak kembali terhadap permukaan plunger pam dengan daya pneumatik bertentangan yang lebih besar (F = P * A)",
+    "correctAnswer": "Tekanan dalaman tayar yang lebih tinggi menolak kembali terhadap permukaan plunger pam dengan daya pneumatik bertentangan yang lebih besar",
     "explanation": "Untuk membuka injap tayar, tekanan silinder pam mesti melebihi tekanan tayar; menolak menentang tekanan balik yang tinggi memerlukan daya yang lebih besar."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Sebuah kapal meninggalkan pelabuhan di Jepun pada pagi Selasa dan belayar ke timur melintasi Lautan Pasifik selama 24 jam. Apabila ia tiba di destinasi, hari apa pada kalendar tempatan?",
     "options": [
-      "Pagi Selasa (atau Isnin)",
+      "Pagi Selasa",
       "Pagi Rabu",
       "Pagi Khamis",
       "Pagi Jumaat"
     ],
-    "correctAnswer": "Pagi Selasa (atau Isnin)",
+    "correctAnswer": "Pagi Selasa",
     "explanation": "Melintasi Garis Tarikh Antarabangsa ke arah timur menolak satu hari kalendar penuh (24 jam), menyebabkan kapal mengulang tarikh kalendar yang sama."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Sebuah peti besi mempunyai kunci kombinasi 3-dail, setiap dail bernombor 0 hingga 9. Seorang pencuri mengetahui bahawa jumlah digit kombinasi yang betul ialah 25 dan ketiga-tiga digit adalah nombor ganjil. Berapa banyak kombinasi yang mungkin perlu dia cuba?",
     "options": [
-      "Hanya 3 kombinasi (9-9-7, 9-7-9, 7-9-9)",
+      "Hanya 3 kombinasi",
       "10 kombinasi",
       "27 kombinasi",
       "1 kombinasi"
     ],
-    "correctAnswer": "Hanya 3 kombinasi (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Hanya 3 kombinasi",
     "explanation": "Nombor ganjil satu digit adalah 1, 3, 5, 7, 9. Jumlah maksimum tiga nombor ganjil satu digit ialah 9+9+9=27. Satu-satunya cara tiga nombor ganjil satu digit berjumlah 25 ialah {9, 9, 7} dalam tiga permutasi."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Mengapa membaca perkataan 'BIRU' yang dicetak dengan dakwat merah terang menyebabkan subjek manusia teragak-agak dengan ketara sebelum menyebut warna dakwat tersebut dengan kuat?",
     "options": [
-      "Otak memproses membaca perkataan secara automatik lebih cepat daripada persepsi warna, mencipta gangguan kognitif (Kesan Stroop)",
+      "Otak memproses membaca perkataan secara automatik lebih cepat daripada persepsi warna, mencipta gangguan kognitif",
       "Merah dan biru adalah warna pelengkap",
       "Saraf optik membalikkan cahaya merah",
       "Pusat motor pertuturan manusia terhalang oleh warna"
     ],
-    "correctAnswer": "Otak memproses membaca perkataan secara automatik lebih cepat daripada persepsi warna, mencipta gangguan kognitif (Kesan Stroop)",
+    "correctAnswer": "Otak memproses membaca perkataan secara automatik lebih cepat daripada persepsi warna, mencipta gangguan kognitif",
     "explanation": "Pemprosesan teks semantik automatik mengganggu tugasan sensori yang lebih perlahan untuk mengenal pasti warna pigmen, melambatkan masa tindak balas."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Seorang detektif menemui sebuah jam tangan rosak di lokasi jenayah. Jarum jam telah patah sepenuhnya, tetapi jarum minit menunjukkan tepat 48 minit selepas jam. Apakah kedudukan tepat jarum jam yang hilang?",
     "options": [
-      "Empat per lima antara dua nombor (tepat 288 darjah dalam kitaran jam)",
+      "Empat per lima antara dua nombor",
       "Tepat pada nombor 9",
       "Tengah-tengah antara dua nombor",
       "Tepat pada nombor 10"
     ],
-    "correctAnswer": "Empat per lima antara dua nombor (tepat 288 darjah dalam kitaran jam)",
+    "correctAnswer": "Empat per lima antara dua nombor",
     "explanation": "48 minit mewakili 48/60 = 4/5 (0.8) daripada satu jam lengkap; jarum jam bergerak secara berkadar 4/5 jarak sudut ke jam seterusnya."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Seorang banduan diberikan dua guci yang sama dan 50 biji guli putih serta 50 biji guli hitam. Algojo akan memilih satu guci secara rawak, dan kemudian mengambil satu biji guli secara rawak. Jika putih, banduan dibebaskan; jika hitam, dihukum mati. Bagaimana banduan harus mengagihkan guli untuk memaksimumkan peluang selamatnya?",
     "options": [
-      "Letakkan 1 biji guli putih dalam Guci A, dan semua 99 biji guli yang tinggal (49 putih, 50 hitam) dalam Guci B",
+      "Letakkan 1 biji guli putih dalam Guci A, dan semua 99 biji guli yang tinggal dalam Guci B",
       "Letakkan 25 putih dan 25 hitam dalam setiap guci",
       "Letakkan semua 50 putih dalam Guci A dan semua 50 hitam dalam Guci B",
       "Letakkan 50 hitam dalam Guci A dan 50 putih dalam Guci B"
     ],
-    "correctAnswer": "Letakkan 1 biji guli putih dalam Guci A, dan semua 99 biji guli yang tinggal (49 putih, 50 hitam) dalam Guci B",
+    "correctAnswer": "Letakkan 1 biji guli putih dalam Guci A, dan semua 99 biji guli yang tinggal dalam Guci B",
     "explanation": "Ini memberikan: 0.5 * (1/1) + 0.5 * (49/99) = 0.5 + 0.247 = ~74.7% kebarangkalian selamat, berbanding 50% untuk pembahagian sama rata."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Sebuah syiling dilemparkan 9 kali dan mendarat pada sisi kepala setiap kali. Apakah kebarangkalian matematik tepat bahawa lemparan ke-10 akan mendarat pada kepala, dengan anggapan syiling itu jujur dan adil?",
     "options": [
-      "Tepat 50 peratus (1 dalam 2)",
+      "Tepat 50 peratus",
       "Kurang daripada 1 peratus",
       "90 peratus",
       "75 peratus"
     ],
-    "correctAnswer": "Tepat 50 peratus (1 dalam 2)",
+    "correctAnswer": "Tepat 50 peratus",
     "explanation": "Kekeliruan Penjudi menyebabkan orang percaya ekor 'terhutang'. Percubaan rawak yang bebas tidak mempunyai ingatan; setiap lemparan tetap 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Seorang detektif menyoal siasat tiga saksi bagi kemalangan lari-lari. Saksi A berkata kereta itu berwarna biru; Saksi B berkata ia berwarna kelabu gelap; Saksi C berkata ia berwarna biru gelap. Perlanggaran berlaku pada pukul 2:00 pagi di bawah lampu jalan kuning bertekanan rendah. Apakah warna sebenar kereta itu?",
     "options": [
-      "Biru (cahaya kuning monokromatik natrium menjadikan biru tulen kelihatan sangat gelap atau kelabu arang)",
+      "Biru",
       "Kuning terang",
       "Putih",
       "Merah terang"
     ],
-    "correctAnswer": "Biru (cahaya kuning monokromatik natrium menjadikan biru tulen kelihatan sangat gelap atau kelabu arang)",
+    "correctAnswer": "Biru",
     "explanation": "Lampu wap natrium bertekanan rendah memancarkan cahaya monokromatik sempit sekitar 589 nm; pigmen biru tidak memantulkan cahaya kuning, kelihatan hampir hitam atau kelabu gelap."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Mengapa burung yang duduk di talian elektrik terbang serentak beberapa saat sebelum gegaran bumi dirasai oleh manusia di tanah?",
     "options": [
-      "Reseptor mekanosensori pada kaki burung (korpusel Herbst) mengesan gelombang P asas berfrekuensi tinggi dengan cepat jauh sebelum gelombang S yang merosakkan tiba",
+      "Reseptor mekanosensori pada kaki burung mengesan gelombang P asas berfrekuensi tinggi dengan cepat jauh sebelum gelombang S yang merosakkan tiba",
       "Burung melihat radiasi elektromagnet dari retakan",
       "Burung menghidu ozon yang dilepaskan oleh tanah yang retak",
       "Burung mendengar infrabunyi dari inti Bumi"
     ],
-    "correctAnswer": "Reseptor mekanosensori pada kaki burung (korpusel Herbst) mengesan gelombang P asas berfrekuensi tinggi dengan cepat jauh sebelum gelombang S yang merosakkan tiba",
+    "correctAnswer": "Reseptor mekanosensori pada kaki burung mengesan gelombang P asas berfrekuensi tinggi dengan cepat jauh sebelum gelombang S yang merosakkan tiba",
     "explanation": "Gelombang P mampatan utama bergerak hampir dua kali lebih cepat daripada gelombang S geseran, mencetuskan tindak balas waspada pada sensor haiwan yang sensitif."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Seorang kurier ditugaskan untuk menghantar bungkusan melintasi padang pasir dalam masa 4 hari. Seseorang hanya boleh membawa bekalan air untuk 3 hari. Berapa bilangan minimum orang yang diperlukan untuk menghantar bungkusan itu dengan selamat dan semua orang kembali hidup-hidup?",
     "options": [
-      "2 orang (pembantu berjalan keluar 1 hari, menyerahkan 1 bekalan hari kepada kurier, menyimpan 1 hari untuk kembali)",
+      "2 orang",
       "3 orang",
       "1 orang",
       "4 orang"
     ],
-    "correctAnswer": "2 orang (pembantu berjalan keluar 1 hari, menyerahkan 1 bekalan hari kepada kurier, menyimpan 1 hari untuk kembali)",
+    "correctAnswer": "2 orang",
     "explanation": "Hari 1: Kedua-duanya meminum air untuk 1 hari. Pembantu menyerahkan 1 bekalan kepada kurier (kurier penuh dengan 3 hari). Pembantu menggunakan baki 1 hari untuk berjalan kembali. Kurier menyeberang baki 3 hari."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Seorang ahli kimia meletakkan sebuah tin kola diet yang belum dibuka dan sebuah tin kola manis biasa yang belum dibuka ke dalam sebuah baldi air. Kola diet itu terapung, manakala kola biasa itu tenggelam ke dasar. Mengapa?",
     "options": [
-      "Cola biasa mengandungi sirap jagung fruktosa tinggi yang pekat (lebih kurang 39 gram gula), meningkatkan ketumpatan keseluruhan tin melebihi air",
+      "Cola biasa mengandungi sirap jagung fruktosa tinggi yang pekat, meningkatkan ketumpatan keseluruhan tin melebihi air",
       "Cola diet mengandungi gas helium",
       "Tin cola biasa menggunakan aluminium yang lebih tebal",
       "Tin diet mengandungi jumlah cecair yang lebih sedikit"
     ],
-    "correctAnswer": "Cola biasa mengandungi sirap jagung fruktosa tinggi yang pekat (lebih kurang 39 gram gula), meningkatkan ketumpatan keseluruhan tin melebihi air",
+    "correctAnswer": "Cola biasa mengandungi sirap jagung fruktosa tinggi yang pekat, meningkatkan ketumpatan keseluruhan tin melebihi air",
     "explanation": "Gula menambah kira-kira 39g jisim padat tanpa meningkatkan isi padu tin, menjadikan ketumpatan pukal cola biasa lebih besar daripada 1.0 g/cm^3."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Seorang pendaki yang sesat di hutan pada hari mendung menentukan arah utara dengan tepat tanpa kompas atau matahari yang kelihatan. Dia memeriksa lumut pada batang pokok dan mendapati ia diedarkan secara rata, tetapi perhatikan pertumbuhan dahan pokok lebih tebal di satu sisi. Sisi yang mana?",
     "options": [
-      "Selatan (di Hemisfera Utara, pokok menerima cahaya matahari langsung lebih banyak dari arah selatan, menggalakkan pertumbuhan daun yang subur)",
+      "Selatan",
       "Utara",
       "Timur",
       "Barat"
     ],
-    "correctAnswer": "Selatan (di Hemisfera Utara, pokok menerima cahaya matahari langsung lebih banyak dari arah selatan, menggalakkan pertumbuhan daun yang subur)",
+    "correctAnswer": "Selatan",
     "explanation": "Heliotropisme fotosintesis mendorong pertumbuhan dahan dan kepadatan daun ke arah trajektori matahari, yang berada di selatan pada latitud sederhana utara."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Mengapa magnet peti sejuk biasa melekat kuat pada pintu peti sejuk berkeluli, tetapi perlahan-lahan tergelincir jika sekeping kadbod tebal diletakkan di antaranya?",
     "options": [
-      "Kekuatan medan magnet menurun dengan drastik dengan jarak (secara songsang dengan kira-kira kuasa tiga atau empat pemisahan)",
+      "Kekuatan medan magnet menurun dengan drastik dengan jarak",
       "Kadbod menurunkan daya magnet magnet",
       "Kadbod menghasilkan penebatan elektromagnetik",
       "Graviti meningkat pada kadbod"
     ],
-    "correctAnswer": "Kekuatan medan magnet menurun dengan drastik dengan jarak (secara songsang dengan kira-kira kuasa tiga atau empat pemisahan)",
+    "correctAnswer": "Kekuatan medan magnet menurun dengan drastik dengan jarak",
     "explanation": "Tarikan magnet dipol jatuh dengan cepat mengikut jarak (F ~ 1/r^4); peningkatan ketebalan jurang udara mengurangkan daya pegang magnet secara drastik."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Mengapakah gitar akustik berbunyi berbeza dengan ketara apabila dipetik berhampiran jambatan berbanding dipetik di atas lubang bunyi?",
     "options": [
-      "Memetik berhampiran jambatan yang kaku membangkitkan mod harmoni frekuensi tinggi (treble), manakala memetik di tengah membangkitkan frekuensi asas yang hangat",
+      "Memetik berhampiran jambatan yang kaku membangkitkan mod harmoni frekuensi tinggi, manakala memetik di tengah membangkitkan frekuensi asas yang hangat",
       "Tali lebih tebal di dekat jambatan",
       "Jari menghangatkan tali pada jambatan",
       "Petikan jambatan menggunakan pengambilan magnet sahaja"
     ],
-    "correctAnswer": "Memetik berhampiran jambatan yang kaku membangkitkan mod harmoni frekuensi tinggi (treble), manakala memetik di tengah membangkitkan frekuensi asas yang hangat",
+    "correctAnswer": "Memetik berhampiran jambatan yang kaku membangkitkan mod harmoni frekuensi tinggi, manakala memetik di tengah membangkitkan frekuensi asas yang hangat",
     "explanation": "Geometri pemindahan rentetan awal menentukan pekali harmonik Fourier; kedekatan sempadan mengutamakan panjang gelombang pendek (timbre cerah, nyaring)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Mengapa jam ayun lama akan mendahului masa dan berjalan laju apabila dibawa ke puncak gunung yang tinggi?",
     "options": [
-      "Sebenarnya, ia berjalan lebih perlahan di ketinggian gunung kerana pecutan graviti g berkurangan dengan jarak dari pusat Bumi (T = 2*pi*sqrt(L/g))",
+      "Sebenarnya, ia berjalan lebih perlahan di ketinggian gunung kerana pecutan graviti g berkurangan dengan jarak dari pusat Bumi)",
       "Ia berjalan laju kerana udara lebih tipis",
       "Udara sejuk di gunung mengecutkan gear",
       "Tekanan atmosfera menarik pendulum"
     ],
-    "correctAnswer": "Sebenarnya, ia berjalan lebih perlahan di ketinggian gunung kerana pecutan graviti g berkurangan dengan jarak dari pusat Bumi (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Sebenarnya, ia berjalan lebih perlahan di ketinggian gunung kerana pecutan graviti g berkurangan dengan jarak dari pusat Bumi)",
     "explanation": "Tarikan graviti g menjadi lemah dengan ketinggian; kerana tempoh T adalah songsang berkadar dengan sqrt(g), tempoh menjadi lebih panjang, melambatkan jam."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Mengapa tsunami lautan bergerak merentasi lautan terbuka yang dalam pada kelajuan menakjubkan seperti pesawat jet (500 mph) dengan ketinggian ombak yang hampir tidak kelihatan?",
     "options": [
-      "Tsunami adalah gelombang air cetek berbanding dengan panjang gelombangnya yang sangat besar (beratus-ratus batu), di mana kelajuan gelombang sama dengan sqrt(g * kedalaman)",
+      "Tsunami adalah gelombang air cetek berbanding dengan panjang gelombangnya yang sangat besar, di mana kelajuan gelombang sama dengan sqrt",
       "Angin laut mendorong mereka pada kelajuan supersonik",
       "Panas gunung berapi bawah air merebus air ke hadapan",
       "Gempa bumi memiringkan lembangan laut"
     ],
-    "correctAnswer": "Tsunami adalah gelombang air cetek berbanding dengan panjang gelombangnya yang sangat besar (beratus-ratus batu), di mana kelajuan gelombang sama dengan sqrt(g * kedalaman)",
+    "correctAnswer": "Tsunami adalah gelombang air cetek berbanding dengan panjang gelombangnya yang sangat besar, di mana kelajuan gelombang sama dengan sqrt",
     "explanation": "Kerana panjang gelombang merentasi sehingga 200 km, kedalaman lautan (4 km) adalah agak cetek. Kelajuan gelombang v = sqrt(9.8 * 4000) ~ 200 m/s (~720 km/j)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Mengapa paip ekzos kereta biasa menitis titisan air cair pada pagi yang sejuk sejurus selepas menghidupkan enjin yang sejuk?",
     "options": [
-      "Pembakaran bahan api hidrokarbon secara semula jadi menghasilkan wap air (H2O) dan karbon dioksida, yang akan memeluwap pada dinding ekzos logam yang sejuk",
+      "Pembakaran bahan api hidrokarbon secara semula jadi menghasilkan wap air dan karbon dioksida, yang akan memeluwap pada dinding ekzos logam yang sejuk",
       "Radiator bocor ke dalam ekzos",
       "Bensin dicampur dengan air paip",
       "Penukar katalitik menghasilkan hujan"
     ],
-    "correctAnswer": "Pembakaran bahan api hidrokarbon secara semula jadi menghasilkan wap air (H2O) dan karbon dioksida, yang akan memeluwap pada dinding ekzos logam yang sejuk",
+    "correctAnswer": "Pembakaran bahan api hidrokarbon secara semula jadi menghasilkan wap air dan karbon dioksida, yang akan memeluwap pada dinding ekzos logam yang sejuk",
     "explanation": "Reaksi pembakaran lengkap: C_n H_2n+2 + O2 -> CO2 + H2O. Apabila paip ekzos sejuk, wap ekzos panas akan mengembun menjadi titisan cecair."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Mengapa penyelam di perairan laut dalam melihat segala-galanya diselimuti warna biru tua dan turquoise, dengan warna merah terang sepenuhnya tiada?",
     "options": [
-      "Molekul air menyerap panjang gelombang cahaya yang panjang (merah, oren, kuning) dalam 10-15 meter kedalaman pertama",
+      "Molekul air menyerap panjang gelombang cahaya yang panjang dalam 10-15 meter kedalaman pertama",
       "Cermin mata selam menapis cahaya merah",
       "Ikan memakan foton cahaya merah",
       "Air laut dalam menghasilkan cahaya biru"
     ],
-    "correctAnswer": "Molekul air menyerap panjang gelombang cahaya yang panjang (merah, oren, kuning) dalam 10-15 meter kedalaman pertama",
+    "correctAnswer": "Molekul air menyerap panjang gelombang cahaya yang panjang dalam 10-15 meter kedalaman pertama",
     "explanation": "Penyerapan berbeza spektrum elektromagnet oleh air cair melemahkan panjang gelombang merah dengan cepat; hanya cahaya biru berenergi tinggi menembusi jauh."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Mengapa ais kering (karbon dioksida pepejal) berubah terus menjadi wap tanpa meninggalkan sebarang takungan cecair di atas meja?",
     "options": [
-      "Tekanan atmosfera di paras laut (1 atm) adalah jauh di bawah tekanan titik tiga karbon dioksida (5.1 atm), menyebabkan penyubliman secara langsung",
+      "Tekanan atmosfera di paras laut adalah jauh di bawah tekanan titik tiga karbon dioksida, menyebabkan penyubliman secara langsung",
       "Ais kering diperbuat daripada udara termampat",
       "Cecair itu menguap dalam nanosaat",
       "Panas bilik memusnahkan karbon cecair"
     ],
-    "correctAnswer": "Tekanan atmosfera di paras laut (1 atm) adalah jauh di bawah tekanan titik tiga karbon dioksida (5.1 atm), menyebabkan penyubliman secara langsung",
+    "correctAnswer": "Tekanan atmosfera di paras laut adalah jauh di bawah tekanan titik tiga karbon dioksida, menyebabkan penyubliman secara langsung",
     "explanation": "Bahan hanya boleh wujud dalam fasa cecair di atas tekanan titik-tiga mereka. Pada tekanan standard, CO2 pepejal mengewap terus menjadi gas pada -78.5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Mengapa seseorang yang menggunakan sepasang gunting biasa boleh memotong kain tebal dengan mudah berhampiran paksi engsel, tetapi menghadapi kesukaran apabila memotong di hujung bilah?",
     "options": [
-      "Jarak yang lebih pendek dari titik paksi memberikan kelebihan mekanikal yang lebih besar dan daya ricih pengapit yang lebih tinggi (Tork = Daya * Jarak)",
+      "Jarak yang lebih pendek dari titik paksi memberikan kelebihan mekanikal yang lebih besar dan daya ricih pengapit yang lebih tinggi",
       "Bilah lebih tajam di dekat engsel",
       "Ujung mempunyai geseran yang lebih tinggi",
       "Kain meregang di hujung"
     ],
-    "correctAnswer": "Jarak yang lebih pendek dari titik paksi memberikan kelebihan mekanikal yang lebih besar dan daya ricih pengapit yang lebih tinggi (Tork = Daya * Jarak)",
+    "correctAnswer": "Jarak yang lebih pendek dari titik paksi memberikan kelebihan mekanikal yang lebih besar dan daya ricih pengapit yang lebih tinggi",
     "explanation": "Gunting bertindak sebagai tuas kelas-1. Lengan beban adalah paling pendek berhampiran fulkrum, menghasilkan nisbah daya pemotongan mekanikal maksimum."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Mengapa kabin pesawat terasa kering dan menyebabkan tekak serta kulit penumpang cepat kering semasa penerbangan jarak jauh antara benua?",
     "options": [
-      "Udara luar yang diambil masuk ke dalam kabin pada ketinggian jelajah (-50°C) hampir tidak mengandungi kelembapan mutlak, yang tetap kering apabila dipanaskan",
+      "Udara luar yang diambil masuk ke dalam kabin pada ketinggian jelajah hampir tidak mengandungi kelembapan mutlak, yang tetap kering apabila dipanaskan",
       "Penyaman udara menyerap kelembapan manusia",
       "Pembakaran bahan api jet mengeringkan udara",
       "Tekanan udara kabin menyebabkan peluh menguap segera"
     ],
-    "correctAnswer": "Udara luar yang diambil masuk ke dalam kabin pada ketinggian jelajah (-50°C) hampir tidak mengandungi kelembapan mutlak, yang tetap kering apabila dipanaskan",
+    "correctAnswer": "Udara luar yang diambil masuk ke dalam kabin pada ketinggian jelajah hampir tidak mengandungi kelembapan mutlak, yang tetap kering apabila dipanaskan",
     "explanation": "Pada ketinggian 35,000 kaki, udara sekitar sangat sejuk dan tidak dapat menahan kelembapan; memanaskannya ke 22°C menurunkan kelembapan relatif kabin di bawah 10-15%, lebih kering daripada kebanyakan padang pasir."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Dail gabungan peti besi bank mempunyai 40 nombor. Berapakah bilangan gabungan yang mungkin untuk kunci 3 nombor standard?",
     "options": [
-      "64,000 gabungan (40 * 40 * 40)",
+      "64,000 gabungan",
       "120 gabungan",
       "400 gabungan",
       "1,600 gabungan"
     ],
-    "correctAnswer": "64,000 gabungan (40 * 40 * 40)",
+    "correctAnswer": "64,000 gabungan",
     "explanation": "Setiap 3 posisi bebas mempunyai 40 kemungkinan: 40^3 = 64,000 gabungan berasingan."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Seorang komander kapal selam menavigasi bawah laut selama tiga bulan tanpa timbul ke permukaan. Bagaimana kapal selam atom menghasilkan oksigen segar yang boleh bernafas untuk kru daripada air laut?",
     "options": [
-      "Elektrolisis air yang telah disahgaram memecahkan molekul H2O kepada gas oksigen yang boleh bernafas dan hidrogen yang dilepaskan (2 H2O -> 2 H2 + O2)",
+      "Elektrolisis air yang telah disahgaram memecahkan molekul H2O kepada gas oksigen yang boleh bernafas dan hidrogen yang dilepaskan",
       "Mereka hanya membawa tangki udara mampat",
       "Alga kimia menyerap CO2",
       "Mereka menapis oksigen yang terlarut dalam ikan"
     ],
-    "correctAnswer": "Elektrolisis air yang telah disahgaram memecahkan molekul H2O kepada gas oksigen yang boleh bernafas dan hidrogen yang dilepaskan (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Elektrolisis air yang telah disahgaram memecahkan molekul H2O kepada gas oksigen yang boleh bernafas dan hidrogen yang dilepaskan",
     "explanation": "Elektrik daripada reaktor nuklear menggerakkan sel elektrolitik, memecahkan molekul air untuk menyediakan bekalan oksigen tulen tanpa had."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Mengapa burung yang bertenggek di atas wayar telefon mengatur jarak mereka secara lebih kurang sama antara satu sama lain?",
     "options": [
-      "Ruang peribadi visual individu (jarak individu) menyeimbangkan naluri berkelompok sosial dengan margin wilayah untuk mengelakkan picit",
+      "Ruang peribadi visual individu menyeimbangkan naluri berkelompok sosial dengan margin wilayah untuk mengelakkan picit",
       "Penolakan elektrik memisahkan bulu mereka",
       "Wayar mempunyai takikan magnet yang sama",
       "Untuk mengimbangi beban fizikal wayar"
     ],
-    "correctAnswer": "Ruang peribadi visual individu (jarak individu) menyeimbangkan naluri berkelompok sosial dengan margin wilayah untuk mengelakkan picit",
+    "correctAnswer": "Ruang peribadi visual individu menyeimbangkan naluri berkelompok sosial dengan margin wilayah untuk mengelakkan picit",
     "explanation": "Jarak individu etologi memastikan setiap burung tetap berada di luar jangkauan picitan jirannya sambil mengekalkan keselamatan kelompok."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Mengapa sungai yang berliku secara semula jadi membentuk lekukan berlingkar (meander) secara semula jadi daripada mengalir lurus di atas dataran rata?",
     "options": [
-      "Air mengalir paling laju di sekitar selekoh luar sungai, menghakis tebing luar sambil mendepositkan sedimen di selekoh dalam yang perlahan (aliran heliks)",
+      "Air mengalir paling laju di sekitar selekoh luar sungai, menghakis tebing luar sambil mendepositkan sedimen di selekoh dalam yang perlahan",
       "Akar pokok mengalihkan laluan sungai",
       "Gempa bumi membengkokkan alur sungai",
       "Sarang ikan menghalang arus lurus"
     ],
-    "correctAnswer": "Air mengalir paling laju di sekitar selekoh luar sungai, menghakis tebing luar sambil mendepositkan sedimen di selekoh dalam yang perlahan (aliran heliks)",
+    "correctAnswer": "Air mengalir paling laju di sekitar selekoh luar sungai, menghakis tebing luar sambil mendepositkan sedimen di selekoh dalam yang perlahan",
     "explanation": "Aliran heliks sekunder menyebabkan pengangkutan merentasi saluran: tebing luar mengalami hakisan sentrifugal (tebing potong), manakala tebing dalam mengumpul sedimen bar titik."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Mengapa kelawar yang bergerak arah dalam gelap pekat tidak pernah bertembung dengan wayar memancing nipis yang digantung merentasi bilik?",
     "options": [
-      "Mereka memancarkan klik ultrasonik frekuensi tinggi (20-100 kHz) dan memproses kelewatan gema Doppler yang kecil menjadi imej akustik 3D beresolusi tinggi",
+      "Mereka memancarkan klik ultrasonik frekuensi tinggi dan memproses kelewatan gema Doppler yang kecil menjadi imej akustik 3D beresolusi tinggi",
       "Kelawar mempunyai mata inframerah penglihatan malam",
       "Wayar memantulkan medan magnet",
       "Kelawar merasai arus udara dengan bulu mereka"
     ],
-    "correctAnswer": "Mereka memancarkan klik ultrasonik frekuensi tinggi (20-100 kHz) dan memproses kelewatan gema Doppler yang kecil menjadi imej akustik 3D beresolusi tinggi",
+    "correctAnswer": "Mereka memancarkan klik ultrasonik frekuensi tinggi dan memproses kelewatan gema Doppler yang kecil menjadi imej akustik 3D beresolusi tinggi",
     "explanation": "Denyar ekolokasi larinks mempunyai panjang gelombang akustik pada skala milimeter, membolehkan korteks pendengaran kelawar membina semula halangan halus."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Dalam balistik forensik, bagaimana penyiasat membuktikan bahawa dua peluru yang ditembak datang dari laras senapang yang sama?",
     "options": [
-      "Tanda alat berstriasi mikroskopik (tanah dan alur) yang tertekan pada jaket peluru yang lembut sepadan dengan ciri individu mikroskopik unik",
+      "Tanda alat berstriasi mikroskopik yang tertekan pada jaket peluru yang lembut sepadan dengan ciri individu mikroskopik unik",
       "Butir peluru mempunyai nombor siri yang sama",
       "Kedua-dua peluru beratnya tepat sifar gram",
       "Formula kimia serbuk peluru adalah unik bagi setiap peluru"
     ],
-    "correctAnswer": "Tanda alat berstriasi mikroskopik (tanah dan alur) yang tertekan pada jaket peluru yang lembut sepadan dengan ciri individu mikroskopik unik",
+    "correctAnswer": "Tanda alat berstriasi mikroskopik yang tertekan pada jaket peluru yang lembut sepadan dengan ciri individu mikroskopik unik",
     "explanation": "Broach rifling meninggalkan kecacatan tanda alatan mikroskopik pada keluli laras; calar unik ini mengukir striasi yang sepadan pada setiap jaket peluru."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Mengapa lubang peluru melalui kepingan tingkap menghasilkan cincin pecah pekeliling di sekitar lubang pada sisi keluar dan bukannya pada sisi masuk?",
     "options": [
-      "Gelombang kejutan impak membengkokkan kaca rapuh ke arah luar di bawah tegangan pada permukaan belakang, menghasilkan serpihan kon yang lebih lebar (pecah kon Hertzian)",
+      "Gelombang kejutan impak membengkokkan kaca rapuh ke arah luar di bawah tegangan pada permukaan belakang, menghasilkan serpihan kon yang lebih lebar",
       "Kaca larut akibat haba peluru",
       "Tekanan udara menarik kaca ke dalam",
       "Peluru hanya berputar mengikut arah jam"
     ],
-    "correctAnswer": "Gelombang kejutan impak membengkokkan kaca rapuh ke arah luar di bawah tegangan pada permukaan belakang, menghasilkan serpihan kon yang lebih lebar (pecah kon Hertzian)",
+    "correctAnswer": "Gelombang kejutan impak membengkokkan kaca rapuh ke arah luar di bawah tegangan pada permukaan belakang, menghasilkan serpihan kon yang lebih lebar",
     "explanation": "Kaca gagal di bawah tegangan dan bukan mampatan. Impak membengkokkan muka belakang di bawah tegangan, menyebarkan retakan kon yang memancar ke luar."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Mengapa enjin diesel beroperasi dengan kecekapan bahan api yang luar biasa tanpa memerlukan sebarang palam pencucuh di dalam bilik pembakarannya?",
     "options": [
-      "Nisbah mampatan tinggi (16:1 hingga 22:1) memanaskan udara silinder melebihi 550°C, menyebabkan bahan api yang disuntik menyala sendiri secara spontan",
+      "Nisbah mampatan tinggi memanaskan udara silinder melebihi 550°C, menyebabkan bahan api yang disuntik menyala sendiri secara spontan",
       "Bahan api diesel mengandungi zarah radioaktif",
       "Piston menghasilkan percikan elektrik berterusan",
       "Enjin diesel tidak mempunyai injap ekzos"
     ],
-    "correctAnswer": "Nisbah mampatan tinggi (16:1 hingga 22:1) memanaskan udara silinder melebihi 550°C, menyebabkan bahan api yang disuntik menyala sendiri secara spontan",
+    "correctAnswer": "Nisbah mampatan tinggi memanaskan udara silinder melebihi 550°C, menyebabkan bahan api yang disuntik menyala sendiri secara spontan",
     "explanation": "Pemampatan udara secara adiabatik meningkatkan suhu melebihi ambang nyalaan sendiri diesel; suntikan bahan api terus memulakan pembakaran secara serta-merta tanpa pencucuhan elektrik."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Mengapa gunung ais laut terapung dengan kira-kira 90 peratus daripada jisim besarannya tenggelam tersembunyi di bawah paras air?",
     "options": [
-      "Ketumpatan ais glasier tulen (0.917 g/cm^3) adalah kira-kira sembilan persepuluh ketumpatan air laut sejuk (1.025 g/cm^3)",
+      "Ketumpatan ais glasier tulen adalah kira-kira sembilan persepuluh ketumpatan air laut sejuk",
       "Aisberg dimagnetkan ke dasar laut",
       "Arus bawah air menarik aisberg ke bawah",
       "Bahagian atas menguap dalam udara sejuk"
     ],
-    "correctAnswer": "Ketumpatan ais glasier tulen (0.917 g/cm^3) adalah kira-kira sembilan persepuluh ketumpatan air laut sejuk (1.025 g/cm^3)",
+    "correctAnswer": "Ketumpatan ais glasier tulen adalah kira-kira sembilan persepuluh ketumpatan air laut sejuk",
     "explanation": "Prinsip Archimedes: pecahan isipadu yang tenggelam bersamaan dengan nisbah ketumpatan ais kepada ketumpatan air laut (0.917 / 1.025 = ~89.5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Mengapa kru kabin pesawat merendahkan cahaya dalaman semasa berlepas atau mendarat pada waktu malam?",
     "options": [
-      "Untuk membolehkan mata penumpang dan kru menyesuaikan diri dengan kegelapan (adaptasi rod rhodopsin) sekiranya berlaku evakuasi kecemasan dalam kegelapan",
+      "Untuk membolehkan mata penumpang dan kru menyesuaikan diri dengan kegelapan sekiranya berlaku evakuasi kecemasan dalam kegelapan",
       "Untuk menjimatkan kuasa bateri pesawat",
       "Untuk membantu penumpang tidur",
       "Untuk mengelakkan pengesanan radar darat"
     ],
-    "correctAnswer": "Untuk membolehkan mata penumpang dan kru menyesuaikan diri dengan kegelapan (adaptasi rod rhodopsin) sekiranya berlaku evakuasi kecemasan dalam kegelapan",
+    "correctAnswer": "Untuk membolehkan mata penumpang dan kru menyesuaikan diri dengan kegelapan sekiranya berlaku evakuasi kecemasan dalam kegelapan",
     "explanation": "Adaptasi gelap mengambil masa sehingga 20-30 minit; merendahkan cahaya kabin memastikan penglihatan malam segera sekiranya lampu gagal semasa pendaratan kecemasan pada waktu malam yang tiba-tiba."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Di sebuah kampung terpencil, tukang gunting rambut mencukur semua lelaki, dan hanya lelaki-lelaki itu sahaja, yang tidak mencukur diri mereka sendiri. Siapa yang mencukur tukang gunting rambut itu?",
     "options": [
-      "Ia adalah paradoks yang secara logiknya mustahil (Paradoks Russell)",
+      "Ia adalah paradoks yang secara logiknya mustahil",
       "Tukang gunting rambut mencukur dirinya sendiri",
       "Datuk bandar mencukurnya",
       "Apprentisnya mencukurnya"
     ],
-    "correctAnswer": "Ia adalah paradoks yang secara logiknya mustahil (Paradoks Russell)",
+    "correctAnswer": "Ia adalah paradoks yang secara logiknya mustahil",
     "explanation": "Jika dia mencukur dirinya sendiri, dia melanggar peraturan dengan mencukur seorang lelaki yang mencukur dirinya sendiri. Jika dia tidak, dia mesti mencukur dirinya sendiri. Premis ini bercanggah dengan sendirinya."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Tali lif putus di tingkat ke-40. Adakah penumpang boleh selamat daripada impak terminal dengan melompat ke atas tepat ketika kabin menghentam tingkat dasar?",
     "options": [
-      "Tidak, kelajuan melompat manusia (2-3 m/s) hampir tidak mengimbangi kelajuan impak ke bawah yang dahsyat (30+ m/s)",
+      "Tidak, kelajuan melompat manusia hampir tidak mengimbangi kelajuan impak ke bawah yang dahsyat",
       "Ya, melompat boleh membatalkan momentum sepenuhnya",
       "Hanya jika lif dilapik dengan busa",
       "Ya, jika mereka melompat secara mendatar"
     ],
-    "correctAnswer": "Tidak, kelajuan melompat manusia (2-3 m/s) hampir tidak mengimbangi kelajuan impak ke bawah yang dahsyat (30+ m/s)",
+    "correctAnswer": "Tidak, kelajuan melompat manusia hampir tidak mengimbangi kelajuan impak ke bawah yang dahsyat",
     "explanation": "Jatuh bebas dari tingkat ke-40 mempercepatkan kabin dan penumpang kepada ~35 m/s. Lompatan ke atas 3 m/s meninggalkan kelajuan impak bersih yang mematikan sebanyak 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Jika anda menyalakan lampu suluh ke hadapan dari bampar depan kapal angkasa yang bergerak pada 99 peratus kelajuan cahaya, pada kelajuan berapakah pancaran cahaya itu bergerak?",
     "options": [
-      "Pada kelajuan cahaya (c) dalam semua rangka rujukan inersia",
+      "Pada kelajuan cahaya dalam semua rangka rujukan inersia",
       "Pada 1.99 kali kelajuan cahaya",
       "Pada 0.99 kali kelajuan cahaya",
       "Pada dua kali kelajuan bunyi"
     ],
-    "correctAnswer": "Pada kelajuan cahaya (c) dalam semua rangka rujukan inersia",
+    "correctAnswer": "Pada kelajuan cahaya dalam semua rangka rujukan inersia",
     "explanation": "Postulat Teori Relativiti Khas Einstein: kelajuan cahaya dalam vakum c (300,000 km/s) adalah tidak berubah dalam semua rangka rujukan inersia."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Mengapa teras reaktor nuklear bersinar dengan cahaya biru yang menakutkan dan tidak biasa di bawah air (radiasi Cherenkov)?",
     "options": [
-      "Partikel beta bercas bergerak melalui air lebih laju daripada halaju fasa cahaya dalam medium itu (c / 1.33)",
+      "Partikel beta bercas bergerak melalui air lebih laju daripada halaju fasa cahaya dalam medium itu",
       "Uranium memancarkan cahaya laser biru",
       "Air menjadi radioaktif dan bersinar",
       "Perisai plumbum memercik di bawah air"
     ],
-    "correctAnswer": "Partikel beta bercas bergerak melalui air lebih laju daripada halaju fasa cahaya dalam medium itu (c / 1.33)",
+    "correctAnswer": "Partikel beta bercas bergerak melalui air lebih laju daripada halaju fasa cahaya dalam medium itu",
     "explanation": "Di dalam air, cahaya bergerak pada 0.75c (~225,000 km/s). Elektron relativistik yang melebihi kelajuan tempatan ini menghasilkan gelombang kejutan optikal yang serupa dengan ledakan bunyi."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Mengapa angkasawan di dalam Stesen Angkasa Antarabangsa terapung dalam keadaan tanpa berat, walaupun graviti Bumi pada ketinggian mereka (400 km) adalah kira-kira 90 peratus daripada graviti permukaan?",
     "options": [
-      "Stesen angkasa dan angkasawan berada dalam jatuhan bebas berterusan ke arah Bumi sambil bergerak ke tepi pada kelajuan orbit (17,500 mph)",
+      "Stesen angkasa dan angkasawan berada dalam jatuhan bebas berterusan ke arah Bumi sambil bergerak ke tepi pada kelajuan orbit",
       "Graviti Bumi berhenti pada 100 km",
       "Pendorong roket sentiasa menolak menentang graviti",
       "Perisai stesen angkasa menghalang graviti"
     ],
-    "correctAnswer": "Stesen angkasa dan angkasawan berada dalam jatuhan bebas berterusan ke arah Bumi sambil bergerak ke tepi pada kelajuan orbit (17,500 mph)",
+    "correctAnswer": "Stesen angkasa dan angkasawan berada dalam jatuhan bebas berterusan ke arah Bumi sambil bergerak ke tepi pada kelajuan orbit",
     "explanation": "Pecutan sentripetal sama dengan pecutan graviti tempatan (v^2 / R = g). Kenderaan angkasa jatuh mengelilingi Bumi secara berterusan, menghasilkan keadaan sifar-G yang nyata."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana udang belalang yang kecil boleh menyerang dengan cukup pantas di dalam air sehingga mampu memecahkan dinding kaca akuarium yang tebal?",
     "options": [
-      "Kelabnya memecut lebih laju daripada peluru senapang (10,000 G), menghasilkan gelembung kavitasi yang keruntuhannya menghasilkan gelombang kejutan akustik yang besar dan suhu 4,000°C",
+      "Kelabnya memecut lebih laju daripada peluru senapang, menghasilkan gelembung kavitasi yang keruntuhannya menghasilkan gelombang kejutan akustik yang besar dan suhu 4,000°C",
       "Ia mempunyai organ kejutan elektrik seperti ikan belut",
       "Ia menembak jarum racun bertekanan",
       "Ia memotong kaca dengan gigi berlian"
     ],
-    "correctAnswer": "Kelabnya memecut lebih laju daripada peluru senapang (10,000 G), menghasilkan gelembung kavitasi yang keruntuhannya menghasilkan gelombang kejutan akustik yang besar dan suhu 4,000°C",
+    "correctAnswer": "Kelabnya memecut lebih laju daripada peluru senapang, menghasilkan gelembung kavitasi yang keruntuhannya menghasilkan gelombang kejutan akustik yang besar dan suhu 4,000°C",
     "explanation": "Kelab dactyl biologi yang dimuatkan dengan spring melepaskan tenaga elastik yang tersimpan dalam mikrodetik; keruntuhan gelembung vakum kavitasi hidrodinamik menghasilkan gelombang kejutan sekunder yang merosakkan."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Mengapakah sudu yang sisi melengkungnya diletakkan di bawah aliran air paip yang lancar akan tertarik dengan kuat ke dalam aliran air itu dan bukannya terdorong pergi?",
     "options": [
-      "Cecair melekat pada permukaan cembung, dan aliran yang terhalau mencipta zon tekanan rendah yang menarik sudu ke dalam (kesan Coandă)",
+      "Cecair melekat pada permukaan cembung, dan aliran yang terhalau mencipta zon tekanan rendah yang menarik sudu ke dalam",
       "Air memagnetkan keluli tahan karat",
       "Tegangan permukaan menolak sudu",
       "Tekanan udara menolak air keluar"
     ],
-    "correctAnswer": "Cecair melekat pada permukaan cembung, dan aliran yang terhalau mencipta zon tekanan rendah yang menarik sudu ke dalam (kesan Coandă)",
+    "correctAnswer": "Cecair melekat pada permukaan cembung, dan aliran yang terhalau mencipta zon tekanan rendah yang menarik sudu ke dalam",
     "explanation": "Kesan Coandă menerangkan lekatan cecair pada permukaan yang melengkung; mengikut Undang-Undang Ketiga Newton, menolak cecair ke luar memberikan daya yang sama ke dalam pada sudu."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Mengapakah bola lengkung pemain besbol berbelok dengan dramatik ke sisi semasa terbang apabila dilempar dengan spin atas atau spin sisi yang tinggi?",
     "options": [
-      "Udara bergerak lebih cepat di atas sisi yang berputar mengikut arah penerbangan, mengurangkan tekanan dan menghasilkan daya aerodinamik lateral (kesan Magnus)",
+      "Udara bergerak lebih cepat di atas sisi yang berputar mengikut arah penerbangan, mengurangkan tekanan dan menghasilkan daya aerodinamik lateral",
       "Jari-jari pemain melincirkan bola",
       "Arus angin mengikuti jahitan",
       "Graviti bumi membengkokkan bola ke sisi"
     ],
-    "correctAnswer": "Udara bergerak lebih cepat di atas sisi yang berputar mengikut arah penerbangan, mengurangkan tekanan dan menghasilkan daya aerodinamik lateral (kesan Magnus)",
+    "correctAnswer": "Udara bergerak lebih cepat di atas sisi yang berputar mengikut arah penerbangan, mengurangkan tekanan dan menghasilkan daya aerodinamik lateral",
     "explanation": "Kesan Magnus: permukaan yang berputar menyeret lapisan sempadan udara nipis, mempercepat aliran udara di satu sisi dan melambatkannya di sisi lain, menghasilkan ketidakseimbangan tekanan lateral bersih."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Mengapa campuran kanji jagung dan air (Oobleck) berkelakuan seperti cecair cair apabila dikacau perlahan-lahan, tetapi menjadi permukaan yang keras seperti batu apabila dipukul dengan penumbuk?",
     "options": [
-      "Tegasan ricih yang tinggi memaksa granul kanji untuk tersangkut secara mekanikal ke dalam rangkaian kristal yang kukuh berpaut antara satu sama lain (cecair dilatant menebal akibat ricih)",
+      "Tegasan ricih yang tinggi memaksa granul kanji untuk tersangkut secara mekanikal ke dalam rangkaian kristal yang kukuh berpaut antara satu sama lain",
       "Air menguap dengan serta-merta di bawah tekanan",
       "Geseran memanaskan kanji menjadi gam",
       "Buih udara mengembang apabila terkena impak"
     ],
-    "correctAnswer": "Tegasan ricih yang tinggi memaksa granul kanji untuk tersangkut secara mekanikal ke dalam rangkaian kristal yang kukuh berpaut antara satu sama lain (cecair dilatant menebal akibat ricih)",
+    "correctAnswer": "Tegasan ricih yang tinggi memaksa granul kanji untuk tersangkut secara mekanikal ke dalam rangkaian kristal yang kukuh berpaut antara satu sama lain",
     "explanation": "Dalam cecair dilatant bukan Newton, kadar regangan yang tinggi memaksa lapisan air pelincir keluar dari antara mikropartikel yang digantung, menyebabkan tersumbatnya partikel secara fizikal."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Mengapa hos sifon plastik fleksibel biasa terus memindahkan cecair melebihi halangan tinggi walaupun di dalam ruang vakum yang disedut?",
     "options": [
-      "Ikatan antara molekul yang padu (kekuatan tegangan cecair) menarik cecair ke atas sepanjang hos seperti rantai bergerak berterusan",
+      "Ikatan antara molekul yang padu menarik cecair ke atas sepanjang hos seperti rantai bergerak berterusan",
       "Tekanan atmosfera menolak cecair ke atas",
       "Graviti menarik takungan ke bawah",
       "Tindakan kapilari sahaja yang menggerakkan sifon"
     ],
-    "correctAnswer": "Ikatan antara molekul yang padu (kekuatan tegangan cecair) menarik cecair ke atas sepanjang hos seperti rantai bergerak berterusan",
+    "correctAnswer": "Ikatan antara molekul yang padu menarik cecair ke atas sepanjang hos seperti rantai bergerak berterusan",
     "explanation": "Walaupun tekanan atmosfera membantu sifon dalam udara, eksperimen membuktikan sifon berfungsi dalam vakum tinggi melalui kohesi cecair dan ketidakseimbangan graviti."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Mengapa menghirup gas sulfur heksafluorida (SF6) yang pekat membuat suara seseorang terdengar sangat dalam, bariton, dan seperti iblis?",
     "options": [
-      "Bunyi bergerak jauh lebih perlahan dalam gas SF6 yang berat (kira-kira 150 m/s), menurunkan formant resonan traktus vokal ke dalam register bass yang dalam",
+      "Bunyi bergerak jauh lebih perlahan dalam gas SF6 yang berat, menurunkan formant resonan traktus vokal ke dalam register bass yang dalam",
       "SF6 melumpuhkan pita suara dalam kedudukan terbuka",
       "SF6 menyejukkan laring hingga beku",
       "SF6 mengandungi enzim peredam audio"
     ],
-    "correctAnswer": "Bunyi bergerak jauh lebih perlahan dalam gas SF6 yang berat (kira-kira 150 m/s), menurunkan formant resonan traktus vokal ke dalam register bass yang dalam",
+    "correctAnswer": "Bunyi bergerak jauh lebih perlahan dalam gas SF6 yang berat, menurunkan formant resonan traktus vokal ke dalam register bass yang dalam",
     "explanation": "SF6 lima kali lebih padat daripada udara; kelajuan bunyi yang lebih rendah memampatkan panjang gelombang akustik, menurunkan frekuensi formant resonan lebih dari satu oktaf."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Apakah keadaan termodinamik unik yang membenarkan air tulen wujud secara serentak dalam keseimbangan fizikal sebagai ais pepejal, air cecair, dan wap air dalam fius yang sama?",
     "options": [
-      "Titik Tiga Air (0.01°C pada 611.65 Pa)",
+      "Titik Tiga Air",
       "Titik Kritikal air",
       "Suhu sifar mutlak",
       "Ambang Leidenfrost"
     ],
-    "correctAnswer": "Titik Tiga Air (0.01°C pada 611.65 Pa)",
+    "correctAnswer": "Titik Tiga Air",
     "explanation": "Menurut peraturan fasa Gibbs, tiga fasa bagi bahan tulen boleh wujud bersama dalam keseimbangan pada tepat sifar darjah kebebasan: 273.16 K dan 0.006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Mengapa menghancurkan gula-gula Lifesaver wintergreen atau kristal gula kering dengan tang dalam gelap gelita menghasilkan kilauan cahaya biru-hijau yang jelas?",
     "options": [
-      "Pemecahan kristal tidak simetri memisahkan cas elektrik yang mengionkan nitrogen dalam udara, mengujakan fluoresens (triboluminescence)",
+      "Pemecahan kristal tidak simetri memisahkan cas elektrik yang mengionkan nitrogen dalam udara, mengujakan fluoresens",
       "Geseran mencetuskan letupan gula mini",
       "Tang memercik akibat induksi statik",
       "Gula berubah menjadi fosfor radioaktif"
     ],
-    "correctAnswer": "Pemecahan kristal tidak simetri memisahkan cas elektrik yang mengionkan nitrogen dalam udara, mengujakan fluoresens (triboluminescence)",
+    "correctAnswer": "Pemecahan kristal tidak simetri memisahkan cas elektrik yang mengionkan nitrogen dalam udara, mengujakan fluoresens",
     "explanation": "Triboluminescence berlaku apabila keretakan mekanikal memotong lapisan kristal tidak simetri, menjana voltan tinggi yang memancut seperti kilat mikro, mengujakan pelepasan nitrogen."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Mengapa Albert Einstein memenangi Hadiah Nobel Fizik 1921 kerana menerangkan Kesan Fotolistrik dan bukannya kerana Teori Relativiti beliau yang terkenal?",
     "options": [
-      "Dia membuktikan bahawa cahaya menyampaikan tenaga dalam paket kuantum diskret (foton), melancarkan mekanik kuantum moden",
+      "Dia membuktikan bahawa cahaya menyampaikan tenaga dalam paket kuantum diskret, melancarkan mekanik kuantum moden",
       "Jawatankuasa Nobel menyangka Relativiti adalah ilusi optik",
       "Kesan Fotoelektrik menghasilkan bom atom",
       "Relativiti telah menang lebih awal"
     ],
-    "correctAnswer": "Dia membuktikan bahawa cahaya menyampaikan tenaga dalam paket kuantum diskret (foton), melancarkan mekanik kuantum moden",
+    "correctAnswer": "Dia membuktikan bahawa cahaya menyampaikan tenaga dalam paket kuantum diskret, melancarkan mekanik kuantum moden",
     "explanation": "Einstein menunjukkan bahawa pelepasan elektron bergantung pada kekerapan foton yang datang (E = hf), bukan intensiti gelombang, yang membuktikan dualiti gelombang-zarah."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Mengapa Prinsip Ketidakpastian Werner Heisenberg menetapkan bahawa anda tidak pernah dapat mengetahui kedua-dua kedudukan tepat dan momentum tepat zarah subatom pada masa yang sama?",
     "options": [
-      "Kedudukan dan momentum adalah pembolehubah konjugat transformasi Fourier yang dikawal oleh operator kuantum yang tidak berselisih (Delta x * Delta p >= h-bar / 2)",
+      "Kedudukan dan momentum adalah pembolehubah konjugat transformasi Fourier yang dikawal oleh operator kuantum yang tidak berselisih",
       "Mikroskop belum dibina cukup tajam",
       "Cahaya dan haba menolak zarah itu menjauh",
       "Zarah subatom memusnahkan alat pengukur"
     ],
-    "correctAnswer": "Kedudukan dan momentum adalah pembolehubah konjugat transformasi Fourier yang dikawal oleh operator kuantum yang tidak berselisih (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Kedudukan dan momentum adalah pembolehubah konjugat transformasi Fourier yang dikawal oleh operator kuantum yang tidak berselisih",
     "explanation": "Prinsip ketidakpastian bukanlah had instrumen pengukuran, tetapi sifat gelombang dalaman bahan: pek gelombang yang terlokalisasi mengandungi spektrum panjang gelombang yang luas."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Mengapa langit malam gelap dan bukan menyala seterang permukaan Matahari, walaupun terdapat trilion bintang ke setiap arah (Paradoks Olbers)?",
     "options": [
-      "Alam semesta mempunyai umur terhad (13.8 bilion tahun) dan sedang mengembang, menyebabkan cahaya menjadi merah dan mengehadkan horizon yang dapat diperhatikan.",
+      "Alam semesta mempunyai umur terhad dan sedang mengembang, menyebabkan cahaya menjadi merah dan mengehadkan horizon yang dapat diperhatikan.",
       "Debu antara bintang menghalang 100 peratus cahaya bintang.",
       "Bintang hanya bersinar pada waktu siang.",
       "Bahan gelap menyerap semua cahaya jauh."
     ],
-    "correctAnswer": "Alam semesta mempunyai umur terhad (13.8 bilion tahun) dan sedang mengembang, menyebabkan cahaya menjadi merah dan mengehadkan horizon yang dapat diperhatikan.",
+    "correctAnswer": "Alam semesta mempunyai umur terhad dan sedang mengembang, menyebabkan cahaya menjadi merah dan mengehadkan horizon yang dapat diperhatikan.",
     "explanation": "Jika alam semesta statik, berumur tanpa batas, dan tidak terbatas, setiap garis pandang akan berakhir pada bintang. Umur terhad dan pergeseran merah kosmologi menyelesaikan paradoks ini."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Mengapa wajah Bulan yang sama sentiasa menghadap ke Bumi, menjadikan sisi jauh sentiasa tersembunyi daripada pemerhati di Bumi?",
     "options": [
-      "Geseran pasang surut graviti telah menyejatkan tenaga putaran sehingga tempoh putaran Bulan selaras dengan tempoh orbitnya (kunci pasang surut)",
+      "Geseran pasang surut graviti telah menyejatkan tenaga putaran sehingga tempoh putaran Bulan selaras dengan tempoh orbitnya",
       "Bahagian jauh terlalu berat untuk dipusing",
       "Kutub magnet Bumi mencucuk Bulan",
       "Bulan tidak berputar pada paksinya sama sekali"
     ],
-    "correctAnswer": "Geseran pasang surut graviti telah menyejatkan tenaga putaran sehingga tempoh putaran Bulan selaras dengan tempoh orbitnya (kunci pasang surut)",
+    "correctAnswer": "Geseran pasang surut graviti telah menyejatkan tenaga putaran sehingga tempoh putaran Bulan selaras dengan tempoh orbitnya",
     "explanation": "Bonggol pasang surut Bumi memberikan tork graviti ke atas Bulan selama berbilion tahun, melambatkan putarannya sehingga tempoh orbitnya sama dengan putaran paksi (resonan 1:1)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Mengapa Aerogel (asap beku)—yang terdiri daripada lebih 99 peratus udara kosong—boleh melindungi kulit manusia daripada api terus penyembur tanpa menjadi panas?",
     "options": [
-      "Rangkaian nanopori silika yang sangat berliku-liku menekan pengaliran haba, manakala diameter pori (20 nm) lebih kecil daripada laluan bebas udara (kesan Knudsen).",
+      "Rangkaian nanopori silika yang sangat berliku-liku menekan pengaliran haba, manakala diameter pori lebih kecil daripada laluan bebas udara.",
       "Aerogel diperbuat daripada ais pepejal.",
       "Penyembur api dipantulkan dari aerogel.",
       "Udara di dalam aerogel berubah menjadi helium cecair."
     ],
-    "correctAnswer": "Rangkaian nanopori silika yang sangat berliku-liku menekan pengaliran haba, manakala diameter pori (20 nm) lebih kecil daripada laluan bebas udara (kesan Knudsen).",
+    "correctAnswer": "Rangkaian nanopori silika yang sangat berliku-liku menekan pengaliran haba, manakala diameter pori lebih kecil daripada laluan bebas udara.",
     "explanation": "Kesan Knudsen: molekul gas dalam pori 20-nm bertumbukan dengan dinding pori dan bukannya antara satu sama lain, sepenuhnya menghalang pemindahan haba gas secara pengekonduksian dan perolakan."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Mengapa One-Time Pad (sifer Vernam) terbukti secara matematik 100 peratus tidak dapat ditembusi walaupun oleh musuh dengan kuasa pengkomputeran yang tidak terhingga?",
     "options": [
-      "Apabila menggunakan kunci yang benar-benar rawak sepanjang teks asli digunakan sekali sahaja, teks tegar mendedahkan sifar maklumat Shannon (keselamatan sempurna)",
+      "Apabila menggunakan kunci yang benar-benar rawak sepanjang teks asli digunakan sekali sahaja, teks tegar mendedahkan sifar maklumat Shannon",
       "Kunci itu ditulis dengan dakwat kuantum",
       "Kod itu memusnahkan komputer",
       "Ia menggunakan nombor perdana yang lebih besar daripada alam semesta"
     ],
-    "correctAnswer": "Apabila menggunakan kunci yang benar-benar rawak sepanjang teks asli digunakan sekali sahaja, teks tegar mendedahkan sifar maklumat Shannon (keselamatan sempurna)",
+    "correctAnswer": "Apabila menggunakan kunci yang benar-benar rawak sepanjang teks asli digunakan sekali sahaja, teks tegar mendedahkan sifar maklumat Shannon",
     "explanation": "Claude Shannon membuktikan kerahsiaan teori maklumat: H(M | C) = H(M). Kerana mana-mana teks asal dengan panjang yang sama adalah sama kemungkinan, pemecahan secara paksa menghasilkan semua teks yang mungkin."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "Dalam teori kebarangkalian, mengapa anda hanya memerlukan 23 orang dalam satu bilik untuk mempunyai kebarangkalian lebih daripada 50 peratus bahawa dua orang berkongsi tarikh lahir yang sama (Paradoks Hari Lahir)?",
     "options": [
-      "Anda membandingkan pasangan orang (253 pasangan berbeza) daripada membandingkan individu dengan satu tarikh sahaja",
+      "Anda membandingkan pasangan orang daripada membandingkan individu dengan satu tarikh sahaja",
       "Tahun lompat mempunyai 366 hari",
       "Kebanyakan orang dilahirkan pada musim panas",
       "Orang terlupa tarikh lahir sebenar mereka"
     ],
-    "correctAnswer": "Anda membandingkan pasangan orang (253 pasangan berbeza) daripada membandingkan individu dengan satu tarikh sahaja",
+    "correctAnswer": "Anda membandingkan pasangan orang daripada membandingkan individu dengan satu tarikh sahaja",
     "explanation": "Dengan 23 individu, bilangan kombinasi pasangan berbeza ialah 23*22/2 = 253. Kebarangkalian komplementer tiada padanan jatuh di bawah 0.5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Dalam Masalah Puteri Tidur, Puteri Tidur ditidurkan dan dibangunkan pada hari Isnin (dan juga hari Selasa jika duit syiling mendarat Tails, dengan ingatannya dihapuskan). Apabila dibangunkan, apakah kepercayaan subyektifnya bahawa duit syiling mendarat Heads?",
     "options": [
-      "'Mereka yang Separuh' berpendapat kebarangkalian awal kekal 1/2, manakala 'Mereka yang Sepertiga' berpendapat dia berada dalam 1 daripada 3 kejadian bangun yang sama-sama mungkin (1/3).",
+      "'Mereka yang Separuh' berpendapat kebarangkalian awal kekal 1/2, manakala 'Mereka yang Sepertiga' berpendapat dia berada dalam 1 daripada 3 kejadian bangun yang sama-sama mungkin.",
       "Dia mengira tepat 3/4.",
       "Kepercayaannya menurun kepada sifar.",
       "Duit syiling dilarang."
     ],
-    "correctAnswer": "'Mereka yang Separuh' berpendapat kebarangkalian awal kekal 1/2, manakala 'Mereka yang Sepertiga' berpendapat dia berada dalam 1 daripada 3 kejadian bangun yang sama-sama mungkin (1/3).",
+    "correctAnswer": "'Mereka yang Separuh' berpendapat kebarangkalian awal kekal 1/2, manakala 'Mereka yang Sepertiga' berpendapat dia berada dalam 1 daripada 3 kejadian bangun yang sama-sama mungkin.",
     "explanation": "Mereka yang Sepertiga menunjukkan terdapat tiga senario bangun yang tidak dapat dibezakan (Isnin/Heads, Isnin/Tails, Selasa/Tails), menjadikan Heads 1/3. Mereka yang Separuh berpendapat tiada bukti relevan baharu diperoleh."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Dalam Paradoks Gantung yang Tidak Dijangka, seorang hakim menjatuhkan hukuman gantung ke atas seorang banduan pada waktu tengah hari pada hari bekerja, tetapi berjanji bahawa hari itu akan menjadi kejutan sepenuhnya. Mengapa kaedah induksi ke belakang gagal menyelamatkan banduan?",
     "options": [
-      "Sebuah kejutan adalah keadaan epistemologi; deduksi logik banduan bahawa ia tidak boleh berlaku menyebabkan hari Jumaat (atau mana-mana hari) menjadi kejutan sebenar",
+      "Sebuah kejutan adalah keadaan epistemologi; deduksi logik banduan bahawa ia tidak boleh berlaku menyebabkan hari Jumaat menjadi kejutan sebenar",
       "Hakim membatalkan hukuman gantung",
       "Penjara hanya mempunyai 3 hari",
       "Banduan tidak dapat berfikir dengan jelas"
     ],
-    "correctAnswer": "Sebuah kejutan adalah keadaan epistemologi; deduksi logik banduan bahawa ia tidak boleh berlaku menyebabkan hari Jumaat (atau mana-mana hari) menjadi kejutan sebenar",
+    "correctAnswer": "Sebuah kejutan adalah keadaan epistemologi; deduksi logik banduan bahawa ia tidak boleh berlaku menyebabkan hari Jumaat menjadi kejutan sebenar",
     "explanation": "Banduan meneka ia tidak boleh berlaku pada hari Jumaat, kemudian Khamis, dan seterusnya, sehingga membuat kesimpulan ia mustahil. Apabila digantung pada hari Rabu, dia benar-benar terkejut, mengesahkan keputusan hakim."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Dalam Tugas Pemilihan Wason, mengapa lebih 80 peratus orang gagal menguji peraturan 'Jika sebuah kad menunjukkan huruf vokal di satu sisi, ia mesti menunjukkan nombor genap di sisi yang lain' dengan kad yang menunjukkan [A, K, 4, 7]?",
     "options": [
-      "Bias pengesahan: orang membalik kad '4' untuk mengesahkan peraturan itu daripada membalik '7' untuk cuba membuktikan ia salah (modus tollens)",
+      "Bias pengesahan: orang membalik kad '4' untuk mengesahkan peraturan itu daripada membalik '7' untuk cuba membuktikan ia salah",
       "Orang keliru antara huruf dan nombor",
       "Kad mempunyai belakang kosong",
       "Nombor genap adalah bertuah"
     ],
-    "correctAnswer": "Bias pengesahan: orang membalik kad '4' untuk mengesahkan peraturan itu daripada membalik '7' untuk cuba membuktikan ia salah (modus tollens)",
+    "correctAnswer": "Bias pengesahan: orang membalik kad '4' untuk mengesahkan peraturan itu daripada membalik '7' untuk cuba membuktikan ia salah",
     "explanation": "Peraturan ialah P -> Q. Untuk mengujinya, seseorang mesti memeriksa P (kad 'A') dan bukan-Q (kad '7'). Membalik '4' (Q) adalah pengesahan akibat dan tidak boleh membuktikan peraturan itu salah."
   },
   {
@@ -9899,7 +9899,7 @@
     "options": [
       "Otak berpegang kepada nilai awal dan membuat penyesuaian yang tidak mencukupi sepanjang kontinum subjektif",
       "Nombor yang tinggi menyebabkan rasa mengantuk",
-      "Pengangkatan (anchor) memadamkan memori matematik",
+      "Pengangkatan memadamkan memori matematik",
       "Hakim tidak suka pengiraan"
     ],
     "correctAnswer": "Otak berpegang kepada nilai awal dan membuat penyesuaian yang tidak mencukupi sepanjang kontinum subjektif",
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Mengapa pesakit dengan Buta Kortikal (Blindsight) boleh dengan tepat menunjuk kepada cahaya yang bergerak di sekeliling bilik sementara bersumpah bahawa mereka melihat kegelapan mutlak?",
     "options": [
-      "Laluan visual subkortikal (kolikulus superior) memproses lokasi spatial secara bebas daripada korteks visual primer sedar (V1)",
+      "Laluan visual subkortikal memproses lokasi spatial secara bebas daripada korteks visual primer sedar",
       "Cahaya bergerak melalui kulit dahi",
       "Pesakit mendengar foton berdengung",
       "Memori mencipta semula cahaya"
     ],
-    "correctAnswer": "Laluan visual subkortikal (kolikulus superior) memproses lokasi spatial secara bebas daripada korteks visual primer sedar (V1)",
+    "correctAnswer": "Laluan visual subkortikal memproses lokasi spatial secara bebas daripada korteks visual primer sedar",
     "explanation": "Lesi pada V1 mematikan kesedaran visual sedar, tetapi laluan retinotektal kuno memintas V1 secara langsung ke otak tengah, membolehkan navigasi motor tidak sedar."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "Dalam Eksperimen Pilihan Tertunda John Archibald Wheeler, bagaimana memilih cara mengukur foton pada masa kini kelihatan mempengaruhi sejarah laluannya berjuta-juta tahun yang lalu?",
     "options": [
-      "Foton tidak memperoleh sejarah masa lalu yang pasti (laluan gelombang atau zarah) sehingga konfigurasi pengukuran makroskopik terakhir dipilih.",
+      "Foton tidak memperoleh sejarah masa lalu yang pasti sehingga konfigurasi pengukuran makroskopik terakhir dipilih.",
       "Foton bergerak ke belakang melalui masa secara fizikal.",
       "Pendektor masa depan memancarkan gelombang tachyon.",
       "Lensa menyimpan foton dalam rongga kristal."
     ],
-    "correctAnswer": "Foton tidak memperoleh sejarah masa lalu yang pasti (laluan gelombang atau zarah) sehingga konfigurasi pengukuran makroskopik terakhir dipilih.",
+    "correctAnswer": "Foton tidak memperoleh sejarah masa lalu yang pasti sehingga konfigurasi pengukuran makroskopik terakhir dipilih.",
     "explanation": "Wheeler menunjukkan bahawa foton dari quasar yang jauh yang dibengkokkan oleh lens graviti tetap berada dalam superposisi laluan sehingga ahli astronomi memilih sama ada untuk memasukkan pemisah sinar hari ini."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Mengapa rintangan Hall dalam Kesan Hall Kuantum difokuskan dengan ketepatan matematik yang ekstrem ke dalam plat sebenar h / (n * e^2)?",
     "options": [
-      "Invarian topologi (nombor Chern) melindungi saluran pengaliran tepi chiral daripada semua kekotoran dan ketidaksempurnaan geometri",
+      "Invarian topologi melindungi saluran pengaliran tepi chiral daripada semua kekotoran dan ketidaksempurnaan geometri",
       "Makmal menentukur instrumen kepada pemalar tetap",
       "Voltmeter membulatkan nombor secara automatik",
       "Nitrogen cecair membekukan kecacatan tembaga"
     ],
-    "correctAnswer": "Invarian topologi (nombor Chern) melindungi saluran pengaliran tepi chiral daripada semua kekotoran dan ketidaksempurnaan geometri",
+    "correctAnswer": "Invarian topologi melindungi saluran pengaliran tepi chiral daripada semua kekotoran dan ketidaksempurnaan geometri",
     "explanation": "Thouless, Kohmoto, Nightingale, dan den Nijs (TKNN) menunjukkan pengaliran Hall berkadar terus dengan nombor Chern pertama, suatu integer topologi yang kebal terhadap deformasi berterusan dan kekacauan."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Dalam Masalah Ketidakseimbangan Baryon, mengapa alam semesta kita hampir sepenuhnya terdiri daripada jirim dan bukan bahagian sama rata jirim dan anti-jirim?",
     "options": [
-      "Keadaan Sakharov: pelanggaran CP, pelanggaran bilangan baryon, dan perpisahan dari kesetimbangan terma memihak kepada lebihan kecil jirim (1 dalam satu bilion)",
+      "Keadaan Sakharov: pelanggaran CP, pelanggaran bilangan baryon, dan perpisahan dari kesetimbangan terma memihak kepada lebihan kecil jirim",
       "Anti-jirim mempunyai jisim graviti negatif dan terpesong",
       "Anti-jirim menguap melalui lubang hitam",
       "Anti-jirim tidak pernah wujud"
     ],
-    "correctAnswer": "Keadaan Sakharov: pelanggaran CP, pelanggaran bilangan baryon, dan perpisahan dari kesetimbangan terma memihak kepada lebihan kecil jirim (1 dalam satu bilion)",
+    "correctAnswer": "Keadaan Sakharov: pelanggaran CP, pelanggaran bilangan baryon, dan perpisahan dari kesetimbangan terma memihak kepada lebihan kecil jirim",
     "explanation": "Semasa baryogenesis awal, untuk setiap 1,000,000,000 zarah anti-jirim yang dimusnahkan dengan jirim, 1,000,000,001 zarah jirim terbentuk, meninggalkan jirim baki yang membentuk galaksi kita."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Mengapa pancaran relativistik menyebabkan jet astrophysical yang menunjuk terus ke arah Bumi kelihatan sehingga 1,000 kali lebih terang daripada jet yang sama yang menunjuk ke arah sebaliknya?",
     "options": [
-      "Transformasi Lorentz menumpukan pancaran foton ke dalam kon yang ketat menghadap ke hadapan dan menggeser biru frekuensinya (peningkatan Doppler)",
+      "Transformasi Lorentz menumpukan pancaran foton ke dalam kon yang ketat menghadap ke hadapan dan menggeser biru frekuensinya",
       "Jet yang menghampiri membakar hidrogen bersih",
       "Jet lawan memasuki nebula gelap",
       "Graviti membesarkan kon yang menghampiri"
     ],
-    "correctAnswer": "Transformasi Lorentz menumpukan pancaran foton ke dalam kon yang ketat menghadap ke hadapan dan menggeser biru frekuensinya (peningkatan Doppler)",
+    "correctAnswer": "Transformasi Lorentz menumpukan pancaran foton ke dalam kon yang ketat menghadap ke hadapan dan menggeser biru frekuensinya",
     "explanation": "Disebabkan oleh penyimpangan relativistik dan pergeseran Doppler, ketumpatan fluks yang diperhatikan berskala sebagai S_obs = S_0 * delta^(3 + alpha), meningkatkan pancaran ke arah pemerhati sambil meredupkan jet yang menjauh."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana air suling ultra-murni boleh kekal dalam bentuk cecair pada -10°C atau -15°C tanpa membeku (Supercooling)?",
     "options": [
-      "Air memerlukan biji nukleasi mikroskopik (habuk atau teras ais) untuk mencetuskan peralihan fasa kisi kristal.",
+      "Air memerlukan biji nukleasi mikroskopik untuk mencetuskan peralihan fasa kisi kristal.",
       "Air suling kekurangan atom hidrogen.",
       "Kedinginan melampau menukar air menjadi air berat.",
       "Air tulen mempunyai titik beku sifar."
     ],
-    "correctAnswer": "Air memerlukan biji nukleasi mikroskopik (habuk atau teras ais) untuk mencetuskan peralihan fasa kisi kristal.",
+    "correctAnswer": "Air memerlukan biji nukleasi mikroskopik untuk mencetuskan peralihan fasa kisi kristal.",
     "explanation": "Pembekuan adalah peralihan fasa pesanan pertama yang memerlukan radius nukleasi kritikal untuk mengatasi penalti tenaga permukaan. Tanpa kekotoran, nukleasi homogen hanya berlaku di bawah -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana termokopel menghasilkan voltan elektrik apabila dua wayar logam yang berbeza disambungkan bersama dengan persambungan mereka diletakkan pada suhu yang berbeza (Kesan Seebeck)?",
     "options": [
-      "Penghantar cas (elektron atau lubang) menyebar dari persambungan panas ke arah persambungan sejuk, mewujudkan perbezaan potensi termoelektrik.",
+      "Penghantar cas menyebar dari persambungan panas ke arah persambungan sejuk, mewujudkan perbezaan potensi termoelektrik.",
       "Haba mencairkan tembaga menjadi asid bateri.",
       "Logam sejuk menghasilkan geseran statik.",
       "Pengembangan terma memampatkan elektron."
     ],
-    "correctAnswer": "Penghantar cas (elektron atau lubang) menyebar dari persambungan panas ke arah persambungan sejuk, mewujudkan perbezaan potensi termoelektrik.",
+    "correctAnswer": "Penghantar cas menyebar dari persambungan panas ke arah persambungan sejuk, mewujudkan perbezaan potensi termoelektrik.",
     "explanation": "Thomas Johann Seebeck menemui bahawa kecerunan suhu nabla T mendorong penyebaran pembawa terma, menghasilkan medan elektrik E = -S * nabla T, di mana S ialah pekali Seebeck bahan tersebut."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Mengapa suatu superkonduktor suhu tinggi yang diletakkan di atas magnet kekal tidak hanya menolaknya, tetapi kekal terkunci dengan stabil di udara pada sebarang orientasi (Pinning Fluks)?",
     "options": [
-      "Garis medan magnet menembusi saluran kecacatan mikroskopik (pusaran) dalam superkonduktor Jenis-II, menahan garis fluks magnet di tempatnya",
+      "Garis medan magnet menembusi saluran kecacatan mikroskopik dalam superkonduktor Jenis-II, menahan garis fluks magnet di tempatnya",
       "Cas elektrik statik melekatkan magnet",
       "Nitrogen sejuk menghasilkan cawan sedutan",
       "Graviti dibatalkan oleh vakum"
     ],
-    "correctAnswer": "Garis medan magnet menembusi saluran kecacatan mikroskopik (pusaran) dalam superkonduktor Jenis-II, menahan garis fluks magnet di tempatnya",
+    "correctAnswer": "Garis medan magnet menembusi saluran kecacatan mikroskopik dalam superkonduktor Jenis-II, menahan garis fluks magnet di tempatnya",
     "explanation": "Dalam superkonduktor Jenis-II antara H_c1 dan H_c2, fluks magnet menembusi sebagai vorteks Abrikosov yang terkuantisasi. Kekotoran bahan menahan teras vorteks ini, mengunci pemisahan ruang secara tegar."
   },
   {
@@ -11236,12 +11236,12 @@
     "difficulty": "tricky",
     "question": "Mengapa menekan atau memampatkan kristal kuarza biasa secara mekanikal menghasilkan cas elektrik voltan tinggi yang boleh diukur di seluruh permukaannya (Kesan Piezoelektrik)?",
     "options": [
-      "Deformasi mekanikal mengalihkan ion silikon positif dan ion oksigen negatif dalam kristal yang tidak berpusat (non-centrosymmetric), menghasilkan momen dipol elektrik bersih.",
+      "Deformasi mekanikal mengalihkan ion silikon positif dan ion oksigen negatif dalam kristal yang tidak berpusat, menghasilkan momen dipol elektrik bersih.",
       "Geseran dengan udara mengecas batu.",
       "Kuarza menyimpan elektrik statik solar.",
       "Memampatkan kuarza memecahkan elektron bebas."
     ],
-    "correctAnswer": "Deformasi mekanikal mengalihkan ion silikon positif dan ion oksigen negatif dalam kristal yang tidak berpusat (non-centrosymmetric), menghasilkan momen dipol elektrik bersih.",
+    "correctAnswer": "Deformasi mekanikal mengalihkan ion silikon positif dan ion oksigen negatif dalam kristal yang tidak berpusat, menghasilkan momen dipol elektrik bersih.",
     "explanation": "Kristal yang kekurangan simetri inversi (seperti alfa-kuarza) membangunkan polarisasi elektrik makroskopik P_i = d_ijk * sigma_jk apabila dikenakan tekanan mekanikal, yang menginduksi cas permukaan."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Mengapa setitis air membentuk mutiara hampir bulat sempurna pada daun teratai dan menggelongsor sambil membawa semua zarah kotoran bersamanya (Kesan Teratai)?",
     "options": [
-      "Papila epidermis mikroskopik yang disalut dengan lilin hidrofobik menangkap kantung udara di bawah titisan (keadaan pembasahan Cassie-Baxter)",
+      "Papila epidermis mikroskopik yang disalut dengan lilin hidrofobik menangkap kantung udara di bawah titisan",
       "Daun teratai mengeluarkan cecair Teflon",
       "Daun bergetar pada frekuensi ultrasonik",
       "Air bertindak balas secara kimia dengan protein daun"
     ],
-    "correctAnswer": "Papila epidermis mikroskopik yang disalut dengan lilin hidrofobik menangkap kantung udara di bawah titisan (keadaan pembasahan Cassie-Baxter)",
+    "correctAnswer": "Papila epidermis mikroskopik yang disalut dengan lilin hidrofobik menangkap kantung udara di bawah titisan",
     "explanation": "Permukaan bertekstur mikro dan nano yang berhierarki menjebak lapisan udara di bawah cecair (keadaan Cassie-Baxter). Sudut sentuhan melebihi 160 darjah, membolehkan titisan yang bergolek mengumpul habuk melalui lekatan permukaan."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Mengapa bunga yang diletakkan di atas kepingan aerogel silika setebal 2 milimeter boleh kekal tidak terbakar dan segar, walaupun ada obor berapi 1,000°C di bawahnya?",
     "options": [
-      "Rangka silika nanopori aerogel terdiri daripada 99.8 peratus udara, memerangkap gas dalam liang-liang yang lebih kecil daripada jejari bebas purata molekul udara (Kesan Knudsen)",
+      "Rangka silika nanopori aerogel terdiri daripada 99.8 peratus udara, memerangkap gas dalam liang-liang yang lebih kecil daripada jejari bebas purata molekul udara",
       "Aerogel memantulkan haba seperti cermin perak",
       "Gel menyerap foton terma melalui fotosintesis",
       "Haba obor berapi ditukar kepada elektrik"
     ],
-    "correctAnswer": "Rangka silika nanopori aerogel terdiri daripada 99.8 peratus udara, memerangkap gas dalam liang-liang yang lebih kecil daripada jejari bebas purata molekul udara (Kesan Knudsen)",
+    "correctAnswer": "Rangka silika nanopori aerogel terdiri daripada 99.8 peratus udara, memerangkap gas dalam liang-liang yang lebih kecil daripada jejari bebas purata molekul udara",
     "explanation": "Dengan saiz liang (~20 nm) yang lebih kecil daripada jejarian bebas purata molekul udara (~70 nm), molekul gas tidak boleh bertembung untuk memindahkan tenaga kinetik. Digabungkan dengan rangka silika yang berliku, konduktiviti terma adalah ~0.015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana metamaterial optik buatan boleh membengkokkan cahaya ke arah yang sepenuhnya 'salah', membolehkan jubah gaib teoritikal?",
     "options": [
-      "Mereka memiliki serentak keizinan elektrik negatif (epsilon) dan kebolehtelapan magnet negatif (mu), menghasilkan indeks bias negatif",
+      "Mereka memiliki serentak keizinan elektrik negatif dan kebolehtelapan magnet negatif, menghasilkan indeks bias negatif",
       "Mereka menggunakan ribuan mikro-cermin yang memantulkan laser",
       "Mereka menyerap cahaya dan memancarkan semula gelombang radio",
       "Mereka memanaskan udara untuk mencipta fatamorgana"
     ],
-    "correctAnswer": "Mereka memiliki serentak keizinan elektrik negatif (epsilon) dan kebolehtelapan magnet negatif (mu), menghasilkan indeks bias negatif",
+    "correctAnswer": "Mereka memiliki serentak keizinan elektrik negatif dan kebolehtelapan magnet negatif, menghasilkan indeks bias negatif",
     "explanation": "Victor Veselago meramalkan bahawa bahan indeks negatif (NIM) membalikkan undang-undang Snell: cahaya membengkok ke sisi yang sama dengan normal apabila dibias. Resonator cincin-pemisah berskala bawah gelombang membimbing hadapan gelombang dengan lancar di sekitar objek."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Mengapakah apabila pancaran cahaya terpolarisasi linear melewati kaca yang diletakkan dalam medan magnet yang kuat ia memutar satah polarisasi (Kesan Faraday)?",
     "options": [
-      "Medan magnet membahagikan tahap tenaga atom (kesan Zeeman), menyebabkan cahaya berpolarisasi bulatan kiri dan kanan bergerak pada halaju fasa yang berbeza",
+      "Medan magnet membahagikan tahap tenaga atom, menyebabkan cahaya berpolarisasi bulatan kiri dan kanan bergerak pada halaju fasa yang berbeza",
       "Medan magnet secara fizikal membengkokkan kaca",
       "Cahaya menjadi konduktif secara elektrik",
       "Foton bertembung dengan ion magnet"
     ],
-    "correctAnswer": "Medan magnet membahagikan tahap tenaga atom (kesan Zeeman), menyebabkan cahaya berpolarisasi bulatan kiri dan kanan bergerak pada halaju fasa yang berbeza",
+    "correctAnswer": "Medan magnet membahagikan tahap tenaga atom, menyebabkan cahaya berpolarisasi bulatan kiri dan kanan bergerak pada halaju fasa yang berbeza",
     "explanation": "Michael Faraday menemui magneto-optik: medan magnet longitudinal B menyebabkan birefringensi bulatan. Sudut pusingan ialah theta = V * B * L, di mana V ialah pemalar Verdet."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Mengapa mikroskop dengan optik kaca biasa mencapai had resolusi asas yang tidak dapat diatasi kira-kira 200 nanometer (Had Difraksi Abbe)?",
     "options": [
-      "Difraksi: gelombang cahaya yang melalui apertur terhad merebak, membentuk cakera Airy yang kabur apabila lebih dekat daripada lambda / (2 * NA)",
+      "Difraksi: gelombang cahaya yang melalui apertur terhad merebak, membentuk cakera Airy yang kabur apabila lebih dekat daripada lambda /",
       "Lensa kaca cair di bawah lampu mikroskop",
       "Gelangsar mikroskop bergetar daripada bunyi bilik",
       "Retina manusia kekurangan rod yang mencukupi"
     ],
-    "correctAnswer": "Difraksi: gelombang cahaya yang melalui apertur terhad merebak, membentuk cakera Airy yang kabur apabila lebih dekat daripada lambda / (2 * NA)",
+    "correctAnswer": "Difraksi: gelombang cahaya yang melalui apertur terhad merebak, membentuk cakera Airy yang kabur apabila lebih dekat daripada lambda /",
     "explanation": "Ernst Abbe membuktikan bahawa difraksi gelombang mengenakan jarak boleh huraikan minimum d = lambda / (2 * n * sin alpha). Ciri-ciri yang lebih kecil daripada separuh panjang gelombang cahaya yang kelihatan tidak dapat dihuraikan menggunakan optik medan jauh."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Mengapa jam atom dalam satelit GPS boleh terpesong kira-kira 38 mikrodetik setiap hari berbanding jam di permukaan Bumi jika tidak dibetulkan?",
     "options": [
-      "Relativiti Khusus memperlahankan jam satelit sebanyak 7 mikrodetik (kelajuan), manakala Relativiti Am mempercepatkannya sebanyak 45 mikrodetik (graviti lemah)",
+      "Relativiti Khusus memperlahankan jam satelit sebanyak 7 mikrodetik, manakala Relativiti Am mempercepatkannya sebanyak 45 mikrodetik",
       "Angin suria menolak litar satelit",
       "Satelit kehabisan bateri elektrik",
       "Sinar kosmik mengacau kiraan sesium"
     ],
-    "correctAnswer": "Relativiti Khusus memperlahankan jam satelit sebanyak 7 mikrodetik (kelajuan), manakala Relativiti Am mempercepatkannya sebanyak 45 mikrodetik (graviti lemah)",
+    "correctAnswer": "Relativiti Khusus memperlahankan jam satelit sebanyak 7 mikrodetik, manakala Relativiti Am mempercepatkannya sebanyak 45 mikrodetik",
     "explanation": "Pelewatan masa kinematik memperlahankan jam yang bergerak: -7 mikro saat/hari. Peralihan biru graviti mempercepatkan jam di altitud tinggi: +45 mikro saat/hari. Peningkatan bersih ialah +38 mikro saat/hari, menyebabkan kesilapan navigasi sejauh 11 km setiap hari jika diabaikan."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana 'konkrit penyembuhan sendiri' boleh menutup retakan dalaman sendiri secara automatik apabila air hujan meresap ke dalam rekahan bangunan?",
     "options": [
-      "Spora bakteria yang tidak aktif (Bacillus pseudofirmus) menggunakan nutrien dan oksigen untuk mengendapkan batu kapur kalsium karbonat pepejal",
+      "Spora bakteria yang tidak aktif menggunakan nutrien dan oksigen untuk mengendapkan batu kapur kalsium karbonat pepejal",
       "Konkrit mengandungi gam hidro-likroskopik mikroskopik",
       "Batang keluli mencair untuk menyambung retakan",
       "Air hujan mengembang simen konkrit"
     ],
-    "correctAnswer": "Spora bakteria yang tidak aktif (Bacillus pseudofirmus) menggunakan nutrien dan oksigen untuk mengendapkan batu kapur kalsium karbonat pepejal",
+    "correctAnswer": "Spora bakteria yang tidak aktif menggunakan nutrien dan oksigen untuk mengendapkan batu kapur kalsium karbonat pepejal",
     "explanation": "Henk Jonkers mencampurkan spora bakteria yang tahan alkali dan kalsium laktat ke dalam konkrit. Air yang masuk membangkitkan bakteria, mengendapkan batu kapur (CaCO3) yang menutup rekahan sehingga 0.8 mm lebar."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Mengapa Sudut Brewster digunakan dalam laser gas berkuasa tinggi untuk mencapai 100 peratus pemindahan cahaya melalui tingkap tiub tanpa kehilangan pantulan?",
     "options": [
-      "Cahaya yang dipolarkan selari dengan satah kejadian (dipolarkan p) mempunyai refleksi sifar pada sudut Brewster, menghantar 100 peratus ke dalam medium",
+      "Cahaya yang dipolarkan selari dengan satah kejadian mempunyai refleksi sifar pada sudut Brewster, menghantar 100 peratus ke dalam medium",
       "Kaca laser disaluti dengan berlian yang tidak kelihatan",
       "Pada sudut Brewster, cahaya mempercepat sehingga tak terhingga",
       "Cermin menyerap sinar yang dibias"
     ],
-    "correctAnswer": "Cahaya yang dipolarkan selari dengan satah kejadian (dipolarkan p) mempunyai refleksi sifar pada sudut Brewster, menghantar 100 peratus ke dalam medium",
+    "correctAnswer": "Cahaya yang dipolarkan selari dengan satah kejadian mempunyai refleksi sifar pada sudut Brewster, menghantar 100 peratus ke dalam medium",
     "explanation": "Pada theta_B = arctan(n2/n1), sinar pantulan dan sinar pembiasan adalah selari tegak (90 darjah). Dipo elektrik yang berayun pada permukaan tidak dapat memancar sepanjang paksi ayunannya, menghasilkan pantulan sifar."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Mengapakah Alan Turing membuktikan bahawa secara matematik adalah mustahil untuk menulis satu program komputer induk yang boleh menentukan sama ada mana-mana program sewenang-wenangnya akan berhenti berjalan atau berjalan selamanya (Masalah Hentian)?",
     "options": [
-      "Kontradiksi rujukan diri: memberi makan program terbalik ke dalam dirinya sendiri mencipta paradoks logik yang tidak dapat dielakkan (diagonalization)",
+      "Kontradiksi rujukan diri: memberi makan program terbalik ke dalam dirinya sendiri mencipta paradoks logik yang tidak dapat dielakkan",
       "Cip memori komputer terlalu panas",
       "Pengkompil tidak dapat membaca gelung while",
       "Mesin Turing kekurangan kelajuan jam yang mencukupi"
     ],
-    "correctAnswer": "Kontradiksi rujukan diri: memberi makan program terbalik ke dalam dirinya sendiri mencipta paradoks logik yang tidak dapat dielakkan (diagonalization)",
+    "correctAnswer": "Kontradiksi rujukan diri: memberi makan program terbalik ke dalam dirinya sendiri mencipta paradoks logik yang tidak dapat dielakkan",
     "explanation": "Turing menggunakan diagonalization Cantor: anggap program H(P, i) memutuskan pemberhentian. Bina program D yang berhenti jika H mengatakan ia berulang, dan berulang jika H mengatakan ia berhenti. Menjalankan D(D) menghasilkan kontradiksi langsung."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Dalam sains komputer teoretikal, soalan pokok apakah yang dikemukakan oleh masalah Hadiah Millennium bernilai sejuta dolar 'P versus NP'?",
     "options": [
-      "Sama ada setiap masalah pengiraan yang penyelesaiannya boleh disahkan dengan cepat (dalam masa polinomial) juga boleh diselesaikan dengan cepat",
+      "Sama ada setiap masalah pengiraan yang penyelesaiannya boleh disahkan dengan cepat juga boleh diselesaikan dengan cepat",
       "Sama ada komputer boleh berfikir seperti manusia",
       "Sama ada komputer kuantum boleh memecahkan kaca",
       "Sama ada kelajuan internet boleh melebihi cahaya"
     ],
-    "correctAnswer": "Sama ada setiap masalah pengiraan yang penyelesaiannya boleh disahkan dengan cepat (dalam masa polinomial) juga boleh diselesaikan dengan cepat",
+    "correctAnswer": "Sama ada setiap masalah pengiraan yang penyelesaiannya boleh disahkan dengan cepat juga boleh diselesaikan dengan cepat",
     "explanation": "P ialah kelas masalah yang boleh diselesaikan dalam masa polinomial; NP ialah kelas yang boleh disahkan dalam masa polinomial. Jika P = NP, maka mencari jarum dalam timbunan jerami adalah semudah mengenal jarum itu selepas dijumpai."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Dalam eksperimen pemikiran 'Bilik Mary' oleh Frank Jackson, apakah pendedahan falsafah yang berlaku apabila Mary—seorang ahli neurologi yang mengetahui semua fakta fizikal mengenai warna dari bilik hitam putih—melangkah keluar dan melihat bunga mawar merah?",
     "options": [
-      "Dia memperoleh pengetahuan pengalaman bukan fizikal (qualia), menunjukkan bahawa fisikalisme tidak dapat menerangkan sepenuhnya pengalaman sedar",
+      "Dia memperoleh pengetahuan pengalaman bukan fizikal, menunjukkan bahawa fisikalisme tidak dapat menerangkan sepenuhnya pengalaman sedar",
       "Dia mendapati bunga mawar diperbuat daripada lilin",
       "Saraf optiknya menjadi buta kerana cahaya matahari",
       "Dia menyedari merah adalah ilusi akustik"
     ],
-    "correctAnswer": "Dia memperoleh pengetahuan pengalaman bukan fizikal (qualia), menunjukkan bahawa fisikalisme tidak dapat menerangkan sepenuhnya pengalaman sedar",
+    "correctAnswer": "Dia memperoleh pengetahuan pengalaman bukan fizikal, menunjukkan bahawa fisikalisme tidak dapat menerangkan sepenuhnya pengalaman sedar",
     "explanation": "Argumen Pengetahuan berpendapat bahawa walaupun mengetahui semua fakta fizikal objektif (panjang gelombang, tindak balas saraf), melihat warna merah memberi Mary pengetahuan pengalaman baru tentang 'bagaimana rasanya' melihat merah (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Mengapa paradoks terkenal Bertrand Russell tentang 'himpunan semua himpunan yang tidak mengandungi dirinya sendiri' menggoncang asas-asas teori himpunan?",
     "options": [
-      "Jika himpunan itu tergolong dalam dirinya sendiri, ia melanggar definisinya; jika ia tidak tergolong dalam dirinya sendiri, ia mesti tergolong dalam dirinya sendiri (R dalam R <=> R tidak dalam R)",
+      "Jika himpunan itu tergolong dalam dirinya sendiri, ia melanggar definisinya; jika ia tidak tergolong dalam dirinya sendiri, ia mesti tergolong dalam dirinya sendiri",
       "Himpunan terlalu berat untuk matematik",
       "Pensil Cantor patah semasa pengiraan",
       "Nol bukan nombor matematik yang dibenarkan"
     ],
-    "correctAnswer": "Jika himpunan itu tergolong dalam dirinya sendiri, ia melanggar definisinya; jika ia tidak tergolong dalam dirinya sendiri, ia mesti tergolong dalam dirinya sendiri (R dalam R <=> R tidak dalam R)",
+    "correctAnswer": "Jika himpunan itu tergolong dalam dirinya sendiri, ia melanggar definisinya; jika ia tidak tergolong dalam dirinya sendiri, ia mesti tergolong dalam dirinya sendiri",
     "explanation": "Teori himpunan naif membenarkan kefahaman tanpa had {x : P(x)}. Paradoks Russell membuktikan bahawa kefahaman naif membawa kepada kontradiksi yang fatal, memerlukan teori himpunan Zermelo-Fraenkel aksionomatik dengan hierarki jenis."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana Rolf Landauer menyelesaikan paradoks termodinamik yang nampak aneh daripada Iblis Maxwell (Prinsip Landauer)?",
     "options": [
-      "Menghapus atau menetapkan semula 1 bit maklumat fizikal dalam memori komputer akan membebaskan minimum k_B * T * ln(2) haba ke persekitaran",
+      "Menghapus atau menetapkan semula 1 bit maklumat fizikal dalam memori komputer akan membebaskan minimum k_B * T * ln haba ke persekitaran",
       "Iblis itu mati kerana kelaparan",
       "Pintu perangkap membeku akibat geseran udara",
       "Molekul membawa kata laluan magnetik"
     ],
-    "correctAnswer": "Menghapus atau menetapkan semula 1 bit maklumat fizikal dalam memori komputer akan membebaskan minimum k_B * T * ln(2) haba ke persekitaran",
+    "correctAnswer": "Menghapus atau menetapkan semula 1 bit maklumat fizikal dalam memori komputer akan membebaskan minimum k_B * T * ln haba ke persekitaran",
     "explanation": "Maklumat adalah fizikal. Walaupun Iblis boleh menyusun molekul tanpa kerja, menghapus ingatan dalaman mengenai molekul yang telah lalu meningkatkan entropy persekitaran, dengan sempurna memelihara Undang-undang Kedua."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Mengapa Paradoks Kefahaman Fitch secara logik membuktikan bahawa jika semua kebenaran berpotensi untuk diketahui, maka setiap kebenaran mesti sudah diketahui sekarang?",
     "options": [
-      "Mengandaikan kewujudan kebenaran yang tidak diketahui (p dan bukan-Kp) membawa kepada kontradiksi logik apabila operator kefahaman diterapkan",
+      "Mengandaikan kewujudan kebenaran yang tidak diketahui membawa kepada kontradiksi logik apabila operator kefahaman diterapkan",
       "Pengetahuan manusia disimpan dalam komputer kuantum",
       "Buku mengandungi semua fakta sejagat",
       "Otak tidak dapat memproses kenyataan palsu"
     ],
-    "correctAnswer": "Mengandaikan kewujudan kebenaran yang tidak diketahui (p dan bukan-Kp) membawa kepada kontradiksi logik apabila operator kefahaman diterapkan",
+    "correctAnswer": "Mengandaikan kewujudan kebenaran yang tidak diketahui membawa kepada kontradiksi logik apabila operator kefahaman diterapkan",
     "explanation": "Frederic Fitch membuktikan bahawa jika 'untuk semua p: p -> Mungkin(Kp)', maka memasukkan kebenaran yang tidak diketahui 'p dan bukan-Kp' menghasilkan kesimpulan mustahil bahawa seseorang boleh mengetahui kedua-dua p dan bahawa seseorang tidak mengetahui p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Mengapa Paradoks Curry membenarkan seseorang untuk secara logik membuktikan sebarang keabsurdan sewenang-wenangnya (seperti 'Bulan diperbuat daripada keju hijau') menggunakan rujukan diri tanpa sebarang penafian?",
     "options": [
-      "Pernyataan bersyarat rujukan-diri ('Jika ayat ini benar, maka X adalah benar') mengesahkan dirinya melalui deduksi semula jadi",
+      "Pernyataan bersyarat rujukan-diri mengesahkan dirinya melalui deduksi semula jadi",
       "Ayat tentang keju memintas peraturan tatabahasa",
       "Bulan memantulkan cahaya kuning",
       "Kesalahan menjadi kebenaran pada musim sejuk"
     ],
-    "correctAnswer": "Pernyataan bersyarat rujukan-diri ('Jika ayat ini benar, maka X adalah benar') mengesahkan dirinya melalui deduksi semula jadi",
+    "correctAnswer": "Pernyataan bersyarat rujukan-diri mengesahkan dirinya melalui deduksi semula jadi",
     "explanation": "Haskell Curry menunjukkan bahawa dengan mendefinisikan ayat C = 'C -> B' membolehkan memperoleh B melalui bukti bersyarat dan modus ponens tanpa pernah menggunakan penafian logik (~), mendedahkan paradoks dalam logik naif."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Menurut 'Hipotesis Bumi Jarang' oleh Peter Ward dan Donald Brownlee, mengapa kehidupan haiwan multisel kompleks mungkin sangat jarang berlaku di galaksi Bima Sakti?",
     "options": [
-      "Walaupun kehidupan mikroba yang mudah mungkin biasa, kehidupan kompleks memerlukan satu rantai kebetulan astrofizik dan geologi yang halus (tektonik plat, Bulan yang besar, pelindung Musytari)",
+      "Walaupun kehidupan mikroba yang mudah mungkin biasa, kehidupan kompleks memerlukan satu rantai kebetulan astrofizik dan geologi yang halus",
       "Galaksi kami terlalu panas untuk DNA",
       "Peradaban asing menjajah semua planet",
       "Bintang memancarkan antimateri toksik"
     ],
-    "correctAnswer": "Walaupun kehidupan mikroba yang mudah mungkin biasa, kehidupan kompleks memerlukan satu rantai kebetulan astrofizik dan geologi yang halus (tektonik plat, Bulan yang besar, pelindung Musytari)",
+    "correctAnswer": "Walaupun kehidupan mikroba yang mudah mungkin biasa, kehidupan kompleks memerlukan satu rantai kebetulan astrofizik dan geologi yang halus",
     "explanation": "Hipotesis ini berhujah bahawa kehidupan cerdas memerlukan Zon Boleh Huni Galaksi yang sempit, Bulan yang menstabilkan untuk kecondongan paksi, tektonik plat untuk kitaran karbon, dan gergasi gas seperti Musytari untuk menangkis hentaman komet."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Pada skala peradaban kosmik Nikolai Kardashev, apa yang membezakan peradaban Jenis II daripada peradaban Jenis I?",
     "options": [
-      "Peradaban Jenis II memanfaatkan keseluruhan output tenaga bintang tuannya (10^26 Watt), manakala Jenis I hanya menggunakan tenaga planet asalnya",
+      "Peradaban Jenis II memanfaatkan keseluruhan output tenaga bintang tuannya, manakala Jenis I hanya menggunakan tenaga planet asalnya",
       "Peradaban Jenis II hidup di bawah tanah",
       "Peradaban Jenis II mempunyai dua matahari",
       "Peradaban Jenis II menggunakan arang batu dan bukannya minyak"
     ],
-    "correctAnswer": "Peradaban Jenis II memanfaatkan keseluruhan output tenaga bintang tuannya (10^26 Watt), manakala Jenis I hanya menggunakan tenaga planet asalnya",
+    "correctAnswer": "Peradaban Jenis II memanfaatkan keseluruhan output tenaga bintang tuannya, manakala Jenis I hanya menggunakan tenaga planet asalnya",
     "explanation": "Kardashev mengklasifikasikan peradaban mengikut penggunaan tenaga: Jenis I menggunakan semua tenaga planet (~10^16 W), Jenis II menangkap keseluruhan luminositi bintangnya (~10^26 W melalui sfera Dyson), dan Jenis III menangkap seluruh galaksi (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Dalam fizik perjalanan masa, bagaimana Prinsip Keseragaman Diri Novikov menyelesaikan Paradoks Datuk tanpa menghasilkan garis masa selari?",
     "options": [
-      "Hanya sejarah yang serasi dengan diri sendiri tanpa percanggahan logik yang boleh berlaku secara fizikal pada lengkung masa tertutup (kebarangkalian percanggahan adalah tepat sifar)",
+      "Hanya sejarah yang serasi dengan diri sendiri tanpa percanggahan logik yang boleh berlaku secara fizikal pada lengkung masa tertutup",
       "Mesin masa kehabisan bahan bakar chroniton",
       "Datuk menjadi kebal peluru pada masa lalu",
       "Pengembara masa kehilangan ingatan mereka"
     ],
-    "correctAnswer": "Hanya sejarah yang serasi dengan diri sendiri tanpa percanggahan logik yang boleh berlaku secara fizikal pada lengkung masa tertutup (kebarangkalian percanggahan adalah tepat sifar)",
+    "correctAnswer": "Hanya sejarah yang serasi dengan diri sendiri tanpa percanggahan logik yang boleh berlaku secara fizikal pada lengkung masa tertutup",
     "explanation": "Igor Novikov mencadangkan bahawa undang-undang fizikal tempatan terpakai secara global pada lengkung masa tertutup. Sebarang tindakan oleh pengembara masa mesti sudah menjadi sebahagian yang menyeluruh dan tidak bercanggah dari sejarah masa lalu."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Mengapa foton sinar gamma berenergi tinggi boleh lenyap sepenuhnya dan menzahirkan pasangan elektron dan positron berhampiran nukleus atom (Penghasilan Pasangan)?",
     "options": [
-      "Kesetaraan jisim-tenaga Einstein (E = mc^2) membolehkan tenaga foton melebihi 1.022 MeV ditukar menjadi jisim rehat zarah dalam medan Coulomb",
+      "Kesetaraan jisim-tenaga Einstein membolehkan tenaga foton melebihi 1.022 MeV ditukar menjadi jisim rehat zarah dalam medan Coulomb",
       "Foton terbelah menjadi separuh secara mekanikal",
       "Nukleus atom bertindak sebagai kilang zarah",
       "Sinar gamma mengandungi elektron yang terperangkap"
     ],
-    "correctAnswer": "Kesetaraan jisim-tenaga Einstein (E = mc^2) membolehkan tenaga foton melebihi 1.022 MeV ditukar menjadi jisim rehat zarah dalam medan Coulomb",
+    "correctAnswer": "Kesetaraan jisim-tenaga Einstein membolehkan tenaga foton melebihi 1.022 MeV ditukar menjadi jisim rehat zarah dalam medan Coulomb",
     "explanation": "Persamaan Dirac menentukan bahawa foton dengan tenaga E >= 2 * m_e * c^2 (1.022 MeV) boleh bertukar menjadi elektron dan positron. Nukleus pemerhati menyerap momentum rejapan untuk mematuhi undang-undang pemuliharaan."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Dalam astrofizik teori, apakah 'Kugelblitz'?",
     "options": [
-      "Lubang hitam yang terbentuk sepenuhnya daripada kepekatan tinggi radiasi elektromagnetik yang difokuskan (cahaya) dan bukannya jirim",
+      "Lubang hitam yang terbentuk sepenuhnya daripada kepekatan tinggi radiasi elektromagnetik yang difokuskan dan bukannya jirim",
       "Sebuah kilat yang dibekukan dalam helium cecair",
       "Senjata plasma yang digunakan oleh kapal tentera laut",
       "Asteroid yang terdiri daripada uranium"
     ],
-    "correctAnswer": "Lubang hitam yang terbentuk sepenuhnya daripada kepekatan tinggi radiasi elektromagnetik yang difokuskan (cahaya) dan bukannya jirim",
+    "correctAnswer": "Lubang hitam yang terbentuk sepenuhnya daripada kepekatan tinggi radiasi elektromagnetik yang difokuskan dan bukannya jirim",
     "explanation": "Dalam Relativiti Am, tenaga membengkokkan ruang-waktu melalui tensor tekanan-tenaga T_munu. Memfokuskan radiasi yang mencukupi ke dalam isipadu yang sangat kecil memerangkap cahaya dalam jejari Schwarzschild graviti sendiri, membentuk Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Mengapa enjin roket menghasilkan tenaga kinetik keseluruhan yang jauh lebih tinggi apabila ditembakkan pada periapsis (pendekatan terdekat dan kelajuan orbit tertinggi) berbanding pada apoapsis (Kesan Oberth)?",
     "options": [
-      "Tenaga kinetik yang diperoleh berskala dengan kelajuan segera kenderaan: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+      "Tenaga kinetik yang diperoleh berskala dengan kelajuan segera kenderaan: Delta KE = m * v * Delta v + 0.5 * m *^2",
       "Periapsis mempunyai rintangan udara atmosfera sifar",
       "Graviti planet bertindak sebagai bahan api roket",
       "Nozel roket mengembang pada kelajuan tinggi"
     ],
-    "correctAnswer": "Tenaga kinetik yang diperoleh berskala dengan kelajuan segera kenderaan: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+    "correctAnswer": "Tenaga kinetik yang diperoleh berskala dengan kelajuan segera kenderaan: Delta KE = m * v * Delta v + 0.5 * m *^2",
     "explanation": "Hermann Oberth menemui bahawa kerana tenaga kinetik adalah berkadar dengan v^2, menerapkan Delta v pada kelajuan tinggi v menukarkan potensi bahan peluru kimia menjadi tenaga kinetik kenderaan dengan lebih cekap."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Mengapa pemecut ion Deep Space hanya memberikan dorongan lembut yang bersamaan dengan berat sehelai kertas, tetapi boleh menggerakkan prob ke planet jauh lebih pantas daripada roket kimia?",
     "options": [
-      "Pemecut ion mencapai impuls spesifik dan kelajuan ekzos yang luar biasa (30 hingga 50 km/s), beroperasi secara berterusan selama bertahun-tahun.",
+      "Pemecut ion mencapai impuls spesifik dan kelajuan ekzos yang luar biasa, beroperasi secara berterusan selama bertahun-tahun.",
       "Roket kimia adalah haram di angkasa lepas jauh.",
       "Enjin ion menggunakan panel solar untuk memantulkan cahaya matahari.",
       "Vakum angkasa melarutkan gas xenon."
     ],
-    "correctAnswer": "Pemecut ion mencapai impuls spesifik dan kelajuan ekzos yang luar biasa (30 hingga 50 km/s), beroperasi secara berterusan selama bertahun-tahun.",
+    "correctAnswer": "Pemecut ion mencapai impuls spesifik dan kelajuan ekzos yang luar biasa, beroperasi secara berterusan selama bertahun-tahun.",
     "explanation": "Walaupun daya dorongan F = m_dot * v_e adalah kecil kerana kadar aliran jisim m_dot rendah, kelajuan ekzos v_e adalah 10 kali ganda lebih tinggi daripada pembakaran kimia. Menembak tanpa henti selama 10,000 jam menghasilkan jumlah Delta v yang sangat besar."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana Layar Suria boleh mendorong kapal angkasa melintasi ruang antara bintang tanpa membawa sesaat pun bahan api di atas kapal?",
     "options": [
-      "Foton yang dipantulkan memindahkan dua kali ganda momentumnya (p = 2E/c) ke layar reflektif melalui tekanan radiasi elektromagnetik",
+      "Foton yang dipantulkan memindahkan dua kali ganda momentumnya ke layar reflektif melalui tekanan radiasi elektromagnetik",
       "Angin suria meniup layar seperti angin lautan pada kain",
       "Layar menghasilkan kilat elektrostatik",
       "Cahaya matahari mengecas bateri suria untuk menggerakkan kipas"
     ],
-    "correctAnswer": "Foton yang dipantulkan memindahkan dua kali ganda momentumnya (p = 2E/c) ke layar reflektif melalui tekanan radiasi elektromagnetik",
+    "correctAnswer": "Foton yang dipantulkan memindahkan dua kali ganda momentumnya ke layar reflektif melalui tekanan radiasi elektromagnetik",
     "explanation": "Foton membawa momentum p = E/c. Cermin yang memantul sempurna memantulkan foton, memberikan momentum Delta p = 2 * E / c. Tekanan radiasi berterusan (~9 mikro-Newton/m^2 berhampiran Bumi) mempercepatkan kapal angkasa secara berterusan."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana Optogenetik revolusioner membolehkan ahli neurosains menghidupkan dan mematikan ingatan serta tingkah laku tertentu menggunakan denyut cahaya laser biru?",
     "options": [
-      "Saluran ion opsin mikrob yang sensitif kepada cahaya (Channelrhodopsin-2) dimasukkan secara genetik ke dalam neuron tertentu, menyebabkan mereka beraksi apabila disinari cahaya biru",
+      "Saluran ion opsin mikrob yang sensitif kepada cahaya dimasukkan secara genetik ke dalam neuron tertentu, menyebabkan mereka beraksi apabila disinari cahaya biru",
       "Cahaya membakar kenangan buruk secara termal",
       "Laser biru memanaskan neuron untuk mencetus neurotransmitter",
       "Foton menggantikan sel darah dalam urat serebrum"
     ],
-    "correctAnswer": "Saluran ion opsin mikrob yang sensitif kepada cahaya (Channelrhodopsin-2) dimasukkan secara genetik ke dalam neuron tertentu, menyebabkan mereka beraksi apabila disinari cahaya biru",
+    "correctAnswer": "Saluran ion opsin mikrob yang sensitif kepada cahaya dimasukkan secara genetik ke dalam neuron tertentu, menyebabkan mereka beraksi apabila disinari cahaya biru",
     "explanation": "Ed Boyden dan Karl Deisseroth memperkenalkan gen ChR2 melalui vektor virus. Cahaya biru (470 nm) mengawal saluran ion opsin, menggerakkan aliran Na+ masuk yang pantas yang mendepolarisasikan neuron sasaran dalam beberapa milisaat."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Bagaimana Tardigrade mikroskopik (Beruang Air) boleh bertahan daripada pengeringan lengkap, vakum ruang angkasa, dan ribuan kali lebih banyak radiasi daripada manusia (Kriptobiosis)?",
     "options": [
-      "Mereka menggantikan air dalam badan dengan protein kaca pelindung yang tidak teratur secara intrinsik (TDP), memasuki keadaan animasi tergantung yang tervitri.",
+      "Mereka menggantikan air dalam badan dengan protein kaca pelindung yang tidak teratur secara intrinsik, memasuki keadaan animasi tergantung yang tervitri.",
       "Mereka menumbuhkan sisik zirai titanium yang tebal.",
       "Mereka membahagi menjadi spora pendua.",
       "Mereka menyerap radiasi kosmik sebagai makanan."
     ],
-    "correctAnswer": "Mereka menggantikan air dalam badan dengan protein kaca pelindung yang tidak teratur secara intrinsik (TDP), memasuki keadaan animasi tergantung yang tervitri.",
+    "correctAnswer": "Mereka menggantikan air dalam badan dengan protein kaca pelindung yang tidak teratur secara intrinsik, memasuki keadaan animasi tergantung yang tervitri.",
     "explanation": "Tardigrade mengekspresikan protein tidak teratur tardigrade (TDP) dan trehalosa. Kekeringan menjadikan bahagian dalam sel mereka tervitri menjadi kaca biologi, mengehadkan makromolekul dan menghentikan aktiviti metabolik (keadaan tun) tanpa had."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Mengapa cacing tiub gergasi yang hidup di sekitar lubang hidrotermal dasar laut pada kedalaman 2,500 meter berkembang maju dalam kegelapan total tanpa sebarang cahaya matahari?",
     "options": [
-      "Bakteria chemotropik simbiotik mengoksidakan hidrogen sulfida toksik dari lubang gunung berapi untuk mensintesis nutrien organik (Kemosintesis)",
+      "Bakteria chemotropik simbiotik mengoksidakan hidrogen sulfida toksik dari lubang gunung berapi untuk mensintesis nutrien organik",
       "Cacing tiub hanya memakan ikan paus mati yang jatuh",
       "Ventulkanik memancarkan cahaya ultraviolet untuk fotosintesis",
       "Cacing menyerap tenaga magma terma melalui insang"
     ],
-    "correctAnswer": "Bakteria chemotropik simbiotik mengoksidakan hidrogen sulfida toksik dari lubang gunung berapi untuk mensintesis nutrien organik (Kemosintesis)",
+    "correctAnswer": "Bakteria chemotropik simbiotik mengoksidakan hidrogen sulfida toksik dari lubang gunung berapi untuk mensintesis nutrien organik",
     "explanation": "Riftia pachyptila tidak mempunyai sistem pencernaan. Mereka menempatkan berbilion-bilion bakteria endosimbion dalam organ trofosom yang mengekalkan karbon tidak organik melalui pengoksidaan sulfida: H2S + 2O2 -> SO4^2- + 2H+ + tenaga, menyokong ekosistem yang bebas daripada tenaga solar."
   },
   {

@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Wie kann ein ruhender roter Känguru auf seinen Hinterbeinen aufrecht stehen, ohne nach hinten zu kippen?",
     "options": [
-      "Verwendung des muskulösen, schweren Schwanzes als stabile dritte Stütze (Tripod-Stellung)",
+      "Verwendung des muskulösen, schweren Schwanzes als stabile dritte Stütze",
       "Sperrung der Kniegelenke mit Bolzen",
       "Die Krallen in die Erde graben",
       "Sich an Eukalyptusbüschen lehnen"
     ],
-    "correctAnswer": "Verwendung des muskulösen, schweren Schwanzes als stabile dritte Stütze (Tripod-Stellung)",
+    "correctAnswer": "Verwendung des muskulösen, schweren Schwanzes als stabile dritte Stütze",
     "explanation": "Der dicke muskulöse Schwanz trägt einen erheblichen Teil des Körpergewichts, wodurch eine dreipunktige, tripodartige Stützbasis entsteht."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Welche einzigartige anatomische Form haben die roten Blutkörperchen eines Dromedarkamels, um extreme Dehydrierung zu überstehen?",
     "options": [
-      "Ovale (elliptische) Form, die leicht durch dickes, viskoses dehydriertes Blut fließt",
+      "Ovale Form, die leicht durch dickes, viskoses dehydriertes Blut fließt",
       "Quadratische Form",
       "Sternform",
       "Hohlringform"
     ],
-    "correctAnswer": "Ovale (elliptische) Form, die leicht durch dickes, viskoses dehydriertes Blut fließt",
+    "correctAnswer": "Ovale Form, die leicht durch dickes, viskoses dehydriertes Blut fließt",
     "explanation": "Elliptische Erythrozyten orientieren sich mit dem mikrovasculären Blutfluss und widerstehen osmotischem Anschwellen, wenn das Kamel 30 Gallonen Wasser trinkt."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Welche maximale anhaltende terrestrische Sprintgeschwindigkeit kann ein wilder afrikanischer Strauß über die Graslandschaften der Savanne erreichen?",
     "options": [
-      "Bis zu 43 Meilen pro Stunde (70 km/h)",
+      "Bis zu 43 Meilen pro Stunde",
       "Etwa 15 Meilen pro Stunde",
       "Über 90 Meilen pro Stunde",
       "Ungefähr 25 Meilen pro Stunde"
     ],
-    "correctAnswer": "Bis zu 43 Meilen pro Stunde (70 km/h)",
+    "correctAnswer": "Bis zu 43 Meilen pro Stunde",
     "explanation": "Elastische Sehnenfederung und lange Schrittlängen von 15 Fuß machen den Strauß zum schnellsten zweibeinigen Tier der Erde."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Sie haben eine 7-Minuten-Sanduhr und eine 4-Minuten-Sanduhr. Wie messen Sie genau 9 Minuten, um eine Delikatesse zu kochen?",
     "options": [
-      "Starten Sie beide; wenn die 4-Minuten-Uhr abläuft, drehen Sie sie um; wenn die 7-Minuten-Uhr abläuft (1 Minute verbleibt in der 4-Minuten-Uhr), drehen Sie die 7-Minuten-Uhr um; wenn die 4-Minuten-Uhr abläuft (8 Minuten), drehen Sie die 7-Minuten-Uhr, um 9 Minuten zu erreichen",
+      "Starten Sie beide; wenn die 4-Minuten-Uhr abläuft, drehen Sie sie um; wenn die 7-Minuten-Uhr abläuft, drehen Sie die 7-Minuten-Uhr um; wenn die 4-Minuten-Uhr abläuft, drehen Sie die 7-Minuten-Uhr, um 9 Minuten zu erreichen",
       "Die 7-Minuten-Uhr zweimal laufen lassen",
       "Schätzen Sie die Mitte der 7-Minuten-Uhr",
       "Die 4-Minuten-Uhr zweimal laufen lassen"
     ],
-    "correctAnswer": "Starten Sie beide; wenn die 4-Minuten-Uhr abläuft, drehen Sie sie um; wenn die 7-Minuten-Uhr abläuft (1 Minute verbleibt in der 4-Minuten-Uhr), drehen Sie die 7-Minuten-Uhr um; wenn die 4-Minuten-Uhr abläuft (8 Minuten), drehen Sie die 7-Minuten-Uhr, um 9 Minuten zu erreichen",
+    "correctAnswer": "Starten Sie beide; wenn die 4-Minuten-Uhr abläuft, drehen Sie sie um; wenn die 7-Minuten-Uhr abläuft, drehen Sie die 7-Minuten-Uhr um; wenn die 4-Minuten-Uhr abläuft, drehen Sie die 7-Minuten-Uhr, um 9 Minuten zu erreichen",
     "explanation": "Versetzte Sandflussintervalle isolieren Ein-Minuten-Schritte, um insgesamt 9 Minuten zu erreichen."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Vier Reisende müssen nachts eine schmale Hängebrücke mit einer Fackel überqueren, die 17 Minuten brennt. Die Geschwindigkeiten betragen 1, 2, 5 und 10 Minuten. Es können höchstens 2 gleichzeitig überqueren. Wie schaffen es alle vier in 17 Minuten?",
     "options": [
-      "1 und 2 überqueren (2 Min.), 1 kehrt zurück (3 Min.), 5 und 10 überqueren (13 Min.), 2 kehrt zurück (15 Min.), 1 und 2 überqueren (17 Min.)",
+      "1 und 2 überqueren, 1 kehrt zurück, 5 und 10 überqueren, 2 kehrt zurück, 1 und 2 überqueren",
       "1 begleitet jede Person einzeln auf die andere Seite",
       "Der Schnellste läuft rüber und trägt die anderen",
       "Sie überqueren ohne die Fackel"
     ],
-    "correctAnswer": "1 und 2 überqueren (2 Min.), 1 kehrt zurück (3 Min.), 5 und 10 überqueren (13 Min.), 2 kehrt zurück (15 Min.), 1 und 2 überqueren (17 Min.)",
+    "correctAnswer": "1 und 2 überqueren, 1 kehrt zurück, 5 und 10 überqueren, 2 kehrt zurück, 1 und 2 überqueren",
     "explanation": "Wenn die beiden langsamsten Reisenden (5 und 10) zusammen überqueren, wird vermieden, dass schnelle Trips zum Zurückbringen der Fackel verschwendet werden."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "In einem Schulflur mit 100 geschlossenen Schließfächern gehen 100 Schüler vorbei. Schüler 1 öffnet alle. Schüler 2 schließt jedes 2. Schließfach. Schüler 3 wechselt jedes 3. Schließfach, bis Schüler 100. Welche Schließfächer bleiben geöffnet?",
     "options": [
-      "Nur Schließfächer mit quadratischen Zahlen (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Nur Schließfächer mit quadratischen Zahlen",
       "Alle Schließfächer mit Primzahlen",
       "Alle geraden nummerierten Schließfächer",
       "Alle ungeraden nummerierten Schließfächer"
     ],
-    "correctAnswer": "Nur Schließfächer mit quadratischen Zahlen (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Nur Schließfächer mit quadratischen Zahlen",
     "explanation": "Nur Quadratzahlen haben eine ungerade Anzahl von Teilern; alle anderen Zahlen haben Faktorpaare, die dazu führen, dass sie geschlossen bleiben."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Auf einer Fernsehbühne wählen Sie Tür 1 von 3. Der Moderator öffnet Tür 3, hinter der eine Ziege zu sehen ist, und bietet an, zu Tür 2 zu wechseln. Was gibt Ihnen die höchste mathematische Wahrscheinlichkeit, das Sportauto zu gewinnen?",
     "options": [
-      "Zu Tür 2 wechseln (2/3 Gewinnchance)",
-      "Bei Tür 1 bleiben (2/3 Chance)",
+      "Zu Tür 2 wechseln",
+      "Bei Tür 1 bleiben",
       "Es ist strikt 50/50, kein Unterschied",
       "Eine Münze werfen"
     ],
-    "correctAnswer": "Zu Tür 2 wechseln (2/3 Gewinnchance)",
+    "correctAnswer": "Zu Tür 2 wechseln",
     "explanation": "Ihre ursprüngliche Wahl hatte eine 1/3-Chance; die nicht geöffnete verbleibende Tür übernimmt die gesamte 2/3-Wahrscheinlichkeit der beiden anderen Türen."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Ein Zeuge behauptet, dass sie beim Abwaschen in der Küche in einen Wandspiegel geschaut und den Verdächtigen beobachtet habe, wie er das Opfer in der angrenzenden Essecke ersticht. Der Ermittler widerlegt sie. Wie?",
     "options": [
-      "Das Reflexionsgesetz (Einfallswinkel gleich Ausfallswinkel) zeigt, dass die Essecke außerhalb der Sichtlinie liegt",
+      "Das Reflexionsgesetz zeigt, dass die Essecke außerhalb der Sichtlinie liegt",
       "Der Spiegel war schmutzig",
       "Spiegel können Verbrechen nicht reflektieren",
       "Die Küche war dunkel"
     ],
-    "correctAnswer": "Das Reflexionsgesetz (Einfallswinkel gleich Ausfallswinkel) zeigt, dass die Essecke außerhalb der Sichtlinie liegt",
+    "correctAnswer": "Das Reflexionsgesetz zeigt, dass die Essecke außerhalb der Sichtlinie liegt",
     "explanation": "Die geometrische Optik besagt, dass Einfalls- und Ausfallswinkel mit dem Auge des Beobachters übereinstimmen müssen, um eine Zielzone zu reflektieren."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Ein forensischer Gerichtsmediziner untersucht eine Schusswaffen-Einschusswunde, die von dichten, kreisförmigen Schießpulverpunkten und unverbrannten Pulverkörnern umgeben ist, die in die Dermis tätowiert sind. Was lässt sich daraus über die Schussdistanz schließen?",
     "options": [
-      "Die Schusswaffe wurde aus kurzer Distanz abgefeuert (typischerweise innerhalb von einem bis drei Fuß vom Ziel)",
+      "Die Schusswaffe wurde aus kurzer Distanz abgefeuert",
       "Der Schuss kam von einem entfernten Scharfschützengewehr",
       "Die Waffe wurde im Vakuum abgefeuert",
       "Die Kugel hatte kein Pulver"
     ],
-    "correctAnswer": "Die Schusswaffe wurde aus kurzer Distanz abgefeuert (typischerweise innerhalb von einem bis drei Fuß vom Ziel)",
+    "correctAnswer": "Die Schusswaffe wurde aus kurzer Distanz abgefeuert",
     "explanation": "Brennende Pulverflocken und verdampftes Blei reisen nur wenige Fuß, bevor sie in der umgebenden Luft zerstreuen."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Warum teilt ein klarer dreieckiger Glasprisma einen Strahl weißen Sonnenlichts in ein Spektrum von Regenbogenfarben auf?",
     "options": [
-      "Verschiedene Wellenlängen des Lichts werden aufgrund der chromatischen Dispersion unter unterschiedlichen Winkeln gebrochen (Blau wird stärker gebrochen als Rot)",
+      "Verschiedene Wellenlängen des Lichts werden aufgrund der chromatischen Dispersion unter unterschiedlichen Winkeln gebrochen",
       "Das Prisma enthält Regenbogenfarbe",
       "Weißes Licht erwärmt das Glas",
       "Prismen reflektieren Licht in Kreisen"
     ],
-    "correctAnswer": "Verschiedene Wellenlängen des Lichts werden aufgrund der chromatischen Dispersion unter unterschiedlichen Winkeln gebrochen (Blau wird stärker gebrochen als Rot)",
+    "correctAnswer": "Verschiedene Wellenlängen des Lichts werden aufgrund der chromatischen Dispersion unter unterschiedlichen Winkeln gebrochen",
     "explanation": "Der Brechungsindex von Glas variiert umgekehrt mit der Wellenlänge; kurze blaue Wellen bremsen ab und werden schärfer gebrochen als rote Wellen."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Warum verlassen sich kommerzielle Schifffahrtsnavigationsschiffe auf rotierende Kreiselkompasse anstelle traditioneller magnetischer Kompasse?",
     "options": [
-      "Ein motorisierter rotierender Kreisel richtet sich nach der geografischen Rotationsachse der Erde (Nordrichtung), unbeeinflusst von den magnetischen Feldern des Schiffs",
+      "Ein motorisierter rotierender Kreisel richtet sich nach der geografischen Rotationsachse der Erde, unbeeinflusst von den magnetischen Feldern des Schiffs",
       "Kreiselkompasse funktionieren ohne Strom",
       "Magnetkompasse frieren im Salzwasser ein",
       "Kreiselkompasse schwimmen auf dem Wasser"
     ],
-    "correctAnswer": "Ein motorisierter rotierender Kreisel richtet sich nach der geografischen Rotationsachse der Erde (Nordrichtung), unbeeinflusst von den magnetischen Feldern des Schiffs",
+    "correctAnswer": "Ein motorisierter rotierender Kreisel richtet sich nach der geografischen Rotationsachse der Erde, unbeeinflusst von den magnetischen Feldern des Schiffs",
     "explanation": "Die Präzession, verursacht durch die tägliche Achsrotation der Erde, zwingt die Drehachse eines pendelnden Kreisels, sich entlang der echten geografischen Meridianlinien zu stabilisieren."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Bevor der Mount Everest 1856 offiziell von der Great Trigonometrical Survey vermessen und vermessen wurde, welcher war der höchste Berg der Erde?",
     "options": [
-      "Mount Everest (er war immer noch physisch der höchste Berg, selbst vor der menschlichen Entdeckung)",
+      "Mount Everest",
       "Mount Kilimanjaro",
       "K2",
       "Mont Blanc"
     ],
-    "correctAnswer": "Mount Everest (er war immer noch physisch der höchste Berg, selbst vor der menschlichen Entdeckung)",
+    "correctAnswer": "Mount Everest",
     "explanation": "Geologische physische Erhebung existiert unabhängig von menschlicher kartografischer Anerkennung oder Messung."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Ein weltweit reisender Verdächtiger behauptet, er habe um 3:00 Uhr morgens Ortszeit in seiner Wohnung in London geschlafen. Welcher Befund an seiner mechanischen Armbanduhr zeigt, dass er gerade aus Tokio eingeflogen ist?",
     "options": [
-      "Seine Armbanduhr war exakt neun Stunden vorgestellt und entsprach somit der lokalen Sonnenzeit in Tokio (12:00 Uhr)",
+      "Seine Armbanduhr war exakt neun Stunden vorgestellt und entsprach somit der lokalen Sonnenzeit in Tokio",
       "Seine Uhr war kaputt",
       "Die Uhr wurde in der Schweiz hergestellt",
       "Das Armband war nass"
     ],
-    "correctAnswer": "Seine Armbanduhr war exakt neun Stunden vorgestellt und entsprach somit der lokalen Sonnenzeit in Tokio (12:00 Uhr)",
+    "correctAnswer": "Seine Armbanduhr war exakt neun Stunden vorgestellt und entsprach somit der lokalen Sonnenzeit in Tokio",
     "explanation": "Reisende behalten auf analogen Uhren oft die Abflugszeitzone bei, was kürzliche interkontinentale Flüge verrät."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "In einer Schulaula mit 100 geschlossenen Schließfächern gehen 100 Schüler nacheinander durch. Schüler 1 öffnet alle. Schüler 2 schließt jedes 2. Schließfach. Schüler 3 ändert den Zustand jedes 3. Schließfachs, bis hin zu Schüler 100. Welche Schließfächer bleiben offen?",
     "options": [
-      "Nur die Schließfächer mit Quadratnummern (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Nur die Schließfächer mit Quadratnummern",
       "Alle Schließfächer mit Primzahlen",
       "Alle geraden nummerierten Schließfächer",
       "Alle ungeraden nummerierten Schließfächer"
     ],
-    "correctAnswer": "Nur die Schließfächer mit Quadratnummern (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Nur die Schließfächer mit Quadratnummern",
     "explanation": "Nur Quadratzahlen haben eine ungerade Anzahl von Teilern; alle anderen Zahlen haben Paare von Teilern, wodurch sie geschlossen bleiben."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "In einer Spielshow wählen Sie Tür 1 von 3. Der Moderator öffnet Tür 3 und zeigt eine Ziege und bietet Ihnen Tür 2 an. Was gibt Ihnen die höchste mathematische Wahrscheinlichkeit, das Auto zu gewinnen?",
     "options": [
-      "Zu Tür 2 wechseln (2/3 Gewinnchance)",
-      "Bei Tür 1 bleiben (2/3 Chance)",
+      "Zu Tür 2 wechseln",
+      "Bei Tür 1 bleiben",
       "Es ist strikt 50/50, kein Unterschied",
       "Eine Münze werfen"
     ],
-    "correctAnswer": "Zu Tür 2 wechseln (2/3 Gewinnchance)",
+    "correctAnswer": "Zu Tür 2 wechseln",
     "explanation": "Ihre ursprüngliche Wahl hatte eine 1/3 Chance; die ungenutzte verbleibende Tür übernimmt die gesamte 2/3 Wahrscheinlichkeit der anderen beiden Türen."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Ein Baseballschläger und ein Ball kosten zusammen 1,10 $. Der Schläger kostet 1,00 $ mehr als der Ball. Wie viel kostet der Ball?",
     "options": [
-      "0,05 $ (5 Cent)",
-      "0,10 $ (10 Cent)",
-      "0,01 $ (1 Cent)",
-      "0,50 $ (50 Cent)"
+      "0,05 $",
+      "0,10 $",
+      "0,01 $",
+      "0,50 $"
     ],
-    "correctAnswer": "0,05 $ (5 Cent)",
+    "correctAnswer": "0,05 $",
     "explanation": "Schläger + Ball = 1,10; Schläger = Ball + 1,00; daher 2*Ball + 1,00 = 1,10, also Ball = 0,05 $ und Schläger = 1,05 $."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Ein Arzt gibt Ihnen drei Medikamentenpillen und weist Sie an, jede 30 Minuten eine Pille zu nehmen. Wie viele Minuten halten die Pillen?",
     "options": [
-      "60 Minuten (1 Stunde)",
+      "60 Minuten",
       "90 Minuten",
       "30 Minuten",
       "120 Minuten"
     ],
-    "correctAnswer": "60 Minuten (1 Stunde)",
+    "correctAnswer": "60 Minuten",
     "explanation": "Sie schlucken Pille 1 bei Minute 0, Pille 2 bei Minute 30 und Pille 3 bei Minute 60; die insgesamt verstrichene Zeit beträgt 60 Minuten."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Wie können zwei Geschwister eine mit Zuckerguss verzierte Geburtstagstorte so fair aufteilen, dass keiner glaubt, der andere habe das größere Stück bekommen?",
     "options": [
-      "Ein Geschwisterteil schneidet die Torte in zwei Stücke, und das andere wählt zuerst sein Stück („Ich schneide, du wählst“)",
+      "Ein Geschwisterteil schneidet die Torte in zwei Stücke, und das andere wählt zuerst sein Stück",
       "Wiegen Sie jedes Stück auf einer Briefwaage",
       "Lassen Sie ein Elternteil mit verbundenen Augen schneiden",
       "Essen Sie die gesamte Torte zusammen"
     ],
-    "correctAnswer": "Ein Geschwisterteil schneidet die Torte in zwei Stücke, und das andere wählt zuerst sein Stück („Ich schneide, du wählst“)",
+    "correctAnswer": "Ein Geschwisterteil schneidet die Torte in zwei Stücke, und das andere wählt zuerst sein Stück",
     "explanation": "Der Schneidende ist motiviert, beide Hälften so identisch wie möglich zu machen, während der Wählende sein bevorzugtes Stück sicherstellt."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Beim Russisch Roulette mit einem 6-Schuss-Revolver, der mit 2 benachbarten Kugeln geladen ist, zieht Spieler 1 am Abzug bei einem leeren Fach. Sollte Spieler 2 den Zylinder drehen oder direkt abdrücken?",
     "options": [
-      "Direkt abdrücken ohne zu drehen (1/4 Chance zu feuern vs 2/6 = 1/3, wenn gedreht)",
+      "Direkt abdrücken ohne zu drehen",
       "Den Zylinder drehen, um die Fächer zu mischen",
       "Es macht mathematisch keinen Unterschied",
       "Die Kugeln entfernen"
     ],
-    "correctAnswer": "Direkt abdrücken ohne zu drehen (1/4 Chance zu feuern vs 2/6 = 1/3, wenn gedreht)",
+    "correctAnswer": "Direkt abdrücken ohne zu drehen",
     "explanation": "Vier leere Fächer bleiben in Folge; von den 4 Fächern nach einem leeren führt nur 1 zu einer Kugel (25% vs 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Warum wird reines Olivenöl trüb und halbfest, wenn es in einem normalen Haushaltskühlschrank aufbewahrt wird?",
     "options": [
-      "Einfach ungesättigte Fettsäuren mit höheren Schmelzpunkten kristallisieren bei Kühlschranktemperaturen (etwa 4°C).",
+      "Einfach ungesättigte Fettsäuren mit höheren Schmelzpunkten kristallisieren bei Kühlschranktemperaturen.",
       "Wasser im Öl gefriert zu Frost.",
       "Die kalte Luft oxidiert die Triglyceride.",
       "Proteine gerinnen durch bakterielle Einwirkung."
     ],
-    "correctAnswer": "Einfach ungesättigte Fettsäuren mit höheren Schmelzpunkten kristallisieren bei Kühlschranktemperaturen (etwa 4°C).",
+    "correctAnswer": "Einfach ungesättigte Fettsäuren mit höheren Schmelzpunkten kristallisieren bei Kühlschranktemperaturen.",
     "explanation": "Ölsäure und Triacylglycerine haben Gefrierpunkte zwischen 0°C und 5°C, wodurch sie sich verfestigen, ohne das Öl zu verderben."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Warum haben moderne Personenkraftwagen vordere Knautschzonen, die bei einem schweren Unfall leicht zerdrückt werden sollen?",
     "options": [
-      "Die Verlängerung der Aufpralldauer reduziert die auf die Insassen übertragene Spitzendekelerationskraft (F = dp/dt)",
+      "Die Verlängerung der Aufpralldauer reduziert die auf die Insassen übertragene Spitzendekelerationskraft",
       "Um Fahrzeuge kostengünstiger herzustellen",
       "Um zu verhindern, dass Motorteile wegfliegen",
       "Um Benzinlecks sicher aufzunehmen"
     ],
-    "correctAnswer": "Die Verlängerung der Aufpralldauer reduziert die auf die Insassen übertragene Spitzendekelerationskraft (F = dp/dt)",
+    "correctAnswer": "Die Verlängerung der Aufpralldauer reduziert die auf die Insassen übertragene Spitzendekelerationskraft",
     "explanation": "Durch progressive Verformung absorbieren Knautschzonen kinetische Energie über einen längeren Zeitraum und verringern tödliche Dekelerationsspitzen."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Warum vertauscht ein Spiegel aus unserer Perspektive links und rechts, aber niemals oben und unten?",
     "options": [
-      "Ein Spiegel dreht tatsächlich vorne-hinten (Tiefenachse), was unser Gehirn als Links-Rechts-Vertauschung wahrnimmt",
+      "Ein Spiegel dreht tatsächlich vorne-hinten, was unser Gehirn als Links-Rechts-Vertauschung wahrnimmt",
       "Die Schwerkraft richtet Photonen vertikal aus",
       "Menschliche Augen sind horizontal angeordnet",
       "Spiegelglas hat horizontale Polarität"
     ],
-    "correctAnswer": "Ein Spiegel dreht tatsächlich vorne-hinten (Tiefenachse), was unser Gehirn als Links-Rechts-Vertauschung wahrnimmt",
+    "correctAnswer": "Ein Spiegel dreht tatsächlich vorne-hinten, was unser Gehirn als Links-Rechts-Vertauschung wahrnimmt",
     "explanation": "Reflexionen kehren die z-Achse um (senkrecht zur Spiegelebene). Wir stellen uns mental vor, uns um 180 Grad zu drehen, um uns selbst gegenüberzustehen, was eine scheinbare seitliche Umkehrung erzeugt."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Warum schneidet ein scharfes Küchenmesser rohe Gemüse viel müheloser als ein stumpfes Messer?",
     "options": [
-      "Eine winzige Kantenoberfläche konzentriert die aufgebrachte Abwärtskraft in ein viel höheres Schneiddruck (P = F/A)",
+      "Eine winzige Kantenoberfläche konzentriert die aufgebrachte Abwärtskraft in ein viel höheres Schneiddruck",
       "Scharfer Stahl hat eine höhere Dichte",
       "Stumpfe Klingen erzeugen Reibungshitze",
       "Gemüse zieht chemisch scharfe Kanten an"
     ],
-    "correctAnswer": "Eine winzige Kantenoberfläche konzentriert die aufgebrachte Abwärtskraft in ein viel höheres Schneiddruck (P = F/A)",
+    "correctAnswer": "Eine winzige Kantenoberfläche konzentriert die aufgebrachte Abwärtskraft in ein viel höheres Schneiddruck",
     "explanation": "Druck ist umgekehrt proportional zur Fläche. Eine mikroskopische Rasierklinge erzeugt Tausende von Pfund Druck pro Quadratzoll."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Warum führt das Streuen von trockenem Natriumchlorid-Salz auf vereiste Bürgersteige dazu, dass das feste Eis bei unter null Grad schmilzt?",
     "options": [
-      "Gelöste Salzionen senken den Gefrierpunkt von Wasser unter null Grad Celsius (Gefrierpunktserniedrigung)",
+      "Gelöste Salzionen senken den Gefrierpunkt von Wasser unter null Grad Celsius",
       "Salz verbrennt das Eis chemisch mit exothermer Säure",
       "Salz absorbiert Sonnenlicht und erhitzt sich auf 50 Grad",
       "Salzkristalle mahlen das Eis mechanisch"
     ],
-    "correctAnswer": "Gelöste Salzionen senken den Gefrierpunkt von Wasser unter null Grad Celsius (Gefrierpunktserniedrigung)",
+    "correctAnswer": "Gelöste Salzionen senken den Gefrierpunkt von Wasser unter null Grad Celsius",
     "explanation": "Lösungsmittelionen stören das thermodynamische Gleichgewicht der Eiskristallbildung und zwingen das Wasser, bis ungefähr -21°C flüssig zu bleiben."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Warum bilden sich Blasen am Boden eines Wasserkochtopfs lange bevor das Wasser seinen Siedepunkt von 100 Grad Celsius erreicht?",
     "options": [
-      "Gelöste atmosphärische Gase (Stickstoff und Sauerstoff) fallen aus der Lösung aus, wenn die Wassertemperatur steigt",
+      "Gelöste atmosphärische Gase fallen aus der Lösung aus, wenn die Wassertemperatur steigt",
       "Wassermoleküle spalten sich in Wasserstoffgas",
       "Der Metallboden schmilzt zu Dampf",
       "Luft tritt durch den Edelstahl aus"
     ],
-    "correctAnswer": "Gelöste atmosphärische Gase (Stickstoff und Sauerstoff) fallen aus der Lösung aus, wenn die Wassertemperatur steigt",
+    "correctAnswer": "Gelöste atmosphärische Gase fallen aus der Lösung aus, wenn die Wassertemperatur steigt",
     "explanation": "Die Gaslöslichkeit nimmt beim Erhitzen stark ab, wodurch zuvor gelöstes Gas bei 50-70°C als sichtbare Blasen ausfällt."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Warum verengt sich Wasser, das glatt aus einem Küchenhahn fließt, zu einem dünneren Strahl, wenn es nach unten fällt?",
     "options": [
-      "Die Beschleunigung durch die Schwerkraft erhöht die Wassergeschwindigkeit, sodass ein kleinerer Querschnitt erforderlich ist, um die Volumenstromrate zu erhalten (A1*v1 = A2*v2)",
+      "Die Beschleunigung durch die Schwerkraft erhöht die Wassergeschwindigkeit, sodass ein kleinerer Querschnitt erforderlich ist, um die Volumenstromrate zu erhalten",
       "Luftdruck drückt den Strahl zusammen",
       "Oberflächenspannung zieht das Wasser nach innen",
       "Verdunstung verringert das Volumen"
     ],
-    "correctAnswer": "Die Beschleunigung durch die Schwerkraft erhöht die Wassergeschwindigkeit, sodass ein kleinerer Querschnitt erforderlich ist, um die Volumenstromrate zu erhalten (A1*v1 = A2*v2)",
+    "correctAnswer": "Die Beschleunigung durch die Schwerkraft erhöht die Wassergeschwindigkeit, sodass ein kleinerer Querschnitt erforderlich ist, um die Volumenstromrate zu erhalten",
     "explanation": "Die Kontinuitätsgleichung für inkompressible Flüssigkeiten besagt, dass bei zunehmender Geschwindigkeit durch die Schwerkraft der Querschnitt abnehmen muss."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Warum dreht sich eine Eiskunstläuferin viel schneller, wenn sie ihre ausgestreckten Arme fest an ihre Brust zieht?",
     "options": [
-      "Die Erhaltung des Drehimpulses besagt, dass eine Verringerung des Trägheitsmoments die Rotationsgeschwindigkeit erhöht (L = I * omega)",
+      "Die Erhaltung des Drehimpulses besagt, dass eine Verringerung des Trägheitsmoments die Rotationsgeschwindigkeit erhöht",
       "Die Luftreibung verringert sich gegen ihre Arme",
       "Die Zentrifugalkraft treibt sie herum",
       "Ihre Muskeln erzeugen Drehmoment"
     ],
-    "correctAnswer": "Die Erhaltung des Drehimpulses besagt, dass eine Verringerung des Trägheitsmoments die Rotationsgeschwindigkeit erhöht (L = I * omega)",
+    "correctAnswer": "Die Erhaltung des Drehimpulses besagt, dass eine Verringerung des Trägheitsmoments die Rotationsgeschwindigkeit erhöht",
     "explanation": "Bei keinem äußeren Drehmoment bleibt der Drehimpuls konstant. Das Heranführen der Masse zur Rotationsachse verringert das Trägheitsmoment."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Warum breitet sich Schall ungefähr viermal schneller durch feste Stahlgleise als durch offene atmosphärische Luft aus?",
     "options": [
-      "Stahl hat einen viel höheren Elastizitätsmodul (Volumensteifigkeit), der verschobene Atome trotz höherer Dichte schnell zurückführt.",
+      "Stahl hat einen viel höheren Elastizitätsmodul, der verschobene Atome trotz höherer Dichte schnell zurückführt.",
       "Stahl leitet elektrische akustische Wellen.",
       "Luftmoleküle sind zu schwer, um zu vibrieren.",
       "Schall in Stahl breitet sich als Lichtwellen aus."
     ],
-    "correctAnswer": "Stahl hat einen viel höheren Elastizitätsmodul (Volumensteifigkeit), der verschobene Atome trotz höherer Dichte schnell zurückführt.",
+    "correctAnswer": "Stahl hat einen viel höheren Elastizitätsmodul, der verschobene Atome trotz höherer Dichte schnell zurückführt.",
     "explanation": "Die Schallgeschwindigkeit hängt vom Verhältnis der elastischen Steifigkeit zur Dichte ab: c = sqrt(E / rho). Die enorme Steifigkeit des Stahls überwiegt."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Warum leuchtet der Heizdraht eines elektrischen Toasters hellrot-orange, während das Netzkabel, das in die Steckdose gesteckt ist, kühl bleibt?",
     "options": [
-      "Nickeldraht hat eine bei weitem höhere elektrischen Widerstand als Kupfer und erzeugt dabei erhebliche Joulesche Wärme (P = I^2 * R)",
+      "Nickeldraht hat eine bei weitem höhere elektrischen Widerstand als Kupfer und erzeugt dabei erhebliche Joulesche Wärme",
       "Stromkabel enthalten Kältemittelflüssigkeit",
       "Wandsteckdosen filtern Wärme heraus",
       "Kupferdrähte stoßen elektrische Energie ab"
     ],
-    "correctAnswer": "Nickeldraht hat eine bei weitem höhere elektrischen Widerstand als Kupfer und erzeugt dabei erhebliche Joulesche Wärme (P = I^2 * R)",
+    "correctAnswer": "Nickeldraht hat eine bei weitem höhere elektrischen Widerstand als Kupfer und erzeugt dabei erhebliche Joulesche Wärme",
     "explanation": "Der Strom I ist im gesamten Serienkreis identisch. Der geringe Widerstand von Kupfer erzeugt nahezu keine Wärme, während der hohe Widerstand von Konstantan glüht."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Warum zieht ein Taucher bei der Ausführung mehrerer Rotationssalti von einem hohen Sprungbrett die Knie fest an die Brust?",
     "options": [
-      "Die Minimierung des Trägheitsradius verringert das Trägheitsmoment und beschleunigt die Rotationsgeschwindigkeit dramatisch (Erhaltung des Drehimpulses)",
+      "Die Minimierung des Trägheitsradius verringert das Trägheitsmoment und beschleunigt die Rotationsgeschwindigkeit dramatisch",
       "Um dem Winddruck im Gesicht zu widerstehen",
       "Um sich bei hohen Sprüngen warm zu halten",
       "Um den Aufprall auf das Wasser abzumildern"
     ],
-    "correctAnswer": "Die Minimierung des Trägheitsradius verringert das Trägheitsmoment und beschleunigt die Rotationsgeschwindigkeit dramatisch (Erhaltung des Drehimpulses)",
+    "correctAnswer": "Die Minimierung des Trägheitsradius verringert das Trägheitsmoment und beschleunigt die Rotationsgeschwindigkeit dramatisch",
     "explanation": "Da der Drehimpuls im freien Flug erhalten bleibt, erhöht die Verringerung des Rotationsinertias die Winkelgeschwindigkeit."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Warum zischt ein Wassertropfen auf einer heißen Kochpfanne und gleitet über das Metall, ohne sofort zu verdampfen, wenn die Pfanne extrem heiß ist?",
     "options": [
-      "Eine dünne isolierende Dampf­schicht bildet sich unter dem Tropfen und isoliert ihn von direkter Wärmeleitung (Leidenfrost-Effekt)",
+      "Eine dünne isolierende Dampf­schicht bildet sich unter dem Tropfen und isoliert ihn von direkter Wärmeleitung",
       "Wasser verwandelt sich in festen Trockeneis",
       "Metall dehnt sich aus und stößt Wasser magnetisch ab",
       "Extreme Hitze friert die Wasseroberfläche"
     ],
-    "correctAnswer": "Eine dünne isolierende Dampf­schicht bildet sich unter dem Tropfen und isoliert ihn von direkter Wärmeleitung (Leidenfrost-Effekt)",
+    "correctAnswer": "Eine dünne isolierende Dampf­schicht bildet sich unter dem Tropfen und isoliert ihn von direkter Wärmeleitung",
     "explanation": "Über dem Leidenfrost-Punkt verdampft das Wasser an der Unterseite schlagartig zu Dampf mit schlechter Wärmeleitfähigkeit, wodurch der Tropfen schwebt."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Warum erzeugt ein elektrischer Generator Strom, wenn seine Metalldrahtspule in einem Magnetfeld gedreht wird?",
     "options": [
-      "Die Änderung des magnetischen Flusses durch die rotierende Spule induziert eine elektromotorische Kraft (Faradaysches Gesetz der elektromagnetischen Induktion)",
+      "Die Änderung des magnetischen Flusses durch die rotierende Spule induziert eine elektromotorische Kraft",
       "Der Magnet erhitzt den Draht, bis Funken fliegen",
       "Reibung zwischen Kupfer und Eisen erzeugt Strom",
       "Die Ionisation der Luft speist den Stromkreis"
     ],
-    "correctAnswer": "Die Änderung des magnetischen Flusses durch die rotierende Spule induziert eine elektromotorische Kraft (Faradaysches Gesetz der elektromagnetischen Induktion)",
+    "correctAnswer": "Die Änderung des magnetischen Flusses durch die rotierende Spule induziert eine elektromotorische Kraft",
     "explanation": "Das Faradaysche Gesetz besagt, dass das zeitlich veränderliche Magnetfeld Lorentzkraft auf bewegliche Elektronen ausübt und dadurch elektrische Spannung erzeugt."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Warum fällt es einer Person, die eine gewöhnliche Handpumpe benutzt, schwerer, den Kolben herunterzudrücken, wenn der Fahrradreifen vollständig aufgepumpt ist?",
     "options": [
-      "Höherer Innendruck im Reifen drückt mit größerer entgegenwirkender pneumatischer Kraft (F = P * A) gegen die Kolbenfläche der Pumpe.",
+      "Höherer Innendruck im Reifen drückt mit größerer entgegenwirkender pneumatischer Kraft gegen die Kolbenfläche der Pumpe.",
       "Metall der Pumpe dehnt sich durch Wärme aus.",
       "Reifengummi absorbiert Pumpenöl.",
       "Luft verwandelt sich in feste Reibung."
     ],
-    "correctAnswer": "Höherer Innendruck im Reifen drückt mit größerer entgegenwirkender pneumatischer Kraft (F = P * A) gegen die Kolbenfläche der Pumpe.",
+    "correctAnswer": "Höherer Innendruck im Reifen drückt mit größerer entgegenwirkender pneumatischer Kraft gegen die Kolbenfläche der Pumpe.",
     "explanation": "Um das Reifenventil zu öffnen, muss der Druck in der Pumpenzylinder den Reifendruck übersteigen; gegen hohen Gegendruck zu drücken erfordert größere Kraft."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Ein Schiff verlässt den Hafen in Japan am Dienstagmorgen und segelt 24 Stunden lang direkt nach Osten über den Pazifischen Ozean. An seinem Ziel angekommen, welcher Wochentag ist es nach dem dortigen Kalender?",
     "options": [
-      "Dienstagmorgen (oder Montag)",
+      "Dienstagmorgen",
       "Mittwochmorgen",
       "Donnerstmorgen",
       "Freitagmorgen"
     ],
-    "correctAnswer": "Dienstagmorgen (oder Montag)",
+    "correctAnswer": "Dienstagmorgen",
     "explanation": "Die Überquerung der internationalen Datumsgrenze nach Osten zieht einen ganzen Kalendertag (24 Stunden) ab, wodurch das Schiff dasselbe Kalenderdatum wiederholt."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Ein Safe hat ein 3-Zahlen-Kombinationsschloss, jedes Rad mit den Zahlen 0 bis 9. Ein Dieb weiß, dass die Ziffern der richtigen Kombination zusammen 25 ergeben und alle drei Ziffern ungerade Zahlen sind. Wie viele mögliche Kombinationen muss er ausprobieren?",
     "options": [
-      "Nur 3 Kombinationen (9-9-7, 9-7-9, 7-9-9)",
+      "Nur 3 Kombinationen",
       "10 Kombinationen",
       "27 Kombinationen",
       "1 Kombination"
     ],
-    "correctAnswer": "Nur 3 Kombinationen (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Nur 3 Kombinationen",
     "explanation": "Die einstelligen ungeraden Zahlen sind 1, 3, 5, 7, 9. Die maximale Summe von drei ungeraden einstelligen Zahlen ist 9+9+9=27. Die einzige Möglichkeit, dass drei ungerade einstellige Zahlen die Summe 25 ergeben, ist {9, 9, 7} in drei Permutationen."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Warum zögert eine Person erheblich, bevor sie die Tintenfarbe laut nennt, wenn sie das Wort 'BLAU' in leuchtend roter Tinte liest?",
     "options": [
-      "Das Gehirn verarbeitet das automatische Lesen von Wörtern schneller als die Farbwahrnehmung, wodurch kognitive Interferenz entsteht (der Stroop-Effekt)",
+      "Das Gehirn verarbeitet das automatische Lesen von Wörtern schneller als die Farbwahrnehmung, wodurch kognitive Interferenz entsteht",
       "Rot und Blau sind Komplementärfarben",
       "Der Sehnerv invertiert rotes Licht",
       "Die motorischen Zentren der menschlichen Sprache werden durch Farben verzögert"
     ],
-    "correctAnswer": "Das Gehirn verarbeitet das automatische Lesen von Wörtern schneller als die Farbwahrnehmung, wodurch kognitive Interferenz entsteht (der Stroop-Effekt)",
+    "correctAnswer": "Das Gehirn verarbeitet das automatische Lesen von Wörtern schneller als die Farbwahrnehmung, wodurch kognitive Interferenz entsteht",
     "explanation": "Automatisierte semantische Textverarbeitung stört die langsamere sensorische Aufgabe der Bestimmung des Pigmenttons und verlangsamt die Reaktionszeiten."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Ein Detektiv entdeckt eine kaputte Armbanduhr an einem Tatort. Der Stundenzeiger ist komplett abgebrochen, aber der Minutenzeiger zeigt genau auf 48 Minuten nach der Stunde. Was war die genaue Position des verschwundenen Stundenzeigers?",
     "options": [
-      "Vier Fünftel des Weges zwischen zwei Zahlen (genau 288 Grad des Stundenzyklus)",
+      "Vier Fünftel des Weges zwischen zwei Zahlen",
       "Direkt auf der Zahl 9",
       "Zur Hälfte zwischen zwei Zahlen",
       "Direkt auf der Zahl 10"
     ],
-    "correctAnswer": "Vier Fünftel des Weges zwischen zwei Zahlen (genau 288 Grad des Stundenzyklus)",
+    "correctAnswer": "Vier Fünftel des Weges zwischen zwei Zahlen",
     "explanation": "48 Minuten entsprechen 48/60 = 4/5 (0,8) einer vollen Stunde; der Stundenzeiger bewegt sich proportional 4/5 der Winkeldistanz zur nächsten Stunde."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Ein Gefangener wird mit zwei identischen Urnen und 50 weißen Murmeln und 50 schwarzen Murmeln präsentiert. Der Henker wird zufällig eine Urne auswählen und dann zufällig eine Murmel ziehen. Wenn sie weiß ist, wird der Gefangene freigelassen; wenn schwarz, hingerichtet. Wie sollte der Gefangene die Murmeln verteilen, um seine Überlebenschance zu maximieren?",
     "options": [
-      "Lege 1 weiße Murmel in Urne A und alle übrigen 99 Murmeln (49 weiße, 50 schwarze) in Urne B",
+      "Lege 1 weiße Murmel in Urne A und alle übrigen 99 Murmeln in Urne B",
       "Lege 25 weiße und 25 schwarze in jede Urne",
       "Lege alle 50 weißen in Urne A und alle 50 schwarzen in Urne B",
       "Lege 50 schwarze in Urne A und 50 weiße in Urne B"
     ],
-    "correctAnswer": "Lege 1 weiße Murmel in Urne A und alle übrigen 99 Murmeln (49 weiße, 50 schwarze) in Urne B",
+    "correctAnswer": "Lege 1 weiße Murmel in Urne A und alle übrigen 99 Murmeln in Urne B",
     "explanation": "Dies ergibt: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% Überlebenswahrscheinlichkeit, verglichen mit 50% bei gleichmäßiger Aufteilung."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Eine Münze wird 9 Mal geworfen und landet jedes Mal auf Kopf. Wie hoch ist die genaue mathematische Wahrscheinlichkeit, dass der 10. Wurf auf Kopf fällt, vorausgesetzt, es handelt sich um eine ehrliche, faire Münze?",
     "options": [
-      "Genau 50 Prozent (1 zu 2)",
+      "Genau 50 Prozent",
       "Weniger als 1 Prozent",
       "90 Prozent",
       "75 Prozent"
     ],
-    "correctAnswer": "Genau 50 Prozent (1 zu 2)",
+    "correctAnswer": "Genau 50 Prozent",
     "explanation": "Der Trugschluss des Spielers lässt Menschen glauben, dass Zahl 'fällig' ist. Unabhängige Zufallsexperimente haben kein Gedächtnis; jeder Wurf bleibt 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Ein Detektiv befragt drei Zeugen zu einem Unfall mit Fahrerflucht. Zeuge A sagt, das Auto sei blau gewesen; Zeuge B sagt, es sei dunkelgrau gewesen; Zeuge C sagt, es sei dunkelblau gewesen. Die Kollision ereignete sich um 2:00 Uhr unter Gelblicht von Niederdruck-Natriumdampflampen. Welche Farbe hatte das Auto tatsächlich?",
     "options": [
-      "Blau (Niederdruck-Natrium-Monochromlicht lässt reines Blau sehr dunkel oder kohlegrau erscheinen)",
+      "Blau",
       "Hellgelb",
       "Weiß",
       "Knallrot"
     ],
-    "correctAnswer": "Blau (Niederdruck-Natrium-Monochromlicht lässt reines Blau sehr dunkel oder kohlegrau erscheinen)",
+    "correctAnswer": "Blau",
     "explanation": "Niederdruck-Natriumdampflampen emittieren schmalbandiges monochromatisches Licht bei etwa 589 nm; blaue Pigmente reflektieren kein Gelblicht und erscheinen nahezu schwarz oder dunkelgrau."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Warum fliegen Vögel, die auf Stromleitungen sitzen, Sekunden vor einem Erdbebenbeben, das von Menschen am Boden wahrgenommen wird, gleichzeitig davon?",
     "options": [
-      "Aviane somatosensorische Mechanorezeptoren in den Beinen (Herbst-Körperchen) erkennen schnelle hochfrequente primäre P-Wellen lange bevor zerstörerische S-Wellen eintreffen.",
+      "Aviane somatosensorische Mechanorezeptoren in den Beinen erkennen schnelle hochfrequente primäre P-Wellen lange bevor zerstörerische S-Wellen eintreffen.",
       "Vögel sehen elektromagnetische Strahlung von Verwerfungen.",
       "Vögel riechen Ozon, das von aufgerissenen Böden freigesetzt wird.",
       "Vögel hören Infraschall vom Erdkern."
     ],
-    "correctAnswer": "Aviane somatosensorische Mechanorezeptoren in den Beinen (Herbst-Körperchen) erkennen schnelle hochfrequente primäre P-Wellen lange bevor zerstörerische S-Wellen eintreffen.",
+    "correctAnswer": "Aviane somatosensorische Mechanorezeptoren in den Beinen erkennen schnelle hochfrequente primäre P-Wellen lange bevor zerstörerische S-Wellen eintreffen.",
     "explanation": "Primäre kompressive seismische P-Wellen reisen fast doppelt so schnell wie Scher-S-Wellen und lösen Alarmreaktionen in den sensiblen Tierdetektoren aus."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Ein Kurier hat die Aufgabe, ein Paket in 4 Tagen durch eine Wüste zu liefern. Eine Person kann nur 3 Tage Wasserproviant tragen. Wie viele Personen werden mindestens benötigt, um das Paket sicher zu liefern, so dass alle lebend zurückkehren?",
     "options": [
-      "2 Personen (Helfer geht 1 Tag hinaus, übergibt 1 Tagesration an den Kurier, behält 1 Tagesration zum Zurückgehen)",
+      "2 Personen",
       "3 Personen",
       "1 Person",
       "4 Personen"
     ],
-    "correctAnswer": "2 Personen (Helfer geht 1 Tag hinaus, übergibt 1 Tagesration an den Kurier, behält 1 Tagesration zum Zurückgehen)",
+    "correctAnswer": "2 Personen",
     "explanation": "Tag 1: Beide verbrauchen 1 Tag Wasser. Der Helfer übergibt 1 Tagesration an den Kurier (Kurier ist mit 3 Tagen voll). Der Helfer nutzt das verbleibende 1 zum Zurückgehen. Der Kurier legt die verbleibenden 3 Tage zurück."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Ein Chemiker stellt eine ungeöffnete Dose Diät-Cola und eine ungeöffnete Dose normale zuckerhaltige Cola in einen Eimer Wasser. Die Diät-Cola schwimmt, während die normale Cola auf den Boden sinkt. Warum?",
     "options": [
-      "Normale Cola enthält dicht gelöstes Maissirup mit hohem Fructosegehalt (etwa 39 Gramm Zucker), was die Gesamtdichte der Dose über der von Wasser erhöht",
+      "Normale Cola enthält dicht gelöstes Maissirup mit hohem Fructosegehalt, was die Gesamtdichte der Dose über der von Wasser erhöht",
       "Diät-Cola enthält Heliumgas",
       "Normale Coladosen verwenden dickeres Aluminium",
       "Diät-Dosen enthalten weniger Flüssigkeitsvolumen"
     ],
-    "correctAnswer": "Normale Cola enthält dicht gelöstes Maissirup mit hohem Fructosegehalt (etwa 39 Gramm Zucker), was die Gesamtdichte der Dose über der von Wasser erhöht",
+    "correctAnswer": "Normale Cola enthält dicht gelöstes Maissirup mit hohem Fructosegehalt, was die Gesamtdichte der Dose über der von Wasser erhöht",
     "explanation": "Der Zucker fügt etwa 39 g dichte Masse hinzu, ohne das Dosenvolumen zu vergrößern, wodurch die Massendichte der normalen Cola größer als 1,0 g/cm^3 wird."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Ein Wanderer, der an einem bewölkten Tag im Wald verloren ist, bestimmt genau Norden ohne einen Kompass oder sichtbare Sonne. Er überprüft das Moos an den Baumstämmen und stellt fest, dass es gleichmäßig verteilt ist, bemerkt jedoch, dass das Wachstum der Baumäste auf einer Seite konsistent stärker ist. Welche Seite?",
     "options": [
-      "Süd (in der nördlichen Hemisphäre erhalten Bäume mehr direktes Sonnenlicht von Süden, was ein üppiges Blattwachstum fördert)",
+      "Süd",
       "Nord",
       "Ost",
       "West"
     ],
-    "correctAnswer": "Süd (in der nördlichen Hemisphäre erhalten Bäume mehr direktes Sonnenlicht von Süden, was ein üppiges Blattwachstum fördert)",
+    "correctAnswer": "Süd",
     "explanation": "Fotosynthetischer Heliotropismus treibt die Äste und die Blattdichte in Richtung der Sonnenbahn, die sich in nördlichen gemäßigten Breiten nach Süden richtet."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Warum haftet ein gewöhnlicher Kühlschrankmagnet fest an der Stahltür des Kühlschranks, aber gleitet langsam nach unten, wenn ein einzelnes Blatt schweren Kartons dazwischen gelegt wird?",
     "options": [
-      "Die Stärke des Magnetfeldes nimmt mit der Entfernung dramatisch ab (etwa umgekehrt proportional zur dritten oder vierten Potenz der Entfernung).",
+      "Die Stärke des Magnetfeldes nimmt mit der Entfernung dramatisch ab.",
       "Karton entmagnetisiert den Magneten.",
       "Karton erzeugt elektromagnetische Abschirmung.",
       "Die Gravitation nimmt auf Karton zu."
     ],
-    "correctAnswer": "Die Stärke des Magnetfeldes nimmt mit der Entfernung dramatisch ab (etwa umgekehrt proportional zur dritten oder vierten Potenz der Entfernung).",
+    "correctAnswer": "Die Stärke des Magnetfeldes nimmt mit der Entfernung dramatisch ab.",
     "explanation": "Die dipolare magnetische Anziehung fällt mit der Entfernung schnell ab (F ~ 1/r^4); die Vergrößerung des Luftspalts verringert die magnetische Haltekraft drastisch."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Warum klingt eine Akustikgitarre deutlich anders, wenn man sie in der Nähe des Stegs zupft, im Vergleich zum Zupfen über dem Schallloch?",
     "options": [
-      "Das Zupfen in der Nähe des starren Stegs regt hochfrequente harmonische Moden (Hochtöne) an, während das Zupfen in der Mitte warme Grundfrequenzen anregt.",
+      "Das Zupfen in der Nähe des starren Stegs regt hochfrequente harmonische Moden an, während das Zupfen in der Mitte warme Grundfrequenzen anregt.",
       "Die Saiten sind in der Nähe des Stegs dicker.",
       "Die Finger erwärmen die Saiten am Steg.",
       "Beim Zupfen am Steg wird nur der magnetische Tonabnehmer verwendet."
     ],
-    "correctAnswer": "Das Zupfen in der Nähe des starren Stegs regt hochfrequente harmonische Moden (Hochtöne) an, während das Zupfen in der Mitte warme Grundfrequenzen anregt.",
+    "correctAnswer": "Das Zupfen in der Nähe des starren Stegs regt hochfrequente harmonische Moden an, während das Zupfen in der Mitte warme Grundfrequenzen anregt.",
     "explanation": "Die anfängliche Saitenverschiebungsgeometrie bestimmt die Fourier-Harmonischen Koeffizienten; die Nähe zum Rand begünstigt kurze Wellenlängen (heller, dünner Klang)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Warum gewinnt eine alte Pendeluhr Zeit und läuft schnell, wenn sie auf den Gipfel eines hohen Berges gebracht wird?",
     "options": [
-      "Tatsächlich läuft sie in großer Höhe langsamer, weil die Gravitationsbeschleunigung g mit zunehmendem Abstand vom Erdmittelpunkt abnimmt (T = 2*pi*sqrt(L/g))",
+      "Tatsächlich läuft sie in großer Höhe langsamer, weil die Gravitationsbeschleunigung g mit zunehmendem Abstand vom Erdmittelpunkt abnimmt)",
       "Sie läuft schneller, weil die Luft dünner ist",
       "Kalte Bergluft schrumpft die Zahnräder",
       "Atmosphärischer Druck zieht am Pendel"
     ],
-    "correctAnswer": "Tatsächlich läuft sie in großer Höhe langsamer, weil die Gravitationsbeschleunigung g mit zunehmendem Abstand vom Erdmittelpunkt abnimmt (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Tatsächlich läuft sie in großer Höhe langsamer, weil die Gravitationsbeschleunigung g mit zunehmendem Abstand vom Erdmittelpunkt abnimmt)",
     "explanation": "Die Gravitationskraft g nimmt mit der Höhe ab; da die Periode T umgekehrt proportional zu sqrt(g) ist, verlängert sich die Periode und die Uhr läuft langsamer."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Warum reist ein Ozean-Tsunami über den tiefen offenen Ozean mit der erstaunlichen Geschwindigkeit eines Jetflugzeugs (500 mph), bei kaum sichtbarer Wellenhöhe?",
     "options": [
-      "Tsunamis sind im Verhältnis zu ihrer enormen Wellenlänge (Hunderte von Meilen) Flachwasserwellen, wobei die Wellengeschwindigkeit gleich sqrt(g * Tiefe) ist.",
+      "Tsunamis sind im Verhältnis zu ihrer enormen Wellenlänge Flachwasserwellen, wobei die Wellengeschwindigkeit gleich sqrt ist.",
       "Ozeanwinde treiben sie mit Überschallgeschwindigkeit voran.",
       "Unterseeische vulkanische Hitze kocht das Wasser nach vorne.",
       "Erdbeben neigen das Ozeanbecken."
     ],
-    "correctAnswer": "Tsunamis sind im Verhältnis zu ihrer enormen Wellenlänge (Hunderte von Meilen) Flachwasserwellen, wobei die Wellengeschwindigkeit gleich sqrt(g * Tiefe) ist.",
+    "correctAnswer": "Tsunamis sind im Verhältnis zu ihrer enormen Wellenlänge Flachwasserwellen, wobei die Wellengeschwindigkeit gleich sqrt ist.",
     "explanation": "Da die Wellenlänge bis zu 200 km beträgt, ist die Ozeantiefe (4 km) anteilig flach. Wellengeschwindigkeit v = sqrt(9,8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Warum tropft bei einem normalen Autoauspuff an einem kalten Morgen unmittelbar nach dem Start des kalten Motors Wasser?",
     "options": [
-      "Die Verbrennung von kohlenwasserstoffhaltigem Kraftstoff produziert natürlicherweise Wasserdampf (H2O) und Kohlendioxid, die sich an den kalten Metallwänden des Auspuffs kondensieren.",
+      "Die Verbrennung von kohlenwasserstoffhaltigem Kraftstoff produziert natürlicherweise Wasserdampf und Kohlendioxid, die sich an den kalten Metallwänden des Auspuffs kondensieren.",
       "Der Kühler leckt in den Auspuff.",
       "Benzin ist mit Leitungswasser gemischt.",
       "Der Katalysator erzeugt Regen."
     ],
-    "correctAnswer": "Die Verbrennung von kohlenwasserstoffhaltigem Kraftstoff produziert natürlicherweise Wasserdampf (H2O) und Kohlendioxid, die sich an den kalten Metallwänden des Auspuffs kondensieren.",
+    "correctAnswer": "Die Verbrennung von kohlenwasserstoffhaltigem Kraftstoff produziert natürlicherweise Wasserdampf und Kohlendioxid, die sich an den kalten Metallwänden des Auspuffs kondensieren.",
     "explanation": "Vollständige Verbrennungsreaktion: C_n H_2n+2 + O2 -> CO2 + H2O. Wenn das Auspuffrohr kalt ist, kondensiert die heiße Abgasfeuchtigkeit zu flüssigen Tropfen."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Warum sieht ein Taucher in tiefem Ozeanwasser alles in tiefblauen und türkisfarbenen Tönen, wobei lebhaftes Rot vollständig fehlt?",
     "options": [
-      "Wassermoleküle absorbieren Licht mit langen Wellenlängen (Rot, Orange, Gelb) bereits in den ersten 10-15 Metern Tiefe.",
+      "Wassermoleküle absorbieren Licht mit langen Wellenlängen bereits in den ersten 10-15 Metern Tiefe.",
       "Unterwassergläser filtern rotes Licht heraus.",
       "Fische verbrauchen Photonen des roten Lichts.",
       "Tiefes Ozeanwasser erzeugt blaue Lumineszenz."
     ],
-    "correctAnswer": "Wassermoleküle absorbieren Licht mit langen Wellenlängen (Rot, Orange, Gelb) bereits in den ersten 10-15 Metern Tiefe.",
+    "correctAnswer": "Wassermoleküle absorbieren Licht mit langen Wellenlängen bereits in den ersten 10-15 Metern Tiefe.",
     "explanation": "Die unterschiedliche Absorption des elektromagnetischen Spektrums durch flüssiges Wasser dämpft rote Wellenlängen schnell; nur energiereiches Blau dringt tief ein."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Warum geht Trockeneis (festes Kohlendioxid) direkt in Dampf über, ohne dass eine Lache von Flüssigkeit auf dem Tisch zurückbleibt?",
     "options": [
-      "Der atmosphärische Druck auf Meereshöhe (1 atm) liegt weit unter dem Tripelpunktdruck von Kohlendioxid (5,1 atm), was eine direkte Sublimation verursacht.",
+      "Der atmosphärische Druck auf Meereshöhe liegt weit unter dem Tripelpunktdruck von Kohlendioxid, was eine direkte Sublimation verursacht.",
       "Trockeneis wird aus komprimierter Luft hergestellt.",
       "Die Flüssigkeit verdampft in Nanosekunden.",
       "Raumwärme zerstört flüssigen Kohlenstoff."
     ],
-    "correctAnswer": "Der atmosphärische Druck auf Meereshöhe (1 atm) liegt weit unter dem Tripelpunktdruck von Kohlendioxid (5,1 atm), was eine direkte Sublimation verursacht.",
+    "correctAnswer": "Der atmosphärische Druck auf Meereshöhe liegt weit unter dem Tripelpunktdruck von Kohlendioxid, was eine direkte Sublimation verursacht.",
     "explanation": "Substanzen können nur über ihrem Tripelpunktdruck in der flüssigen Phase existieren. Unter Normaldruck sublimiert festes CO2 direkt in Gas bei -78,5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Warum schneidet eine Person mit einer gewöhnlichen Schere schweres Gewebe in der Nähe des Scharniergelenks leicht, hat aber Schwierigkeiten, wenn sie an den Spitzen der Klingen schneidet?",
     "options": [
-      "Kürzere Entfernung vom Drehpunkt bietet einen größeren mechanischen Vorteil und eine höhere Klemm-Scherspannung (Drehmoment = Kraft * Abstand)",
+      "Kürzere Entfernung vom Drehpunkt bietet einen größeren mechanischen Vorteil und eine höhere Klemm-Scherspannung",
       "Klingen sind in der Nähe des Scharniers schärfer",
       "Spitzen haben höheren Reibungswiderstand",
       "Gewebe dehnt sich an den Spitzen"
     ],
-    "correctAnswer": "Kürzere Entfernung vom Drehpunkt bietet einen größeren mechanischen Vorteil und eine höhere Klemm-Scherspannung (Drehmoment = Kraft * Abstand)",
+    "correctAnswer": "Kürzere Entfernung vom Drehpunkt bietet einen größeren mechanischen Vorteil und eine höhere Klemm-Scherspannung",
     "explanation": "Scheren wirken wie ein Hebel der Klasse 1. Der Lastarm ist in der Nähe des Drehpunkts am kürzesten, was das maximale mechanische Schneidkraftverhältnis ergibt."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Warum fühlt sich die Kabine eines Flugzeugs trocken an und führt dazu, dass die Kehle und die Haut der Passagiere während eines langen interkontinentalen Fluges schnell austrocknen?",
     "options": [
-      "Außenluft, die in die Kabine in Reiseflughöhe (-50°C) gezogen wird, enthält praktisch keine absolute Feuchtigkeit, die beim Erhitzen trocken bleibt",
+      "Außenluft, die in die Kabine in Reiseflughöhe gezogen wird, enthält praktisch keine absolute Feuchtigkeit, die beim Erhitzen trocken bleibt",
       "Klimaanlagen absorbieren menschliche Feuchtigkeit",
       "Die Verbrennung von Jet-Treibstoff trocknet die Luft aus",
       "Kabinenluftdruck verdunstet Schweiß sofort"
     ],
-    "correctAnswer": "Außenluft, die in die Kabine in Reiseflughöhe (-50°C) gezogen wird, enthält praktisch keine absolute Feuchtigkeit, die beim Erhitzen trocken bleibt",
+    "correctAnswer": "Außenluft, die in die Kabine in Reiseflughöhe gezogen wird, enthält praktisch keine absolute Feuchtigkeit, die beim Erhitzen trocken bleibt",
     "explanation": "In 10.668 Metern Höhe ist die Umgebungs luft eisig und kann keine Feuchtigkeit halten; wenn man sie auf 22°C erwärmt, fällt die relative Kabinenfeuchtigkeit unter 10-15 %, trockener als die meisten Wüsten."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Ein Bankschließfach-Kombinationszifferblatt hat 40 Zahlen. Wie viele mögliche Kombinationen gibt es für ein Standard-Schloss mit 3 Zahlen?",
     "options": [
-      "64.000 Kombinationen (40 * 40 * 40)",
+      "64.000 Kombinationen",
       "120 Kombinationen",
       "400 Kombinationen",
       "1.600 Kombinationen"
     ],
-    "correctAnswer": "64.000 Kombinationen (40 * 40 * 40)",
+    "correctAnswer": "64.000 Kombinationen",
     "explanation": "Jede der 3 unabhängigen Positionen hat 40 Möglichkeiten: 40^3 = 64.000 diskrete Kombinationen."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Ein U-Boot-Kommandant navigiert drei Monate lang unter Wasser, ohne aufzutauchen. Wie erzeugen Atom-U-Boote aus Meerwasser frischen, atembaren Sauerstoff für die Besatzung?",
     "options": [
-      "Elektrolyse von entsalztem Wasser spaltet H2O-Moleküle in atembares Sauerstoffgas und abgegebenen Wasserstoff (2 H2O -> 2 H2 + O2)",
+      "Elektrolyse von entsalztem Wasser spaltet H2O-Moleküle in atembares Sauerstoffgas und abgegebenen Wasserstoff",
       "Sie führen nur Drucklufttanks mit",
       "Chemische Algen absorbieren CO2",
       "Sie filtern im Wasser gelösten Sauerstoff aus Fischen"
     ],
-    "correctAnswer": "Elektrolyse von entsalztem Wasser spaltet H2O-Moleküle in atembares Sauerstoffgas und abgegebenen Wasserstoff (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Elektrolyse von entsalztem Wasser spaltet H2O-Moleküle in atembares Sauerstoffgas und abgegebenen Wasserstoff",
     "explanation": "Elektrizität des Kernreaktors treibt elektrolytische Zellen an, die Wassermoleküle spalten, um eine unbegrenzte Versorgung mit reinem Sauerstoff bereitzustellen."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Warum setzen sich Vögel, die auf Telefonleitungen sitzen, in etwa gleich weit voneinander entfernt?",
     "options": [
-      "Individueller visueller persönlicher Raum (individuelle Distanz) balanciert den sozialen Herdeninstinkt mit der territoriale Grenze zur Vermeidung von Hackattacken",
+      "Individueller visueller persönlicher Raum balanciert den sozialen Herdeninstinkt mit der territoriale Grenze zur Vermeidung von Hackattacken",
       "Elektrische Abstoßung trennt ihre Federn",
       "Drähte haben gleiche magnetische Kerben",
       "Um die physische Belastung des Drahtes auszugleichen"
     ],
-    "correctAnswer": "Individueller visueller persönlicher Raum (individuelle Distanz) balanciert den sozialen Herdeninstinkt mit der territoriale Grenze zur Vermeidung von Hackattacken",
+    "correctAnswer": "Individueller visueller persönlicher Raum balanciert den sozialen Herdeninstinkt mit der territoriale Grenze zur Vermeidung von Hackattacken",
     "explanation": "Die ethologische individuelle Distanz sorgt dafür, dass jeder Vogel sich gerade außerhalb der Hackreichweite seines Nachbarn aufhält, während die Sicherheit des Schwarms erhalten bleibt."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Warum entwickeln natürliche gewundene Flüsse auf ebenen Ebenen von Natur aus Schleifenbiegungen (Mäander) anstatt in gerader Linie zu fließen?",
     "options": [
-      "Wasser fließt am schnellsten um die äußere Flussbiegung, erodiert das äußere Ufer und lagert Sedimente an der langsamen inneren Biegung ab (spiralförmiger Fluss).",
+      "Wasser fließt am schnellsten um die äußere Flussbiegung, erodiert das äußere Ufer und lagert Sedimente an der langsamen inneren Biegung ab.",
       "Wurzeln von Bäumen lenken Flussverläufe um.",
       "Erdbeben krümmen Flussbetten.",
       "Fischnester blockieren gerade Strömungen."
     ],
-    "correctAnswer": "Wasser fließt am schnellsten um die äußere Flussbiegung, erodiert das äußere Ufer und lagert Sedimente an der langsamen inneren Biegung ab (spiralförmiger Fluss).",
+    "correctAnswer": "Wasser fließt am schnellsten um die äußere Flussbiegung, erodiert das äußere Ufer und lagert Sedimente an der langsamen inneren Biegung ab.",
     "explanation": "Sekundärer spiralförmiger Fluss verursacht Quertransport im Kanal: Das äußere Ufer erfährt Zentrifugalerosion (Steilufer), während das innere Ufer Silt am Sporn aufbaut."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Warum stoßen Fledermäuse, die sich in völliger Dunkelheit orientieren, niemals mit dünnen Angeldrähten zusammen, die quer durch einen Raum gespannt sind?",
     "options": [
-      "Sie senden hochfrequente Ultraschall-Klicks (20-100 kHz) aus und verarbeiten winzige Doppler-Echolaufzeiten zu hochauflösenden 3D-Akustikbildern.",
+      "Sie senden hochfrequente Ultraschall-Klicks aus und verarbeiten winzige Doppler-Echolaufzeiten zu hochauflösenden 3D-Akustikbildern.",
       "Fledermäuse haben Nachtsehaugaben mit Infrarotaugen.",
       "Drähte reflektieren Magnetfelder.",
       "Fledermäuse spüren Luftströmungen mit ihrem Fell."
     ],
-    "correctAnswer": "Sie senden hochfrequente Ultraschall-Klicks (20-100 kHz) aus und verarbeiten winzige Doppler-Echolaufzeiten zu hochauflösenden 3D-Akustikbildern.",
+    "correctAnswer": "Sie senden hochfrequente Ultraschall-Klicks aus und verarbeiten winzige Doppler-Echolaufzeiten zu hochauflösenden 3D-Akustikbildern.",
     "explanation": "Kehlkopf-Echolokationspulse haben akustische Wellenlängen im Millimeterbereich, wodurch der auditorische Kortex der Fledermaus feine Hindernisse rekonstruieren kann."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "In der forensischen Ballistik, wie beweisen Ermittler, dass zwei abgefeuerte Kugeln aus exakt demselben Gewehrlauf stammen?",
     "options": [
-      "Mikroskopische Strichspuren-Werkzeugmarkierungen (Riffel und Züge), die in das weiche Kugeljacket eingedrückt sind, stimmen mit einzigartigen mikroskopischen individuellen Merkmalen überein",
+      "Mikroskopische Strichspuren-Werkzeugmarkierungen, die in das weiche Kugeljacket eingedrückt sind, stimmen mit einzigartigen mikroskopischen individuellen Merkmalen überein",
       "Kugeln haben identische Seriennummern",
       "Beide Kugeln wiegen genau null Gramm",
       "Die chemische Formel des Treibmittels ist pro Kugel einzigartig"
     ],
-    "correctAnswer": "Mikroskopische Strichspuren-Werkzeugmarkierungen (Riffel und Züge), die in das weiche Kugeljacket eingedrückt sind, stimmen mit einzigartigen mikroskopischen individuellen Merkmalen überein",
+    "correctAnswer": "Mikroskopische Strichspuren-Werkzeugmarkierungen, die in das weiche Kugeljacket eingedrückt sind, stimmen mit einzigartigen mikroskopischen individuellen Merkmalen überein",
     "explanation": "Riffelwerkzeuge hinterlassen mikroskopische Werkzeugmarkierungsfehler im Laufstahl; diese einzigartigen Kratzer prägen übereinstimmende Striationen auf jedes Kugeljacket."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Warum erzeugt ein Einschussloch in einer Fensterscheibe konzentrische Bruchringe um das Loch auf der Austrittsseite und nicht auf der Eintrittsseite?",
     "options": [
-      "Aufprall-Schockwellen biegen das spröde Glas auf der Rückseite in Spannung nach außen und erzeugen eine größere Kegelsprengung (Hertzsche Kegelfraktur)",
+      "Aufprall-Schockwellen biegen das spröde Glas auf der Rückseite in Spannung nach außen und erzeugen eine größere Kegelsprengung",
       "Glas löst sich durch die Hitze der Kugel auf",
       "Luftdruck saugt das Glas nach innen",
       "Kugeln drehen sich nur im Uhrzeigersinn"
     ],
-    "correctAnswer": "Aufprall-Schockwellen biegen das spröde Glas auf der Rückseite in Spannung nach außen und erzeugen eine größere Kegelsprengung (Hertzsche Kegelfraktur)",
+    "correctAnswer": "Aufprall-Schockwellen biegen das spröde Glas auf der Rückseite in Spannung nach außen und erzeugen eine größere Kegelsprengung",
     "explanation": "Glas versagt unter Zugspannung statt unter Druck. Der Aufprall biegt die Rückseite in Spannung, wodurch ein konischer Bruch entsteht, der nach außen ausstrahlt."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Warum arbeitet ein Dieselmotor mit außergewöhnlicher Kraftstoffeffizienz, ohne dass Zündkerzen in seinen Brennkammern erforderlich sind?",
     "options": [
-      "Hoher Verdichtungsverhältnis (16:1 bis 22:1) erhitzt die Zylinderluft über 550°C, wodurch eingespritzter Kraftstoff spontan zur Selbstentzündung kommt",
+      "Hoher Verdichtungsverhältnis erhitzt die Zylinderluft über 550°C, wodurch eingespritzter Kraftstoff spontan zur Selbstentzündung kommt",
       "Dieselkraftstoff enthält radioaktive Partikel",
       "Die Kolben erzeugen dauerhafte elektrische Funken",
       "Dieselmotoren haben keine Auslassventile"
     ],
-    "correctAnswer": "Hoher Verdichtungsverhältnis (16:1 bis 22:1) erhitzt die Zylinderluft über 550°C, wodurch eingespritzter Kraftstoff spontan zur Selbstentzündung kommt",
+    "correctAnswer": "Hoher Verdichtungsverhältnis erhitzt die Zylinderluft über 550°C, wodurch eingespritzter Kraftstoff spontan zur Selbstentzündung kommt",
     "explanation": "Adiabatische Kompression von Luft erhöht die Temperatur über den Selbstentzündungspunkt von Diesel; direkte Kraftstoffeinspritzung löst sofortige Verbrennung ohne elektrische Zündung aus."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Warum schwimmt ein ozeanischer Eisberg mit ungefähr 90 Prozent seiner massiven Masse unterhalb der Wasserlinie verborgen?",
     "options": [
-      "Die Dichte von reinem Gletschereis (0,917 g/cm^3) beträgt ungefähr neun Zehntel der Dichte von kaltem Meerwasser (1,025 g/cm^3).",
+      "Die Dichte von reinem Gletschereis beträgt ungefähr neun Zehntel der Dichte von kaltem Meerwasser.",
       "Eisberge sind am Meeresboden magnetisiert.",
       "Unterwasserströme ziehen Eisberge nach unten.",
       "Die Spitze verdunstet in kalter Luft."
     ],
-    "correctAnswer": "Die Dichte von reinem Gletschereis (0,917 g/cm^3) beträgt ungefähr neun Zehntel der Dichte von kaltem Meerwasser (1,025 g/cm^3).",
+    "correctAnswer": "Die Dichte von reinem Gletschereis beträgt ungefähr neun Zehntel der Dichte von kaltem Meerwasser.",
     "explanation": "Archimedisches Prinzip: Der untergetauchte Volumenanteil entspricht dem Verhältnis der Eisdichte zur Meerwasserdichte (0,917 / 1,025 = ~89,5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Warum dimmt die Kabinenbesatzung eines Flugzeugs während eines nächtlichen Starts oder einer Landung das Innenlicht?",
     "options": [
-      "Um den Augen der Passagiere und der Besatzung die Anpassung an die Dunkelheit zu ermöglichen (Rhodopsin-Stäbchenanpassung) für den Fall einer Notausstiegs bei Dunkelheit",
+      "Um den Augen der Passagiere und der Besatzung die Anpassung an die Dunkelheit zu ermöglichen für den Fall einer Notausstiegs bei Dunkelheit",
       "Um die Batterieleistung des Flugzeugs zu schonen",
       "Um den Passagieren beim Einschlafen zu helfen",
       "Um die Entdeckung durch Bodenkontrollradar zu verhindern"
     ],
-    "correctAnswer": "Um den Augen der Passagiere und der Besatzung die Anpassung an die Dunkelheit zu ermöglichen (Rhodopsin-Stäbchenanpassung) für den Fall einer Notausstiegs bei Dunkelheit",
+    "correctAnswer": "Um den Augen der Passagiere und der Besatzung die Anpassung an die Dunkelheit zu ermöglichen für den Fall einer Notausstiegs bei Dunkelheit",
     "explanation": "Die Dunkelanpassung dauert bis zu 20–30 Minuten; das Dimmen der Kabinenlichter stellt sofortige Nachtsicht sicher, falls die Beleuchtung bei einer plötzlichen nächtlichen Notlandung ausfällt."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "In einem abgelegenen Dorf rasiert der Barbier alle Männer und nur diejenigen Männer, die sich nicht selbst rasieren. Wer rasiert den Barbier?",
     "options": [
-      "Es ist ein logisch unmögliches Paradoxon (Russells Paradoxon)",
+      "Es ist ein logisch unmögliches Paradoxon",
       "Der Friseur rasiert sich",
       "Der Bürgermeister der Stadt rasiert ihn",
       "Sein Lehrling rasiert ihn"
     ],
-    "correctAnswer": "Es ist ein logisch unmögliches Paradoxon (Russells Paradoxon)",
+    "correctAnswer": "Es ist ein logisch unmögliches Paradoxon",
     "explanation": "Wenn er sich rasiert, verletzt er die Regel, indem er einen Mann rasiert, der sich selbst rasiert. Wenn er es nicht tut, muss er sich selbst rasieren. Die Prämisse ist widersprüchlich."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Ein Aufzugskabel reißt im 40. Stock. Kann ein Passagier den tödlichen Aufprall überleben, indem er genau in dem Moment nach oben springt, in dem die Kabine den Boden erreicht?",
     "options": [
-      "Nein, die menschliche Sprunggeschwindigkeit (2-3 m/s) gleicht kaum die katastrophale Fallgeschwindigkeit (über 30 m/s) aus.",
+      "Nein, die menschliche Sprunggeschwindigkeit gleicht kaum die katastrophale Fallgeschwindigkeit aus.",
       "Ja, Springen hebt den Impuls vollständig auf.",
       "Nur, wenn der Aufzug mit Schaumstoff gepolstert ist.",
       "Ja, wenn sie horizontal springen."
     ],
-    "correctAnswer": "Nein, die menschliche Sprunggeschwindigkeit (2-3 m/s) gleicht kaum die katastrophale Fallgeschwindigkeit (über 30 m/s) aus.",
+    "correctAnswer": "Nein, die menschliche Sprunggeschwindigkeit gleicht kaum die katastrophale Fallgeschwindigkeit aus.",
     "explanation": "Der freie Fall vom 40. Stock beschleunigt die Kabine und den Passagier auf etwa 35 m/s. Ein Aufwärtssprung von 3 m/s ergibt eine tödliche Nettoaufprallgeschwindigkeit von 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Wenn Sie eine Taschenlampe von der vorderen Stoßstange eines Raumschiffs, das mit 99 Prozent der Lichtgeschwindigkeit reist, nach vorne scheinen lassen, mit welcher Geschwindigkeit bewegt sich der Lichtstrahl?",
     "options": [
-      "Mit der Lichtgeschwindigkeit (c) in allen Inertialsystemen",
+      "Mit der Lichtgeschwindigkeit in allen Inertialsystemen",
       "Mit 1,99-facher Lichtgeschwindigkeit",
       "Mit 0,99-facher Lichtgeschwindigkeit",
       "Mit der doppelten Schallgeschwindigkeit"
     ],
-    "correctAnswer": "Mit der Lichtgeschwindigkeit (c) in allen Inertialsystemen",
+    "correctAnswer": "Mit der Lichtgeschwindigkeit in allen Inertialsystemen",
     "explanation": "Einsteins spezielle Relativitätstheorie postuliert: die Lichtgeschwindigkeit im Vakuum c (300.000 km/s) ist in allen Inertialsystemen unveränderlich."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Warum leuchtet der Kern eines Kernreaktors unter Wasser mit einem unheimlichen, überirdischen blauen Licht (Tscherenkow-Strahlung)?",
     "options": [
-      "Geladene Betateilchen bewegen sich durch Wasser schneller als die Phasengeschwindigkeit des Lichts in diesem Medium (c / 1,33).",
+      "Geladene Betateilchen bewegen sich durch Wasser schneller als die Phasengeschwindigkeit des Lichts in diesem Medium.",
       "Uran strahlt blaues Laserlicht aus.",
       "Wasser wird radioaktiv und leuchtet.",
       "Bleischilde funkeln unter Wasser."
     ],
-    "correctAnswer": "Geladene Betateilchen bewegen sich durch Wasser schneller als die Phasengeschwindigkeit des Lichts in diesem Medium (c / 1,33).",
+    "correctAnswer": "Geladene Betateilchen bewegen sich durch Wasser schneller als die Phasengeschwindigkeit des Lichts in diesem Medium.",
     "explanation": "Im Wasser bewegt sich Licht mit 0,75c (~225.000 km/s). Relativistische Elektronen, die diese lokale Geschwindigkeit überschreiten, erzeugen eine optische Schockwelle, analog zum Überschallknall."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Warum schweben Astronauten in der Internationalen Raumstation in Schwerelosigkeit, obwohl die Erdanziehungskraft in ihrer Höhe (400 km) ungefähr 90 Prozent der Schwerkraft an der Erdoberfläche beträgt?",
     "options": [
-      "Die Raumstation und die Astronauten befinden sich im kontinuierlichen freien Fall zur Erde, während sie seitwärts mit Orbitalgeschwindigkeit (28.000 km/h) unterwegs sind.",
+      "Die Raumstation und die Astronauten befinden sich im kontinuierlichen freien Fall zur Erde, während sie seitwärts mit Orbitalgeschwindigkeit unterwegs sind.",
       "Die Erdanziehung hört bei 100 km auf.",
       "Raketentriebwerke drücken ständig gegen die Schwerkraft.",
       "Die Abschirmungen der Raumstation blockieren die Schwerkraft."
     ],
-    "correctAnswer": "Die Raumstation und die Astronauten befinden sich im kontinuierlichen freien Fall zur Erde, während sie seitwärts mit Orbitalgeschwindigkeit (28.000 km/h) unterwegs sind.",
+    "correctAnswer": "Die Raumstation und die Astronauten befinden sich im kontinuierlichen freien Fall zur Erde, während sie seitwärts mit Orbitalgeschwindigkeit unterwegs sind.",
     "explanation": "Die Zentripetalbeschleunigung entspricht der lokalen Gravitationsbeschleunigung (v^2 / R = g). Das Raumschiff fällt kontinuierlich um die Erde, wodurch scheinbare Schwerelosigkeit entsteht."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Wie kann die winzige Fangschreckenkrebs so schnell unter Wasser zuschlagen, dass sie schwere Aquarienglasscheiben zerschmettert?",
     "options": [
-      "Ihr Keule beschleunigt schneller als eine Gewehrkugel (10.000 G), wodurch Kavitationsblasen entstehen, deren Zusammenbruch immense akustische Schockwellen und Temperaturen von 4.000 °C erzeugt.",
+      "Ihr Keule beschleunigt schneller als eine Gewehrkugel, wodurch Kavitationsblasen entstehen, deren Zusammenbruch immense akustische Schockwellen und Temperaturen von 4.000 °C erzeugt.",
       "Sie hat elektrische Betäubungsorgane wie ein Aal.",
       "Sie schießt unter Druck stehende Giftnadeln.",
       "Sie schneidet Glas mit Diamantzähnen."
     ],
-    "correctAnswer": "Ihr Keule beschleunigt schneller als eine Gewehrkugel (10.000 G), wodurch Kavitationsblasen entstehen, deren Zusammenbruch immense akustische Schockwellen und Temperaturen von 4.000 °C erzeugt.",
+    "correctAnswer": "Ihr Keule beschleunigt schneller als eine Gewehrkugel, wodurch Kavitationsblasen entstehen, deren Zusammenbruch immense akustische Schockwellen und Temperaturen von 4.000 °C erzeugt.",
     "explanation": "Federbelastete biologische Dactyl-Keulen setzen in Mikrosekunden gespeicherte elastische Energie frei; der Zusammenbruch der hydrodynamischen Kavitations-Vakuumblase erzeugt sekundäre zerstörerische Schockwellen."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Warum wird ein Löffel mit der gewölbten Seite unter einem glatten Strom laufenden Wasserhahn stark in den Wasserstrahl hineingezogen, anstatt weggedrückt zu werden?",
     "options": [
-      "Die Flüssigkeit haftet an der konvexen Oberfläche, und der abgelenkte Strahl erzeugt eine Niederdruckzone, die den Löffel hineinzieht (Coandă-Effekt).",
+      "Die Flüssigkeit haftet an der konvexen Oberfläche, und der abgelenkte Strahl erzeugt eine Niederdruckzone, die den Löffel hineinzieht.",
       "Wasser magnetisiert den Edelstahl.",
       "Die Oberflächenspannung drückt den Löffel.",
       "Luftdruck drückt das Wasser weg."
     ],
-    "correctAnswer": "Die Flüssigkeit haftet an der konvexen Oberfläche, und der abgelenkte Strahl erzeugt eine Niederdruckzone, die den Löffel hineinzieht (Coandă-Effekt).",
+    "correctAnswer": "Die Flüssigkeit haftet an der konvexen Oberfläche, und der abgelenkte Strahl erzeugt eine Niederdruckzone, die den Löffel hineinzieht.",
     "explanation": "Der Coandă-Effekt beschreibt das Haften von Flüssigkeit an einer gewölbten Oberfläche; nach dem dritten Newtonschen Gesetz übt das nach außen abgelenkte Fluid eine gleichgroße nach innen wirkende Kraft auf den Löffel aus."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Warum schwenkt der Curveball eines Baseball-Pitchers in der Luft dramatisch seitwärts, wenn er mit starkem Topspin oder Seitenspin geworfen wird?",
     "options": [
-      "Die Luft strömt schneller über die Seite, die sich in Flugrichtung dreht, wodurch der Druck sinkt und eine seitliche aerodynamische Kraft entsteht (Magnus-Effekt).",
+      "Die Luft strömt schneller über die Seite, die sich in Flugrichtung dreht, wodurch der Druck sinkt und eine seitliche aerodynamische Kraft entsteht.",
       "Die Finger des Pitchers schmieren den Ball.",
       "Windströmungen folgen den Nähten.",
       "Die Erdanziehung krümmt den Ball seitwärts."
     ],
-    "correctAnswer": "Die Luft strömt schneller über die Seite, die sich in Flugrichtung dreht, wodurch der Druck sinkt und eine seitliche aerodynamische Kraft entsteht (Magnus-Effekt).",
+    "correctAnswer": "Die Luft strömt schneller über die Seite, die sich in Flugrichtung dreht, wodurch der Druck sinkt und eine seitliche aerodynamische Kraft entsteht.",
     "explanation": "Der Magnus-Effekt: Die rotierende Oberfläche zieht eine dünne Luftgrenzschicht mit, beschleunigt den Luftstrom auf der einen Seite und verzögert ihn auf der anderen, wodurch ein netto seitliches Druckungleichgewicht entsteht."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Warum verhält sich eine Mischung aus Maisstärke und Wasser (Oobleck) wie eine dünnflüssige Flüssigkeit, wenn sie sanft umgerührt wird, aber verwandelt sich in eine steinharte Oberfläche, wenn man sie mit der Faust schlägt?",
     "options": [
-      "Hohe Scherkräfte zwingen Stärkegranulate dazu, mechanisch in ein starres, miteinander verflochtenes kristallines Netzwerk zu verkeilen (scherverdickende dilatante Flüssigkeit)",
+      "Hohe Scherkräfte zwingen Stärkegranulate dazu, mechanisch in ein starres, miteinander verflochtenes kristallines Netzwerk zu verkeilen",
       "Das Wasser verdampft sofort unter Druck",
       "Reibung erhitzt die Stärke zu Klebstoff",
       "Luftblasen dehnen sich unter Aufprall aus"
     ],
-    "correctAnswer": "Hohe Scherkräfte zwingen Stärkegranulate dazu, mechanisch in ein starres, miteinander verflochtenes kristallines Netzwerk zu verkeilen (scherverdickende dilatante Flüssigkeit)",
+    "correctAnswer": "Hohe Scherkräfte zwingen Stärkegranulate dazu, mechanisch in ein starres, miteinander verflochtenes kristallines Netzwerk zu verkeilen",
     "explanation": "In nicht-newtonschen dilatanten Flüssigkeiten zwingen hohe Dehnungsraten die schmierende Wasserschicht aus dem Bereich zwischen den suspendierten Mikropartikeln, was zu physikalischem Partikelstau führt."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Warum fördert ein gewöhnlicher flexibler Kunststoffsiphonschlauch Flüssigkeit über ein hohes Hindernis hinweg, selbst in einer evakuierten Vakuumkammer?",
     "options": [
-      "Kohäsive intermolekulare Bindungen (Flüssigkeitsspannung) ziehen die Flüssigkeit wie eine kontinuierliche Kette entlang des Schlauchs nach oben",
+      "Kohäsive intermolekulare Bindungen ziehen die Flüssigkeit wie eine kontinuierliche Kette entlang des Schlauchs nach oben",
       "Atmosphärischer Druck drückt die Flüssigkeit nach oben",
       "Die Schwerkraft zieht das Reservoir nach unten",
       "Allein die Kapillarwirkung treibt den Siphon"
     ],
-    "correctAnswer": "Kohäsive intermolekulare Bindungen (Flüssigkeitsspannung) ziehen die Flüssigkeit wie eine kontinuierliche Kette entlang des Schlauchs nach oben",
+    "correctAnswer": "Kohäsive intermolekulare Bindungen ziehen die Flüssigkeit wie eine kontinuierliche Kette entlang des Schlauchs nach oben",
     "explanation": "Während atmosphärischer Druck Siphons in Luft unterstützt, zeigen Experimente, dass Siphons im Hochvakuum durch Flüssigkeitskohäsion und Ungleichgewicht der Schwerkraft funktionieren."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Warum lässt das Einatmen von dichtem Schwefelhexafluorid (SF6)-Gas die Stimme einer Person dramatisch tief, baritonartig und dämonisch klingen?",
     "options": [
-      "Der Schall breitet sich in schwerem SF6-Gas (etwa 150 m/s) viel langsamer aus, wodurch die Resonanzformanten des Vokaltrakts in tiefe Bassregister verschoben werden.",
+      "Der Schall breitet sich in schwerem SF6-Gas viel langsamer aus, wodurch die Resonanzformanten des Vokaltrakts in tiefe Bassregister verschoben werden.",
       "SF6 lähmt die Stimmbänder in geöffneter Position.",
       "SF6 kühlt den Kehlkopf bis zum Gefrierpunkt.",
       "SF6 enthält schalldämpfende Enzyme."
     ],
-    "correctAnswer": "Der Schall breitet sich in schwerem SF6-Gas (etwa 150 m/s) viel langsamer aus, wodurch die Resonanzformanten des Vokaltrakts in tiefe Bassregister verschoben werden.",
+    "correctAnswer": "Der Schall breitet sich in schwerem SF6-Gas viel langsamer aus, wodurch die Resonanzformanten des Vokaltrakts in tiefe Bassregister verschoben werden.",
     "explanation": "SF6 ist fünfmal dichter als Luft; die niedrigere Schallgeschwindigkeit komprimiert die akustischen Wellenlängen und senkt die Resonanzformanten-Frequenzen um über eine Oktave."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Welcher einzigartige thermodynamische Zustand ermöglicht es reinem Wasser, gleichzeitig im physikalischen Gleichgewicht als festes Eis, flüssiges Wasser und Wasserdampf im selben Kolben zu existieren?",
     "options": [
-      "Der Tripelpunkt des Wassers (0,01 °C bei 611,65 Pa)",
+      "Der Tripelpunkt des Wassers",
       "Der kritische Punkt des Wassers",
       "Absolute Nulltemperatur",
       "Die Leidenfrost-Schwelle"
     ],
-    "correctAnswer": "Der Tripelpunkt des Wassers (0,01 °C bei 611,65 Pa)",
+    "correctAnswer": "Der Tripelpunkt des Wassers",
     "explanation": "Nach der Phasenregel von Gibbs können drei Phasen einer reinen Substanz im Gleichgewicht bei genau null Freiheitsgraden koexistieren: 273,16 K und 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Warum erzeugt das Zerdrücken eines Lifesaver-Bonbons mit Wintergrüngeschmack oder eines trockenen Zuckerkristalls mit einer Zange in völliger Dunkelheit einen lebhaften Blitz sichtbaren blau-grünen Lichts?",
     "options": [
-      "Das Brechen asymmetrischer Kristalle trennt elektrische Ladungen, die den Stickstoff in der Luft ionisieren und Fluoreszenz auslösen (Tribolumineszenz).",
+      "Das Brechen asymmetrischer Kristalle trennt elektrische Ladungen, die den Stickstoff in der Luft ionisieren und Fluoreszenz auslösen.",
       "Reibung entzündet winzige Zuckerexplosionen.",
       "Die Zange funkt durch statische Induktion.",
       "Zucker verwandelt sich in radioaktives Phosphor."
     ],
-    "correctAnswer": "Das Brechen asymmetrischer Kristalle trennt elektrische Ladungen, die den Stickstoff in der Luft ionisieren und Fluoreszenz auslösen (Tribolumineszenz).",
+    "correctAnswer": "Das Brechen asymmetrischer Kristalle trennt elektrische Ladungen, die den Stickstoff in der Luft ionisieren und Fluoreszenz auslösen.",
     "explanation": "Tribolumineszenz tritt auf, wenn mechanische Brüche asymmetrische Kristallebenen scheren, hohe Spannungen erzeugen, die wie Mikroblitze entladen und Stickstoffemissionen anregen."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Warum gewann Albert Einstein 1921 den Nobelpreis für Physik für die Erklärung des photoelektrischen Effekts und nicht für seine berühmte Relativitätstheorie?",
     "options": [
-      "Er bewies, dass Licht Energie in diskreten quantisierten Paketen (Photonen) liefert, und leitete somit die moderne Quantenmechanik ein.",
+      "Er bewies, dass Licht Energie in diskreten quantisierten Paketen liefert, und leitete somit die moderne Quantenmechanik ein.",
       "Das Nobelkomitee hielt die Relativitätstheorie für eine optische Täuschung.",
       "Der photoelektrische Effekt führte zur Herstellung von Atombomben.",
       "Die Relativitätstheorie hatte bereits früher einen Preis gewonnen."
     ],
-    "correctAnswer": "Er bewies, dass Licht Energie in diskreten quantisierten Paketen (Photonen) liefert, und leitete somit die moderne Quantenmechanik ein.",
+    "correctAnswer": "Er bewies, dass Licht Energie in diskreten quantisierten Paketen liefert, und leitete somit die moderne Quantenmechanik ein.",
     "explanation": "Einstein zeigte, dass die Elektronenemission von der Frequenz der einfallenden Photonen (E = hf) abhängt und nicht von der Wellenintensität, wodurch die Welle-Teilchen-Dualität etabliert wurde."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Warum besagt das Unschärfeprinzip von Werner Heisenberg, dass man niemals gleichzeitig sowohl die exakte Position als auch den exakten Impuls eines subatomaren Teilchens kennen kann?",
     "options": [
-      "Position und Impuls sind Fourier-Transformations-konjugierte Variablen, die von nicht-kommutierenden Quantenoperatoren bestimmt werden (Δx * Δp >= ħ / 2)",
+      "Position und Impuls sind Fourier-Transformations-konjugierte Variablen, die von nicht-kommutierenden Quantenoperatoren bestimmt werden",
       "Mikroskope sind noch nicht scharf genug gebaut",
       "Lichtwärme stößt das Teilchen weg",
       "Subatomare Teilchen zerstören Messinstrumente"
     ],
-    "correctAnswer": "Position und Impuls sind Fourier-Transformations-konjugierte Variablen, die von nicht-kommutierenden Quantenoperatoren bestimmt werden (Δx * Δp >= ħ / 2)",
+    "correctAnswer": "Position und Impuls sind Fourier-Transformations-konjugierte Variablen, die von nicht-kommutierenden Quantenoperatoren bestimmt werden",
     "explanation": "Das Unschärfeprinzip ist keine Begrenzung der Messinstrumente, sondern eine intrinsische Welleigenschaft der Materie: Ein lokalisiertes Wellenpaket enthält ein breites Spektrum von Wellenlängen."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Warum ist der Nachthimmel dunkel, anstatt so hell wie die Oberfläche der Sonne zu leuchten, obwohl es in jede Richtung Billionen von Sternen gibt (Olberssches Paradoxon)?",
     "options": [
-      "Das Universum hat ein endliches Alter (13,8 Milliarden Jahre) und dehnt sich aus, wodurch Licht rotverschoben wird und der beobachtbare Horizont begrenzt ist.",
+      "Das Universum hat ein endliches Alter und dehnt sich aus, wodurch Licht rotverschoben wird und der beobachtbare Horizont begrenzt ist.",
       "Interstellarer Staub blockiert 100 Prozent des Sternenlichts.",
       "Sterne leuchten nur während der Tagesstunden.",
       "Dunkle Materie absorbiert alles entfernte Licht."
     ],
-    "correctAnswer": "Das Universum hat ein endliches Alter (13,8 Milliarden Jahre) und dehnt sich aus, wodurch Licht rotverschoben wird und der beobachtbare Horizont begrenzt ist.",
+    "correctAnswer": "Das Universum hat ein endliches Alter und dehnt sich aus, wodurch Licht rotverschoben wird und der beobachtbare Horizont begrenzt ist.",
     "explanation": "Wenn das Universum statisch, unendlich alt und unendlich groß wäre, würde jede Sichtlinie auf einem Stern enden. Endliches Alter und kosmologische Rotverschiebung lösen das Paradoxon."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Warum zeigt das exakt gleiche Gesicht des Mondes immer zur Erde, sodass die Rückseite für Beobachter von der Erde dauerhaft verborgen bleibt?",
     "options": [
-      "Gravitationsbedingte Gezeitenreibung zerstreute Rotationsenergie, bis die Rotationsperiode des Mondes mit seiner Umlaufperiode synchronisiert war (Gezeitenbindung).",
+      "Gravitationsbedingte Gezeitenreibung zerstreute Rotationsenergie, bis die Rotationsperiode des Mondes mit seiner Umlaufperiode synchronisiert war.",
       "Die Rückseite ist zu schwer zum Drehen.",
       "Der magnetische Pol der Erde fixiert den Mond.",
       "Der Mond rotiert überhaupt nicht um seine eigene Achse."
     ],
-    "correctAnswer": "Gravitationsbedingte Gezeitenreibung zerstreute Rotationsenergie, bis die Rotationsperiode des Mondes mit seiner Umlaufperiode synchronisiert war (Gezeitenbindung).",
+    "correctAnswer": "Gravitationsbedingte Gezeitenreibung zerstreute Rotationsenergie, bis die Rotationsperiode des Mondes mit seiner Umlaufperiode synchronisiert war.",
     "explanation": "Die Gezeitenwülste der Erde übten über Milliarden von Jahren ein Gravitationsdrehmoment auf den Mond aus und verlangsamten seine Rotation, bis seine Umlaufperiode seiner Achsrotation entsprach (1:1-Resonanz)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Warum kann Aerogel (gefrorener Rauch) – das zu über 99 Prozent aus leerer Luft besteht – die menschliche Haut vor der direkten Flamme eines Schweißbrenners schützen, ohne heiß zu werden?",
     "options": [
-      "Sein stark verschlungenes Silica-Nanoporen-Netzwerk unterdrückt die Wärmeleitung, während die Porendurchmesser (20 nm) kleiner als der mittlere freie Weg von Luft sind (Knudsen-Effekt)",
+      "Sein stark verschlungenes Silica-Nanoporen-Netzwerk unterdrückt die Wärmeleitung, während die Porendurchmesser kleiner als der mittlere freie Weg von Luft sind",
       "Aerogel besteht aus festem Eis",
       "Der Brenner reflektiert vom Aerogel",
       "Luft im Aerogel verwandelt sich in flüssiges Helium"
     ],
-    "correctAnswer": "Sein stark verschlungenes Silica-Nanoporen-Netzwerk unterdrückt die Wärmeleitung, während die Porendurchmesser (20 nm) kleiner als der mittlere freie Weg von Luft sind (Knudsen-Effekt)",
+    "correctAnswer": "Sein stark verschlungenes Silica-Nanoporen-Netzwerk unterdrückt die Wärmeleitung, während die Porendurchmesser kleiner als der mittlere freie Weg von Luft sind",
     "explanation": "Der Knudsen-Effekt: Gasmoleküle in 20-nm-Poren stoßen eher mit den Porenwänden als miteinander zusammen, wodurch der leitende und konvektive Gasaustausch von Wärme vollständig blockiert wird."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Warum ist das One-Time-Pad (Vernam-Verschlüsselung) mathematisch als zu 100 Prozent unknackbar bewiesen, selbst für einen Angreifer mit unendlicher Rechenleistung?",
     "options": [
-      "Wenn ein wirklich zufälliger Schlüssel verwendet wird, der so lang ist wie der Klartext und nur einmal verwendet wird, offenbart der Geheimtext keinerlei Shannon-Informationen (perfekte Geheimhaltung)",
+      "Wenn ein wirklich zufälliger Schlüssel verwendet wird, der so lang ist wie der Klartext und nur einmal verwendet wird, offenbart der Geheimtext keinerlei Shannon-Informationen",
       "Der Schlüssel ist mit Quantenfarbe geschrieben",
       "Der Code zerstört Computer",
       "Es verwendet Primzahlen, die größer als das Universum sind"
     ],
-    "correctAnswer": "Wenn ein wirklich zufälliger Schlüssel verwendet wird, der so lang ist wie der Klartext und nur einmal verwendet wird, offenbart der Geheimtext keinerlei Shannon-Informationen (perfekte Geheimhaltung)",
+    "correctAnswer": "Wenn ein wirklich zufälliger Schlüssel verwendet wird, der so lang ist wie der Klartext und nur einmal verwendet wird, offenbart der Geheimtext keinerlei Shannon-Informationen",
     "explanation": "Claude Shannon bewies informationstheoretische Geheimhaltung: H(M | C) = H(M). Da jeder Klartext gleicher Länge gleich wahrscheinlich ist, liefert Brute-Force-Knacken alle möglichen Texte."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "In der Wahrscheinlichkeitstheorie, warum benötigt man nur 23 Personen in einem Raum, um eine mehr als 50-prozentige Chance zu haben, dass zwei Personen denselben Geburtstag haben (das Geburtstagsparadoxon)?",
     "options": [
-      "Man vergleicht Paare von Personen (253 verschiedene Paarungen), anstatt Einzelpersonen mit einem einzigen Datum zu vergleichen.",
+      "Man vergleicht Paare von Personen, anstatt Einzelpersonen mit einem einzigen Datum zu vergleichen.",
       "Schaltjahre haben 366 Tage.",
       "Die meisten Menschen werden im Sommer geboren.",
       "Die Menschen vergessen ihr tatsächliches Geburtsdatum."
     ],
-    "correctAnswer": "Man vergleicht Paare von Personen (253 verschiedene Paarungen), anstatt Einzelpersonen mit einem einzigen Datum zu vergleichen.",
+    "correctAnswer": "Man vergleicht Paare von Personen, anstatt Einzelpersonen mit einem einzigen Datum zu vergleichen.",
     "explanation": "Bei 23 Personen beträgt die Anzahl der verschiedenen Paarungskombinationen 23*22/2 = 253. Die ergänzende Wahrscheinlichkeit von null Übereinstimmungen fällt unter 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Im Schlafende-Schöne-Problem wird die Schöne eingeschläfert und am Montag geweckt (und auch am Dienstag, wenn eine Münze Zahl zeigt, wobei ihr Gedächtnis gelöscht wird). Beim Erwachen, was ist ihre subjektive Überzeugung, dass die Münze Kopf gezeigt hat?",
     "options": [
-      "'Halfers' argumentieren, dass die vorherige Wahrscheinlichkeit bei 1/2 bleibt, während 'Thirders' argumentieren, sie befindet sich in einem von 3 gleich wahrscheinlichen Aufwachereignissen (1/3).",
+      "'Halfers' argumentieren, dass die vorherige Wahrscheinlichkeit bei 1/2 bleibt, während 'Thirders' argumentieren, sie befindet sich in einem von 3 gleich wahrscheinlichen Aufwachereignissen.",
       "Sie berechnet genau 3/4.",
       "Ihre Überzeugung fällt auf null.",
       "Münzwürfe sind verboten."
     ],
-    "correctAnswer": "'Halfers' argumentieren, dass die vorherige Wahrscheinlichkeit bei 1/2 bleibt, während 'Thirders' argumentieren, sie befindet sich in einem von 3 gleich wahrscheinlichen Aufwachereignissen (1/3).",
+    "correctAnswer": "'Halfers' argumentieren, dass die vorherige Wahrscheinlichkeit bei 1/2 bleibt, während 'Thirders' argumentieren, sie befindet sich in einem von 3 gleich wahrscheinlichen Aufwachereignissen.",
     "explanation": "Thirders weisen darauf hin, dass es drei ununterscheidbare Aufwach-Szenarien gibt (Mo/Kopf, Mo/Zahl, Di/Zahl), wodurch Kopf 1/3 ist. Halfers argumentieren, dass keine neuen relevanten Beweise erlangt wurden."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Im Paradoxon des unerwarteten Hängens verurteilt ein Richter einen Gefangenen dazu, an einem Wochentag um zwölf Uhr gehängt zu werden, verspricht aber, dass der Tag eine völlige Überraschung sein wird. Warum kann Rückwärtsinduktion den Gefangenen nicht retten?",
     "options": [
-      "Eine Überraschung ist ein epistemologischer Zustand; die logische Schlussfolgerung des Gefangenen, dass es nicht passieren kann, macht den Freitag (oder jeden beliebigen Tag) zu einer echten Überraschung",
+      "Eine Überraschung ist ein epistemologischer Zustand; die logische Schlussfolgerung des Gefangenen, dass es nicht passieren kann, macht den Freitag zu einer echten Überraschung",
       "Der Richter sagt die Hinrichtung ab",
       "Das Gefängnis hat nur 3 Tage",
       "Gefangene können nicht klar denken"
     ],
-    "correctAnswer": "Eine Überraschung ist ein epistemologischer Zustand; die logische Schlussfolgerung des Gefangenen, dass es nicht passieren kann, macht den Freitag (oder jeden beliebigen Tag) zu einer echten Überraschung",
+    "correctAnswer": "Eine Überraschung ist ein epistemologischer Zustand; die logische Schlussfolgerung des Gefangenen, dass es nicht passieren kann, macht den Freitag zu einer echten Überraschung",
     "explanation": "Der Gefangene schloss, dass es am Freitag nicht passieren könnte, dann am Donnerstag und so weiter, und kam zu dem Schluss, dass es unmöglich sei. Als er am Mittwoch gehängt wurde, war er völlig überrascht, was das Dekret des Richters bestätigte."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Beim Wason-Auswahltask, warum scheitern über 80 Prozent der Menschen daran, die Regel 'Wenn eine Karte auf der einen Seite einen Vokal zeigt, muss sie auf der anderen Seite eine gerade Zahl zeigen' mit den Karten [A, K, 4, 7] zu testen?",
     "options": [
-      "Bestätigungsfehler: Menschen drehen die Karte '4', um die Regel zu bestätigen, anstatt die Karte '7' zu drehen, um zu versuchen, sie zu widerlegen (Modus Tollens).",
+      "Bestätigungsfehler: Menschen drehen die Karte '4', um die Regel zu bestätigen, anstatt die Karte '7' zu drehen, um zu versuchen, sie zu widerlegen.",
       "Menschen verwechseln Buchstaben und Zahlen.",
       "Karten haben leere Rückseiten.",
       "Gerade Zahlen sind glücksbringend."
     ],
-    "correctAnswer": "Bestätigungsfehler: Menschen drehen die Karte '4', um die Regel zu bestätigen, anstatt die Karte '7' zu drehen, um zu versuchen, sie zu widerlegen (Modus Tollens).",
+    "correctAnswer": "Bestätigungsfehler: Menschen drehen die Karte '4', um die Regel zu bestätigen, anstatt die Karte '7' zu drehen, um zu versuchen, sie zu widerlegen.",
     "explanation": "Die Regel ist P -> Q. Um sie zu testen, muss man P (Karte 'A') und nicht-Q (Karte '7') überprüfen. Das Umdrehen von '4' (Q) stellt eine Bestätigung des Konsequens dar und kann die Regel nicht widerlegen."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Warum können Patienten mit kortikaler Blindheit (Blindsight) genau auf sich bewegende Lichter im Raum zeigen, während sie schwören, völlige pechschwarze Dunkelheit zu sehen?",
     "options": [
-      "Subkortikale visuelle Bahnen (oberer Colliculus) verarbeiten den räumlichen Ort unabhängig vom bewussten primären visuellen Kortex (V1)",
+      "Subkortikale visuelle Bahnen verarbeiten den räumlichen Ort unabhängig vom bewussten primären visuellen Kortex",
       "Licht reist durch die Haut der Stirn",
       "Patienten hören die Photonen summen",
       "Das Gedächtnis erschafft die Lichter"
     ],
-    "correctAnswer": "Subkortikale visuelle Bahnen (oberer Colliculus) verarbeiten den räumlichen Ort unabhängig vom bewussten primären visuellen Kortex (V1)",
+    "correctAnswer": "Subkortikale visuelle Bahnen verarbeiten den räumlichen Ort unabhängig vom bewussten primären visuellen Kortex",
     "explanation": "Schädigungen von V1 löschen das bewusste visuelle Bewusstsein, aber alte retinotektale Bahnen umgehen V1 direkt zum Mittelhirn und ermöglichen unbewusste motorische Navigation."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "In John Archibald Wheelers Experiment der verzögerten Wahl, wie wirkt sich die Entscheidung, wie ein Photon in der Gegenwart gemessen werden soll, auf seine Vergangenheit vor Milliarden von Jahren aus?",
     "options": [
-      "Das Photon erlangt keine bestimmte Vergangenheit (Wellen- oder Teilchenpfad), bis die endgültige makroskopische Messkonfiguration gewählt wird",
+      "Das Photon erlangt keine bestimmte Vergangenheit, bis die endgültige makroskopische Messkonfiguration gewählt wird",
       "Das Photon reist physisch rückwärts durch die Zeit",
       "Zukünftige Detektoren senden Tachyonwellen aus",
       "Linsen speichern Photonen in Kristallhohlräumen"
     ],
-    "correctAnswer": "Das Photon erlangt keine bestimmte Vergangenheit (Wellen- oder Teilchenpfad), bis die endgültige makroskopische Messkonfiguration gewählt wird",
+    "correctAnswer": "Das Photon erlangt keine bestimmte Vergangenheit, bis die endgültige makroskopische Messkonfiguration gewählt wird",
     "explanation": "Wheeler zeigte, dass Photonen von entfernten Quasaren, die durch gravitative Linsen abgelenkt werden, in einer Überlagerung von Pfaden bleiben, bis der Astronom entscheidet, heute einen Strahlteiler einzusetzen."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Warum ist der Hallwiderstand im Quanten-Hall-Effekt mit extremer mathematischer Präzision in exakte Plateaus von h / (n * e^2) quantisiert?",
     "options": [
-      "Topologische Invarianten (Chern-Zahlen) schützen die chiralen Kantenleitungs-Kanäle gegen alle Unreinheiten und geometrischen Unvollkommenheiten.",
+      "Topologische Invarianten schützen die chiralen Kantenleitungs-Kanäle gegen alle Unreinheiten und geometrischen Unvollkommenheiten.",
       "Labore kalibrieren Instrumente an feste Konstanten.",
       "Voltmeter runden Zahlen automatisch.",
       "Flüssiger Stickstoff friert Kupferdefekte ein."
     ],
-    "correctAnswer": "Topologische Invarianten (Chern-Zahlen) schützen die chiralen Kantenleitungs-Kanäle gegen alle Unreinheiten und geometrischen Unvollkommenheiten.",
+    "correctAnswer": "Topologische Invarianten schützen die chiralen Kantenleitungs-Kanäle gegen alle Unreinheiten und geometrischen Unvollkommenheiten.",
     "explanation": "Thouless, Kohmoto, Nightingale und den Nijs (TKNN) zeigten, dass die Hallleitfähigkeit direkt proportional zur ersten Chern-Zahl ist, einer topologischen ganzen Zahl, die gegen kontinuierliche Deformationen und Störungen immun ist."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Im Problem der Baryonenasymmetrie, warum besteht unser Universum fast nur aus Materie und nicht aus gleichen Teilen Materie und Antimaterie?",
     "options": [
-      "Sakharov-Bedingungen: CP-Verletzung, Verletzung der Baryonenzahl und Abweichen vom thermischen Gleichgewicht begünstigten einen winzigen Überschuss an Materie (1 von einer Milliarde)",
+      "Sakharov-Bedingungen: CP-Verletzung, Verletzung der Baryonenzahl und Abweichen vom thermischen Gleichgewicht begünstigten einen winzigen Überschuss an Materie",
       "Antimaterie hat negative Gravitationsmasse und ist weg gefallen",
       "Antimaterie verdampfte durch Schwarze Löcher",
       "Antimaterie hat niemals existiert"
     ],
-    "correctAnswer": "Sakharov-Bedingungen: CP-Verletzung, Verletzung der Baryonenzahl und Abweichen vom thermischen Gleichgewicht begünstigten einen winzigen Überschuss an Materie (1 von einer Milliarde)",
+    "correctAnswer": "Sakharov-Bedingungen: CP-Verletzung, Verletzung der Baryonenzahl und Abweichen vom thermischen Gleichgewicht begünstigten einen winzigen Überschuss an Materie",
     "explanation": "Während der frühen Baryogenese, für je 1.000.000.000 Antimateriepartikel, die mit Materie annihilierten, wurden 1.000.000.001 Materiepartikel gebildet, wodurch die verbleibende Materie übrig blieb, die unsere Galaxien bildet."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Warum lässt relativistisches Beaming einen astrophysikalischen Jet, der direkt auf die Erde zeigt, bis zu 1.000 Mal heller erscheinen als denselben Jet, der sich wegbewegt?",
     "options": [
-      "Lorentz-Transformationen bündeln die Photonenausstrahlung in einen engen, nach vorn gerichteten Kegel und verschieben die Frequenz nach Blau (Doppler-Aufwärtsverstärkung)",
+      "Lorentz-Transformationen bündeln die Photonenausstrahlung in einen engen, nach vorn gerichteten Kegel und verschieben die Frequenz nach Blau",
       "Der ankommende Jet verbrennt reines Wasserstoff",
       "Der Gegenjet tritt in dunkle Nebel ein",
       "Die Gravitation vergrößert den ankommenden Kegel"
     ],
-    "correctAnswer": "Lorentz-Transformationen bündeln die Photonenausstrahlung in einen engen, nach vorn gerichteten Kegel und verschieben die Frequenz nach Blau (Doppler-Aufwärtsverstärkung)",
+    "correctAnswer": "Lorentz-Transformationen bündeln die Photonenausstrahlung in einen engen, nach vorn gerichteten Kegel und verschieben die Frequenz nach Blau",
     "explanation": "Aufgrund relativistischer Aberration und Doppler-Verschiebung skaliert die beobachtete Flussdichte als S_obs = S_0 * delta^(3 + alpha), wodurch die Strahlung auf den Beobachter verstärkt und der zurückweichende Jet abgeschwächt wird."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Wie kann ultra-reines destilliertes Wasser bei -10°C oder -15°C flüssig bleiben, ohne zu gefrieren (Unterkühlung)?",
     "options": [
-      "Wasser benötigt einen mikroskopischen Nukleationskeim (Staub oder Eiskern), um den Kristallgitter-Phasenübergang auszulösen.",
+      "Wasser benötigt einen mikroskopischen Nukleationskeim, um den Kristallgitter-Phasenübergang auszulösen.",
       "Destilliertes Wasser fehlt es an Wasserstoffatomen.",
       "Extreme Kälte verwandelt Wasser in schweres Wasser.",
       "Reines Wasser hat einen Gefrierpunkt von null."
     ],
-    "correctAnswer": "Wasser benötigt einen mikroskopischen Nukleationskeim (Staub oder Eiskern), um den Kristallgitter-Phasenübergang auszulösen.",
+    "correctAnswer": "Wasser benötigt einen mikroskopischen Nukleationskeim, um den Kristallgitter-Phasenübergang auszulösen.",
     "explanation": "Gefrieren ist ein Phasenübergang erster Ordnung, der einen kritischen Nukleationsradius erfordert, um Oberflächenenergie-Strafen zu überwinden. Ohne Verunreinigungen tritt die homogene Nukleation nur unter -48°C auf."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Wie erzeugt ein Thermoelement eine elektrische Spannung, wenn zwei verschiedene Metallleiter miteinander verbunden werden und ihre Verbindungen auf unterschiedlichen Temperaturen gehalten werden (der Seebeck-Effekt)?",
     "options": [
-      "Ladungsträger (Elektronen oder Löcher) diffundieren von der heißen Verbindung zur kalten Verbindung und erzeugen eine thermoelektrische Potentialdifferenz",
+      "Ladungsträger diffundieren von der heißen Verbindung zur kalten Verbindung und erzeugen eine thermoelektrische Potentialdifferenz",
       "Hitze schmilzt Kupfer zu Batteriesäure",
       "Kaltes Metall erzeugt Haftreibung",
       "Thermische Ausdehnung komprimiert Elektronen"
     ],
-    "correctAnswer": "Ladungsträger (Elektronen oder Löcher) diffundieren von der heißen Verbindung zur kalten Verbindung und erzeugen eine thermoelektrische Potentialdifferenz",
+    "correctAnswer": "Ladungsträger diffundieren von der heißen Verbindung zur kalten Verbindung und erzeugen eine thermoelektrische Potentialdifferenz",
     "explanation": "Thomas Johann Seebeck entdeckte, dass ein Temperaturgradient nabla T die thermische Trägerdiffusion antreibt und ein elektrisches Feld E = -S * nabla T erzeugt, wobei S der Seebeck-Koeffizient des Materials ist."
   },
   {
@@ -11171,12 +11171,12 @@
     "difficulty": "tricky",
     "question": "Wie misst ein gewöhnlicher Halleffekt-Sensor die Stärke eines Magnetfeldes mit einem winzigen elektrischen Strom?",
     "options": [
-      "Die Lorentzkraft lenkt die vorbeiströmenden Ladungsträger zu einer Kante des Leiters ab und erzeugt eine messbare Querspannung (Hall-Spannung)",
+      "Die Lorentzkraft lenkt die vorbeiströmenden Ladungsträger zu einer Kante des Leiters ab und erzeugt eine messbare Querspannung",
       "Magnetfelder schmelzen den Kupferdraht",
       "Der Magnet verlangsamt die Lichtgeschwindigkeit",
       "Elektronen hören vollständig auf sich zu bewegen"
     ],
-    "correctAnswer": "Die Lorentzkraft lenkt die vorbeiströmenden Ladungsträger zu einer Kante des Leiters ab und erzeugt eine messbare Querspannung (Hall-Spannung)",
+    "correctAnswer": "Die Lorentzkraft lenkt die vorbeiströmenden Ladungsträger zu einer Kante des Leiters ab und erzeugt eine messbare Querspannung",
     "explanation": "Edwin Hall zeigte, dass ein orthogonales Magnetfeld B eine Kraft F = q(v x B) auf fließende Ladungen ausübt, wodurch sich an einer Grenze Ladung ansammelt, bis das transversale elektrische Feld die magnetische Kraft ausgleicht."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Warum stößt ein Hochtemperatur-Supraleiter, der über einem Permanentmagneten platziert ist, diesen nicht nur ab, sondern bleibt in jeder Orientierung stabil in der Luft fixiert (Fluss-Pinning)?",
     "options": [
-      "Magnetische Feldlinien dringen durch mikroskopische Defektkanäle (Wirbel) in Typ-II-Supraleitern ein und fixieren die magnetischen Flusslinien an Ort und Stelle.",
+      "Magnetische Feldlinien dringen durch mikroskopische Defektkanäle in Typ-II-Supraleitern ein und fixieren die magnetischen Flusslinien an Ort und Stelle.",
       "Statische elektrische Ladung klebt den Magneten fest.",
       "Kaltes Stickstoff erzeugt Saugnäpfe.",
       "Die Schwerkraft wird durch Vakuum aufgehoben."
     ],
-    "correctAnswer": "Magnetische Feldlinien dringen durch mikroskopische Defektkanäle (Wirbel) in Typ-II-Supraleitern ein und fixieren die magnetischen Flusslinien an Ort und Stelle.",
+    "correctAnswer": "Magnetische Feldlinien dringen durch mikroskopische Defektkanäle in Typ-II-Supraleitern ein und fixieren die magnetischen Flusslinien an Ort und Stelle.",
     "explanation": "In Typ-II-Supraleitern zwischen H_c1 und H_c2 dringt der magnetische Fluss in Form quantisierter Abrikosov-Wirbel ein. Materialverunreinigungen fixieren diese Wirbelkerne und sperren die räumliche Trennung starr."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Warum bildet ein Wassertropfen auf einem Lotusblatt eine nahezu perfekte kugelförmige Perle und rollt ab, wobei er alle Schmutzpartikel mit sich trägt (Lotuseffekt)?",
     "options": [
-      "Mikroskopische epidermale Papillen, die mit hydrophobem Wachs überzogen sind, fangen Lufttaschen unter dem Tropfen ein (der Cassie-Baxter-Nasszustand)",
+      "Mikroskopische epidermale Papillen, die mit hydrophobem Wachs überzogen sind, fangen Lufttaschen unter dem Tropfen ein",
       "Lotusblätter scheiden flüssiges Teflon aus",
       "Das Blatt vibriert bei Ultraschallfrequenzen",
       "Wasser reagiert chemisch mit Blattproteinen"
     ],
-    "correctAnswer": "Mikroskopische epidermale Papillen, die mit hydrophobem Wachs überzogen sind, fangen Lufttaschen unter dem Tropfen ein (der Cassie-Baxter-Nasszustand)",
+    "correctAnswer": "Mikroskopische epidermale Papillen, die mit hydrophobem Wachs überzogen sind, fangen Lufttaschen unter dem Tropfen ein",
     "explanation": "Die hierarchische mikro- und nanotexturierte Oberfläche fängt Luftpolster unter der Flüssigkeit ein (Cassie-Baxter-Zustand). Die Kontaktwinkel überschreiten 160 Grad, wodurch rollende Tropfen Staub durch Oberflächenhaftung aufnehmen können."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Warum kann eine Blume, die auf einer 2 Millimeter dicken Schicht aus Silica-Aerogel liegt, völlig unversehrt und frisch bleiben, während ein 1.000°C Gasbrenner direkt darunter feuert?",
     "options": [
-      "Das nanoporöse Silica-Skelett des Aerogels besteht zu 99,8 Prozent aus Luft und fängt Gas in Poren ein, die kleiner als der mittlere freie Weg der Luftmoleküle sind (Knudsen-Effekt).",
+      "Das nanoporöse Silica-Skelett des Aerogels besteht zu 99,8 Prozent aus Luft und fängt Gas in Poren ein, die kleiner als der mittlere freie Weg der Luftmoleküle sind.",
       "Aerogel reflektiert Wärme wie ein silberner Spiegel.",
       "Das Gel absorbiert thermische Photonen durch Photosynthese.",
       "Die Hitze des Gasbrenners wird in Elektrizität umgewandelt."
     ],
-    "correctAnswer": "Das nanoporöse Silica-Skelett des Aerogels besteht zu 99,8 Prozent aus Luft und fängt Gas in Poren ein, die kleiner als der mittlere freie Weg der Luftmoleküle sind (Knudsen-Effekt).",
+    "correctAnswer": "Das nanoporöse Silica-Skelett des Aerogels besteht zu 99,8 Prozent aus Luft und fängt Gas in Poren ein, die kleiner als der mittlere freie Weg der Luftmoleküle sind.",
     "explanation": "Mit Porengrößen (~20 nm), die kleiner sind als der mittlere freie Weg der Luftmoleküle (~70 nm), können Gasmoleküle nicht zusammenstoßen, um kinetische Energie zu übertragen. In Kombination mit einem verschlungenen Silica-Netzwerk beträgt die Wärmeleitfähigkeit ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Wie können künstliche optische Metamaterialien Licht in die völlig ‚falsche‘ Richtung biegen und theoretische Unsichtbarkeitsumhänge ermöglichen?",
     "options": [
-      "Sie besitzen gleichzeitig negative elektrische Permittivität (Epsilon) und magnetische Permeabilität (Mu), was einen negativen Brechungsindex erzeugt.",
+      "Sie besitzen gleichzeitig negative elektrische Permittivität und magnetische Permeabilität, was einen negativen Brechungsindex erzeugt.",
       "Sie verwenden Tausende von Mikrospiegeln, die Laser reflektieren.",
       "Sie absorbieren Licht und emittieren Radiowellen.",
       "Sie erhitzen die Luft, um Fata Morganas zu erzeugen."
     ],
-    "correctAnswer": "Sie besitzen gleichzeitig negative elektrische Permittivität (Epsilon) und magnetische Permeabilität (Mu), was einen negativen Brechungsindex erzeugt.",
+    "correctAnswer": "Sie besitzen gleichzeitig negative elektrische Permittivität und magnetische Permeabilität, was einen negativen Brechungsindex erzeugt.",
     "explanation": "Victor Veselago sagte voraus, dass Materialien mit negativem Brechungsindex (NIMs) das Snell-Gesetz umkehren: Licht wird beim Brechen auf die gleiche Seite der Normalen gebogen. Subwellenlängen-Split-Ring-Resonatoren lenken Wellenfronten sanft um Objekte herum."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Warum dreht sich beim Durchgang eines Strahls linear polarisierten Lichts durch Glas, das in einem starken Magnetfeld platziert ist, die Polarisationsebene (der Faraday-Effekt)?",
     "options": [
-      "Das Magnetfeld spaltet die atomaren Energieniveaus (Zeeman-Effekt), wodurch links- und rechtszirkular polarisiertes Licht mit unterschiedlichen Phasengeschwindigkeiten läuft",
+      "Das Magnetfeld spaltet die atomaren Energieniveaus, wodurch links- und rechtszirkular polarisiertes Licht mit unterschiedlichen Phasengeschwindigkeiten läuft",
       "Das Magnetfeld biegt das Glas physisch",
       "Licht wird elektrisch leitfähig",
       "Photonen stoßen mit magnetischen Ionen zusammen"
     ],
-    "correctAnswer": "Das Magnetfeld spaltet die atomaren Energieniveaus (Zeeman-Effekt), wodurch links- und rechtszirkular polarisiertes Licht mit unterschiedlichen Phasengeschwindigkeiten läuft",
+    "correctAnswer": "Das Magnetfeld spaltet die atomaren Energieniveaus, wodurch links- und rechtszirkular polarisiertes Licht mit unterschiedlichen Phasengeschwindigkeiten läuft",
     "explanation": "Michael Faraday entdeckte die Magnetooptik: ein longitudinales Magnetfeld B induziert zirkulare Doppelbrechung. Der Drehwinkel ist theta = V * B * L, wobei V die Verdet-Konstante ist."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Warum erreicht ein Mikroskop mit gewöhnlichen Glasoptiken ein fundamentales, unüberwindbares Auflösungsgrenzlimit von ungefähr 200 Nanometern (das Abbe’sche Beugungslimit)?",
     "options": [
-      "Beugung: Lichtwellen, die durch eine endliche Öffnung gehen, breiten sich aus und bilden Airy-Scheiben, die miteinander verschwimmen, wenn sie näher als lambda / (2 * NA) liegen.",
+      "Beugung: Lichtwellen, die durch eine endliche Öffnung gehen, breiten sich aus und bilden Airy-Scheiben, die miteinander verschwimmen, wenn sie näher als lambda / liegen.",
       "Glaslinsen schmelzen unter Mikroskoplampen.",
       "Objektträger vibrieren durch Geräusche im Raum.",
       "Die menschliche Netzhaut hat nicht genügend Stäbchen."
     ],
-    "correctAnswer": "Beugung: Lichtwellen, die durch eine endliche Öffnung gehen, breiten sich aus und bilden Airy-Scheiben, die miteinander verschwimmen, wenn sie näher als lambda / (2 * NA) liegen.",
+    "correctAnswer": "Beugung: Lichtwellen, die durch eine endliche Öffnung gehen, breiten sich aus und bilden Airy-Scheiben, die miteinander verschwimmen, wenn sie näher als lambda / liegen.",
     "explanation": "Ernst Abbe bewies, dass Wellenbeugung einen minimal auflösbaren Abstand d = lambda / (2 * n * sin alpha) vorgibt. Strukturen, die kleiner als die halbe Wellenlänge des sichtbaren Lichts sind, können mit Fernfeldoptik nicht aufgelöst werden."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Warum driftet eine Atomuhr in GPS-Satelliten um etwa 38 Mikrosekunden pro Tag im Vergleich zu Uhren auf der Erdoberfläche, wenn sie nicht korrigiert wird?",
     "options": [
-      "Die spezielle Relativität verlangsamt Satellitenuhren um 7 Mikrosekunden (Geschwindigkeit), während die allgemeine Relativität sie um 45 Mikrosekunden beschleunigt (schwächere Gravitation).",
+      "Die spezielle Relativität verlangsamt Satellitenuhren um 7 Mikrosekunden, während die allgemeine Relativität sie um 45 Mikrosekunden beschleunigt.",
       "Der Sonnenwind drückt auf Satellitenschaltkreise.",
       "Satelliten gehen die Batterien aus.",
       "Kosmische Strahlen stören die Cäsiumzählung."
     ],
-    "correctAnswer": "Die spezielle Relativität verlangsamt Satellitenuhren um 7 Mikrosekunden (Geschwindigkeit), während die allgemeine Relativität sie um 45 Mikrosekunden beschleunigt (schwächere Gravitation).",
+    "correctAnswer": "Die spezielle Relativität verlangsamt Satellitenuhren um 7 Mikrosekunden, während die allgemeine Relativität sie um 45 Mikrosekunden beschleunigt.",
     "explanation": "Kinematische Zeitdilatation verlangsamt die bewegte Uhr: -7 Mikrosekunden/Tag. Gravitationsblueshift beschleunigt die hochgelegene Uhr: +45 Mikrosekunden/Tag. Netto-Drift beträgt +38 Mikrosekunden/Tag, was zu 11 km täglichen Navigationsfehlern führt, wenn ignoriert."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Wie kann 'selbstheilender Beton' seine eigenen inneren Risse autonom verschließen, wenn Regenwasser in Gebäuderisse eindringt?",
     "options": [
-      "Dorme Bakteriensporen (Bacillus pseudofirmus) verbrauchen Nährstoffe und Sauerstoff, um festen Kalkstein aus Calciumcarbonat auszufällen.",
+      "Dorme Bakteriensporen verbrauchen Nährstoffe und Sauerstoff, um festen Kalkstein aus Calciumcarbonat auszufällen.",
       "Beton enthält mikroskopischen hydraulischen Klebstoff.",
       "Bewehrungsstahl schmilzt, um Risse zu verschweißen.",
       "Regenwasser dehnt Zementbeton aus."
     ],
-    "correctAnswer": "Dorme Bakteriensporen (Bacillus pseudofirmus) verbrauchen Nährstoffe und Sauerstoff, um festen Kalkstein aus Calciumcarbonat auszufällen.",
+    "correctAnswer": "Dorme Bakteriensporen verbrauchen Nährstoffe und Sauerstoff, um festen Kalkstein aus Calciumcarbonat auszufällen.",
     "explanation": "Henk Jonkers mischte alkalibeständige Bakteriensporen und Calciumlaktat in den Beton. Eindringendes Wasser weckt die Bakterien, wodurch Kalkstein (CaCO3) ausgeschieden wird, der Risse bis zu 0,8 mm Breite versiegelt."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Warum wird der Brewster-Winkel in Hochleistungsgaslasern verwendet, um 100 Prozent Lichtdurchlässigkeit durch Röhrenfenster ohne Reflexionsverluste zu erreichen?",
     "options": [
-      "Licht, das parallel zur Einfallsebene polarisiert ist (p-polarisiert), hat bei Brewsters Winkel null Reflexion und wird zu 100 Prozent in das Medium übertragen.",
+      "Licht, das parallel zur Einfallsebene polarisiert ist, hat bei Brewsters Winkel null Reflexion und wird zu 100 Prozent in das Medium übertragen.",
       "Laserglas ist mit unsichtbaren Diamanten beschichtet.",
       "Beim Brewster-Winkel bewegt sich Licht mit unendlicher Geschwindigkeit.",
       "Spiegel absorbieren gebrochene Strahlen."
     ],
-    "correctAnswer": "Licht, das parallel zur Einfallsebene polarisiert ist (p-polarisiert), hat bei Brewsters Winkel null Reflexion und wird zu 100 Prozent in das Medium übertragen.",
+    "correctAnswer": "Licht, das parallel zur Einfallsebene polarisiert ist, hat bei Brewsters Winkel null Reflexion und wird zu 100 Prozent in das Medium übertragen.",
     "explanation": "Bei θ_B = arctan(n2/n1) stehen der reflektierte und der gebrochene Strahl senkrecht (90 Grad) zueinander. Elektrische Dipole, die auf der Oberfläche schwingen, können entlang ihrer Schwingungsachse keine Strahlung abgeben, was zu null Reflexion führt."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Warum bewies Alan Turing, dass es mathematisch unmöglich ist, ein Master-Computerprogramm zu schreiben, das bestimmen kann, ob ein beliebiges Programm beendet wird oder für immer läuft (das Halteproblem)?",
     "options": [
-      "Selbstreferenzielle Widersprüche: Ein umgekehrtes Programm in sich selbst einzuspeisen erzeugt ein unvermeidbares logisches Paradoxon (Diagonalisierung)",
+      "Selbstreferenzielle Widersprüche: Ein umgekehrtes Programm in sich selbst einzuspeisen erzeugt ein unvermeidbares logisches Paradoxon",
       "Computerspeicherchips überhitzen",
       "Compiler können While-Schleifen nicht lesen",
       "Turing-Maschinen haben nicht genügend Taktgeschwindigkeit"
     ],
-    "correctAnswer": "Selbstreferenzielle Widersprüche: Ein umgekehrtes Programm in sich selbst einzuspeisen erzeugt ein unvermeidbares logisches Paradoxon (Diagonalisierung)",
+    "correctAnswer": "Selbstreferenzielle Widersprüche: Ein umgekehrtes Programm in sich selbst einzuspeisen erzeugt ein unvermeidbares logisches Paradoxon",
     "explanation": "Turing verwendete Cantors Diagonalisierung: Angenommen, das Programm H(P, i) entscheidet über das Halten. Konstruiere Programm D, das anhält, wenn H sagt, es läuft in einer Schleife, und eine Schleife ausführt, wenn H sagt, es hält an. Das Ausführen von D(D) ergibt einen direkten Widerspruch."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "In der theoretischen Informatik, welche zentrale Frage wird durch das Million-Dollar-Millennium-Preisproblem 'P gegen NP' gestellt?",
     "options": [
-      "Ob jedes Rechenproblem, dessen vorgeschlagene Lösung schnell (in Polynomialzeit) überprüft werden kann, auch schnell gelöst werden kann",
+      "Ob jedes Rechenproblem, dessen vorgeschlagene Lösung schnell überprüft werden kann, auch schnell gelöst werden kann",
       "Ob Computer wie Menschen denken können",
       "Ob Quantencomputer Glas zerbrechen können",
       "Ob Internetgeschwindigkeiten schneller als Licht sein können"
     ],
-    "correctAnswer": "Ob jedes Rechenproblem, dessen vorgeschlagene Lösung schnell (in Polynomialzeit) überprüft werden kann, auch schnell gelöst werden kann",
+    "correctAnswer": "Ob jedes Rechenproblem, dessen vorgeschlagene Lösung schnell überprüft werden kann, auch schnell gelöst werden kann",
     "explanation": "P ist die Klasse von Problemen, die in Polynomialzeit lösbar sind; NP ist die Klasse, die in Polynomialzeit überprüfbar ist. Wenn P = NP ist, dann ist es rechnerisch genauso einfach, eine Nadel im Heuhaufen zu finden, wie die Nadel zu erkennen, sobald sie gefunden wurde."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "In Frank Jacksons Gedankenexperiment „Marys Zimmer“: Welche philosophische Erkenntnis tritt ein, wenn Mary – eine Neurowissenschaftlerin, die alle physischen Fakten über Farbe aus einem schwarz-weißen Raum kennt – hinausgeht und eine rote Rose sieht?",
     "options": [
-      "Sie gewinnt nicht-physisches Erfahrungswissen (Qualia), was zeigt, dass der Physikalismus das bewusste Erleben nicht vollständig beschreiben kann",
+      "Sie gewinnt nicht-physisches Erfahrungswissen, was zeigt, dass der Physikalismus das bewusste Erleben nicht vollständig beschreiben kann",
       "Sie entdeckt, dass Rosen aus Wachs bestehen",
       "Ihre Sehnerven werden durch Sonnenlicht blind",
       "Sie erkennt, dass Rot eine akustische Illusion ist"
     ],
-    "correctAnswer": "Sie gewinnt nicht-physisches Erfahrungswissen (Qualia), was zeigt, dass der Physikalismus das bewusste Erleben nicht vollständig beschreiben kann",
+    "correctAnswer": "Sie gewinnt nicht-physisches Erfahrungswissen, was zeigt, dass der Physikalismus das bewusste Erleben nicht vollständig beschreiben kann",
     "explanation": "Das Knowledge-Argument besagt, dass Mary trotz Kenntnis aller objektiven physischen Fakten (Wellenlängen, neuronale Aktivität) durch das Sehen von Rot neues Erfahrungswissen darüber gewinnt, „wie es ist“, Rot zu sehen (Qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Warum erschütterte Bertrand Russells berühmtes Paradoxon über 'die Menge aller Mengen, die sich selbst nicht enthalten' die Grundlagen der Mengenlehre?",
     "options": [
-      "Wenn die Menge sich selbst gehört, verletzt sie ihre Definition; wenn sie sich selbst nicht gehört, muss sie sich selbst gehören (R in R <=> R nicht in R)",
+      "Wenn die Menge sich selbst gehört, verletzt sie ihre Definition; wenn sie sich selbst nicht gehört, muss sie sich selbst gehören",
       "Mengen sind zu schwer für die Mathematik",
       "Cantors Bleistifte brachen während der Berechnung",
       "Null ist keine erlaubte mathematische Zahl"
     ],
-    "correctAnswer": "Wenn die Menge sich selbst gehört, verletzt sie ihre Definition; wenn sie sich selbst nicht gehört, muss sie sich selbst gehören (R in R <=> R nicht in R)",
+    "correctAnswer": "Wenn die Menge sich selbst gehört, verletzt sie ihre Definition; wenn sie sich selbst nicht gehört, muss sie sich selbst gehören",
     "explanation": "Die naive Mengenlehre erlaubte uneingeschränkte Bildung {x : P(x)}. Russells Paradoxon bewies, dass naive Bildung zu fatalen Widersprüchen führt, was die axiomatische Zermelo-Fraenkel-Mengenlehre mit Typenhierarchien notwendig machte."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Wie löste Rolf Landauer das scheinbare thermodynamische Paradoxon von Maxwells Dämon (Landauers Prinzip)?",
     "options": [
-      "Das Löschen oder Zurücksetzen von 1 Bit physikalischer Informationen im Computerspeicher setzt mindestens k_B * T * ln(2) Wärme an die Umgebung frei",
+      "Das Löschen oder Zurücksetzen von 1 Bit physikalischer Informationen im Computerspeicher setzt mindestens k_B * T * ln Wärme an die Umgebung frei",
       "Der Dämon stirbt an Hunger",
       "Klappen frieren durch Luftreibung ein",
       "Moleküle tragen magnetische Passwörter"
     ],
-    "correctAnswer": "Das Löschen oder Zurücksetzen von 1 Bit physikalischer Informationen im Computerspeicher setzt mindestens k_B * T * ln(2) Wärme an die Umgebung frei",
+    "correctAnswer": "Das Löschen oder Zurücksetzen von 1 Bit physikalischer Informationen im Computerspeicher setzt mindestens k_B * T * ln Wärme an die Umgebung frei",
     "explanation": "Information ist physikalisch. Während der Dämon Moleküle ohne Arbeit sortieren kann, erhöht das Löschen seines internen Gedächtnisses darüber, welche Moleküle vorbeigegangen sind, die Entropie der Umgebung und erhält so das zweite Gesetz perfekt."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Warum beweist Fitches Paradoxon der Erkennbarkeit logisch, dass, wenn alle Wahrheiten potenziell erkennbar wären, jede einzelne Wahrheit bereits jetzt bekannt sein muss?",
     "options": [
-      "Die Annahme, dass eine unbekannte Wahrheit existiert (p und nicht-Kp), führt zu einem logischen Widerspruch, wenn der Erkennbarkeitsoperator angewendet wird.",
+      "Die Annahme, dass eine unbekannte Wahrheit existiert, führt zu einem logischen Widerspruch, wenn der Erkennbarkeitsoperator angewendet wird.",
       "Menschliches Wissen wird in Quantencomputern gespeichert.",
       "Bücher enthalten alle universellen Fakten.",
       "Das Gehirn kann keine falschen Aussagen verarbeiten."
     ],
-    "correctAnswer": "Die Annahme, dass eine unbekannte Wahrheit existiert (p und nicht-Kp), führt zu einem logischen Widerspruch, wenn der Erkennbarkeitsoperator angewendet wird.",
+    "correctAnswer": "Die Annahme, dass eine unbekannte Wahrheit existiert, führt zu einem logischen Widerspruch, wenn der Erkennbarkeitsoperator angewendet wird.",
     "explanation": "Frederic Fitch bewies, dass, wenn 'für alle p: p -> Poss(Kp)', das Einsetzen der unbekannten Wahrheit 'p und nicht-Kp' zu der unmöglichen Schlussfolgerung führt, dass man sowohl p als auch, dass man p nicht kennt, wissen könnte."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Warum erlaubt Currys Paradoxon einer Person, beliebige absurde Aussagen (wie 'Der Mond besteht aus grünem Käse') logisch zu beweisen, indem Selbstbezug verwendet wird, ohne jegliche Negation?",
     "options": [
-      "Eine selbstbezügliche konditionale Aussage ('Wenn dieser Satz wahr ist, dann ist X wahr') bestätigt sich selbst durch natürliche Deduktion.",
+      "Eine selbstbezügliche konditionale Aussage bestätigt sich selbst durch natürliche Deduktion.",
       "Sätze über Käse umgehen Grammatikregeln.",
       "Der Mond reflektiert gelbes Licht.",
       "Falschheiten werden im Winter zu Wahrheiten."
     ],
-    "correctAnswer": "Eine selbstbezügliche konditionale Aussage ('Wenn dieser Satz wahr ist, dann ist X wahr') bestätigt sich selbst durch natürliche Deduktion.",
+    "correctAnswer": "Eine selbstbezügliche konditionale Aussage bestätigt sich selbst durch natürliche Deduktion.",
     "explanation": "Haskell Curry zeigte, dass die Definition des Satzes C = 'C -> B' erlaubt, B mittels bedingtem Beweis und Modus Ponens abzuleiten, ohne jemals logische Negation (~) zu verwenden, was Paradoxa in der naiven Logik aufzeigt."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Laut Peter Ward und Donald Brownlees 'Rare Earth Hypothese', warum könnte komplexes vielzelluliches tierisches Leben in der Milchstraße außergewöhnlich selten sein?",
     "options": [
-      "Während einfaches mikrobisches Leben häufig sein kann, erfordert komplexes Leben eine empfindliche Kette von astrophysikalischen und geologischen Zufällen (Plattentektonik, großer Mond, Jupiter als Schutzschild).",
+      "Während einfaches mikrobisches Leben häufig sein kann, erfordert komplexes Leben eine empfindliche Kette von astrophysikalischen und geologischen Zufällen.",
       "Unsere Galaxie ist zu heiß für DNA.",
       "Außerirdische Zivilisationen haben alle Planeten kolonisiert.",
       "Sterne emittieren toxische Antimaterie."
     ],
-    "correctAnswer": "Während einfaches mikrobisches Leben häufig sein kann, erfordert komplexes Leben eine empfindliche Kette von astrophysikalischen und geologischen Zufällen (Plattentektonik, großer Mond, Jupiter als Schutzschild).",
+    "correctAnswer": "Während einfaches mikrobisches Leben häufig sein kann, erfordert komplexes Leben eine empfindliche Kette von astrophysikalischen und geologischen Zufällen.",
     "explanation": "Die Hypothese besagt, dass intelligentes Leben eine enge galaktische bewohnbare Zone, einen stabilisierenden Mond für die Achsenneigung, Plattentektonik für den Kohlenstoffkreislauf und einen Gasriesen wie Jupiter benötigt, um Kometeneinschläge abzulenken."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Auf der Nikolai-Kardashev-Skala der kosmischen Zivilisationen, was unterscheidet eine Zivilisation vom Typ II von einer Zivilisation vom Typ I?",
     "options": [
-      "Eine Zivilisation vom Typ II nutzt die gesamte Energie ihres Zentralsterns (10^26 Watt), während Typ I nur die Energie ihres Heimatplaneten nutzt.",
+      "Eine Zivilisation vom Typ II nutzt die gesamte Energie ihres Zentralsterns, während Typ I nur die Energie ihres Heimatplaneten nutzt.",
       "Zivilisationen vom Typ II leben unterirdisch.",
       "Zivilisationen vom Typ II haben zwei Sonnen.",
       "Zivilisationen vom Typ II verwenden Kohle statt Öl."
     ],
-    "correctAnswer": "Eine Zivilisation vom Typ II nutzt die gesamte Energie ihres Zentralsterns (10^26 Watt), während Typ I nur die Energie ihres Heimatplaneten nutzt.",
+    "correctAnswer": "Eine Zivilisation vom Typ II nutzt die gesamte Energie ihres Zentralsterns, während Typ I nur die Energie ihres Heimatplaneten nutzt.",
     "explanation": "Kardaschew klassifizierte Zivilisationen nach Energieverbrauch: Typ I nutzt die gesamte Energie des Planeten (~10^16 W), Typ II erfasst die gesamte Leuchtkraft seines Sterns (~10^26 W über Dyson-Sphären), und Typ III nutzt die Energie einer gesamten Galaxie (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "In der Zeitreiseforschung, wie löst das Novikov-Selbstkonsistenz-Prinzip das Großvater-Paradoxon, ohne parallele Zeitlinien zu erzeugen?",
     "options": [
-      "Nur selbstkonsistente Geschichten ohne logische Widersprüche können physikalisch auf geschlossenen zeitartigen Kurven auftreten (die Wahrscheinlichkeit eines Widerspruchs ist strikt null)",
+      "Nur selbstkonsistente Geschichten ohne logische Widersprüche können physikalisch auf geschlossenen zeitartigen Kurven auftreten",
       "Zeitmaschinen gehen der Chroniton-Treibstoff aus",
       "Großväter werden in der Vergangenheit kugelsicher",
       "Zeitreisende verlieren ihre Erinnerungen"
     ],
-    "correctAnswer": "Nur selbstkonsistente Geschichten ohne logische Widersprüche können physikalisch auf geschlossenen zeitartigen Kurven auftreten (die Wahrscheinlichkeit eines Widerspruchs ist strikt null)",
+    "correctAnswer": "Nur selbstkonsistente Geschichten ohne logische Widersprüche können physikalisch auf geschlossenen zeitartigen Kurven auftreten",
     "explanation": "Igor Novikov schlug vor, dass lokale physikalische Gesetze global auf geschlossenen zeitartigen Kurven gelten. Jede Handlung eines Zeitreisenden muss bereits ein integrierter, widerspruchsfreier Teil der Vergangenheitsgeschichte sein."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Warum kann ein hochenergetisches Gammastrahlen-Photon in der Nähe eines Atomkerns vollständig verschwinden und sich in ein Elektron-Positron-Paar verwandeln (Paarbildung)?",
     "options": [
-      "Einsteins Masse-Energie-Äquivalenz (E = mc^2) erlaubt es, dass Photonenergie über 1,022 MeV in Ruhemasse von Teilchen in einem Coulomb-Feld umgewandelt werden kann.",
+      "Einsteins Masse-Energie-Äquivalenz erlaubt es, dass Photonenergie über 1,022 MeV in Ruhemasse von Teilchen in einem Coulomb-Feld umgewandelt werden kann.",
       "Photonen teilen sich mechanisch in zwei Hälften.",
       "Atomkerne fungieren als Teilchenfabriken.",
       "Gammastrahlen enthalten eingeschlossene Elektronen."
     ],
-    "correctAnswer": "Einsteins Masse-Energie-Äquivalenz (E = mc^2) erlaubt es, dass Photonenergie über 1,022 MeV in Ruhemasse von Teilchen in einem Coulomb-Feld umgewandelt werden kann.",
+    "correctAnswer": "Einsteins Masse-Energie-Äquivalenz erlaubt es, dass Photonenergie über 1,022 MeV in Ruhemasse von Teilchen in einem Coulomb-Feld umgewandelt werden kann.",
     "explanation": "Die Dirac-Gleichung besagt, dass ein Photon mit Energie E >= 2 * m_e * c^2 (1,022 MeV) sich in ein Elektron und Positron verwandeln kann. Ein zuschauender Kern absorbiert Impuls, um die Erhaltungsgesetze zu erfüllen."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "In der theoretischen Astrophysik, was ist ein 'Kugelblitz'?",
     "options": [
-      "Ein schwarzes Loch, das vollständig aus einer extremen Konzentration fokussierter elektromagnetischer Strahlung (Licht) anstatt Materie gebildet wird",
+      "Ein schwarzes Loch, das vollständig aus einer extremen Konzentration fokussierter elektromagnetischer Strahlung anstatt Materie gebildet wird",
       "Ein Blitz, der in flüssigem Helium eingefroren ist",
       "Eine Plasmapistole, die von Kriegsschiffen verwendet wird",
       "Ein Asteroid, der aus Uran besteht"
     ],
-    "correctAnswer": "Ein schwarzes Loch, das vollständig aus einer extremen Konzentration fokussierter elektromagnetischer Strahlung (Licht) anstatt Materie gebildet wird",
+    "correctAnswer": "Ein schwarzes Loch, das vollständig aus einer extremen Konzentration fokussierter elektromagnetischer Strahlung anstatt Materie gebildet wird",
     "explanation": "In der Allgemeinen Relativitätstheorie krümmt Energie die Raumzeit über den Energie-Impuls-Tensor T_munu. Wenn genügend Strahlung in ein winziges Volumen fokussiert wird, wird Licht innerhalb seines eigenen gravitativen Schwarzschildradius eingeschlossen und bildet einen Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Warum erzeugt ein Raketenantrieb beim Zünden am Periapsis (nächster Punkt und höchste Orbitalgeschwindigkeit) deutlich mehr gesamte kinetische Energie als am Apoapsis (der Oberth-Effekt)?",
     "options": [
-      "Die gewonnene kinetische Energie skaliert mit der momentanen Geschwindigkeit des Fahrzeugs: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+      "Die gewonnene kinetische Energie skaliert mit der momentanen Geschwindigkeit des Fahrzeugs: Delta KE = m * v * Delta v + 0,5 * m *^2",
       "Am Periapsis gibt es keinen atmosphärischen Luftwiderstand",
       "Die planetare Gravitation wirkt wie Raketentreibstoff",
       "Raketendüsen dehnen sich bei hohen Geschwindigkeiten aus"
     ],
-    "correctAnswer": "Die gewonnene kinetische Energie skaliert mit der momentanen Geschwindigkeit des Fahrzeugs: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+    "correctAnswer": "Die gewonnene kinetische Energie skaliert mit der momentanen Geschwindigkeit des Fahrzeugs: Delta KE = m * v * Delta v + 0,5 * m *^2",
     "explanation": "Hermann Oberth entdeckte, dass, da kinetische Energie proportional zu v^2 ist, das Anwenden von Delta v bei höherer Geschwindigkeit v das chemische Treibstoffpotenzial viel effizienter in kinetische Energie des Fahrzeugs umwandelt."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Warum liefern Deep-Space-Ionenantriebe nur den sanften Schub, der dem Gewicht eines Blattes Papier entspricht, treiben Sonden aber schneller zu fernen Planeten als chemische Raketen an?",
     "options": [
-      "Ionenantriebe erreichen außergewöhnlichen spezifischen Impuls und Abgasgeschwindigkeiten (30 bis 50 km/s) und arbeiten kontinuierlich über Jahre hinweg",
+      "Ionenantriebe erreichen außergewöhnlichen spezifischen Impuls und Abgasgeschwindigkeiten und arbeiten kontinuierlich über Jahre hinweg",
       "Chemische Raketen sind im tiefen Weltraum illegal",
       "Ionenantriebe verwenden Solarpaneele, um Sonnenlicht zu reflektieren",
       "Weltraumvakuum löst Xenongas auf"
     ],
-    "correctAnswer": "Ionenantriebe erreichen außergewöhnlichen spezifischen Impuls und Abgasgeschwindigkeiten (30 bis 50 km/s) und arbeiten kontinuierlich über Jahre hinweg",
+    "correctAnswer": "Ionenantriebe erreichen außergewöhnlichen spezifischen Impuls und Abgasgeschwindigkeiten und arbeiten kontinuierlich über Jahre hinweg",
     "explanation": "Während der Schub F = m_dot * v_e aufgrund der geringen Massenstromrate m_dot klein ist, ist die Ausströmgeschwindigkeit v_e 10-mal höher als bei chemischer Verbrennung. Ein ununterbrochenes Abfeuern über 10.000 Stunden summiert sich auf ein enormes Gesamt-Delta-v."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Wie kann ein Sonnensegel ein Raumfahrzeug durch den interstellaren Raum treiben, ohne auch nur einen Tropfen Treibstoff an Bord zu haben?",
     "options": [
-      "Reflektierende Photonen übertragen das Doppelte ihres Impulses (p = 2E/c) auf das reflektierende Segel durch Strahlungsdruck der elektromagnetischen Strahlung",
+      "Reflektierende Photonen übertragen das Doppelte ihres Impulses auf das reflektierende Segel durch Strahlungsdruck der elektromagnetischen Strahlung",
       "Solarwind bläst das Segel wie Meereswind auf Leinwand",
       "Das Segel erzeugt elektrostatische Blitze",
       "Sonnenlicht lädt Solarbatterien auf, um Ventilatoren zu betreiben"
     ],
-    "correctAnswer": "Reflektierende Photonen übertragen das Doppelte ihres Impulses (p = 2E/c) auf das reflektierende Segel durch Strahlungsdruck der elektromagnetischen Strahlung",
+    "correctAnswer": "Reflektierende Photonen übertragen das Doppelte ihres Impulses auf das reflektierende Segel durch Strahlungsdruck der elektromagnetischen Strahlung",
     "explanation": "Photonen tragen Impuls p = E/c. Ein perfekt reflektierender Spiegel lässt Photonen zurückprallen und überträgt Impuls Delta p = 2 * E / c. Kontinuierlicher Strahlungsdruck (~9 Mikro-Newton/m^2 in der Nähe der Erde) beschleunigt das Raumschiff kontinuierlich."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Wie ermöglicht die revolutionäre Optogenetik Neurowissenschaftlern, bestimmte Erinnerungen und Verhaltensweisen mit Pulses von blauem Laserlicht ein- und auszuschalten?",
     "options": [
-      "Lichtempfindliche mikrobielle Opsin-Ionenkanäle (Channelrhodopsin-2) werden gezielt in bestimmte Neuronen genetisch eingefügt, wodurch diese bei blauer Beleuchtung feuern.",
+      "Lichtempfindliche mikrobielle Opsin-Ionenkanäle werden gezielt in bestimmte Neuronen genetisch eingefügt, wodurch diese bei blauer Beleuchtung feuern.",
       "Licht verbrennt schlechte Erinnerungen thermisch.",
       "Blaue Laser erhitzen Neuronen, um Neurotransmitter auszulösen.",
       "Photonen ersetzen Blutzellen in den zerebralen Venen."
     ],
-    "correctAnswer": "Lichtempfindliche mikrobielle Opsin-Ionenkanäle (Channelrhodopsin-2) werden gezielt in bestimmte Neuronen genetisch eingefügt, wodurch diese bei blauer Beleuchtung feuern.",
+    "correctAnswer": "Lichtempfindliche mikrobielle Opsin-Ionenkanäle werden gezielt in bestimmte Neuronen genetisch eingefügt, wodurch diese bei blauer Beleuchtung feuern.",
     "explanation": "Ed Boyden und Karl Deisseroth führten ChR2-Gene über virale Vektoren ein. Blaues Licht (470 nm) öffnet den Opsin-Ionenkanal und treibt einen schnellen Na+-Einstrom, der das Zielneuron innerhalb von Millisekunden depolarisiert."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Wie können mikroskopische Bärtierchen (Water Bears) vollständige Austrocknung, das Vakuum des Weltraums und tausendfach stärkere Strahlung als Menschen überleben (Kryptobiose)?",
     "options": [
-      "Sie ersetzen das Körperwasser durch spezialisierte intrinsisch ungeordnete Schutz-Glasproteine (TDPs) und treten in einen vitrifizierten Zustand der schwebenden Animation ein.",
+      "Sie ersetzen das Körperwasser durch spezialisierte intrinsisch ungeordnete Schutz-Glasproteine und treten in einen vitrifizierten Zustand der schwebenden Animation ein.",
       "Sie wachsen schwere Titan-Panzerschuppen.",
       "Sie teilen sich in doppelte Sporen.",
       "Sie absorbieren kosmische Strahlung als Nahrung."
     ],
-    "correctAnswer": "Sie ersetzen das Körperwasser durch spezialisierte intrinsisch ungeordnete Schutz-Glasproteine (TDPs) und treten in einen vitrifizierten Zustand der schwebenden Animation ein.",
+    "correctAnswer": "Sie ersetzen das Körperwasser durch spezialisierte intrinsisch ungeordnete Schutz-Glasproteine und treten in einen vitrifizierten Zustand der schwebenden Animation ein.",
     "explanation": "Bärtierchen exprimieren Bärtierchen-ungeordnete Proteine (TDPs) und Trehalose. Dehydration vitrifiziert ihr zelluläres Inneres zu biologischem Glas, immobilisiert Makromoleküle und stoppt die Stoffwechselaktivität (Tun-Zustand) unbegrenzt."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Warum gedeihen Riesenrohrwürmer, die um hydrothermale Tiefseequellen in 2.500 Metern Tiefe leben, in völliger pechschwarzer Dunkelheit ohne Sonnenlicht?",
     "options": [
-      "Symbiotische chemotrophe Bakterien oxidieren giftigen Schwefelwasserstoff aus vulkanischen Quellen, um organische Nährstoffe zu synthetisieren (Chemosynthese).",
+      "Symbiotische chemotrophe Bakterien oxidieren giftigen Schwefelwasserstoff aus vulkanischen Quellen, um organische Nährstoffe zu synthetisieren.",
       "Rohrwürmer ernähren sich ausschließlich von herabfallenden toten Walen.",
       "Vulkanische Quellen senden ultraviolettes Licht für die Photosynthese aus.",
       "Würmer absorbieren thermische Magmaenergie durch Kiemen."
     ],
-    "correctAnswer": "Symbiotische chemotrophe Bakterien oxidieren giftigen Schwefelwasserstoff aus vulkanischen Quellen, um organische Nährstoffe zu synthetisieren (Chemosynthese).",
+    "correctAnswer": "Symbiotische chemotrophe Bakterien oxidieren giftigen Schwefelwasserstoff aus vulkanischen Quellen, um organische Nährstoffe zu synthetisieren.",
     "explanation": "Riftia pachyptila haben kein Verdauungssystem. Sie beherbergen Milliarden von endosymbiontischen Bakterien in einem Trophosom-Organ, die anorganischen Kohlenstoff über Schwefeloxidation fixieren: H2S + 2O2 -> SO4^2- + 2H+ + Energie, wodurch Ökosysteme unabhängig von Sonnenenergie erhalten bleiben."
   },
   {

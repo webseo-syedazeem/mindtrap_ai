@@ -797,12 +797,12 @@
     "difficulty": "easy",
     "question": "Melyik ausztrál erdei énekesmadár híres tökéletesen utánozni láncfűrészeket, autóriasztókat és fényképezőgépek zárját?",
     "options": [
-      "Egy szajkó (lyrebird)",
+      "Egy szajkó",
       "Egy papagáj",
       "Egy kakadu",
       "Egy holló"
     ],
-    "correctAnswer": "Egy szajkó (lyrebird)",
+    "correctAnswer": "Egy szajkó",
     "explanation": "A csodálatos szajkó rendelkezik a természetben található legösszetettebb akusztikai madársíp rendszerrel."
   },
   {
@@ -2695,12 +2695,12 @@
     "difficulty": "easy",
     "question": "Hogyan úsznak a vad kacsák részben a jéghideg vizes élőhelyeken anélkül, hogy a pehelyszőrük átnedvesedne?",
     "options": [
-      "A tollakat víztaszító viaszolajjal vonják be a farokmirigy (uropygialis) faggyúmirigyből.",
+      "A tollakat víztaszító viaszolajjal vonják be a farokmirigy faggyúmirigyből.",
       "A kacsáknak műanyag tolluk van.",
       "A víz nem tapad a madarakhoz.",
       "A testhőjük elpárologtatja az esőt."
     ],
-    "correctAnswer": "A tollakat víztaszító viaszolajjal vonják be a farokmirigy (uropygialis) faggyúmirigyből.",
+    "correctAnswer": "A tollakat víztaszító viaszolajjal vonják be a farokmirigy faggyúmirigyből.",
     "explanation": "A kacsák vízálló monoészter viaszolajat gondosan eloszlatnak a tollak egymásba fonódó tollszálacskáin, így száraz szigetelő légréteget tartanak fenn."
   },
   {
@@ -2708,12 +2708,12 @@
     "difficulty": "easy",
     "question": "Miért nem ájul el egy magas szavannai zsiráf, amikor lehajol egy vízmedencéhez inni az agyi vérzés miatt?",
     "options": [
-      "A nyaki vénabillentyűk és a érrendszeri csodaháló (rete mirabile) hálózata tompítja az artériás nyomást",
+      "A nyaki vénabillentyűk és a érrendszeri csodaháló hálózata tompítja az artériás nyomást",
       "A szív leáll inni közben",
       "A vér a nyakba áramlik",
       "A fej könnyebbé válik"
     ],
-    "correctAnswer": "A nyaki vénabillentyűk és a érrendszeri csodaháló (rete mirabile) hálózata tompítja az artériás nyomást",
+    "correctAnswer": "A nyaki vénabillentyűk és a érrendszeri csodaháló hálózata tompítja az artériás nyomást",
     "explanation": "A rugalmas kapillárisok hálózata (rete mirabile) kitágul, hogy elnyelje a hidrostatikus nyomást, miközben a vénás billentyűk megakadályozzák a vér pangását."
   },
   {
@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Hogyan áll egy pihenő vörös kenguru függőlegesen a hátsó lábain anélkül, hogy hátragurulna?",
     "options": [
-      "Az izmos, nehéz farkát használva stabil harmadik támaszlábként (háromlábú helyzet)",
+      "Az izmos, nehéz farkát használva stabil harmadik támaszlábként",
       "A térdízületek reteszelése csapokkal",
       "Karmok beásása a földbe",
       "Eukaliptusz bokrokhoz támaszkodva"
     ],
-    "correctAnswer": "Az izmos, nehéz farkát használva stabil harmadik támaszlábként (háromlábú helyzet)",
+    "correctAnswer": "Az izmos, nehéz farkát használva stabil harmadik támaszlábként",
     "explanation": "A vastag, izmos farok jelentős gravitációs testsúlyt visel, létrehozva egy hárompontos háromlábú támaszt."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Milyen egyedi anatómiai formájúak a dromedár teve vörösvérsejtjei, hogy kibírják a súlyos kiszáradást?",
     "options": [
-      "Ovális (elliptikus) alak, amely könnyen áramlik a sűrű, viszkózus kiszáradt vérben",
+      "Ovális alak, amely könnyen áramlik a sűrű, viszkózus kiszáradt vérben",
       "Négyzet alak",
       "Csillag alak",
       "Üreges gyűrű alak"
     ],
-    "correctAnswer": "Ovális (elliptikus) alak, amely könnyen áramlik a sűrű, viszkózus kiszáradt vérben",
+    "correctAnswer": "Ovális alak, amely könnyen áramlik a sűrű, viszkózus kiszáradt vérben",
     "explanation": "Az elliptikus vörösvérsejtek a mikrokeringéssel összhangban helyezkednek el, ellenállva az ozmotikus duzzadásnak, amikor a teve 30 gallon vizet iszik."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Milyen maximális fenntartható földi sprintsebességet érhet el egy vad afrikai strucc a szavannai füves területeken?",
     "options": [
-      "Akár 43 mérföld/óra (70 km/h)",
+      "Akár 43 mérföld/óra",
       "Körülbelül 15 mérföld/óra",
       "Több mint 90 mérföld/óra",
       "Kb. 25 mérföld/óra"
     ],
-    "correctAnswer": "Akár 43 mérföld/óra (70 km/h)",
+    "correctAnswer": "Akár 43 mérföld/óra",
     "explanation": "A rugalmas ín rugó és a 15 láb hosszú lépéshossz teszi a struccot a Föld leggyorsabb kétlábú állatává."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Van egy 7 perces homokóra és egy 4 perces homokóra. Hogyan mérnél pontosan 9 percet egy finomság elkészítéséhez?",
     "options": [
-      "Indítsd el mindkettőt; amikor a 4 perc lejár, fordítsd meg; amikor a 7 perc lejár (1 perc maradt a 4 percből), fordítsd meg a 7 percest; amikor a 4 perc lejár (8 perc), fordítsd meg a 7 percest, hogy elérd a 9-et",
+      "Indítsd el mindkettőt; amikor a 4 perc lejár, fordítsd meg; amikor a 7 perc lejár, fordítsd meg a 7 percest; amikor a 4 perc lejár, fordítsd meg a 7 percest, hogy elérd a 9-et",
       "Fuss kétszer 7 percet",
       "Találd ki a 7 perc közepét",
       "Fuss kétszer 4 percet"
     ],
-    "correctAnswer": "Indítsd el mindkettőt; amikor a 4 perc lejár, fordítsd meg; amikor a 7 perc lejár (1 perc maradt a 4 percből), fordítsd meg a 7 percest; amikor a 4 perc lejár (8 perc), fordítsd meg a 7 percest, hogy elérd a 9-et",
+    "correctAnswer": "Indítsd el mindkettőt; amikor a 4 perc lejár, fordítsd meg; amikor a 7 perc lejár, fordítsd meg a 7 percest; amikor a 4 perc lejár, fordítsd meg a 7 percest, hogy elérd a 9-et",
     "explanation": "A lélegzetelállító homokáramlási intervallumok elkülönítik az egyperces szakaszokat összesen 9 percre."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Négy utazónak kell átkelnie egy keskeny köhídon éjszaka, egy 17 percen át égő fáklyával. A sebességek 1, 2, 5 és 10 perc. Legfeljebb ketten kelhetnek át egyszerre. Hogyan tud mind a négyen átkelni 17 perc alatt?",
     "options": [
-      "1 és 2 átkelnek (2 perc), 1 visszatér (3 perc), 5 és 10 átkelnek (13 perc), 2 visszatér (15 perc), 1 és 2 átkelnek (17 perc)",
+      "1 és 2 átkelnek, 1 visszatér, 5 és 10 átkelnek, 2 visszatér, 1 és 2 átkelnek",
       "1 mindenkit egyenként kísér át",
       "A leggyorsabb átfut, magával cipelve a többieket",
       "Átkelnek a fáklya nélkül"
     ],
-    "correctAnswer": "1 és 2 átkelnek (2 perc), 1 visszatér (3 perc), 5 és 10 átkelnek (13 perc), 2 visszatér (15 perc), 1 és 2 átkelnek (17 perc)",
+    "correctAnswer": "1 és 2 átkelnek, 1 visszatér, 5 és 10 átkelnek, 2 visszatér, 1 és 2 átkelnek",
     "explanation": "A két leglassabb utazó (5 és 10) összepárosítása elkerüli, hogy a gyorsak pazarló visszautakra kényszerüljenek a fáklyával."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "Egy iskolai folyosón 100 zárt szekrény található, amin 100 diák halad át. Az 1. diák mindet kinyitja. A 2. diák minden 2. szekrényt bezár. A 3. diák minden 3. szekrényt átkapcsol, egészen a 100. diákkal bezárólag. Mely szekrények maradnak nyitva?",
     "options": [
-      "Csak a tökéletes négyzet számú szekrények (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Csak a tökéletes négyzet számú szekrények",
       "Minden prímszámú szekrény",
       "Minden páros számú szekrény",
       "Minden páratlan számú szekrény"
     ],
-    "correctAnswer": "Csak a tökéletes négyzet számú szekrények (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Csak a tökéletes négyzet számú szekrények",
     "explanation": "Csak a tökéletes négyzeteknek van páratlan számú osztójuk; minden más számnak páros osztói vannak, így zárt állapotban maradnak."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Egy televíziós színpadon 3 ajtó közül az 1. ajtót választod. A műsorvezető kinyitja a 3. ajtót, ami mögött egy kecske van, és felajánlja, hogy átválthatsz a 2. ajtóra. Mi adja a legnagyobb matematikai esélyt arra, hogy megnyerd a sportautót?",
     "options": [
-      "Váltás a 2. ajtóra (2/3 esély a nyerésre)",
-      "Maradás az 1. ajtónál (2/3 esély)",
+      "Váltás a 2. ajtóra",
+      "Maradás az 1. ajtónál",
       "Ez szigorúan 50/50, nincs különbség",
       "Érme feldobása"
     ],
-    "correctAnswer": "Váltás a 2. ajtóra (2/3 esély a nyerésre)",
+    "correctAnswer": "Váltás a 2. ajtóra",
     "explanation": "Az eredeti választásodnak 1/3 esélye volt; a meg nem nyitott másik ajtó örökli a másik két ajtó teljes 2/3 valószínűségét."
   },
   {
@@ -3657,12 +3657,12 @@
     "difficulty": "normal",
     "question": "Egy gyanúsított előállít egy fényképpel, amiben azt állítja, hogy egy rablás napján délben egy közparkban pihent. A nyomozó hosszú fányékokat figyel meg, amelyek az északkelet felé mutatnak, és megcáfolja őt. Miért?",
     "options": [
-      "A nap középidejében (soláris délben) az árnyékok a legrövidebbek, nem hosszú, megnyúlt formájúak",
+      "A nap középidejében az árnyékok a legrövidebbek, nem hosszú, megnyúlt formájúak",
       "A fák nem vetnek árnyékot délben",
       "A nap északon nyugszik",
       "A kamerák torzítják az árnyékokat"
     ],
-    "correctAnswer": "A nap középidejében (soláris délben) az árnyékok a legrövidebbek, nem hosszú, megnyúlt formájúak",
+    "correctAnswer": "A nap középidejében az árnyékok a legrövidebbek, nem hosszú, megnyúlt formájúak",
     "explanation": "A nap magassági szöge a nap középidejében éri el a csúcsot; hosszú árnyékok kizárólag kora reggel vagy késő délután fordulnak elő."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Egy tanú azt állítja, hogy miközben a konyhában mosogatott, belepillantott a falitükörbe, és látta, ahogy a gyanúsított megszúrja az áldozatot a szomszédos étkezőfülkében. A nyomozó megcáfolja őt. Hogyan?",
     "options": [
-      "A visszaverődés törvénye (a beesési szög egyenlő a visszaverődési szöggel) bizonyítja, hogy a fülke kívül esik a látóvonalon",
+      "A visszaverődés törvénye bizonyítja, hogy a fülke kívül esik a látóvonalon",
       "A tükör koszos volt",
       "A tükrök nem képesek bűncselekményt visszatükrözni",
       "A konyha sötét volt"
     ],
-    "correctAnswer": "A visszaverődés törvénye (a beesési szög egyenlő a visszaverődési szöggel) bizonyítja, hogy a fülke kívül esik a látóvonalon",
+    "correctAnswer": "A visszaverődés törvénye bizonyítja, hogy a fülke kívül esik a látóvonalon",
     "explanation": "A geometriai optika előírja, hogy a beesési és visszavert szögek a megfigyelő szemével kell, hogy összhangban legyenek, hogy egy céltérképet tükrözzenek."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Egy igazságügyi orvos-szakértő vizsgálja a golyóbelépési sebet, amelyet sűrű, körkörös porszóródás vesz körül, és az égésre nem került lőpor szemcsék a dermiszbe vannak tetováltak. Mit állapít ez meg a lövési távolságról?",
     "options": [
-      "A fegyvert közeli távolságból adták le (általában a céltárgytól egy–három lábra)",
+      "A fegyvert közeli távolságból adták le",
       "A lövés távoli mesterlövész puskából érkezett",
       "A fegyvert vákuumban lőtték",
       "A golyónak nem volt lőpora"
     ],
-    "correctAnswer": "A fegyvert közeli távolságból adták le (általában a céltárgytól egy–három lábra)",
+    "correctAnswer": "A fegyvert közeli távolságból adták le",
     "explanation": "Az égő lőpor pelyhek és a párolgó ólom csak néhány lábra jutnak el, mielőtt eloszlanának a környezeti levegőben."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Miért bontja fel egy tiszta háromszög alakú üvegből készült prizma a fehér napfényt a szivárvány színeire?",
     "options": [
-      "A fény különböző hullámhosszai különböző szögekben törnek a kromatikus diszperzió miatt (a kék jobban törik, mint a piros)",
+      "A fény különböző hullámhosszai különböző szögekben törnek a kromatikus diszperzió miatt",
       "A prizmában szivárványfesték található",
       "A fehér fény felmelegíti az üveget",
       "A prizmák körökben tükrözik a fényt"
     ],
-    "correctAnswer": "A fény különböző hullámhosszai különböző szögekben törnek a kromatikus diszperzió miatt (a kék jobban törik, mint a piros)",
+    "correctAnswer": "A fény különböző hullámhosszai különböző szögekben törnek a kromatikus diszperzió miatt",
     "explanation": "Az üveg törésmutatója fordítottan arányos a hullámhosszal; a rövid kék hullámok lassabban haladnak és élesebben törnek, mint a piros hullámok."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Miért támaszkodnak a kereskedelmi tengeri navigációs hajók a forgó giroszkópkomppasszokra a hagyományos mágneses iránytű helyett?",
     "options": [
-      "Egy motoros forgó giroszkóp a Föld földrajzi forgástengelyével igazodik (igazi észak), anélkül hogy a hajótest mágneses mezője befolyásolná.",
+      "Egy motoros forgó giroszkóp a Föld földrajzi forgástengelyével igazodik, anélkül hogy a hajótest mágneses mezője befolyásolná.",
       "A giroszkópkompassek áram nélkül működnek.",
       "A mágneses iránytűk a sós vízben befagynak.",
       "A giroszkópkompassek a vízen úsznak."
     ],
-    "correctAnswer": "Egy motoros forgó giroszkóp a Föld földrajzi forgástengelyével igazodik (igazi észak), anélkül hogy a hajótest mágneses mezője befolyásolná.",
+    "correctAnswer": "Egy motoros forgó giroszkóp a Föld földrajzi forgástengelyével igazodik, anélkül hogy a hajótest mágneses mezője befolyásolná.",
     "explanation": "A Föld napi tengelyforgása által okozott precesszió arra készteti a lengő giroszkóp forgástengelyét, hogy a földrajzi hosszúsági vonalakkal párhuzamosan stabilizálódjon."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Mielőtt a Mount Everestet hivatalosan felmérték és megszámolták a Nagy Triangulációs Felmérés keretében 1856-ban, melyik volt a Föld legmagasabb hegye?",
     "options": [
-      "Mount Everest (még mindig fizikailag a legmagasabb hegy volt, még az emberi felfedezés előtt is)",
+      "Mount Everest",
       "Mount Kilimanjaro",
       "K2",
       "Mont Blanc"
     ],
-    "correctAnswer": "Mount Everest (még mindig fizikailag a legmagasabb hegy volt, még az emberi felfedezés előtt is)",
+    "correctAnswer": "Mount Everest",
     "explanation": "A geológiai fizikai magasság az emberi térképezési felismeréstől vagy méréstől függetlenül létezik."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Egy világjáró gyanúsított azt állítja, hogy hajnali 3:00-kor aludt londoni lakásában. Milyen megfigyelés a mechanikus karóráján árulja el, hogy épp Tokióból érkezett?",
     "options": [
-      "A karórája pontosan kilenc órával előre volt állítva, megfelelve a tokiói helyi napidőnek (12:00)",
+      "A karórája pontosan kilenc órával előre volt állítva, megfelelve a tokiói helyi napidőnek",
       "Az órája elromlott",
       "Az óra Svájcban készült",
       "A szíj nedves volt"
     ],
-    "correctAnswer": "A karórája pontosan kilenc órával előre volt állítva, megfelelve a tokiói helyi napidőnek (12:00)",
+    "correctAnswer": "A karórája pontosan kilenc órával előre volt állítva, megfelelve a tokiói helyi napidőnek",
     "explanation": "Az utazók gyakran megtartják az indulási időzónát az analóg órákon, ami elárulja a nemrég tett interkontinentális utazásokat."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "Egy iskolai folyosón 100 zárt szekrény található, amin 100 diák halad át. Az 1. diák mindet kinyitja. A 2. diák minden 2. szekrényt bezár. A 3. diák minden 3. szekrényt átkapcsol, egészen a 100. diákkal bezárólag. Mely szekrények maradnak nyitva?",
     "options": [
-      "Csak a tökéletes négyzet számú szekrények (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Csak a tökéletes négyzet számú szekrények",
       "Minden prímszámú szekrény",
       "Minden páros számú szekrény",
       "Minden páratlan számú szekrény"
     ],
-    "correctAnswer": "Csak a tökéletes négyzet számú szekrények (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Csak a tökéletes négyzet számú szekrények",
     "explanation": "Csak a tökéletes négyzeteknek van páratlan számú osztójuk; minden más számnak páros osztói vannak, így zárt állapotban maradnak."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "Egy játékműsorban a három ajtó közül az 1-es ajtót választod. A házigazda kinyitja a 3-as ajtót, mögötte kecske van, és felajánlja a 2-es ajtót. Mi adja a legnagyobb matematikai esélyt arra, hogy megnyerd az autót?",
     "options": [
-      "Váltás a 2-es ajtóra (2/3 esély a nyerésre)",
-      "Maradás az 1-es ajtónál (1/3 esély)",
+      "Váltás a 2-es ajtóra",
+      "Maradás az 1-es ajtónál",
       "Ez szigorúan 50/50, nincs különbség",
       "Érmefeldobás"
     ],
-    "correctAnswer": "Váltás a 2-es ajtóra (2/3 esély a nyerésre)",
+    "correctAnswer": "Váltás a 2-es ajtóra",
     "explanation": "Az eredeti választásodnak 1/3 esélye volt; a nyitva nem hagyott ajtó megörökli a másik két ajtó teljes, 2/3 valószínűségét."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Egy baseball ütő és egy labda összesen 1,10 dollárba kerül. Az ütő 1,00 dollárral többe kerül, mint a labda. Mennyibe kerül a labda?",
     "options": [
-      "0,05 $ (5 cent)",
-      "0,10 $ (10 cent)",
-      "0,01 $ (1 cent)",
-      "0,50 $ (50 cent)"
+      "0,05 $",
+      "0,10 $",
+      "0,01 $",
+      "0,50 $"
     ],
-    "correctAnswer": "0,05 $ (5 cent)",
+    "correctAnswer": "0,05 $",
     "explanation": "Ütő + Labda = 1,10; Ütő = Labda + 1,00; ezért 2*Labda + 1,00 = 1,10, tehát Labda = 0,05 $ és Ütő = 1,05 $."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Egy orvos három gyógyszerhatóanyagot ad, és arra utasít, hogy 30 percenként vegyél be egy tablettát. Mennyi ideig tartanak a tabletták?",
     "options": [
-      "60 perc (1 óra)",
+      "60 perc",
       "90 perc",
       "30 perc",
       "120 perc"
     ],
-    "correctAnswer": "60 perc (1 óra)",
+    "correctAnswer": "60 perc",
     "explanation": "Az első tablettát a 0. percben nyelsz le, a másodikat a 30. percben, a harmadikat a 60. percben; az összes eltelt idő 60 perc."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Hogyan oszthat el két testvér egy mázas születésnapi tortát igazságosan, hogy egyik se higgye, hogy a másik nagyobb szeletet kapott?",
     "options": [
-      "Az egyik testvér felvágja a tortát két részre, a másik testvér pedig először választja ki a saját szeletét ('Én vágok, te választasz')",
+      "Az egyik testvér felvágja a tortát két részre, a másik testvér pedig először választja ki a saját szeletét",
       "Mérjék le mindkét szeletet postai mérlegen",
       "Egy szülő vágja fel bekötött szemmel",
       "Egyszerre egyék meg az egész tortát"
     ],
-    "correctAnswer": "Az egyik testvér felvágja a tortát két részre, a másik testvér pedig először választja ki a saját szeletét ('Én vágok, te választasz')",
+    "correctAnswer": "Az egyik testvér felvágja a tortát két részre, a másik testvér pedig először választja ki a saját szeletét",
     "explanation": "A vágó motivált arra, hogy mindkét fél annyira azonos legyen, amennyire csak lehet, míg a választó garantálja a neki tetsző szeletet."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Orosz rulett egy 6-éles revolverrel, amelybe 2 szomszédos töltény van betöltve: az 1. játékos egy üres kamrára húzza meg a ravaszt. A 2. játékosnak forgatnia kell a hengert, vagy közvetlenül meghúzni a ravaszt?",
     "options": [
-      "Forgatás nélkül húzza meg a ravaszt (1/4-es esély a lövésre szemben 2/6 = 1/3, ha forgatja)",
+      "Forgatás nélkül húzza meg a ravaszt",
       "Forgassa meg a hengert, hogy összekeveredjenek a kamrák",
       "Matematikailag nincs különbség",
       "Vegye ki a töltényeket"
     ],
-    "correctAnswer": "Forgatás nélkül húzza meg a ravaszt (1/4-es esély a lövésre szemben 2/6 = 1/3, ha forgatja)",
+    "correctAnswer": "Forgatás nélkül húzza meg a ravaszt",
     "explanation": "Négy üres kamra marad sorban; a négy üres kamra után csak 1 vezet lövéshez (25% szemben 33%-kal)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Miért válik a tiszta olivaolaj zavarossá és félszilárddá, amikor egy hagyományos háztartási hűtőszekrényben tárolják?",
     "options": [
-      "A magasabb olvadáspontú egyszeresen telítetlen zsírsavak a hűtőszekrény hőmérsékletén (kb. 4°C) kristályosodnak",
+      "A magasabb olvadáspontú egyszeresen telítetlen zsírsavak a hűtőszekrény hőmérsékletén kristályosodnak",
       "A benne lévő víz jégcsapokká fagy",
       "A hideg levegő oxidálja a triglicerideket",
       "A fehérjék a baktériumok hatására kicsapódnak"
     ],
-    "correctAnswer": "A magasabb olvadáspontú egyszeresen telítetlen zsírsavak a hűtőszekrény hőmérsékletén (kb. 4°C) kristályosodnak",
+    "correctAnswer": "A magasabb olvadáspontú egyszeresen telítetlen zsírsavak a hűtőszekrény hőmérsékletén kristályosodnak",
     "explanation": "Az oleinsav és a triacilglicerolok olvadáspontja 0°C és 5°C között van, ami miatt megszilárdulnak anélkül, hogy az olaj megromlana."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Miért rendelkeznek a modern személyautók előre tervezett gyűrődési zónákkal, amelyek könnyen összenyomódnak súlyos baleset esetén?",
     "options": [
-      "A baleseti ütközés idejének meghosszabbítása csökkenti a utasokra átvitt maximális lassulási erőt (F = dp/dt)",
+      "A baleseti ütközés idejének meghosszabbítása csökkenti a utasokra átvitt maximális lassulási erőt",
       "Azért, hogy az autók olcsóbban gyárthatók legyenek",
       "Azért, hogy megakadályozzák a motorelemek elszállását",
       "Azért, hogy biztonságosan elnyeljék a benzincsöpögéseket"
     ],
-    "correctAnswer": "A baleseti ütközés idejének meghosszabbítása csökkenti a utasokra átvitt maximális lassulási erőt (F = dp/dt)",
+    "correctAnswer": "A baleseti ütközés idejének meghosszabbítása csökkenti a utasokra átvitt maximális lassulási erőt",
     "explanation": "A gyűrődési zónák fokozatos deformálódásával hosszabb idő alatt elnyelik a mozgási energiát, mérsékelve a halálos lassulási csúcsokat."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Miért fordítja meg a tükör a bal és jobb oldalt a mi nézőpontunkból, de soha nem fordítja meg a fent és lentet?",
     "options": [
-      "A tükör valójában előre-hátra (mélységi tengely) fordítja meg a képet, amit az agyunk bal-jobb cserének érzékel",
+      "A tükör valójában előre-hátra fordítja meg a képet, amit az agyunk bal-jobb cserének érzékel",
       "A gravitáció függőlegesen igazítja a fotonokat",
       "Az emberi szemek vízszintesen helyezkednek el",
       "A tükör üvege vízszintes polaritású"
     ],
-    "correctAnswer": "A tükör valójában előre-hátra (mélységi tengely) fordítja meg a képet, amit az agyunk bal-jobb cserének érzékel",
+    "correctAnswer": "A tükör valójában előre-hátra fordítja meg a képet, amit az agyunk bal-jobb cserének érzékel",
     "explanation": "A visszatükröződések megfordítják a z-tengelyt (a tükör síkjára merőlegesen). Szellemileg úgy képzeljük el, hogy 180 fokkal elfordulunk, hogy magunk felé nézzünk, ami látszólagos oldallapi inverziót eredményez."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Miért vág egy éles konyhakés a nyers zöldségeket sokkal könnyebben, mint egy tompa kés?",
     "options": [
-      "A parányi élfelület a lefelé irányuló erőt sokkal nagyobb vágónyomásra koncentrálja (P = F/A)",
+      "A parányi élfelület a lefelé irányuló erőt sokkal nagyobb vágónyomásra koncentrálja",
       "Az éles acél nagyobb sűrűségű",
       "A tompa pengék súrlódási hőt generálnak",
       "A zöldségek kémiailag vonzzák az éles éleket"
     ],
-    "correctAnswer": "A parányi élfelület a lefelé irányuló erőt sokkal nagyobb vágónyomásra koncentrálja (P = F/A)",
+    "correctAnswer": "A parányi élfelület a lefelé irányuló erőt sokkal nagyobb vágónyomásra koncentrálja",
     "explanation": "A nyomás fordított arányban van a felülettel. Egy mikroszkopikus borotvaél több ezer font nyomást hoz létre négyzetinchenként."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Miért okozza a száraz nátrium-klorid só szórása a jeges járdákra, hogy a szilárd jég fagypont alatti hőmérsékleten olvadjon?",
     "options": [
-      "A feloldódott sóionok a víz fagyáspontját nulla Celsius-fok alá csökkentik (fagyáspontcsökkenés)",
+      "A feloldódott sóionok a víz fagyáspontját nulla Celsius-fok alá csökkentik",
       "A só kémiailag égeti a jeget exoterm savval",
       "A só elnyeli a napfényt, és akár 50 fokra is felmelegszik",
       "A sókristályok mechanikusan őrlik a jeget"
     ],
-    "correctAnswer": "A feloldódott sóionok a víz fagyáspontját nulla Celsius-fok alá csökkentik (fagyáspontcsökkenés)",
+    "correctAnswer": "A feloldódott sóionok a víz fagyáspontját nulla Celsius-fok alá csökkentik",
     "explanation": "A oldott ionok megzavarják a jégkristály képződésének termodinamikai egyensúlyát, arra kényszerítve a vizet, hogy folyékony maradjon körülbelül -21°C-ig."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Miért képződnek buborékok egy fazék alján a víz forráspontja, 100 Celsius-fok elérése előtt?",
     "options": [
-      "A vízben oldott légköri gázok (nitrogén és oxigén) kicsapódnak az oldatból, ahogy a víz hőmérséklete emelkedik",
+      "A vízben oldott légköri gázok kicsapódnak az oldatból, ahogy a víz hőmérséklete emelkedik",
       "A vízmolekulák hidrogéngázra hasadnak",
       "A fém alja gőzzé olvad",
       "A levegő átszivárog a rozsdamentes acélon"
     ],
-    "correctAnswer": "A vízben oldott légköri gázok (nitrogén és oxigén) kicsapódnak az oldatból, ahogy a víz hőmérséklete emelkedik",
+    "correctAnswer": "A vízben oldott légköri gázok kicsapódnak az oldatból, ahogy a víz hőmérséklete emelkedik",
     "explanation": "A gáz oldhatósága éles csökkenést mutat a hevítés hatására, ami miatt a korábban oldott levegő 50-70°C-on látható buborékokká alakul."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Miért szűkül a víz, amikor simán folyik ki a konyhai csapból, egy vékonyabb sugárrá, miközben lefelé esik?",
     "options": [
-      "A gravitációs gyorsulás növeli a víz sebességét, ami kisebb keresztmetszeti területet igényel a térfogatáram megtartásához (A1*v1 = A2*v2)",
+      "A gravitációs gyorsulás növeli a víz sebességét, ami kisebb keresztmetszeti területet igényel a térfogatáram megtartásához",
       "A légnyomás összeszorítja a sugár sugárát",
       "A felületi feszültség befelé húzza a vizet",
       "A párolgás csökkenti a térfogatot"
     ],
-    "correctAnswer": "A gravitációs gyorsulás növeli a víz sebességét, ami kisebb keresztmetszeti területet igényel a térfogatáram megtartásához (A1*v1 = A2*v2)",
+    "correctAnswer": "A gravitációs gyorsulás növeli a víz sebességét, ami kisebb keresztmetszeti területet igényel a térfogatáram megtartásához",
     "explanation": "A tömöríthetetlen folyadékokra vonatkozó folytonossági egyenlet előírja, hogy amint a sebesség növekszik a gravitáció hatására, a keresztmetszeti területnek csökkennie kell."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Miért forog sokkal gyorsabban egy jégkorcsolyázó, amikor a kinyújtott karjait szorosan a mellkasa felé húzza?",
     "options": [
-      "A perdülettérről szóló megmaradási törvény kimondja, hogy az inertiatényező csökkentése növeli a forgási szögsebességet (L = I * omega)",
+      "A perdülettérről szóló megmaradási törvény kimondja, hogy az inertiatényező csökkentése növeli a forgási szögsebességet",
       "A levegőellenállás csökken a karjai mentén",
       "A centrifugális erő forogtatja",
       "Az izmai forgatónyomatékot hoznak létre"
     ],
-    "correctAnswer": "A perdülettérről szóló megmaradási törvény kimondja, hogy az inertiatényező csökkentése növeli a forgási szögsebességet (L = I * omega)",
+    "correctAnswer": "A perdülettérről szóló megmaradási törvény kimondja, hogy az inertiatényező csökkentése növeli a forgási szögsebességet",
     "explanation": "Külső nyomaték nélkül a perdület állandó marad. A tömeg a forgástengelyhez való közelítése csökkenti az tehetetlenségi nyomatékot."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Miért halad a hang körülbelül négyszer gyorsabban a szilárd acél síneken, mint a nyitott légköri levegőn keresztül?",
     "options": [
-      "Az acélnak sokkal nagyobb a rugalmassági modulusa (térfogati merevsége), ami gyorsan visszaállítja az elmozdult atomokat a nagyobb sűrűség ellenére.",
+      "Az acélnak sokkal nagyobb a rugalmassági modulusa, ami gyorsan visszaállítja az elmozdult atomokat a nagyobb sűrűség ellenére.",
       "Az acél vezeti az elektromos akusztikus hullámokat.",
       "A levegőmolekulák túl nehezek a rezgéshez.",
       "A hang az acélban fényhullámként halad."
     ],
-    "correctAnswer": "Az acélnak sokkal nagyobb a rugalmassági modulusa (térfogati merevsége), ami gyorsan visszaállítja az elmozdult atomokat a nagyobb sűrűség ellenére.",
+    "correctAnswer": "Az acélnak sokkal nagyobb a rugalmassági modulusa, ami gyorsan visszaállítja az elmozdult atomokat a nagyobb sűrűség ellenére.",
     "explanation": "Az akusztikus sebesség a rugalmassági merevség és a sűrűség arányától függ: c = sqrt(E / rho). Az acél hatalmas merevsége dominál."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Miért világít fényesen vörös-narancssárgán egy elektromos kenyérpirító fűtőszála, miközben a falaljzatba dugott tápkábel hűvös marad?",
     "options": [
-      "A nikkelkróm huzalnak sokkal nagyobb az elektromos ellenállása, mint a réznek, jelentős Joule-hőt termel (P = I^2 * R).",
+      "A nikkelkróm huzalnak sokkal nagyobb az elektromos ellenállása, mint a réznek, jelentős Joule-hőt termel.",
       "A tápkábelek hűtőfolyadékot tartalmaznak.",
       "A falialjzatok kiszűrik a hőt.",
       "A rézhuzalok taszítják az elektromos energiát."
     ],
-    "correctAnswer": "A nikkelkróm huzalnak sokkal nagyobb az elektromos ellenállása, mint a réznek, jelentős Joule-hőt termel (P = I^2 * R).",
+    "correctAnswer": "A nikkelkróm huzalnak sokkal nagyobb az elektromos ellenállása, mint a réznek, jelentős Joule-hőt termel.",
     "explanation": "Az áram I az egész soros áramkörben azonos. A réz alacsony ellenállása elhanyagolható hőt eredményez, míg a nikkelkróm magas ellenállása világít."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Miért húzza össze szorosan a térdét a mellkasához egy búvár, amikor többfordulatos saltót hajt végre egy magas ugródeszkáról?",
     "options": [
-      "A perdület sugárának minimalizálása csökkenti a tehetetlenségi nyomatékot, drámaian felgyorsítva a forgási sebességet (A szögmomentum megmaradása miatt)",
+      "A perdület sugárának minimalizálása csökkenti a tehetetlenségi nyomatékot, drámaian felgyorsítva a forgási sebességet",
       "Az arcára ható szélnyomás ellen",
       "Hogy melegen maradjon a magas ugrások során",
       "Hogy enyhítse a vízbe érkezés ütését"
     ],
-    "correctAnswer": "A perdület sugárának minimalizálása csökkenti a tehetetlenségi nyomatékot, drámaian felgyorsítva a forgási sebességet (A szögmomentum megmaradása miatt)",
+    "correctAnswer": "A perdület sugárának minimalizálása csökkenti a tehetetlenségi nyomatékot, drámaian felgyorsítva a forgási sebességet",
     "explanation": "Mivel a szögmomentum a szabad repülés során megmarad, a forgási tehetetlenség csökkentése növeli a szögsebességet."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Miért sistereg és siklik egy vízcsepp a forró főzőlap fémen anélkül, hogy azonnal felforrna, ha a serpenyő rendkívül forró?",
     "options": [
-      "Egy vékony szigetelő gőzréteg képződik a csepp alatt, elszigeteli a közvetlen hővezetéstől (Leidenfrost-jelenség)",
+      "Egy vékony szigetelő gőzréteg képződik a csepp alatt, elszigeteli a közvetlen hővezetéstől",
       "A víz szilárd szárazjéggé válik",
       "A fém kitágul és mágnesesen taszítja a vizet",
       "A rendkívüli hőfok a víz felszínét fagyasztja"
     ],
-    "correctAnswer": "Egy vékony szigetelő gőzréteg képződik a csepp alatt, elszigeteli a közvetlen hővezetéstől (Leidenfrost-jelenség)",
+    "correctAnswer": "Egy vékony szigetelő gőzréteg képződik a csepp alatt, elszigeteli a közvetlen hővezetéstől",
     "explanation": "A Leidenfrost-pont fölött az alul lévő víz villanásszerűen gőzzé alakul nagyon rossz hővezetőképességgel, lebegtetve a cseppet."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Miért termel áramot egy villamos generátor, amikor a fém huzaltekercsét egy mágneses térben forgatják?",
     "options": [
-      "A forgó tekercsen átmenő mágneses fluxusváltozás elektromotoros erőt indukál (Faraday elektromágneses indukció törvénye)",
+      "A forgó tekercsen átmenő mágneses fluxusváltozás elektromotoros erőt indukál",
       "A mágnes felmelegíti a drótot, amíg szikrák nem keletkeznek",
       "A réz és a vas közötti súrlódás áramot termel",
       "A levegő ionizációja működteti az áramkört"
     ],
-    "correctAnswer": "A forgó tekercsen átmenő mágneses fluxusváltozás elektromotoros erőt indukál (Faraday elektromágneses indukció törvénye)",
+    "correctAnswer": "A forgó tekercsen átmenő mágneses fluxusváltozás elektromotoros erőt indukál",
     "explanation": "Faraday törvénye kimondja, hogy az időben változó mágneses tér Lorentz-erőket gyakorol a mozgó elektronokra, elektromos feszültséget generálva."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Miért érzi az ember, aki egy szokásos kézi pumpát használ, hogy sokkal nehezebb lenyomni, amikor a kerékpárgumi teljesen fel van fújva?",
     "options": [
-      "A gumiabroncs belső nyomásának növekedése nagyobb ellenálló pneumatikus erővel (F = P * A) nyom vissza a pumpa dugattyújára.",
+      "A gumiabroncs belső nyomásának növekedése nagyobb ellenálló pneumatikus erővel nyom vissza a pumpa dugattyújára.",
       "A pumpa fémje a hőtől tágul.",
       "A gumiabroncs gumija magába szívja a pumpa olaját.",
       "A levegő szilárd súrlódássá változik."
     ],
-    "correctAnswer": "A gumiabroncs belső nyomásának növekedése nagyobb ellenálló pneumatikus erővel (F = P * A) nyom vissza a pumpa dugattyújára.",
+    "correctAnswer": "A gumiabroncs belső nyomásának növekedése nagyobb ellenálló pneumatikus erővel nyom vissza a pumpa dugattyújára.",
     "explanation": "A gumiabroncs szelepet kinyitásához a pumpahenger nyomásának meg kell haladnia a gumiabroncs nyomását; a magas ellennyomás elleni toláshoz nagyobb erő szükséges."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Egy hajó kedd reggel indul Japán kikötőjéből, és kelet felé halad a Csendes-óceánon 24 órán át. Amikor megérkezik a céljához, milyen nap van a helyi naptár szerint?",
     "options": [
-      "Kedd reggel (vagy hétfő)",
+      "Kedd reggel",
       "Szerda reggel",
       "Csütörtök reggel",
       "Péntek reggel"
     ],
-    "correctAnswer": "Kedd reggel (vagy hétfő)",
+    "correctAnswer": "Kedd reggel",
     "explanation": "Az International Date Line keleti irányú átkelése egy teljes naptári napot (24 órát) von le, ami miatt a hajó ugyanazt a naptári dátumot ismétli."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Egy széfnek van egy 3 tárcsás kombinációs zárja, minden tárcsa 0-tól 9-ig számozva. Egy tolvaj tudja, hogy a helyes kombináció számjegyeinek összege 25, és mindhárom számjegy páratlan. Hány lehetséges kombinációt kell kipróbálnia?",
     "options": [
-      "Csak 3 kombináció (9-9-7, 9-7-9, 7-9-9)",
+      "Csak 3 kombináció",
       "10 kombináció",
       "27 kombináció",
       "1 kombináció"
     ],
-    "correctAnswer": "Csak 3 kombináció (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Csak 3 kombináció",
     "explanation": "Az egyjegyű páratlan számok 1, 3, 5, 7, 9. Három páratlan egyjegyű szám maximális összege 9+9+9=27. Az egyetlen módja, hogy három páratlan egyjegyű szám összege 25 legyen, a {9, 9, 7} három permutációja."
   },
   {
@@ -6974,7 +6974,7 @@
     "options": [
       "Figyelmi vakság",
       "Megerősítési torzítás",
-      "Arcok felismerésének zavara (prosopagnózia)",
+      "Arcok felismerésének zavara",
       "A Stroop-hatás"
     ],
     "correctAnswer": "Figyelmi vakság",
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Miért okozza, hogy az emberek jelentősen haboznak, amikor hangosan kell kimondaniuk a „KÉK” szót, amely élénk piros tintával van nyomtatva?",
     "options": [
-      "Az agy gyorsabban dolgozza fel az automatikus szövegolvasást, mint a színérzékelést, kognitív interferenciát létrehozva (Stroop-hatás)",
+      "Az agy gyorsabban dolgozza fel az automatikus szövegolvasást, mint a színérzékelést, kognitív interferenciát létrehozva",
       "A piros és a kék komplementer színek",
       "A látóideg megfordítja a piros fényt",
       "Az emberi beszédmotoros központok késleltetve reagálnak a színekre"
     ],
-    "correctAnswer": "Az agy gyorsabban dolgozza fel az automatikus szövegolvasást, mint a színérzékelést, kognitív interferenciát létrehozva (Stroop-hatás)",
+    "correctAnswer": "Az agy gyorsabban dolgozza fel az automatikus szövegolvasást, mint a színérzékelést, kognitív interferenciát létrehozva",
     "explanation": "Az automatikus szemantikai szövegfeldolgozás zavarja a lassabb érzékszervi feladatot, a pigment árnyalatának azonosítását, lassítva a reakcióidőt."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Egy nyomozó egy törött karórát talál egy bűnügyi helyszínen. A mutató teljesen letört, de a percmutató pontosan 48 percnél áll az órán. Mi volt a hiányzó óramutató pontos pozíciója?",
     "options": [
-      "Négyötöd útban két szám között (pontosabban az órakör 288 fokja)",
+      "Négyötöd útban két szám között",
       "Közvetlenül a 9-es számon",
       "Két szám között a félúton",
       "Közvetlenül a 10-es számon"
     ],
-    "correctAnswer": "Négyötöd útban két szám között (pontosabban az órakör 288 fokja)",
+    "correctAnswer": "Négyötöd útban két szám között",
     "explanation": "A 48 perc a teljes órának 48/60 = 4/5 (0,8) részének felel meg; az óramutató arányosan mozog 4/5 résznyit a következő óra felé."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Egy rab elé két azonos urna és 50 fehér golyó, valamint 50 fekete golyó kerül. A hóhér véletlenszerűen kiválaszt egy urnát, majd véletlenszerűen húz egy golyót. Ha fehér, a rab szabadon távozik; ha fekete, kivégzik. Hogyan ossza el a rab a golyókat, hogy maximalizálja a túlélési esélyét?",
     "options": [
-      "Tegyen 1 fehér golyót az A urnába, és a maradék 99 golyót (49 fehéret, 50 feketét) a B urnába.",
+      "Tegyen 1 fehér golyót az A urnába, és a maradék 99 golyót a B urnába.",
       "Tegyen 25 fehér és 25 fekete golyót mindkét urnába.",
       "Tegye az összes 50 fehér golyót az A urnába, az összes 50 feketét a B urnába.",
       "Tegye az 50 fekete golyót az A urnába, az 50 fehéret a B urnába."
     ],
-    "correctAnswer": "Tegyen 1 fehér golyót az A urnába, és a maradék 99 golyót (49 fehéret, 50 feketét) a B urnába.",
+    "correctAnswer": "Tegyen 1 fehér golyót az A urnába, és a maradék 99 golyót a B urnába.",
     "explanation": "Ez adja: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% túlélési valószínűséget, szemben az egyenlő elosztás 50%-ával."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Egy pénzérmét 9-szer feldobnak, és mind a 9 alkalommal fejjel landol. Mi a pontos matematikai valószínűsége annak, hogy a 10. dobás is fej lesz, feltételezve, hogy a pénzérme tisztességes és korrekt?",
     "options": [
-      "Pontosan 50 százalék (1 az 2-höz)",
+      "Pontosan 50 százalék",
       "Kevesebb, mint 1 százalék",
       "90 százalék",
       "75 százalék"
     ],
-    "correctAnswer": "Pontosan 50 százalék (1 az 2-höz)",
+    "correctAnswer": "Pontosan 50 százalék",
     "explanation": "A szerencsejátékos tévedése arra készteti az embereket, hogy azt higgyék, a „rászállás” esélye már „esedékes”. A független véletlenszerű próbálkozásoknak nincs memóriájuk; minden dobás esélye továbbra is 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Egy nyomozó három szemtanút kérdez ki egy gázolásos balesetről. A szemtanú A azt mondja, hogy a kocsi kék volt; a szemtanú B azt mondja, hogy sötétszürke; a szemtanú C azt mondja, hogy sötétkék. Az ütközés hajnali 2:00 órakor történt, alacsony nyomású nátriumsárga utcai lámpák fényénél. Mi volt a kocsi valódi színe?",
     "options": [
-      "Kék (az alacsony nyomású nátrium egyetlen színű sárga fénye a tiszta kéket nagyon sötétnek vagy faszénszürkének mutatja)",
+      "Kék",
       "Élénksárga",
       "Fehér",
       "Élénkvörös"
     ],
-    "correctAnswer": "Kék (az alacsony nyomású nátrium egyetlen színű sárga fénye a tiszta kéket nagyon sötétnek vagy faszénszürkének mutatja)",
+    "correctAnswer": "Kék",
     "explanation": "Az alacsony nyomású nátriumgőzlámpák 589 nm körüli keskeny monokróm fényt bocsátanak ki; a kék pigmentek nem verik vissza a sárga fényt, így szinte feketének vagy sötétszürkének tűnnek."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Miért repülnek el a madarak, amelyek elektromos vezetékeken ülnek, egyszerre néhány másodperccel azelőtt, hogy az emberek a földön földrengést éreznének?",
     "options": [
-      "A madarak lábának szomatoszenzoros mechanoreceptorai (Herbst-testecskék) észlelik a gyors, nagy frekvenciájú elsődleges P-hullámokat jóval azelőtt, hogy a pusztító S-hullámok megérkeznének.",
+      "A madarak lábának szomatoszenzoros mechanoreceptorai észlelik a gyors, nagy frekvenciájú elsődleges P-hullámokat jóval azelőtt, hogy a pusztító S-hullámok megérkeznének.",
       "A madarak látják a törésekből származó elektromágneses sugárzást.",
       "A madarak érzik az ózon szagát, amely a repedt talajból szabadul fel.",
       "A madarak hallják a Föld magjától érkező infrahangot."
     ],
-    "correctAnswer": "A madarak lábának szomatoszenzoros mechanoreceptorai (Herbst-testecskék) észlelik a gyors, nagy frekvenciájú elsődleges P-hullámokat jóval azelőtt, hogy a pusztító S-hullámok megérkeznének.",
+    "correctAnswer": "A madarak lábának szomatoszenzoros mechanoreceptorai észlelik a gyors, nagy frekvenciájú elsődleges P-hullámokat jóval azelőtt, hogy a pusztító S-hullámok megérkeznének.",
     "explanation": "Az elsődleges nyomó szeizmikus P-hullámok majdnem kétszer olyan gyorsan terjednek, mint a nyíró S-hullámok, ami riasztó viselkedést vált ki az érzékeny állati érzékelőkben."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Egy futár feladata, hogy 4 nap alatt kézbesítsen egy csomagot a sivatagon keresztül. Egy személy csak 3 napra elegendő vízkészletet tud vinni. Minimum hány emberre van szükség a csomag biztonságos kézbesítéséhez úgy, hogy mindenki visszatérjen élve?",
     "options": [
-      "2 ember (a segítő 1 napig sétál, átad 1 napi adag vizet a futárnak, megtart 1 napot a visszatéréshez)",
+      "2 ember",
       "3 ember",
       "1 ember",
       "4 ember"
     ],
-    "correctAnswer": "2 ember (a segítő 1 napig sétál, átad 1 napi adag vizet a futárnak, megtart 1 napot a visszatéréshez)",
+    "correctAnswer": "2 ember",
     "explanation": "1. nap: Mindketten elfogyasztanak 1 nap vizet. A segítő átad 1 adagot a futárnak (a futár teljesen feltöltve 3 napi készlettel). A segítő a megmaradt 1 napot a visszasétálásra használja. A futár átkel a fennmaradó 3 nap alatt."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Egy vegyész egy lezárt dietetikus kólás dobozt és egy lezárt hagyományos cukros kólás dobozt helyez egy vödör vízbe. A dietetikus kóla lebeg, míg a hagyományos kóla elsüllyed az aljára. Miért?",
     "options": [
-      "A hagyományos kóla sűrű, oldott magas fruktóztartalmú kukoricaszirupot tartalmaz (nagyjából 39 gramm cukor), ami a doboz teljes sűrűségét a víz fölé emeli.",
+      "A hagyományos kóla sűrű, oldott magas fruktóztartalmú kukoricaszirupot tartalmaz, ami a doboz teljes sűrűségét a víz fölé emeli.",
       "A dietetikus kóla hélium gázt tartalmaz.",
       "A hagyományos kólás dobozok vastagabb alumíniumból készülnek.",
       "A diétás dobozok kevesebb folyadékot tartalmaznak."
     ],
-    "correctAnswer": "A hagyományos kóla sűrű, oldott magas fruktóztartalmú kukoricaszirupot tartalmaz (nagyjából 39 gramm cukor), ami a doboz teljes sűrűségét a víz fölé emeli.",
+    "correctAnswer": "A hagyományos kóla sűrű, oldott magas fruktóztartalmú kukoricaszirupot tartalmaz, ami a doboz teljes sűrűségét a víz fölé emeli.",
     "explanation": "A cukor hozzáad körülbelül 39 g sűrű tömeget anélkül, hogy a doboz térfogata nőne, így a hagyományos kóla térfogatsűrűsége nagyobb, mint 1,0 g/cm^3."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Egy túrázó, aki eltévedt az erdőben egy borongós napon, pontosan meghatározza az északi irányt iránytű vagy látható nap nélkül. Megvizsgálja a fák törzsén lévő mohát, és azt egyenletesen eloszoltnak találja, de észreveszi, hogy a faágak növekedése következetesen az egyik oldalon vastagabb. Melyik oldalon?",
     "options": [
-      "Dél (az északi féltekén a fák több közvetlen napsütést kapnak délről, ami serkenti a buja lombozat növekedését)",
+      "Dél",
       "Észak",
       "Kelet",
       "Nyugat"
     ],
-    "correctAnswer": "Dél (az északi féltekén a fák több közvetlen napsütést kapnak délről, ami serkenti a buja lombozat növekedését)",
+    "correctAnswer": "Dél",
     "explanation": "A fotoszintetikus heliotropizmus arra ösztönzi az ágakat és a lomb sűrűségét, hogy a nap pályájának irányába nőjenek, amely az északi mérsékelt övi szélességeken délre esik."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Miért tapad szorosan egy átlagos hűtőmágnnes a acél hűtőszekrény ajtajához, de lassan lecsúszik, ha közéjük helyezünk egyetlen vastag kartonlapot?",
     "options": [
-      "A mágneses tér erőssége drámaian csökken a távolsággal (kb. a távolság köbével vagy negyedik hatványával fordított arányban)",
+      "A mágneses tér erőssége drámaian csökken a távolsággal",
       "A karton lecsökkenti a mágnesességet",
       "A karton elektromágneses árnyékolást hoz létre",
       "A gravitáció nő a kartonon"
     ],
-    "correctAnswer": "A mágneses tér erőssége drámaian csökken a távolsággal (kb. a távolság köbével vagy negyedik hatványával fordított arányban)",
+    "correctAnswer": "A mágneses tér erőssége drámaian csökken a távolsággal",
     "explanation": "A dipólus mágneses vonzás gyorsan csökken a távolság növekedésével (F ~ 1/r^4); a levegőréteg vastagságának növelése drámaian csökkenti a mágneses tartóerőt."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Miért hangzik egy akusztikus gitár jelentősen másként, amikor a híd közelében pengetik, összehasonlítva a hanglyuk fölötti pengetéssel?",
     "options": [
-      "A híd közelében való pengetés magas frekvenciájú harmonikus módokat gerjeszt (magas hangok), míg a középen való pengetés meleg alapfrekvenciákat gerjeszt.",
+      "A híd közelében való pengetés magas frekvenciájú harmonikus módokat gerjeszt, míg a középen való pengetés meleg alapfrekvenciákat gerjeszt.",
       "A húrok vastagabbak a híd közelében.",
       "Az ujjak felmelegítik a húrokat a hídnál.",
       "A hídnál való pengetés csak mágneses hangszedőt használ."
     ],
-    "correctAnswer": "A híd közelében való pengetés magas frekvenciájú harmonikus módokat gerjeszt (magas hangok), míg a középen való pengetés meleg alapfrekvenciákat gerjeszt.",
+    "correctAnswer": "A híd közelében való pengetés magas frekvenciájú harmonikus módokat gerjeszt, míg a középen való pengetés meleg alapfrekvenciákat gerjeszt.",
     "explanation": "A kezdeti húr elmozdulás geometriai alakja határozza meg a Fourier-harmonikus együtthatókat; a határoló közelsége rövid hullámhosszakat kedvez (világos, csengettyűs hangszín)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Miért siet egy régi ingaórás óra, amikor egy magas hegy csúcsára viszik?",
     "options": [
-      "Valójában magas hegyi magasságban lassabban jár, mert a gravitációs gyorsulás g csökken a Föld középpontjától távolodva (T = 2*pi*sqrt(L/g))",
+      "Valójában magas hegyi magasságban lassabban jár, mert a gravitációs gyorsulás g csökken a Föld középpontjától távolodva)",
       "Gyorsabban jár, mert a levegő ritkább",
       "A hideg hegyi levegő összehúzza a fogaskerekeket",
       "A légnyomás húzza az ingát"
     ],
-    "correctAnswer": "Valójában magas hegyi magasságban lassabban jár, mert a gravitációs gyorsulás g csökken a Föld középpontjától távolodva (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Valójában magas hegyi magasságban lassabban jár, mert a gravitációs gyorsulás g csökken a Föld középpontjától távolodva)",
     "explanation": "A gravitációs vonzás g magassággal gyengül; mivel az időperiódus T fordítottan arányos sqrt(g)-vel, a periódusidő meghosszabbodik, így az óra lassul."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Miért halad egy óceáni szökőár a mély nyílt óceánon elképesztő sebességgel, mint egy sugárhajtású repülőgép (500 mph), szinte látható hullámmagasság nélkül?",
     "options": [
-      "A szökőárak a hatalmas hullámhosszukhoz (száz mérföldek) képest sekélyvízi hullámok, ahol a hullámsebesség megegyezik a sqrt(g * mélység) értékkel",
+      "A szökőárak a hatalmas hullámhosszukhoz képest sekélyvízi hullámok, ahol a hullámsebesség megegyezik a sqrt értékkel",
       "Az óceáni szelek szuperszonikus sebességgel hajtják őket",
       "A víz alatti vulkáni hő előre forralja a vizet",
       "A földrengések megdöntik az óceáni medencét"
     ],
-    "correctAnswer": "A szökőárak a hatalmas hullámhosszukhoz (száz mérföldek) képest sekélyvízi hullámok, ahol a hullámsebesség megegyezik a sqrt(g * mélység) értékkel",
+    "correctAnswer": "A szökőárak a hatalmas hullámhosszukhoz képest sekélyvízi hullámok, ahol a hullámsebesség megegyezik a sqrt értékkel",
     "explanation": "Mivel a hullámhossz akár 200 km-t is átfog, az óceán mélysége (4 km) töredékesen sekély. Hullámsebesség v = sqrt(9,8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Miért csöpög az átlagos autó kipufogócsöve folyékony vízcseppeket egy hűvös reggelen közvetlenül a hideg motor indítása után?",
     "options": [
-      "A szénhidrogén üzemanyag égése természetesen vízgőzt (H2O) és szén-dioxidot termel, amely a hideg fém kipufogófalakon lecsapódik.",
+      "A szénhidrogén üzemanyag égése természetesen vízgőzt és szén-dioxidot termel, amely a hideg fém kipufogófalakon lecsapódik.",
       "A hűtőrendszer szivárog a kipufogóba.",
       "A benzin összekeveredik a csapvízzel.",
       "A katalizátor esőt hoz létre."
     ],
-    "correctAnswer": "A szénhidrogén üzemanyag égése természetesen vízgőzt (H2O) és szén-dioxidot termel, amely a hideg fém kipufogófalakon lecsapódik.",
+    "correctAnswer": "A szénhidrogén üzemanyag égése természetesen vízgőzt és szén-dioxidot termel, amely a hideg fém kipufogófalakon lecsapódik.",
     "explanation": "Teljes égési reakció: C_n H_2n+2 + O2 -> CO2 + H2O. Amikor a kipufogócső hideg, a forró kipufogógáz nedvessége cseppekben kondenzálódik."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Miért lát egy mélytengeri búvár mindent mélykék és türkiz árnyalatokban, miközben az élénk vörös teljesen hiányzik?",
     "options": [
-      "A vízmolekulák elnyelik a hosszú hullámhosszú fényt (piros, narancs, sárga) az első 10-15 méteren",
+      "A vízmolekulák elnyelik a hosszú hullámhosszú fényt az első 10-15 méteren",
       "A víz alatti búvárszemüveg kiszűri a vörös fényt",
       "A halak elnyelik a vörös fény fotonjait",
       "A mélytengeri víz kék fényt bocsát ki"
     ],
-    "correctAnswer": "A vízmolekulák elnyelik a hosszú hullámhosszú fényt (piros, narancs, sárga) az első 10-15 méteren",
+    "correctAnswer": "A vízmolekulák elnyelik a hosszú hullámhosszú fényt az első 10-15 méteren",
     "explanation": "A folyékony víz elektromágneses spektrumának differenciális elnyelése gyorsan csillapítja a vörös hullámhosszokat; csak a nagy energiájú kék fény hatol mélyre."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Miért alakul a szárazjég (szilárd szén-dioxid) közvetlenül gőzzé anélkül, hogy folyadékpocsolyát hagyna az asztalon?",
     "options": [
-      "A tengerszint feletti légnyomás (1 atm) jóval a szén-dioxid hármasponti nyomása (5,1 atm) alatt van, ami közvetlen szublimációt okoz",
+      "A tengerszint feletti légnyomás jóval a szén-dioxid hármasponti nyomása alatt van, ami közvetlen szublimációt okoz",
       "A szárazjég tömörített levegőből készül.",
       "A folyadék nanoszekundumok alatt elpárolog",
       "A szobahő elpusztítja a folyékony szénport"
     ],
-    "correctAnswer": "A tengerszint feletti légnyomás (1 atm) jóval a szén-dioxid hármasponti nyomása (5,1 atm) alatt van, ami közvetlen szublimációt okoz",
+    "correctAnswer": "A tengerszint feletti légnyomás jóval a szén-dioxid hármasponti nyomása alatt van, ami közvetlen szublimációt okoz",
     "explanation": "Az anyagok csak folyékony fázisban létezhetnek a hármashatár nyomásuk felett. Szabványos nyomáson a szilárd CO2 közvetlenül gázzá szublimál -78,5 °C-on."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Miért vág könnyen egy ember egy átlagos ollóval erős anyagot a csukló forgáspontja közelében, de küzd, amikor a pengék hegyénél vág?",
     "options": [
-      "A csuklótól rövidebb távolság nagyobb mechanikai előnyt és magasabb szorító-nyíró erőt biztosít (Nyomaték = Erő * Távolság)",
+      "A csuklótól rövidebb távolság nagyobb mechanikai előnyt és magasabb szorító-nyíró erőt biztosít",
       "A pengék élesebbek a csukló közelében",
       "A hegyeknél nagyobb a súrlódás",
       "Az anyag a hegyeknél nyúlik"
     ],
-    "correctAnswer": "A csuklótól rövidebb távolság nagyobb mechanikai előnyt és magasabb szorító-nyíró erőt biztosít (Nyomaték = Erő * Távolság)",
+    "correctAnswer": "A csuklótól rövidebb távolság nagyobb mechanikai előnyt és magasabb szorító-nyíró erőt biztosít",
     "explanation": "Az olló elsőrendű emelőként működik. A terhelési kar a támaszponthoz közel a legrövidebb, ami a maximális mechanikai vágóerő arányt eredményezi."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Miért érzi száraznak a repülőgép kabinját, és miért száradnak ki az utasok torkai és bőre gyorsan egy hosszú interkontinentális járat során?",
     "options": [
-      "A kabinba beszívott külső levegő a szintmagasságban (-50°C) gyakorlatilag nulla abszolút páratartalommal rendelkezik, ami felfűtve is száraz marad.",
+      "A kabinba beszívott külső levegő a szintmagasságban gyakorlatilag nulla abszolút páratartalommal rendelkezik, ami felfűtve is száraz marad.",
       "A légkondicionáló felszívja az emberi nedvességet.",
       "A sugárhajtómű üzemanyagának égése kiszárítja a levegőt.",
       "A kabin levegőnyomása az izzadságot azonnal elpárologtatja."
     ],
-    "correctAnswer": "A kabinba beszívott külső levegő a szintmagasságban (-50°C) gyakorlatilag nulla abszolút páratartalommal rendelkezik, ami felfűtve is száraz marad.",
+    "correctAnswer": "A kabinba beszívott külső levegő a szintmagasságban gyakorlatilag nulla abszolút páratartalommal rendelkezik, ami felfűtve is száraz marad.",
     "explanation": "35 000 láb magasságban a környezeti levegő hideg és nem képes nedvességet megtartani; a 22°C-ra történő felfűtés a kabin relatív páratartalmát 10-15% alá csökkenti, ami szárazabb a legtöbb sivatagnál."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Egy banki széf kombinációs tárcsáján 40 szám található. Hány lehetséges kombináció létezik egy standard 3 számjegyű zárhoz?",
     "options": [
-      "64 000 kombináció (40 * 40 * 40)",
+      "64 000 kombináció",
       "120 kombináció",
       "400 kombináció",
       "1 600 kombináció"
     ],
-    "correctAnswer": "64 000 kombináció (40 * 40 * 40)",
+    "correctAnswer": "64 000 kombináció",
     "explanation": "A 3 független pozíció mindegyikének 40 lehetősége van: 40^3 = 64 000 diszkrét kombináció."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Egy tengeralattjáró-parancsnok három hónapig a felszínre nem bukva navigál a tenger alatt. Hogyan állítanak elő az atom-tengeralattjárók friss, belélegezhető oxigént a legénység számára a tengervízből?",
     "options": [
-      "A sótalanított víz elektrolízise H2O-molekulákat oszt szét belélegezhető oxigéngázzá és felszabaduló hidrogénné (2 H2O -> 2 H2 + O2)",
+      "A sótalanított víz elektrolízise H2O-molekulákat oszt szét belélegezhető oxigéngázzá és felszabaduló hidrogénné",
       "Csak sűrített levegőtartályokat visznek magukkal",
       "Kémiai algák elnyelik a CO2-t",
       "A halakban oldódó oxigént szűrik ki"
     ],
-    "correctAnswer": "A sótalanított víz elektrolízise H2O-molekulákat oszt szét belélegezhető oxigéngázzá és felszabaduló hidrogénné (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "A sótalanított víz elektrolízise H2O-molekulákat oszt szét belélegezhető oxigéngázzá és felszabaduló hidrogénné",
     "explanation": "A nukleáris reaktor elektromos energiája működteti az elektrolitikus cellákat, amelyek vízmolekulákat bontanak, hogy korlátlan mennyiségű tiszta oxigént biztosítsanak."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Miért helyezkednek el a madarak, amelyek telefonvezetékekre ülnek, körülbelül egyenlő távolságra egymástól?",
     "options": [
-      "Az egyéni vizuális személyes tér (egyéni távolság) kiegyensúlyozza a társas rajképző ösztönt és a csipegetés elkerülésének területi határát",
+      "Az egyéni vizuális személyes tér kiegyensúlyozza a társas rajképző ösztönt és a csipegetés elkerülésének területi határát",
       "Az elektromos taszítás elválasztja a tollukat",
       "A vezetékek egyenlő mágneses zátonyokkal rendelkeznek",
       "A vezeték fizikai terhelésének kiegyenlítéséhez"
     ],
-    "correctAnswer": "Az egyéni vizuális személyes tér (egyéni távolság) kiegyensúlyozza a társas rajképző ösztönt és a csipegetés elkerülésének területi határát",
+    "correctAnswer": "Az egyéni vizuális személyes tér kiegyensúlyozza a társas rajképző ösztönt és a csipegetés elkerülésének területi határát",
     "explanation": "Az etológiai egyéni távolság biztosítja, hogy minden madár éppen azon kívül maradjon a szomszédja csipegetési távolságának, miközben megőrzi a raj biztonságát."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Miért alakulnak ki a természetes kanyargó folyókban természetes módon hurkolt kanyarulatok (meanderek), ahelyett, hogy egyenes vonalban folynának a síkságokon?",
     "options": [
-      "A víz a leggyorsabban a folyó külső kanyarulatánál áramlik, erodálva a külső partot, miközben üledéket rak le a lassú belső kanyarulatnál (helikális áramlás).",
+      "A víz a leggyorsabban a folyó külső kanyarulatánál áramlik, erodálva a külső partot, miközben üledéket rak le a lassú belső kanyarulatnál.",
       "A fák gyökerei eltérítik a folyó útját.",
       "Földrengések görbítik a folyómedreket.",
       "A halak fészkei blokkolják az egyenes áramlatokat."
     ],
-    "correctAnswer": "A víz a leggyorsabban a folyó külső kanyarulatánál áramlik, erodálva a külső partot, miközben üledéket rak le a lassú belső kanyarulatnál (helikális áramlás).",
+    "correctAnswer": "A víz a leggyorsabban a folyó külső kanyarulatánál áramlik, erodálva a külső partot, miközben üledéket rak le a lassú belső kanyarulatnál.",
     "explanation": "A másodlagos helikális áramlás keresztcsatorna-transportot okoz: a külső part centrifugális eróziónak van kitéve (vágópart), míg a belső part pontszerű partiszintiszttel halmozódik fel."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Miért nem ütköznek a denevérek teljes sötétségben, miközben egy szobában kifeszített vékony halászzsinórok között navigálnak?",
     "options": [
-      "Magas frekvenciájú ultrahangos kattanásokat bocsátanak ki (20-100 kHz), és a kis Doppler-visszhang késleltetéseket feldolgozva nagy felbontású 3D akusztikus képet alkotnak.",
+      "Magas frekvenciájú ultrahangos kattanásokat bocsátanak ki, és a kis Doppler-visszhang késleltetéseket feldolgozva nagy felbontású 3D akusztikus képet alkotnak.",
       "A denevéreknek éjjellátó infravörös szemeik vannak.",
       "A zsinórok visszaverik a mágneses mezőket.",
       "A denevérek a szőrzetükkel érzékelik a légáramlatokat."
     ],
-    "correctAnswer": "Magas frekvenciájú ultrahangos kattanásokat bocsátanak ki (20-100 kHz), és a kis Doppler-visszhang késleltetéseket feldolgozva nagy felbontású 3D akusztikus képet alkotnak.",
+    "correctAnswer": "Magas frekvenciájú ultrahangos kattanásokat bocsátanak ki, és a kis Doppler-visszhang késleltetéseket feldolgozva nagy felbontású 3D akusztikus képet alkotnak.",
     "explanation": "A gégei lokalizációs impulzusok milliméteres hullámhosszú akusztikus jelek, amelyek lehetővé teszik a denevér auditív kérgének a finom akadályok rekonstruálását."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "A bűnügyi ballisztikában hogyan bizonyítják a nyomozók, hogy két kilőtt golyó pontosan ugyanabból a fegyvertömegből származik?",
     "options": [
-      "A golyó puha burkolatára nyomott mikroszkopikus barázdaeszköz-jelzések (bordák és mélyedések) egyedi mikroszkopikus jellemzőkkel egyeznek",
+      "A golyó puha burkolatára nyomott mikroszkopikus barázdaeszköz-jelzések egyedi mikroszkopikus jellemzőkkel egyeznek",
       "A golyóknak azonos sorozatszáma van",
       "Mindkét golyó súlya pontosan nulla gramm",
       "A lőpor kémiai összetétele minden golyónál egyedi"
     ],
-    "correctAnswer": "A golyó puha burkolatára nyomott mikroszkopikus barázdaeszköz-jelzések (bordák és mélyedések) egyedi mikroszkopikus jellemzőkkel egyeznek",
+    "correctAnswer": "A golyó puha burkolatára nyomott mikroszkopikus barázdaeszköz-jelzések egyedi mikroszkopikus jellemzőkkel egyeznek",
     "explanation": "A csőfuratbarázdáló szerszámok mikroszkopikus eszközhibákat hagynak a cső acéljában; ezek az egyedi karcolások minden golyó burkolatán megegyező barázdákat vésetnek."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Miért hoz létre egy golyónyílás az ablaküvegen koncentrikus törésgyűrűket a kilépő oldalon, nem pedig a belépő oldalon?",
     "options": [
-      "A becsapódás hullámai kifelé hajlítják a törékeny üveget a hátsó felületen feszítés alatt, szélesebb kúp-szilánkosodást hozva létre (Hertz-nekúp törés)",
+      "A becsapódás hullámai kifelé hajlítják a törékeny üveget a hátsó felületen feszítés alatt, szélesebb kúp-szilánkosodást hozva létre",
       "Az üveg elolvad a golyó hője miatt",
       "A levegőnyomás beszívja az üveget",
       "A golyók kizárólag az óramutató járásával megegyezően forognak"
     ],
-    "correctAnswer": "A becsapódás hullámai kifelé hajlítják a törékeny üveget a hátsó felületen feszítés alatt, szélesebb kúp-szilánkosodást hozva létre (Hertz-nekúp törés)",
+    "correctAnswer": "A becsapódás hullámai kifelé hajlítják a törékeny üveget a hátsó felületen feszítés alatt, szélesebb kúp-szilánkosodást hozva létre",
     "explanation": "Az üveg feszülés alatt törik, nem nyomás alatt. A becsapódás feszíti a hátsó felületet, így egy kúp alakú törést hozva létre, amely kifelé sugárzik."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Miért működik a dízelmotor rendkívüli üzemanyag-hatékonysággal anélkül, hogy gyújtógyertyákra lenne szükség a égésterében?",
     "options": [
-      "A magas sűrítési arány (16:1-től 22:1-ig) a hengerben lévő levegőt 550°C fölé hevítve az befecskendezett üzemanyagot spontán öngyulladásra készteti",
+      "A magas sűrítési arány a hengerben lévő levegőt 550°C fölé hevítve az befecskendezett üzemanyagot spontán öngyulladásra készteti",
       "A dízel üzemanyag radioaktív részecskéket tartalmaz",
       "A dugattyúk állandó elektromos szikrákat hoznak létre",
       "A dízelmotoroknak nincsenek kipufogószelepei"
     ],
-    "correctAnswer": "A magas sűrítési arány (16:1-től 22:1-ig) a hengerben lévő levegőt 550°C fölé hevítve az befecskendezett üzemanyagot spontán öngyulladásra készteti",
+    "correctAnswer": "A magas sűrítési arány a hengerben lévő levegőt 550°C fölé hevítve az befecskendezett üzemanyagot spontán öngyulladásra készteti",
     "explanation": "A levegő adiabatikus sűrítése a hőmérsékletet a dízel öngyulladási küszöbe fölé emeli; a közvetlen üzemanyag-befecskendezés azonnali égést indít el elektromos gyújtás nélkül."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Miért úszik egy óceáni jégtömb körülbelül 90 százalékának hatalmas tömegét a vízvonal alatt rejtve?",
     "options": [
-      "A tiszta gleccserjég sűrűsége (0,917 g/cm^3) nagyjából kilenctizede a hideg tengervíz sűrűségének (1,025 g/cm^3)",
+      "A tiszta gleccserjég sűrűsége nagyjából kilenctizede a hideg tengervíz sűrűségének",
       "A jéghegyek mágnesesek az óceán tengerfenekéhez",
       "A víz alatti áramlatok jégtáblákat húznak lefelé",
       "A felső hideg levegőn elpárolog"
     ],
-    "correctAnswer": "A tiszta gleccserjég sűrűsége (0,917 g/cm^3) nagyjából kilenctizede a hideg tengervíz sűrűségének (1,025 g/cm^3)",
+    "correctAnswer": "A tiszta gleccserjég sűrűsége nagyjából kilenctizede a hideg tengervíz sűrűségének",
     "explanation": "Arkhimédész törvénye: a merített térfogat aránya megegyezik a jég sűrűségének és a tengervíz sűrűségének arányával (0,917 / 1,025 = ~89,5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Miért halkítja le a repülőgép személyzete a kabin világítását éjszakai felszállás vagy leszállás során?",
     "options": [
-      "A utasok és a személyzet szemeinek sötéthez való alkalmazkodása (ródopszin pálcika adaptáció) érdekében, vészhelyzeti sötétben történő evakuálás esetén",
+      "A utasok és a személyzet szemeinek sötéthez való alkalmazkodása érdekében, vészhelyzeti sötétben történő evakuálás esetén",
       "A repülőgép akkumulátorának energiájának megőrzésére",
       "Az utasok elalvásának segítésére",
       "A földi radar észlelésének elkerülésére"
     ],
-    "correctAnswer": "A utasok és a személyzet szemeinek sötéthez való alkalmazkodása (ródopszin pálcika adaptáció) érdekében, vészhelyzeti sötétben történő evakuálás esetén",
+    "correctAnswer": "A utasok és a személyzet szemeinek sötéthez való alkalmazkodása érdekében, vészhelyzeti sötétben történő evakuálás esetén",
     "explanation": "A sötétadaptáció akár 20-30 percig is tarthat; a kabin világításának tompítása azonnali éjszakai látást biztosít, ha a fények hirtelen éjszakai kényszerleszállás során leállnak."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Egy távoli faluban a borbély az összes férfit megborotválja, és csak azokat a férfiakat, akik nem borotválják magukat. Ki borotválja a borbélyt?",
     "options": [
-      "Ez logikailag lehetetlen paradoxon (Russell-paradoxon)",
+      "Ez logikailag lehetetlen paradoxon",
       "A borbély megborotválja magát",
       "A város polgármestere borotválja",
       "A tanítványa borotválja"
     ],
-    "correctAnswer": "Ez logikailag lehetetlen paradoxon (Russell-paradoxon)",
+    "correctAnswer": "Ez logikailag lehetetlen paradoxon",
     "explanation": "Ha megborotválja magát, megszegi a szabályt azzal, hogy megborotvál egy férfit, aki magát borotválja. Ha nem borotválja magát, akkor meg kellene borotválnia magát. Az állítás önellentmondásos."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Egy liftkábel elszakad a 40. emeleten. Túlélheti-e az utas a végső ütközést, ha éppen azelőtt ugrik felfelé, mielőtt a kabin a földszintre ér?",
     "options": [
-      "Nem, az emberi ugrási sebesség (2-3 m/s) alig ellensúlyozza a katasztrofális lefele ható ütközési sebességet (30+ m/s)",
+      "Nem, az emberi ugrási sebesség alig ellensúlyozza a katasztrofális lefele ható ütközési sebességet",
       "Igen, az ugrás teljesen semlegesíti a lendületet",
       "Csak akkor, ha a lift habszivaccsal van bélelve",
       "Igen, ha vízszintesen ugrik"
     ],
-    "correctAnswer": "Nem, az emberi ugrási sebesség (2-3 m/s) alig ellensúlyozza a katasztrofális lefele ható ütközési sebességet (30+ m/s)",
+    "correctAnswer": "Nem, az emberi ugrási sebesség alig ellensúlyozza a katasztrofális lefele ható ütközési sebességet",
     "explanation": "A 40. emeletről történő szabadesés a kabint és az utast kb. 35 m/s sebességig gyorsítja. Egy 3 m/s felfele történő ugrás végső, halálos ütközési sebességet hagy 32 m/s értékkel."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Ha egy űrhajó első lökhárítójáról előre irányítva felkapcsolsz egy zseblámpát, miközben az űrhajó a fénysebesség 99 százalékával halad, milyen sebességgel halad a fény?",
     "options": [
-      "A fénysebességgel (c) minden inerciarendszerben",
+      "A fénysebességgel minden inerciarendszerben",
       "A fénysebesség 1,99-szeresével",
       "A fénysebesség 0,99-szeresével",
       "A hang kétszeres sebességével"
     ],
-    "correctAnswer": "A fénysebességgel (c) minden inerciarendszerben",
+    "correctAnswer": "A fénysebességgel minden inerciarendszerben",
     "explanation": "Einstein speciális relativitáselmélete: a vákuumbeli fénysebesség c (300 000 km/s) invariáns minden inerciarendszerben."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Miért világít egy nukleáris reaktor magja hátborzongató, földöntúli kék fényben a víz alatt (Cherenkov-sugárzás)?",
     "options": [
-      "A töltött béta-részecskék gyorsabban haladnak a vízen keresztül, mint a fény fázissebessége az adott közegben (c / 1,33)",
+      "A töltött béta-részecskék gyorsabban haladnak a vízen keresztül, mint a fény fázissebessége az adott közegben",
       "Az urán kék lézerfényt bocsát ki",
       "A víz radioaktívvá válik és világít",
       "A ólomvédő réteg szikrázik a víz alatt"
     ],
-    "correctAnswer": "A töltött béta-részecskék gyorsabban haladnak a vízen keresztül, mint a fény fázissebessége az adott közegben (c / 1,33)",
+    "correctAnswer": "A töltött béta-részecskék gyorsabban haladnak a vízen keresztül, mint a fény fázissebessége az adott közegben",
     "explanation": "A vízben a fény sebessége 0,75c (~225 000 km/s). A relativisztikus elektronok, amelyek meghaladják ezt a helyi sebességet, optikai lökéshullámot hoznak létre, amely hasonló a hangrobbanáshoz."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Miért lebegnek az űrhajósok a Nemzetközi Űrállomás belsejében súlytalanságban, még akkor is, ha a Föld gravitációja az ő magasságukban (400 km) körülbelül 90 százaléka a felszíni gravitációnak?",
     "options": [
-      "Az űrállomás és az űrhajósok folyamatosan szabadesésben vannak a Föld felé, miközben oldalt haladnak keringési sebességgel (17 500 mph)",
+      "Az űrállomás és az űrhajósok folyamatosan szabadesésben vannak a Föld felé, miközben oldalt haladnak keringési sebességgel",
       "A Föld gravitációja 100 km-nél véget ér",
       "A rakétafúvókák folyamatosan a gravitáció ellen tolódnak",
       "Az űrállomás pajzsai blokkolják a gravitációt"
     ],
-    "correctAnswer": "Az űrállomás és az űrhajósok folyamatosan szabadesésben vannak a Föld felé, miközben oldalt haladnak keringési sebességgel (17 500 mph)",
+    "correctAnswer": "Az űrállomás és az űrhajósok folyamatosan szabadesésben vannak a Föld felé, miközben oldalt haladnak keringési sebességgel",
     "explanation": "A centripetális gyorsulás megegyezik a helyi gravitációs gyorsulással (v^2 / R = g). Az űrhajó folyamatosan a Föld körül esik, ami látszólagos zéró G-t hoz létre."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Hogyan képes a kis mantisrák a víz alatt olyan robbanásszerű sebességgel csapást mérni, hogy betörje a nehéz akváriumüvegeket?",
     "options": [
-      "Az ökle gyorsabban gyorsul, mint egy puskagolyó (10 000 G), és kavitációs buborékokat hoz létre, amelyek összeroskadása hatalmas akusztikus lökéshullámokat és 4 000 °C hőmérsékletet produkál.",
+      "Az ökle gyorsabban gyorsul, mint egy puskagolyó, és kavitációs buborékokat hoz létre, amelyek összeroskadása hatalmas akusztikus lökéshullámokat és 4 000 °C hőmérsékletet produkál.",
       "Elektromos ájulást előidéző szervei vannak, mint a villás angolnának.",
       "Nyomás alatti mérges tűket lő ki.",
       "Gyémántfogakkal vágja az üveget."
     ],
-    "correctAnswer": "Az ökle gyorsabban gyorsul, mint egy puskagolyó (10 000 G), és kavitációs buborékokat hoz létre, amelyek összeroskadása hatalmas akusztikus lökéshullámokat és 4 000 °C hőmérsékletet produkál.",
+    "correctAnswer": "Az ökle gyorsabban gyorsul, mint egy puskagolyó, és kavitációs buborékokat hoz létre, amelyek összeroskadása hatalmas akusztikus lökéshullámokat és 4 000 °C hőmérsékletet produkál.",
     "explanation": "A rugós biológiai dactyl-ökklök mikro másodpercek alatt szabadítják fel az elraktározott rugalmas energiát; a hidrodinamikai kavitációs vákuumbuborék összeroskadása másodlagos pusztító lökéshullámokat generál."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Miért húzódik erősen a vízcsapból folyó sima vízsugár alá egy kanalat homorú oldala, ahelyett, hogy eltaszítaná?",
     "options": [
-      "A folyadék rátapad a domború felületre, és a eltérített áramlás alacsony nyomású zónát hoz létre, amely beszívja a kanalat (Coandă-hatás)",
+      "A folyadék rátapad a domború felületre, és a eltérített áramlás alacsony nyomású zónát hoz létre, amely beszívja a kanalat",
       "A víz mágneses hatással van a rozsdamentes acélra",
       "A felületi feszültség tolja a kanalat",
       "A légnyomás kinyomja a vizet"
     ],
-    "correctAnswer": "A folyadék rátapad a domború felületre, és a eltérített áramlás alacsony nyomású zónát hoz létre, amely beszívja a kanalat (Coandă-hatás)",
+    "correctAnswer": "A folyadék rátapad a domború felületre, és a eltérített áramlás alacsony nyomású zónát hoz létre, amely beszívja a kanalat",
     "explanation": "A Coandă-hatás leírja a folyadék tapadását egy görbült felülethez; Newton harmadik törvénye szerint a kifelé eltérített folyadék ugyanolyan belső erőt fejt ki a kanálra."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Miért kanyarodik egy baseball-dobó görgője drámaian oldalirányban a levegőben, ha nagy fel- vagy oldalforgással dobják?",
     "options": [
-      "A levegő gyorsabban áramlik a repülési irányba forgó oldalon, csökkentve a nyomást, és oldalirányú aerodinamikai erőt hozva létre (Magnus-hatás)",
+      "A levegő gyorsabban áramlik a repülési irányba forgó oldalon, csökkentve a nyomást, és oldalirányú aerodinamikai erőt hozva létre",
       "A dobó ujjai megkenik a labdát",
       "A széláramlás követi a varratokat",
       "A Föld gravitációja oldalirányban hajlítja a labdát"
     ],
-    "correctAnswer": "A levegő gyorsabban áramlik a repülési irányba forgó oldalon, csökkentve a nyomást, és oldalirányú aerodinamikai erőt hozva létre (Magnus-hatás)",
+    "correctAnswer": "A levegő gyorsabban áramlik a repülési irányba forgó oldalon, csökkentve a nyomást, és oldalirányú aerodinamikai erőt hozva létre",
     "explanation": "Magnus-hatás: a forgó felület elhúzza a vékony légréteget, felgyorsítva az áramlást az egyik oldalon és lassítva a másikon, így létrehozva egy nettó oldalsó nyomáskülönbséget."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Miért viselkedik a kukoricakeményítő és víz keveréke (Oobleck) híg folyadékként, amikor óvatosan keverik, de kőkemény felületté válik, amikor ököllel ütik?",
     "options": [
-      "A nagy nyírófeszültség mechanikusan beékelődik a kemény, összekapcsolódó kristályos hálózatba a keményítő szemcsékkel (nyírástól sűrűsödő dilatáns folyadék)",
+      "A nagy nyírófeszültség mechanikusan beékelődik a kemény, összekapcsolódó kristályos hálózatba a keményítő szemcsékkel",
       "A víz azonnal elpárolog nyomás hatására",
       "A súrlódás a keményítőt ragasztóvá hevít",
       "A levegőbuborékok ütés hatására tágulnak"
     ],
-    "correctAnswer": "A nagy nyírófeszültség mechanikusan beékelődik a kemény, összekapcsolódó kristályos hálózatba a keményítő szemcsékkel (nyírástól sűrűsödő dilatáns folyadék)",
+    "correctAnswer": "A nagy nyírófeszültség mechanikusan beékelődik a kemény, összekapcsolódó kristályos hálózatba a keményítő szemcsékkel",
     "explanation": "A nem-newtoni dilatáns folyadékokban a nagy deformációs sebességek a kenővízréteget kiszorítják a lebegő mikrorészecskék közül, fizikai részecskeelzáródást okozva."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Miért folytatja egy hétköznapi, rugalmas műanyag szifoncső a folyadék átvitelét egy magas akadályon keresztül még egy vákuumkamrában is?",
     "options": [
-      "A kohéziós intermolekuláris kötések (a folyadék húzóereje) a folyadékot felfelé húzzák a cső mentén, mint egy folyamatos mozgó láncot",
+      "A kohéziós intermolekuláris kötések a folyadékot felfelé húzzák a cső mentén, mint egy folyamatos mozgó láncot",
       "A légköri nyomás felfelé nyomja a folyadékot",
       "A gravitáció lehúzza a tartályt",
       "Csak a kapilláris hatás hajtja a szifont"
     ],
-    "correctAnswer": "A kohéziós intermolekuláris kötések (a folyadék húzóereje) a folyadékot felfelé húzzák a cső mentén, mint egy folyamatos mozgó láncot",
+    "correctAnswer": "A kohéziós intermolekuláris kötések a folyadékot felfelé húzzák a cső mentén, mint egy folyamatos mozgó láncot",
     "explanation": "Bár a légköri nyomás segíti a szifonokat a levegőben, a kísérletek bizonyítják, hogy a szifonok vákuumban is működnek a folyadék kohéziója és a gravitációs egyensúlyhiány miatt."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Miért hangzik drámaian mélynek, baritonosnak és démoninak egy ember hangja, ha sűrű kén-hexafluorid (SF6) gázt lélegzik be?",
     "options": [
-      "A hang sokkal lassabban terjed a nehéz SF6 gázban (kb. 150 m/s), ami a hangcső rezonanciaformánsait mély basszus tartományba tolja.",
+      "A hang sokkal lassabban terjed a nehéz SF6 gázban, ami a hangcső rezonanciaformánsait mély basszus tartományba tolja.",
       "Az SF6 bénítja a hangszálakat nyitott helyzetben.",
       "Az SF6 lehűti a gégefőt fagyásig.",
       "Az SF6 hangcsillapító enzimeket tartalmaz."
     ],
-    "correctAnswer": "A hang sokkal lassabban terjed a nehéz SF6 gázban (kb. 150 m/s), ami a hangcső rezonanciaformánsait mély basszus tartományba tolja.",
+    "correctAnswer": "A hang sokkal lassabban terjed a nehéz SF6 gázban, ami a hangcső rezonanciaformánsait mély basszus tartományba tolja.",
     "explanation": "Az SF6 ötször sűrűbb a levegőnél; az alacsonyabb hangsebesség összenyomja az akusztikus hullámhosszakat, így a rezonanciaformáns frekvenciái több mint egy oktávval csökkennek."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Milyen különleges termodinamikai állapot teszi lehetővé, hogy a tiszta víz ugyanabban a lombikban fizikailag egyensúlyban létezzen jégként, folyékony vízként és vízgőzként?",
     "options": [
-      "A víz hármaspontja (0,01°C 611,65 Pa nyomáson)",
+      "A víz hármaspontja",
       "A víz kritikus pontja",
       "Az abszolút nulla hőmérséklet",
       "A Leidenfrost küszöb"
     ],
-    "correctAnswer": "A víz hármaspontja (0,01°C 611,65 Pa nyomáson)",
+    "correctAnswer": "A víz hármaspontja",
     "explanation": "Gibbs fázisszabálya szerint egy tiszta anyag három fázisa pontosan nulladik szabadsági foknál létezhet egyensúlyban: 273,16 K és 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Miért okoz egy télizöld Lifesaver cukor vagy száraz cukorkristály csipeszzel való összetörése teljes sötétségben élénk kék-zöld fénykitörést?",
     "options": [
-      "Az aszimmetrikus kristályok törése szétválasztja az elektromos töltéseket, amelyek ionizálják a levegő nitrogénjét, gerjesztve a fluoreszcenciát (tribolumineszcencia)",
+      "Az aszimmetrikus kristályok törése szétválasztja az elektromos töltéseket, amelyek ionizálják a levegő nitrogénjét, gerjesztve a fluoreszcenciát",
       "A súrlódás mini cukorrobbanásokat indít",
       "A csipesz szikrát ad a statikus indukció miatt",
       "A cukor radioaktív foszforrá válik"
     ],
-    "correctAnswer": "Az aszimmetrikus kristályok törése szétválasztja az elektromos töltéseket, amelyek ionizálják a levegő nitrogénjét, gerjesztve a fluoreszcenciát (tribolumineszcencia)",
+    "correctAnswer": "Az aszimmetrikus kristályok törése szétválasztja az elektromos töltéseket, amelyek ionizálják a levegő nitrogénjét, gerjesztve a fluoreszcenciát",
     "explanation": "Tribolumineszcencia akkor jelentkezik, amikor a mechanikai törés elcsúsztatja az aszimmetrikus kristályos síkokat, magas feszültségeket generálva, amelyek mikro-villámlásszerűen kisülnek, gerjesztve a nitrogén sugárzását."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Miért nyerte el Albert Einstein 1921-ben a fizikai Nobel-díjat a fotoelektromos hatás magyarázatáért, nem pedig híres relativitáselméletéért?",
     "options": [
-      "Bebizonyította, hogy a fény diszkrét kvantált csomagokban (fotonokban) juttatja az energiát, ezzel elindítva a modern kvantummechanikát",
+      "Bebizonyította, hogy a fény diszkrét kvantált csomagokban juttatja az energiát, ezzel elindítva a modern kvantummechanikát",
       "A Nobel-bizottság a relativitáselméletet optikai illúziónak tartotta",
       "A fotoelektromos hatás atombombákat hozott létre",
       "A relativitás már korábban győzött"
     ],
-    "correctAnswer": "Bebizonyította, hogy a fény diszkrét kvantált csomagokban (fotonokban) juttatja az energiát, ezzel elindítva a modern kvantummechanikát",
+    "correctAnswer": "Bebizonyította, hogy a fény diszkrét kvantált csomagokban juttatja az energiát, ezzel elindítva a modern kvantummechanikát",
     "explanation": "Einstein bebizonyította, hogy az elektron kibocsátása a beeső foton frekvenciától (E = hf) függ, nem a hullámintenzitástól, így a hullám-részecske dualitás megalapozta."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Miért írja elő Werner Heisenberg határozatlansági elve, hogy soha nem lehet egyszerre ismerni egy szubatomi részecske pontos helyzetét és pontos impulzusát?",
     "options": [
-      "A helyzet és az impulzus Fourier-transzformált konjugált változók, amelyeket nem kommutáló kvantumoperátorok szabályoznak (Delta x * Delta p >= h-bar / 2)",
+      "A helyzet és az impulzus Fourier-transzformált konjugált változók, amelyeket nem kommutáló kvantumoperátorok szabályoznak",
       "A mikroszkópok még nem elég élesek",
       "A fény hője eltolja a részecskét",
       "A szubatomi részecskék tönkreteszik a mérőeszközöket"
     ],
-    "correctAnswer": "A helyzet és az impulzus Fourier-transzformált konjugált változók, amelyeket nem kommutáló kvantumoperátorok szabályoznak (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "A helyzet és az impulzus Fourier-transzformált konjugált változók, amelyeket nem kommutáló kvantumoperátorok szabályoznak",
     "explanation": "A határozatlansági elv nem a mérőeszközök korlátja, hanem az anyag belső hullámtermészete: a lokalizált hullámcsomag széles hullámhossz-spektrumot tartalmaz."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Miért sötét az éjszakai égbolt, ahelyett, hogy ugyanolyan fényes lenne, mint a Nap felszíne, még akkor is, ha minden irányban trilliónyi csillag van (Olbers-paradoxon)?",
     "options": [
-      "Az univerzum véges korú (13,8 milliárd év) és táguló, ami a fény vöröseltolódását okozza és korlátozza a megfigyelhető horizontot.",
+      "Az univerzum véges korú és táguló, ami a fény vöröseltolódását okozza és korlátozza a megfigyelhető horizontot.",
       "A csillagközi por a csillagfény 100 százalékát elnyeli.",
       "A csillagok csak nappal ragyognak.",
       "A sötét anyag elnyeli az összes távoli fényt."
     ],
-    "correctAnswer": "Az univerzum véges korú (13,8 milliárd év) és táguló, ami a fény vöröseltolódását okozza és korlátozza a megfigyelhető horizontot.",
+    "correctAnswer": "Az univerzum véges korú és táguló, ami a fény vöröseltolódását okozza és korlátozza a megfigyelhető horizontot.",
     "explanation": "Ha az univerzum statikus, végtelen idős és végtelen méretű lenne, minden látóvonal egy csillagban végződne. A véges kor és a kozmológiai vöröseltolódás megoldja a paradoxont."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Miért mindig a Hold ugyanaz az arca néz a Föld felé, miközben a távoli oldala örökre rejtve marad a földi megfigyelők előtt?",
     "options": [
-      "A gravitációs árapály súrlódás eloszlatta a forgási energiát, amíg a Hold forgási periódusa szinkronizálódott a keringési periódusával (árapályzár)",
+      "A gravitációs árapály súrlódás eloszlatta a forgási energiát, amíg a Hold forgási periódusa szinkronizálódott a keringési periódusával",
       "A távoli oldal túl nehéz ahhoz, hogy megforduljon",
       "A Föld mágneses pólusa rögzíti a Holdat",
       "A Hold egyáltalán nem forog a tengelye körül"
     ],
-    "correctAnswer": "A gravitációs árapály súrlódás eloszlatta a forgási energiát, amíg a Hold forgási periódusa szinkronizálódott a keringési periódusával (árapályzár)",
+    "correctAnswer": "A gravitációs árapály súrlódás eloszlatta a forgási energiát, amíg a Hold forgási periódusa szinkronizálódott a keringési periódusával",
     "explanation": "A Föld árapály dudorai milliárd évek alatt gravitációs nyomatékot fejtettek ki a Holdra, lassítva annak forgását, amíg a keringési ideje megegyezett a forgási idejével (1:1 rezonancia)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Miért képes az Aerogel (fagyott füst) — amely több mint 99 százalékban üres levegőből áll — megóvni az emberi bőrt egy gázláng közvetlen hőhatásától anélkül, hogy felmelegedne?",
     "options": [
-      "Magas mértékben kanyargós szilícium-dioxid nanoporózus hálózata lecsökkenti a hővezetést, miközben a pórusok átmérője (20 nm) kisebb a levegő átlagos szabad úthosszánál (Knudsen-effektus).",
+      "Magas mértékben kanyargós szilícium-dioxid nanoporózus hálózata lecsökkenti a hővezetést, miközben a pórusok átmérője kisebb a levegő átlagos szabad úthosszánál.",
       "Az aerogél szilárd jégből készül.",
       "A gázláng visszaverődik az aerogelről.",
       "Az aerogelben lévő levegő folyékony héliummá alakul."
     ],
-    "correctAnswer": "Magas mértékben kanyargós szilícium-dioxid nanoporózus hálózata lecsökkenti a hővezetést, miközben a pórusok átmérője (20 nm) kisebb a levegő átlagos szabad úthosszánál (Knudsen-effektus).",
+    "correctAnswer": "Magas mértékben kanyargós szilícium-dioxid nanoporózus hálózata lecsökkenti a hővezetést, miközben a pórusok átmérője kisebb a levegő átlagos szabad úthosszánál.",
     "explanation": "A Knudsen-effektus: a 20 nm-es pórusokban a gázmolekulák a pórusfalakkal ütköznek egymás helyett, teljesen megakadályozva a gáz hővezetését és konvekcióját."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Miért bizonyított matematikailag, hogy az Egyszeri Titkosító (Vernam-kód) 100 százalékban feltörhetetlen még egy végtelen számítási kapacitással rendelkező ellenség számára is?",
     "options": [
-      "Ha valóban véletlenszerű kulcsot használunk, amely ugyanolyan hosszú, mint a felhasznált egyszeri szöveg, és csak egyszer használjuk, a titkosított szöveg nulla Shannon-információt tár fel (tökéletes titkosság).",
+      "Ha valóban véletlenszerű kulcsot használunk, amely ugyanolyan hosszú, mint a felhasznált egyszeri szöveg, és csak egyszer használjuk, a titkosított szöveg nulla Shannon-információt tár fel.",
       "A kulcsot kvantum-tintával írják.",
       "A kód elpusztítja a számítógépeket.",
       "Prímszámokat használ, amelyek nagyobbak az univerzumnál."
     ],
-    "correctAnswer": "Ha valóban véletlenszerű kulcsot használunk, amely ugyanolyan hosszú, mint a felhasznált egyszeri szöveg, és csak egyszer használjuk, a titkosított szöveg nulla Shannon-információt tár fel (tökéletes titkosság).",
+    "correctAnswer": "Ha valóban véletlenszerű kulcsot használunk, amely ugyanolyan hosszú, mint a felhasznált egyszeri szöveg, és csak egyszer használjuk, a titkosított szöveg nulla Shannon-információt tár fel.",
     "explanation": "Claude Shannon bizonyította az információelméleti titkosságot: H(M | C) = H(M). Mivel bármely ugyanolyan hosszúságú szöveg egyformán valószínű, a bruteforce feltörés az összes lehetséges szöveget adja."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "A valószínűségszámításban miért van szükség csak 23 emberre egy szobában ahhoz, hogy több mint 50 százalék esély legyen arra, hogy két ember pontosan ugyanazon a napon szülessen (a születésnapi paradoxon)?",
     "options": [
-      "Az embereket párokban hasonlítjuk össze (253 különböző párosítás), ahelyett, hogy az egyéneket egyetlen dátumhoz hasonlítanánk.",
+      "Az embereket párokban hasonlítjuk össze, ahelyett, hogy az egyéneket egyetlen dátumhoz hasonlítanánk.",
       "A szökőéveknek 366 napja van.",
       "A legtöbb ember nyáron születik.",
       "Az emberek elfelejtik a tényleges születési dátumukat."
     ],
-    "correctAnswer": "Az embereket párokban hasonlítjuk össze (253 különböző párosítás), ahelyett, hogy az egyéneket egyetlen dátumhoz hasonlítanánk.",
+    "correctAnswer": "Az embereket párokban hasonlítjuk össze, ahelyett, hogy az egyéneket egyetlen dátumhoz hasonlítanánk.",
     "explanation": "23 ember esetén a különböző párosítási kombinációk száma 23*22/2 = 253. A nulla egyezés komplementer valószínűsége 0,5 alá csökken."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Az Váratlan Akasztás Paradoxonjában egy bíró egy foglyot ítél halálra egy hétköznap délben, de megígéri, hogy a nap teljes meglepetés lesz. Miért nem képes a visszafelé történő indukció megmenteni a foglyot?",
     "options": [
-      "A meglepetés egy episztemológiai állapot; a fogoly logikai következtetése, hogy ez nem történhet meg, péntekre (vagy bármely napra) valóban meglepetést okoz",
+      "A meglepetés egy episztemológiai állapot; a fogoly logikai következtetése, hogy ez nem történhet meg, péntekre valóban meglepetést okoz",
       "A bíró törli a kivégzést",
       "A börtönben csak 3 nap van",
       "A foglyok nem tudnak tisztán gondolkodni"
     ],
-    "correctAnswer": "A meglepetés egy episztemológiai állapot; a fogoly logikai következtetése, hogy ez nem történhet meg, péntekre (vagy bármely napra) valóban meglepetést okoz",
+    "correctAnswer": "A meglepetés egy episztemológiai állapot; a fogoly logikai következtetése, hogy ez nem történhet meg, péntekre valóban meglepetést okoz",
     "explanation": "A fogoly arra következtetett, hogy pénteken nem történhet meg, majd csütörtökön, és így tovább, végül arra a következtetésre jutott, hogy lehetetlen. Amikor szerdán felakasztották, teljesen meglepődött, igazolva a bíró végzését."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "A Wason-választási feladatban miért nem sikerül több mint 80 százaléknak a következő szabály tesztelése a [A, K, 4, 7] kártyák segítségével: 'Ha egy kártya egyik oldalán magánhangzó van, a másik oldalán páros számnak kell lennie'?",
     "options": [
-      "Megerősítési torzítás: az emberek a '4' kártyát fordítják meg a szabály megerősítésére, ahelyett, hogy a '7'-et fordítanák a szabály hamisítására (modus tollens).",
+      "Megerősítési torzítás: az emberek a '4' kártyát fordítják meg a szabály megerősítésére, ahelyett, hogy a '7'-et fordítanák a szabály hamisítására.",
       "Az emberek összekeverik a betűket és a számokat.",
       "A kártyák hátoldala üres.",
       "A páros számok szerencsések."
     ],
-    "correctAnswer": "Megerősítési torzítás: az emberek a '4' kártyát fordítják meg a szabály megerősítésére, ahelyett, hogy a '7'-et fordítanák a szabály hamisítására (modus tollens).",
+    "correctAnswer": "Megerősítési torzítás: az emberek a '4' kártyát fordítják meg a szabály megerősítésére, ahelyett, hogy a '7'-et fordítanák a szabály hamisítására.",
     "explanation": "A szabály P -> Q. A teszteléshez P-t (az 'A' kártyát) és nem-Q-t (a '7'-et) kell ellenőrizni. A '4' (Q) megfordítása a következtetés helyeslését jelenti, és nem tudja megcáfolni a szabályt."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Miért képesek a kortikális vaksággal (blindsight) élő betegek pontosan a mozogó fényekre mutatni egy szobában, miközben esküsznek rá, hogy teljes sötétséget látnak?",
     "options": [
-      "A szubkortikális vizuális pályák (superior colliculus) a térbeli elhelyezkedést a tudatos primer látókéregtől (V1) függetlenül dolgozzák fel.",
+      "A szubkortikális vizuális pályák a térbeli elhelyezkedést a tudatos primer látókéregtől függetlenül dolgozzák fel.",
       "A fény áthalad a homlok bőrén.",
       "A betegek hallják a fotonok zümmögését.",
       "Az emlékezet újraalkotja a fényeket."
     ],
-    "correctAnswer": "A szubkortikális vizuális pályák (superior colliculus) a térbeli elhelyezkedést a tudatos primer látókéregtől (V1) függetlenül dolgozzák fel.",
+    "correctAnswer": "A szubkortikális vizuális pályák a térbeli elhelyezkedést a tudatos primer látókéregtől függetlenül dolgozzák fel.",
     "explanation": "A V1-re irányuló sérülések megszüntetik a tudatos vizuális tudatosságot, de az ősi retino-tectalis pályák megkerülik a V1-et és közvetlenül a középagyba jutnak, lehetővé téve a tudattalan motoros navigációt."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "John Archibald Wheeler Késleltetett-választásos kísérletében hogyan tűnik úgy, hogy a foton jelenbeli mérési módjának kiválasztása befolyásolja annak múltját milliárd évekkel ezelőtt?",
     "options": [
-      "A foton nem kap határozott múltbeli történetet (hullám vagy részecske út) mindaddig, amíg a végső makroszkopikus mérési konfigurációt ki nem választják",
+      "A foton nem kap határozott múltbeli történetet mindaddig, amíg a végső makroszkopikus mérési konfigurációt ki nem választják",
       "A foton fizikailag visszautazik az időben",
       "A jövőbeli detektorok tachion hullámokat bocsátanak ki",
       "Lencsék fotonokat tárolnak kristály üregekben"
     ],
-    "correctAnswer": "A foton nem kap határozott múltbeli történetet (hullám vagy részecske út) mindaddig, amíg a végső makroszkopikus mérési konfigurációt ki nem választják",
+    "correctAnswer": "A foton nem kap határozott múltbeli történetet mindaddig, amíg a végső makroszkopikus mérési konfigurációt ki nem választják",
     "explanation": "Wheeler megmutatta, hogy a távoli kvazárokból származó fotonok, amelyeket a gravitációs lencsék hajlítanak, az út szuperpozíciójában maradnak, amíg a csillagász ma nem dönt arról, hogy behelyez-e egy fényosztót."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Miért kvantált a Hall-ellenállás a kvantum-Hall effektusban rendkívüli matematikai pontossággal, pontos lemezekre h / (n * e^2) értékre?",
     "options": [
-      "A topológiai invariánsok (Chern-számok) megvédik a királis peremvezető csatornákat minden szennyeződéssel és geometriai tökéletlenséggel szemben",
+      "A topológiai invariánsok megvédik a királis peremvezető csatornákat minden szennyeződéssel és geometriai tökéletlenséggel szemben",
       "A laboratóriumok az eszközöket rögzített állandókhoz kalibrálják",
       "A voltmérők automatikusan kerekítik a számokat",
       "A folyékony nitrogén lefagyasztja a rézhibákat"
     ],
-    "correctAnswer": "A topológiai invariánsok (Chern-számok) megvédik a királis peremvezető csatornákat minden szennyeződéssel és geometriai tökéletlenséggel szemben",
+    "correctAnswer": "A topológiai invariánsok megvédik a királis peremvezető csatornákat minden szennyeződéssel és geometriai tökéletlenséggel szemben",
     "explanation": "Thouless, Kohmoto, Nightingale és den Nijs (TKNN) kimutatták, hogy a Hall-vezetőképesség közvetlenül arányos az első Chern-számmal, amely egy topológiai egész szám, amely ellenáll a folytonos deformációknak és a rendellenességeknek."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "A barion-aszimmetria problémájában miért áll univerzumunk szinte teljesen anyagból, és nem egyenlő arányban anyagból és antianyagból?",
     "options": [
-      "Sakharov feltételei: CP-sértés, barionszám-sértés és a termikus egyensúlytól való eltérés kedvezett az anyag kis többletének (1 milliárdhoz 1).",
+      "Sakharov feltételei: CP-sértés, barionszám-sértés és a termikus egyensúlytól való eltérés kedvezett az anyag kis többletének.",
       "Az antianyagnak negatív gravitációs tömege van, és eltávozott.",
       "Az antianyag elpárolgott a fekete lyukak révén.",
       "Az antianyag soha nem létezett."
     ],
-    "correctAnswer": "Sakharov feltételei: CP-sértés, barionszám-sértés és a termikus egyensúlytól való eltérés kedvezett az anyag kis többletének (1 milliárdhoz 1).",
+    "correctAnswer": "Sakharov feltételei: CP-sértés, barionszám-sértés és a termikus egyensúlytól való eltérés kedvezett az anyag kis többletének.",
     "explanation": "A korai barionkeletkezés során minden 1 000 000 000 antianyag-részecske, amely megsemmisült az anyaggal, 1 000 000 001 anyagrészecske keletkezett, így maradt vissza a fennmaradó anyag, amely galaxisainkat alkotja."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Miért teszi a relativisztikus sugárzás egy, a Föld felé közvetlenül mutató asztrofizikai jetet akár 1 000-szer fényesebbé, mint az azonos jet, amely távolodik?",
     "options": [
-      "A Lorentz-transzformációk a fotonemissziót egy szűk, előre néző kúpba fókuszálják, és kékelt frekvenciára tolják (Doppler-fokozás)",
+      "A Lorentz-transzformációk a fotonemissziót egy szűk, előre néző kúpba fókuszálják, és kékelt frekvenciára tolják",
       "A közeledő jet tiszta hidrogént éget el",
       "A visszafelé mutató jet sötét ködökbe lép",
       "A gravitáció felnagyítja a közeledő kúpot"
     ],
-    "correctAnswer": "A Lorentz-transzformációk a fotonemissziót egy szűk, előre néző kúpba fókuszálják, és kékelt frekvenciára tolják (Doppler-fokozás)",
+    "correctAnswer": "A Lorentz-transzformációk a fotonemissziót egy szűk, előre néző kúpba fókuszálják, és kékelt frekvenciára tolják",
     "explanation": "A relativisztikus aberráció és Doppler-eltolódás miatt a megfigyelt fluxussűrűség a következőképpen skálázódik: S_obs = S_0 * delta^(3 + alpha), fokozva a sugárzást a megfigyelő felé, miközben tompítja a távolodó jetet."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Hogyan maradhat az ultratiszta desztillált víz folyékony formában -10°C-on vagy -15°C-on anélkül, hogy megfagyna (túlhűlés)?",
     "options": [
-      "A vízhez mikroszkopikus magkezdeményre (porra vagy jégmaggal) van szükség a kristályrács-fázisátmenet beindításához.",
+      "A vízhez mikroszkopikus magkezdeményre van szükség a kristályrács-fázisátmenet beindításához.",
       "A desztillált víz nem tartalmaz hidrogénatomokat.",
       "A rendkívüli hideg vízzé alakítja a vizet.",
       "A tiszta víznek nulla a fagyáspontja."
     ],
-    "correctAnswer": "A vízhez mikroszkopikus magkezdeményre (porra vagy jégmaggal) van szükség a kristályrács-fázisátmenet beindításához.",
+    "correctAnswer": "A vízhez mikroszkopikus magkezdeményre van szükség a kristályrács-fázisátmenet beindításához.",
     "explanation": "A fagyás egy elsőrendű fázisátmenet, amely kritikus magkezdemény sugárát igényli a felületi energia büntetések leküzdéséhez. Szennyeződések hiányában a homogén magkezdemény csak -48°C alatt jön létre."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Hogyan generál egy termoelem elektromos feszültséget, amikor két különböző fém vezetéket összeillesztenek, és a csatlakozásaik különböző hőmérsékleten vannak tartva (Seebeck-effektus)?",
     "options": [
-      "A töltéshordozók (elektronok vagy lyukak) a forró csomópontból a hideg csomópont felé diffundálnak, létrehozva egy termoelektromos potenciálkülönbséget.",
+      "A töltéshordozók a forró csomópontból a hideg csomópont felé diffundálnak, létrehozva egy termoelektromos potenciálkülönbséget.",
       "A hő megolvasztja a rezet akkumulátorsavvá.",
       "A hideg fém statikus súrlódást termel.",
       "A hőtágulás összenyomja az elektronokat."
     ],
-    "correctAnswer": "A töltéshordozók (elektronok vagy lyukak) a forró csomópontból a hideg csomópont felé diffundálnak, létrehozva egy termoelektromos potenciálkülönbséget.",
+    "correctAnswer": "A töltéshordozók a forró csomópontból a hideg csomópont felé diffundálnak, létrehozva egy termoelektromos potenciálkülönbséget.",
     "explanation": "Thomas Johann Seebeck felfedezte, hogy a hőmérséklet-gradiens nabla T a hőhordozó diffúzióját hajtja, elektromos mezőt generálva E = -S * nabla T, ahol S az anyag Seebeck-koefficiense."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Miért nem csupán taszítja a magas hőmérsékletű szupervezetőt, ha egy örökmozgó mágnes fölé helyezik, hanem bármilyen irányban stabilan a levegőben marad (Flux Pinning)?",
     "options": [
-      "A mágneses erővonalak áthatolnak a mikroszkopikus hibacsatornákon (örvényeken) a II-es típusú szupervezetőkben, rögzítve a mágneses fluxusvonalakat a helyükön",
+      "A mágneses erővonalak áthatolnak a mikroszkopikus hibacsatornákon a II-es típusú szupervezetőkben, rögzítve a mágneses fluxusvonalakat a helyükön",
       "Statikus elektromos töltés ragasztja a mágnest",
       "A hideg nitrogén szívógyűrűket hoz létre",
       "A gravitációt a vákuum semlegesíti"
     ],
-    "correctAnswer": "A mágneses erővonalak áthatolnak a mikroszkopikus hibacsatornákon (örvényeken) a II-es típusú szupervezetőkben, rögzítve a mágneses fluxusvonalakat a helyükön",
+    "correctAnswer": "A mágneses erővonalak áthatolnak a mikroszkopikus hibacsatornákon a II-es típusú szupervezetőkben, rögzítve a mágneses fluxusvonalakat a helyükön",
     "explanation": "A II-es típusú szupervezetőkben H_c1 és H_c2 között a mágneses fluxus kvantált Abrikosov-örvényekként hatol be. Az anyag szennyeződései rögzítik ezeket az örvénymagokat, mereven rögzítve a térbeli elhelyezkedést."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Miért alakul egy vízcsepp szinte tökéletes gömb alakú gyönggyé egy lótuszlevélen, és gördül le róla minden szennyeződés részecskéjével együtt (a lótusz-hatás)?",
     "options": [
-      "A mikroszkopikus epidermális papillák, amelyek hidrofób viasszal vannak bevonva, levegőbuborékokat zárnak a csepp alatt (a Cassie-Baxter nedvesedési állapot)",
+      "A mikroszkopikus epidermális papillák, amelyek hidrofób viasszal vannak bevonva, levegőbuborékokat zárnak a csepp alatt",
       "A lótuszlevelek folyékony teflont választanak ki",
       "A levél ultrahangos frekvencián rezeg",
       "A víz kémiailag reagál a levélfehérjékkel"
     ],
-    "correctAnswer": "A mikroszkopikus epidermális papillák, amelyek hidrofób viasszal vannak bevonva, levegőbuborékokat zárnak a csepp alatt (a Cassie-Baxter nedvesedési állapot)",
+    "correctAnswer": "A mikroszkopikus epidermális papillák, amelyek hidrofób viasszal vannak bevonva, levegőbuborékokat zárnak a csepp alatt",
     "explanation": "A hierarchikus mikro- és nanostrukturált felület légrétegeket csapdáz a folyadék alatt (Cassie-Baxter állapot). A kontakt szögek meghaladják a 160 fokot, lehetővé téve, hogy a gördülő cseppek a felülettapadás révén port gyűjtsenek."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Miért maradhat egy virág, amely egy 2 milliméter vastag szilícium-dioxid Aerogel rétegen nyugszik, teljesen érintetlen és friss, miközben közvetlenül alatt egy 1000°C-os lángvágó tüze tombol?",
     "options": [
-      "Az Aerogel nanopórusos szilícium-dioxid váza 99,8 százalék levegőből áll, a gázokat az átlagos szabad úthossznál kisebb pórusokban csapdába ejtve tartja (Knudsen-hatás).",
+      "Az Aerogel nanopórusos szilícium-dioxid váza 99,8 százalék levegőből áll, a gázokat az átlagos szabad úthossznál kisebb pórusokban csapdába ejtve tartja.",
       "Az Aerogel a hőt úgy veri vissza, mint egy ezüst tükör.",
       "A gél hőfotonokat nyel el fotoszintézis útján.",
       "A lángvágó hőjét elektromos energiává alakítja."
     ],
-    "correctAnswer": "Az Aerogel nanopórusos szilícium-dioxid váza 99,8 százalék levegőből áll, a gázokat az átlagos szabad úthossznál kisebb pórusokban csapdába ejtve tartja (Knudsen-hatás).",
+    "correctAnswer": "Az Aerogel nanopórusos szilícium-dioxid váza 99,8 százalék levegőből áll, a gázokat az átlagos szabad úthossznál kisebb pórusokban csapdába ejtve tartja.",
     "explanation": "Mivel a pórusok mérete (~20 nm) kisebb, mint a levegőmolekulák átlagos szabad úthossza (~70 nm), a gázmolekulák nem ütközhetnek, hogy kinetikus energiát adjanak át. A kanyargós szilíciumhálózattal kombinálva a hővezetés ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Hogyan képesek a mesterséges optikai metamaterialok a fényt teljesen „rossz” irányba hajlítani, lehetővé téve az elméleti láthatatlanság-köpenyeket?",
     "options": [
-      "Egyidejűleg negatív elektromos permittivitással (epsilon) és mágneses permeabilitással (mu) rendelkeznek, negatív törésmutatót hozva létre.",
+      "Egyidejűleg negatív elektromos permittivitással és mágneses permeabilitással rendelkeznek, negatív törésmutatót hozva létre.",
       "Ezer apró tükörrel tükrözik vissza a lézernyalábokat.",
       "Elnyelik a fényt és rádióhullámokat bocsátanak ki.",
       "Megmelegítik a levegőt, hogy délibábokat hozzanak létre."
     ],
-    "correctAnswer": "Egyidejűleg negatív elektromos permittivitással (epsilon) és mágneses permeabilitással (mu) rendelkeznek, negatív törésmutatót hozva létre.",
+    "correctAnswer": "Egyidejűleg negatív elektromos permittivitással és mágneses permeabilitással rendelkeznek, negatív törésmutatót hozva létre.",
     "explanation": "Victor Veselago megjósolta, hogy a negatív törésmutatójú anyagok (NIM-ek) megfordítják Snell törvényét: a fény a normális ugyanazon oldalára hajlik a törés során. A hullámhossz alatti hasítottgyűrűs rezonátorok simán vezetik a hullámfrontokat az objektumok körül."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Miért forgatja el a lineárisan polarizált fény síkját az, ha üvegen áthalad, amelyet erős mágneses térbe helyeznek (Faraday-hatás)?",
     "options": [
-      "A mágneses tér felhasítja az atomok energiaszintjeit (Zeeman-hatás), ami miatt a bal- és jobb-cirkulárisan polarizált fény különböző fázissebességgel halad",
+      "A mágneses tér felhasítja az atomok energiaszintjeit, ami miatt a bal- és jobb-cirkulárisan polarizált fény különböző fázissebességgel halad",
       "A mágneses tér fizikailag elhajlítja az üveget",
       "A fény elektromosan vezetővé válik",
       "A fotonok ütköznek a mágneses ionokkal"
     ],
-    "correctAnswer": "A mágneses tér felhasítja az atomok energiaszintjeit (Zeeman-hatás), ami miatt a bal- és jobb-cirkulárisan polarizált fény különböző fázissebességgel halad",
+    "correctAnswer": "A mágneses tér felhasítja az atomok energiaszintjeit, ami miatt a bal- és jobb-cirkulárisan polarizált fény különböző fázissebességgel halad",
     "explanation": "Michael Faraday felfedezte a magneto-optikát: a longitudinális mágneses tér B körkörös kétszínűséget indukál. A forgatás szöge theta = V * B * L, ahol V a Verdet-állandó."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Miért éri el az egyszerű üvegből készült optikával rendelkező mikroszkóp a körülbelül 200 nanométeres alapvető, leküzdhetetlen felbontási határt (az Abbe-diffrakciós határt)?",
     "options": [
-      "Diffrakció: a fényhullámok egy véges apertúrán áthaladva szétterjednek, Airy-lemezeket képezve, amelyek összemosódnak, ha közelebb vannak mint λ / (2 * NA)",
+      "Diffrakció: a fényhullámok egy véges apertúrán áthaladva szétterjednek, Airy-lemezeket képezve, amelyek összemosódnak, ha közelebb vannak mint λ /",
       "Az üveglencsék elolvadnak a mikroszkóplámpák alatt",
       "A mikroszkóplemezek rezegnek a szobahanggal",
       "Az emberi retinákban nincs elegendő pálcika"
     ],
-    "correctAnswer": "Diffrakció: a fényhullámok egy véges apertúrán áthaladva szétterjednek, Airy-lemezeket képezve, amelyek összemosódnak, ha közelebb vannak mint λ / (2 * NA)",
+    "correctAnswer": "Diffrakció: a fényhullámok egy véges apertúrán áthaladva szétterjednek, Airy-lemezeket képezve, amelyek összemosódnak, ha közelebb vannak mint λ /",
     "explanation": "Ernst Abbe bebizonyította, hogy a hullám-diffrakció minimálisan feloldható távolságot ír elő: d = λ / (2 * n * sin α). A látható fény hullámhosszánál kisebb részletek nem oldhatók fel távoli térbeli optikával."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Miért tér el egy GPS-műholdban lévő atomóra körülbelül 38 mikroszekundummal naponta a földi órákhoz képest, ha nem korrigálják?",
     "options": [
-      "A speciális relativitás lassítja a műhold óráit 7 mikroszekundummal (sebesség miatt), míg az általános relativitás felgyorsítja őket 45 mikroszekundummal (gyengébb gravitáció miatt)",
+      "A speciális relativitás lassítja a műhold óráit 7 mikroszekundummal, míg az általános relativitás felgyorsítja őket 45 mikroszekundummal",
       "A napszél tologatja a műhold áramköreit",
       "A műholdak kimerülő elektromos akkumulátora",
       "A kozmikus sugarak összezavarják a céziumszámlálást"
     ],
-    "correctAnswer": "A speciális relativitás lassítja a műhold óráit 7 mikroszekundummal (sebesség miatt), míg az általános relativitás felgyorsítja őket 45 mikroszekundummal (gyengébb gravitáció miatt)",
+    "correctAnswer": "A speciális relativitás lassítja a műhold óráit 7 mikroszekundummal, míg az általános relativitás felgyorsítja őket 45 mikroszekundummal",
     "explanation": "A kinematikai idődilatáció lassítja a mozgó órát: -7 mikroszekundum/nap. A gravitációs kékeltolódás felgyorsítja a magaslati órát: +45 mikroszekundum/nap. A nettó eltérés +38 mikroszekundum/nap, ami 11 km napi navigációs hibát okoz, ha figyelmen kívül hagyjuk."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Hogyan képes az „önjavító beton” autonóm módon lezárni saját belső repedéseit, amikor az esővíz bejut az épület hasadékaiba?",
     "options": [
-      "A nyugvó baktériumspórák (Bacillus pseudofirmus) tápanyagot és oxigént fogyasztanak, hogy szilárd kalcium-karbonát (mészkő) kiváljon",
+      "A nyugvó baktériumspórák tápanyagot és oxigént fogyasztanak, hogy szilárd kalcium-karbonát kiváljon",
       "A beton mikroszkopikus hidraulikus ragasztót tartalmaz",
       "Az acélhuzal megolvad, hogy hegesztse a repedéseket",
       "Az esővíz kitágítja a beton cementet"
     ],
-    "correctAnswer": "A nyugvó baktériumspórák (Bacillus pseudofirmus) tápanyagot és oxigént fogyasztanak, hogy szilárd kalcium-karbonát (mészkő) kiváljon",
+    "correctAnswer": "A nyugvó baktériumspórák tápanyagot és oxigént fogyasztanak, hogy szilárd kalcium-karbonát kiváljon",
     "explanation": "Henk Jonkers lúgálló baktériumspórákat és kalcium-laktátot kevert a betonba. A beáramló víz ébreszti fel a baktériumokat, amelyek mészkőt (CaCO3) választanak ki, lezárva akár 0,8 mm széles repedéseket."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Miért használják a Brewster-szöget nagy teljesítményű gázlézereknél, hogy a csőablakokon keresztül 100 százalékos fényáteresztést érjenek el a visszaverődési veszteség nélkül?",
     "options": [
-      "A beesési síkkal párhuzamosan polarizált fény (p-polarizált) nulla visszaverődést mutat a Brewster-szögnél, így 100 százalékban átmegy a közegen",
+      "A beesési síkkal párhuzamosan polarizált fény nulla visszaverődést mutat a Brewster-szögnél, így 100 százalékban átmegy a közegen",
       "A lézerüveget láthatatlan gyémántbevonattal látják el",
       "A Brewster-szögnél a fény végtelen gyorsaságra gyorsul",
       "A tükrök elnyelik a megtört sugarakat"
     ],
-    "correctAnswer": "A beesési síkkal párhuzamosan polarizált fény (p-polarizált) nulla visszaverődést mutat a Brewster-szögnél, így 100 százalékban átmegy a közegen",
+    "correctAnswer": "A beesési síkkal párhuzamosan polarizált fény nulla visszaverődést mutat a Brewster-szögnél, így 100 százalékban átmegy a közegen",
     "explanation": "Theta_B = arctan(n2/n1) esetén a visszavert és megtört sugarak merőlegesek (90 fok). A felületen rezgő elektromos dipólusok nem sugároznak a rezgési tengelyük mentén, így a visszaverődés nulla"
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Miért bizonyította Alan Turing, hogy matematikailag lehetetlen írni egy általános számítógépes programot, amely bármely tetszőleges program futását meg tudja mondani, hogy az befejeződik-e vagy örökké fut (a megállási probléma)?",
     "options": [
-      "Önmagára hivatkozó ellentmondás: một fordított program önmagába táplálása elkerülhetetlen logikai paradoxont hoz létre (diagonalizáció)",
+      "Önmagára hivatkozó ellentmondás: một fordított program önmagába táplálása elkerülhetetlen logikai paradoxont hoz létre",
       "A számítógép memóriája túlmelegszik",
       "A fordítók nem tudják olvasni a while ciklusokat",
       "A Turing-gépek nem rendelkeznek elegendő órajel-sebességgel"
     ],
-    "correctAnswer": "Önmagára hivatkozó ellentmondás: một fordított program önmagába táplálása elkerülhetetlen logikai paradoxont hoz létre (diagonalizáció)",
+    "correctAnswer": "Önmagára hivatkozó ellentmondás: một fordított program önmagába táplálása elkerülhetetlen logikai paradoxont hoz létre",
     "explanation": "Turing Cantor-diagonalizációt használt: tegyük fel, hogy a H(P, i) program eldönti a megállást. Készítsünk egy D programot, amely leáll, ha H azt mondja, hogy folytatódik, és folytatódik, ha H azt mondja, hogy leáll. A D(D) futtatása közvetlen ellentmondást eredményez."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Az elméleti számítástechnika területén milyen alapvető kérdést vet fel a milliódolláros Millennium Díj probléma, a 'P versus NP'?",
     "options": [
-      "Az, hogy minden olyan számítási probléma, amelynek javasolt megoldása gyorsan ellenőrizhető (polinomiális idő alatt), vajon gyorsan megoldható-e szintén",
+      "Az, hogy minden olyan számítási probléma, amelynek javasolt megoldása gyorsan ellenőrizhető, vajon gyorsan megoldható-e szintén",
       "Az, hogy a számítógépek képesek-e olyan módon gondolkodni, mint az emberek",
       "Az, hogy a kvantumszámítógépek képesek-e törni az üveget",
       "Az, hogy az internet sebessége meghaladhatja-e a fényt"
     ],
-    "correctAnswer": "Az, hogy minden olyan számítási probléma, amelynek javasolt megoldása gyorsan ellenőrizhető (polinomiális idő alatt), vajon gyorsan megoldható-e szintén",
+    "correctAnswer": "Az, hogy minden olyan számítási probléma, amelynek javasolt megoldása gyorsan ellenőrizhető, vajon gyorsan megoldható-e szintén",
     "explanation": "A P az a problémakör, amely polinomiális idő alatt megoldható; az NP az a problémakör, amely polinomiális idő alatt ellenőrizhető. Ha P = NP, akkor a szénatárolóban tűt találni számítási szempontból ugyanolyan könnyű, mint felismerni a tűt, miután megtaláltuk."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Frank Jackson 'Mary szobája' gondolatkísérletében milyen filozófiai felismerés történik, amikor Mary—a fekete-fehér szobában minden fizikai tényt ismerő neurológus—kilép, és meglát egy piros rózsát?",
     "options": [
-      "Ő megszerez nem-fizikai tapasztalati tudást (kvalitásokat), ami azt mutatja, hogy a fizikalizmus nem tudja teljesen leírni a tudatos tapasztalatot",
+      "Ő megszerez nem-fizikai tapasztalati tudást, ami azt mutatja, hogy a fizikalizmus nem tudja teljesen leírni a tudatos tapasztalatot",
       "Felfedezi, hogy a rózsák viaszszal vannak készítve",
       "Az optikai idegei megvakulnak a napfénytől",
       "Rájön, hogy a piros egy akusztikus illúzió"
     ],
-    "correctAnswer": "Ő megszerez nem-fizikai tapasztalati tudást (kvalitásokat), ami azt mutatja, hogy a fizikalizmus nem tudja teljesen leírni a tudatos tapasztalatot",
+    "correctAnswer": "Ő megszerez nem-fizikai tapasztalati tudást, ami azt mutatja, hogy a fizikalizmus nem tudja teljesen leírni a tudatos tapasztalatot",
     "explanation": "A Tudás Érve azt állítja, hogy annak ellenére, hogy Mary ismeri az összes objektív fizikai tényt (hullámhosszakat, neuronális tüzeléseket), a piros látása új tapasztalati tudást ad neki arról, hogy 'ilyen' pirosat látni (kvalitások)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Miért rázta meg Bertrand Russell híres paradoxonja az 'az összes olyan halmaz, amely nem tartalmazza önmagát' halmazról a halmazelmélet alapjait?",
     "options": [
-      "Ha a halmaz önmagához tartozik, akkor megsérti a definícióját; ha nem tartozik önmagához, akkor önmagához kell tartoznia (R benne van R-ben <=> R nincs benne R-ben)",
+      "Ha a halmaz önmagához tartozik, akkor megsérti a definícióját; ha nem tartozik önmagához, akkor önmagához kell tartoznia",
       "A halmazok túl nehezek a matematikához",
       "Cantor ceruzái eltörtek a számítás közben",
       "A nulla nem megengedett matematikai szám"
     ],
-    "correctAnswer": "Ha a halmaz önmagához tartozik, akkor megsérti a definícióját; ha nem tartozik önmagához, akkor önmagához kell tartoznia (R benne van R-ben <=> R nincs benne R-ben)",
+    "correctAnswer": "Ha a halmaz önmagához tartozik, akkor megsérti a definícióját; ha nem tartozik önmagához, akkor önmagához kell tartoznia",
     "explanation": "A naiv halmazelmélet korlátlan belátást engedett {x : P(x)}. Russell paradoxona bebizonyította, hogy a naiv belátás végzetes ellentmondásokhoz vezet, ami az axiomatikus Zermelo-Fraenkel halmazelmélet szükségességét vonja maga után típus hierarchiákkal."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Hogyan oldotta meg Rolf Landauer a Maxwell-démon látszólagos termodinamikai paradoxonját (Landauer-elv)?",
     "options": [
-      "A számítógépes memória 1 bit fizikai információjának törlése vagy visszaállítása minimum k_B * T * ln(2) hőt bocsát ki a környezetbe",
+      "A számítógépes memória 1 bit fizikai információjának törlése vagy visszaállítása minimum k_B * T * ln hőt bocsát ki a környezetbe",
       "A démon éhen hal",
       "A csapóajtók megfagynak a levegő súrlódásától",
       "A molekulák mágneses jelszavakat visznek"
     ],
-    "correctAnswer": "A számítógépes memória 1 bit fizikai információjának törlése vagy visszaállítása minimum k_B * T * ln(2) hőt bocsát ki a környezetbe",
+    "correctAnswer": "A számítógépes memória 1 bit fizikai információjának törlése vagy visszaállítása minimum k_B * T * ln hőt bocsát ki a környezetbe",
     "explanation": "Az információ fizikai. Bár a démon képes a molekulákat munka nélkül szétválogatni, a belső memóriájának törlése arról, hogy mely molekulák haladtak át, növeli a környezeti entrópiát, teljes mértékben megőrizve a második törvényt."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Miért bizonyítja logikailag Fitch ismerhetőségi paradoxona, hogy ha minden igazság potenciálisan ismerhető lenne, akkor minden egyes igazságot már most is ismerni kellene?",
     "options": [
-      "Ha létezik egy ismeretlen igazság (p és nem-Kp), az logikai ellentmondáshoz vezet, amikor alkalmazzuk az ismerhetőségi operátort.",
+      "Ha létezik egy ismeretlen igazság, az logikai ellentmondáshoz vezet, amikor alkalmazzuk az ismerhetőségi operátort.",
       "Az emberi tudás kvantumszámítógépekben van tárolva.",
       "A könyvek tartalmazzák az összes univerzális tényt.",
       "Az agy nem tud hamis állításokat feldolgozni."
     ],
-    "correctAnswer": "Ha létezik egy ismeretlen igazság (p és nem-Kp), az logikai ellentmondáshoz vezet, amikor alkalmazzuk az ismerhetőségi operátort.",
+    "correctAnswer": "Ha létezik egy ismeretlen igazság, az logikai ellentmondáshoz vezet, amikor alkalmazzuk az ismerhetőségi operátort.",
     "explanation": "Frederic Fitch bebizonyította, hogy ha „minden p-re: p -> Poss(Kp)”, akkor az ismeretlen igazság „p és nem-Kp” behelyettesítése a lehetetlen következtetéshez vezet, hogy valaki egyszerre tudhatja p-t és azt, hogy nem tudja p-t."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Miért teszi lehetővé Curry paradoxonja, hogy valaki logikailag bármilyen önkényes abszurditást (például 'A Hold zöld sajtból van') bizonyítson önhivatkozás segítségével anélkül, hogy tagadást alkalmazna?",
     "options": [
-      "Egy önhivatkozó feltételes állítás ('Ha ez a mondat igaz, akkor X igaz') természetes levezetés által érvényesíti önmagát",
+      "Egy önhivatkozó feltételes állítás természetes levezetés által érvényesíti önmagát",
       "A sajtokról szóló mondatok megkerülik a nyelvtani szabályokat",
       "A Hold sárga fényt tükröz",
       "A hamisságok télen igazsággá válnak"
     ],
-    "correctAnswer": "Egy önhivatkozó feltételes állítás ('Ha ez a mondat igaz, akkor X igaz') természetes levezetés által érvényesíti önmagát",
+    "correctAnswer": "Egy önhivatkozó feltételes állítás természetes levezetés által érvényesíti önmagát",
     "explanation": "Haskell Curry megmutatta, hogy ha egy mondatot C = 'C -> B' definiálunk, B-t a feltételes bizonyítás és a modus ponens segítségével lehet levezetni anélkül, hogy valaha logikai tagadást (~) használnánk, felfedve a naiv logikában rejlő paradoxonokat."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Peter Ward és Donald Brownlee 'Ritka Föld hipotézis' szerint miért lehet a bonyolult többsejtű állati élet rendkívül ritka a Tejútrendszerben?",
     "options": [
-      "Bár az egyszerű mikrobiális élet lehet gyakori, az összetett élet finom asztrofizikai és geológiai véletlenek sorozatát igényli (lemezközi tektonika, nagy Hold, Jupiter pajzs)",
+      "Bár az egyszerű mikrobiális élet lehet gyakori, az összetett élet finom asztrofizikai és geológiai véletlenek sorozatát igényli",
       "A galaxisunk túl forró a DNS számára",
       "Idegen civilizációk benépesítették az összes bolygót",
       "A csillagok mérgező antianyagot bocsátanak ki"
     ],
-    "correctAnswer": "Bár az egyszerű mikrobiális élet lehet gyakori, az összetett élet finom asztrofizikai és geológiai véletlenek sorozatát igényli (lemezközi tektonika, nagy Hold, Jupiter pajzs)",
+    "correctAnswer": "Bár az egyszerű mikrobiális élet lehet gyakori, az összetett élet finom asztrofizikai és geológiai véletlenek sorozatát igényli",
     "explanation": "A hipotézis azt állítja, hogy az intelligens élethez egy keskeny Galaktikus Lakható Zóna, az axiális dőlést stabilizáló hold, a szénciklust biztosító kőzetlemezek mozgása, valamint egy Jupiterhez hasonló gázóriás szükséges a üstökösök becsapódásainak elhárításához."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "A Nikolaj Kardasev kozmikus civilizációk skáláján mi különbözteti meg a II. típusú civilizációt az I. típusútól?",
     "options": [
-      "A II. típusú civilizáció a saját csillaga teljes energiatermelését hasznosítja (10^26 Watt), míg az I. típusú csak a lakóbolygója energiáját használja.",
+      "A II. típusú civilizáció a saját csillaga teljes energiatermelését hasznosítja, míg az I. típusú csak a lakóbolygója energiáját használja.",
       "A II. típusú civilizációk föld alatti életet élnek.",
       "A II. típusú civilizációknak két napja van.",
       "A II. típusú civilizációk szenet használnak kőolaj helyett."
     ],
-    "correctAnswer": "A II. típusú civilizáció a saját csillaga teljes energiatermelését hasznosítja (10^26 Watt), míg az I. típusú csak a lakóbolygója energiáját használja.",
+    "correctAnswer": "A II. típusú civilizáció a saját csillaga teljes energiatermelését hasznosítja, míg az I. típusú csak a lakóbolygója energiáját használja.",
     "explanation": "Kardasev a civilizációkat energiafogyasztásuk alapján osztályozta: az I. típusú a bolygó összes energiáját használja (~10^16 W), a II. típusú a csillaga teljes fényességét hasznosítja (~10^26 W Dyson-szférák révén), a III. típusú pedig egy egész galaxist hasznosít (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Az időutazás fizikájában a Novikov Önellenességi Elve hogyan oldja meg a Nagyapa-paradoxont anélkül, hogy párhuzamos idősíkokat hozna létre?",
     "options": [
-      "Csak azok a konzisztens történetek történhetnek meg fizikailag zárt időszerű görbék mentén, amelyeknek nincs logikai ellentmondásuk (az ellentmondás valószínűsége szigorúan nulla)",
+      "Csak azok a konzisztens történetek történhetnek meg fizikailag zárt időszerű görbék mentén, amelyeknek nincs logikai ellentmondásuk",
       "Az időgépek kifogynak a króniton üzemanyagból",
       "A nagypapák golyóállóvá válnak a múltban",
       "Az időutazók elveszítik az emlékeiket"
     ],
-    "correctAnswer": "Csak azok a konzisztens történetek történhetnek meg fizikailag zárt időszerű görbék mentén, amelyeknek nincs logikai ellentmondásuk (az ellentmondás valószínűsége szigorúan nulla)",
+    "correctAnswer": "Csak azok a konzisztens történetek történhetnek meg fizikailag zárt időszerű görbék mentén, amelyeknek nincs logikai ellentmondásuk",
     "explanation": "Igor Novikov azt javasolta, hogy a lokális fizikai törvények globálisan is érvényesek a zárt időszerű görbéken. Bármely cselekedet az időutazó részéről már integrált, ellentmondásmentes része kell legyen a múlt történetének."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Miért képes egy nagy energiájú gamma-foton teljesen eltűnni és egy elektron-pozitron párt létrehozni egy atomi mag közelében (Párkeltés)?",
     "options": [
-      "Einstein tömeg-energia ekvivalenciája (E = mc^2) lehetővé teszi, hogy 1,022 MeV-nál nagyobb fotonenergia részecske nyugalmi tömegévé alakuljon egy Coulomb-térben.",
+      "Einstein tömeg-energia ekvivalenciája lehetővé teszi, hogy 1,022 MeV-nál nagyobb fotonenergia részecske nyugalmi tömegévé alakuljon egy Coulomb-térben.",
       "A fotonok mechanikusan félig szétválnak.",
       "Az atommagok részecskegyárként működnek.",
       "A gamma-sugarak csapdába esett elektronokat tartalmaznak."
     ],
-    "correctAnswer": "Einstein tömeg-energia ekvivalenciája (E = mc^2) lehetővé teszi, hogy 1,022 MeV-nál nagyobb fotonenergia részecske nyugalmi tömegévé alakuljon egy Coulomb-térben.",
+    "correctAnswer": "Einstein tömeg-energia ekvivalenciája lehetővé teszi, hogy 1,022 MeV-nál nagyobb fotonenergia részecske nyugalmi tömegévé alakuljon egy Coulomb-térben.",
     "explanation": "A Dirac-egyenlet előírja, hogy egy E >= 2 * m_e * c^2 (1,022 MeV) energiájú foton elektronná és pozitronná alakulhat. Egy szemlélő mag elnyeli az ütközésből származó impulzust, hogy teljesüljön a megmaradás törvénye."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Az elméleti asztrofizikában mi az a 'Kugelblitz'?",
     "options": [
-      "Olyan fekete lyuk, amely teljes mértékben a rendkívül koncentrált, fókuszált elektromágneses sugárzásból (fényből) keletkezik, nem pedig anyagból",
+      "Olyan fekete lyuk, amely teljes mértékben a rendkívül koncentrált, fókuszált elektromágneses sugárzásból keletkezik, nem pedig anyagból",
       "Egy folyékony héliumban megfagyott villámcsapás",
       "Egy plazmafegyver, amelyet hadihajók használnak",
       "Egy uránból álló kisbolygó"
     ],
-    "correctAnswer": "Olyan fekete lyuk, amely teljes mértékben a rendkívül koncentrált, fókuszált elektromágneses sugárzásból (fényből) keletkezik, nem pedig anyagból",
+    "correctAnswer": "Olyan fekete lyuk, amely teljes mértékben a rendkívül koncentrált, fókuszált elektromágneses sugárzásból keletkezik, nem pedig anyagból",
     "explanation": "Az általános relativitáselméletben az energia a feszültség-energia tenzor, T_munu segítségével görbíti az időteret. Ha elegendő sugárzást koncentrálunk egy apró térfogatba, a fény saját gravitációs Schwarzschild sugarán belül reked, így alakul ki a Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Miért generál egy rakéta meghajtó jelentősen több összes kinetikus energiát, amikor a periapszison (legközelebbi megközelítés és legnagyobb keringési sebesség) indítják, mint az apoapszison (az Oberth-hatás)?",
     "options": [
-      "A nyert kinetikus energia arányos a jármű pillanatnyi sebességével: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+      "A nyert kinetikus energia arányos a jármű pillanatnyi sebességével: Delta KE = m * v * Delta v + 0,5 * m *^2",
       "A periapszison nincs légellenállás",
       "A bolygó gravitációja rakétaüzemanyagként hat",
       "A rakétakürtők nagy sebességnél tágulnak"
     ],
-    "correctAnswer": "A nyert kinetikus energia arányos a jármű pillanatnyi sebességével: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+    "correctAnswer": "A nyert kinetikus energia arányos a jármű pillanatnyi sebességével: Delta KE = m * v * Delta v + 0,5 * m *^2",
     "explanation": "Hermann Oberth felfedezte, hogy mivel a kinetikus energia arányos a v^2-vel, a Delta v alkalmazása nagyobb sebességnél v a kémiai hajtóanyag potenciálját sokkal hatékonyabban alakítja át a jármű kinetikus energiájává."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Miért adnak a Deep Space ionhajtóművek csak olyan lágy tolóerőt, ami egy papírlap súlyának felel meg, mégis gyorsabban juttatják a szondákat távoli bolygókhoz, mint a kémiai rakéták?",
     "options": [
-      "Az ionhajtóművek rendkívüli fajlagos impulzust és kipufogó sebességet (30-50 km/s) érnek el, folyamatosan évekig működve.",
+      "Az ionhajtóművek rendkívüli fajlagos impulzust és kipufogó sebességet érnek el, folyamatosan évekig működve.",
       "A kémiai rakéták tiltottak a mélyűrben.",
       "Az ionhajtóművek napelemeket használnak a napfény visszaverésére.",
       "Az űrvakum eloszlatja a xenongázt."
     ],
-    "correctAnswer": "Az ionhajtóművek rendkívüli fajlagos impulzust és kipufogó sebességet (30-50 km/s) érnek el, folyamatosan évekig működve.",
+    "correctAnswer": "Az ionhajtóművek rendkívüli fajlagos impulzust és kipufogó sebességet érnek el, folyamatosan évekig működve.",
     "explanation": "Bár a tolóerő F = m_dot * v_e kicsi az alacsony tömegáram m_dot miatt, a kipufogósebesség v_e 10-szer nagyobb a kémiai égésnél. Ha 10 000 órán át folyamatosan működik, hatalmas összes Delta v halmozódik fel."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Hogyan tud egy Napvitorla üzemanyagot egyetlen csepp sem hordozva az űrhajót az csillagközi térben mozgatni?",
     "options": [
-      "A visszaverődő fotonok kétszeres momentumot (p = 2E/c) adnak át a visszaverő vitorlának az elektromágneses sugárzás nyomása révén",
+      "A visszaverődő fotonok kétszeres momentumot adnak át a visszaverő vitorlának az elektromágneses sugárzás nyomása révén",
       "A napszél fújja a vitorlát, mint az óceáni szél a vásznat",
       "A vitorla elektrosztatikus villámcsapásokat hoz létre",
       "A napsugárzás feltölti a napelemeket, hogy a ventilátorokat működtesse"
     ],
-    "correctAnswer": "A visszaverődő fotonok kétszeres momentumot (p = 2E/c) adnak át a visszaverő vitorlának az elektromágneses sugárzás nyomása révén",
+    "correctAnswer": "A visszaverődő fotonok kétszeres momentumot adnak át a visszaverő vitorlának az elektromágneses sugárzás nyomása révén",
     "explanation": "A fotonok momentumot hordoznak p = E/c. Egy tökéletesen visszaverő tükör visszapattintja a fotonokat, impartálva a momentumot Delta p = 2 * E / c. A folyamatos sugárzási nyomás (~9 mikronewton/m^2 a Föld közelében) folyamatosan gyorsítja az űrhajót."
   },
   {
@@ -12718,12 +12718,12 @@
     "difficulty": "tricky",
     "question": "Hogyan készítette az Event Horizon Telescope a történelmi első közvetlen képet az M87 galaxis szupermasszív fekete lyukáról 2019-ben?",
     "options": [
-      "Az egész földgolyót átfogóan szinkronizált rádiótányérok kombinálásával a Nagyon Hosszú Alapvonalú Interferometria (VLBI) segítségével, hogy egy Föld-méretű virtuális teleszkópot szintetizáljon",
+      "Az egész földgolyót átfogóan szinkronizált rádiótányérok kombinálásával a Nagyon Hosszú Alapvonalú Interferometria segítségével, hogy egy Föld-méretű virtuális teleszkópot szintetizáljon",
       "Robotizált szonda küldésével az M87 eseményhorizontjához",
       "Óriási űrlézer-reflektor használatával",
       "Űrhajósok sisakján át érkező röntgensugarak mérésével"
     ],
-    "correctAnswer": "Az egész földgolyót átfogóan szinkronizált rádiótányérok kombinálásával a Nagyon Hosszú Alapvonalú Interferometria (VLBI) segítségével, hogy egy Föld-méretű virtuális teleszkópot szintetizáljon",
+    "correctAnswer": "Az egész földgolyót átfogóan szinkronizált rádiótányérok kombinálásával a Nagyon Hosszú Alapvonalú Interferometria segítségével, hogy egy Föld-méretű virtuális teleszkópot szintetizáljon",
     "explanation": "Szögfelbontás theta ~ lambda / D. Az EHT az Atomi órák segítségével Hawaii, Chile, Európa és a Déli-sark rádió-obszervatóriumait szinkronizálva szintetizált egy D apertúrát, amely megegyezik a Föld átmérőjével, 20 mikroívmásodperc felbontást biztosítva."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Hogyan teszi lehetővé a forradalmi optogenetika az idegtudósok számára, hogy meghatározott emlékeket és viselkedéseket ki- és bekapcsoljanak kék lézerfény impulzusok segítségével?",
     "options": [
-      "Fényérzékeny mikrobiális opszin ioncsatornákat (Channelrhodopsin-2) genetikailag beillesztenek meghatározott neuronokba, ami azt eredményezi, hogy ezek tüzelnek kék fény hatására.",
+      "Fényérzékeny mikrobiális opszin ioncsatornákat genetikailag beillesztenek meghatározott neuronokba, ami azt eredményezi, hogy ezek tüzelnek kék fény hatására.",
       "A fény hővel égeti el a rossz emlékeket.",
       "A kék lézerek felmelegítik a neuronokat, hogy neurotranszmittereket váltsanak ki.",
       "A fotonok a vérsejteket helyettesítik az agyi erekben."
     ],
-    "correctAnswer": "Fényérzékeny mikrobiális opszin ioncsatornákat (Channelrhodopsin-2) genetikailag beillesztenek meghatározott neuronokba, ami azt eredményezi, hogy ezek tüzelnek kék fény hatására.",
+    "correctAnswer": "Fényérzékeny mikrobiális opszin ioncsatornákat genetikailag beillesztenek meghatározott neuronokba, ami azt eredményezi, hogy ezek tüzelnek kék fény hatására.",
     "explanation": "Ed Boyden és Karl Deisseroth a ChR2 géneket vírusvektorok révén vezették be. A kék fény (470 nm) szabályozza az opszin ioncsatornát, gyors Na+ beáramlást indítva, ami milliszekundumokon belül depolarizálja a célt neuront."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Hogyan képesek a mikroszkopikus vízibocsok (Tardigradák) túlélni az teljes kiszáradást, a világűr vákuumát és az embernél ezerszer nagyobb sugárzást (kriptobiózis)?",
     "options": [
-      "Cserélik a testükben lévő vizet speciális, intrinsikusan rendezetlen védőüveg fehérjékre (TDP-k), vitrifikált, felfüggesztett animációs állapotba lépve.",
+      "Cserélik a testükben lévő vizet speciális, intrinsikusan rendezetlen védőüveg fehérjékre, vitrifikált, felfüggesztett animációs állapotba lépve.",
       "Nehéz titán páncél pikkelyeket növesztenek.",
       "Megkétszereződve spórákra osztódnak.",
       "Kozmikus sugárzást használnak táplálékként."
     ],
-    "correctAnswer": "Cserélik a testükben lévő vizet speciális, intrinsikusan rendezetlen védőüveg fehérjékre (TDP-k), vitrifikált, felfüggesztett animációs állapotba lépve.",
+    "correctAnswer": "Cserélik a testükben lévő vizet speciális, intrinsikusan rendezetlen védőüveg fehérjékre, vitrifikált, felfüggesztett animációs állapotba lépve.",
     "explanation": "A tardigradák kifejezik a tardigrada-specifikus rendezetlen fehérjéket (TDP-ket) és a trehalózt. A kiszáradás üvegesíti a sejt belső részét biológiai üveggé, immobilizálja a makromolekulákat és végtelenségig leállítja az anyagcserét (tun állapot)."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Miért virágoznak a 2 500 méteres mélységben a mélytengeri hidrotermális kürtők körül élő hatalmas csőférgek teljes sötétségben, napfény nélkül?",
     "options": [
-      "A szimbiotikus kemotróf baktériumok a vulkáni kürtőkből származó mérgező kén-hidrogént oxidálják, hogy szerves tápanyagokat szintetizáljanak (kémoszintézis)",
+      "A szimbiotikus kemotróf baktériumok a vulkáni kürtőkből származó mérgező kén-hidrogént oxidálják, hogy szerves tápanyagokat szintetizáljanak",
       "A csőférgek kizárólag a lezuhanó elpusztult bálnákkal táplálkoznak",
       "A vulkáni kürtők ultraibolya fényt bocsátanak ki a fotoszintézishez",
       "A férgek a kopoltyújukon keresztül hőmágmás energiát szívnak fel"
     ],
-    "correctAnswer": "A szimbiotikus kemotróf baktériumok a vulkáni kürtőkből származó mérgező kén-hidrogént oxidálják, hogy szerves tápanyagokat szintetizáljanak (kémoszintézis)",
+    "correctAnswer": "A szimbiotikus kemotróf baktériumok a vulkáni kürtőkből származó mérgező kén-hidrogént oxidálják, hogy szerves tápanyagokat szintetizáljanak",
     "explanation": "A Riftia pachyptila-nak nincs emésztőrendszere. Egy trófoszómának nevezett szervükben milliárdnyi endoszimbionta baktérium él, amelyek kénsav-oxidációval rögzítik az szervetlen szén-dioxidot: H2S + 2O2 -> SO4^2- + 2H+ + energia, fenntartva a napenergiától független ökoszisztémákat."
   },
   {

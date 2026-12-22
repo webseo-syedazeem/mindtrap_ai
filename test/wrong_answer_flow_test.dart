@@ -75,18 +75,21 @@ void main() {
     await settle(tester, 1600);
     expect(find.text('OPEN'), findsOneWidget);
 
-    // Survives an app restart and reopens on the same question.
+    // Survives an app restart and reopens directly on the locked WrongAnswerScreen
+    // (cannot retry for free by going Back to Home!).
     GameStorage.levelResumePoints = {};
+    GameStorage.levelPendingWrongAnswers = {};
     await tester.runAsync(GameStorage.load);
     GameStorage.coinBalance = kRevealAnswerCoinCost;
     await openLevel(tester);
-    expect(find.text(questions[1].question), findsOneWidget);
+    expect(find.byType(WrongAnswerScreen), findsOneWidget);
+    expect(find.text(tr('try_again')), findsNothing);
 
-    // Paid: the answer is shown and the same question can be played again.
-    await answer(tester, wrong(questions[1]));
+    // Paid: the lock clears, the answer is shown, and the same question can be played again.
     await tester.tap(find.byType(LockedAnswerChoiceCard));
     await settle(tester);
     expect(GameStorage.coinBalance, 0);
+    expect(GameStorage.pendingWrongAnswerFor(0, 0), isNull);
     expect(
       find.descendant(
         of: find.byType(WrongAnswerScreen),
@@ -99,11 +102,35 @@ void main() {
     await settle(tester, 1600);
     expect(find.text(questions[1].question), findsOneWidget);
 
-    // Finishing the level clears the resume point and keeps full stars.
+    // Finishing the level clears the resume point & wrong lock and keeps full stars.
     await answer(tester, questions[1].correctAnswer);
     await answer(tester, questions[2].correctAnswer);
     expect(GameStorage.resumeQuestionFor(0, 0), 0);
+    expect(GameStorage.pendingWrongAnswerFor(0, 0), isNull);
     expect(GameStorage.starsForStageLevel(0, 0), 3);
+
+    // Re-opening a cleared level enters read-only Review Mode with ZERO extra coins or score.
+    final coinsAfterWin = GameStorage.coinBalance;
+    final scoreAfterWin = GameStorage.runningScore;
+    final correctAfterWin = GameStorage.totalCorrectAnswers;
+    await openLevel(tester);
+    expect(find.text(tr('review_mode_badge')), findsOneWidget);
+    expect(find.text(questions[0].question), findsOneWidget);
+    await tester.ensureVisible(find.text(tr('review_next')));
+    await tester.tap(find.text(tr('review_next')));
+    await settle(tester, 800);
+    expect(find.text(questions[1].question), findsOneWidget);
+    await tester.ensureVisible(find.text(tr('review_next')));
+    await tester.tap(find.text(tr('review_next')));
+    await settle(tester, 800);
+    expect(find.text(questions[2].question), findsOneWidget);
+    await tester.ensureVisible(find.text(tr('review_done')));
+    await tester.tap(find.text(tr('review_done')));
+    await settle(tester, 800);
+    expect(GameStorage.coinBalance, coinsAfterWin);
+    expect(GameStorage.runningScore, scoreAfterWin);
+    expect(GameStorage.totalCorrectAnswers, correctAfterWin);
+
     await tester.pumpWidget(const SizedBox());
     await settle(tester, 6000);
   });

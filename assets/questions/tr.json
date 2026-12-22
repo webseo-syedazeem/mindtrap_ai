@@ -797,12 +797,12 @@
     "difficulty": "easy",
     "question": "Hangi Avustralya orman kuşu mükemmel şekilde testere seslerini, araba alarmlarını ve fotoğraf makinesi deklanşörlerini taklit etmesiyle ünlüdür?",
     "options": [
-      "Bir lyrebird (tüy kuşu)",
+      "Bir lyrebird",
       "Bir papağan",
       "Bir kakaotolu",
       "Bir karga"
     ],
-    "correctAnswer": "Bir lyrebird (tüy kuşu)",
+    "correctAnswer": "Bir lyrebird",
     "explanation": "Muhteşem lyrebird doğadaki en akustik olarak karmaşık kuş syrinxine sahiptir."
   },
   {
@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Dinlenen kırmızı kanguru, arka bacaklarının üzerinde geriye düşmeden nasıl dik durur?",
     "options": [
-      "Kaslı, ağır kuyruğunu sabit üçüncü destek bacağı olarak kullanarak (üç ayaklı duruş)",
+      "Kaslı, ağır kuyruğunu sabit üçüncü destek bacağı olarak kullanarak",
       "Diz eklemlerini pimlerle kilitleyerek",
       "Pençelerini toprağa kazıyarak",
       "Okaliptüs çalılıklarına yaslanarak"
     ],
-    "correctAnswer": "Kaslı, ağır kuyruğunu sabit üçüncü destek bacağı olarak kullanarak (üç ayaklı duruş)",
+    "correctAnswer": "Kaslı, ağır kuyruğunu sabit üçüncü destek bacağı olarak kullanarak",
     "explanation": "Kalın kaslı kuyruk, önemli bir yerçekimi vücut ağırlığını taşır, üç noktalı bir üç ayaklı destek tabanı oluşturur."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Tek hörgüçlü bir devenin kırmızı kan hücreleri, şiddetli susuzluğa dayanmak için hangi benzersiz anatomik şekle sahiptir?",
     "options": [
-      "Kalın, yoğun susuz kan içinde kolayca akan oval (eliptik) şekil",
+      "Kalın, yoğun susuz kan içinde kolayca akan oval şekil",
       "Kare şekil",
       "Yıldız şekil",
       "Boş halka şekli"
     ],
-    "correctAnswer": "Kalın, yoğun susuz kan içinde kolayca akan oval (eliptik) şekil",
+    "correctAnswer": "Kalın, yoğun susuz kan içinde kolayca akan oval şekil",
     "explanation": "Eliptik eritrositler mikro damar kan akışıyla hizalanır ve deve 30 galon su içtiğinde osmotik şişmeye karşı dayanır."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Vahşi bir Afrika devekuşu, savan çayırlarında en fazla hangi karasal sürekli sprint hızına ulaşabilir?",
     "options": [
-      "Saate kadar 43 mil (70 km/s)",
+      "Saate kadar 43 mil",
       "Saate yaklaşık 15 mil",
       "Saate 90 milin üzerinde",
       "Yaklaşık saatte 25 mil"
     ],
-    "correctAnswer": "Saate kadar 43 mil (70 km/s)",
+    "correctAnswer": "Saate kadar 43 mil",
     "explanation": "Elastik tendon sıçraması ve 15 fitlik uzun adım uzunlukları, devekuşunu Dünya'daki en hızlı iki ayaklı hayvan yapar."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Elinizde 7 dakikalık ve 4 dakikalık kum saatleriniz var. Bir lezzeti tam olarak 9 dakika boyunca nasıl pişirirsiniz?",
     "options": [
-      "İkisini de başlatın; 4 dakikalık olan bitince ters çevirin; 7 dakikalık bitince (4 dakikalıkta 1 dakika kalmış olacak) 7 dakikalığı ters çevirin; 4 dakikalık bitince (8. dakikada) 7 dakikalığı ters çevirin ve 9 dakikaya ulaşın.",
+      "İkisini de başlatın; 4 dakikalık olan bitince ters çevirin; 7 dakikalık bitince 7 dakikalığı ters çevirin; 4 dakikalık bitince 7 dakikalığı ters çevirin ve 9 dakikaya ulaşın.",
       "7 dakikalığı iki kez çalıştırın.",
       "7 dakikalığın ortasını tahmin edin.",
       "4 dakikalığı iki kez çalıştırın."
     ],
-    "correctAnswer": "İkisini de başlatın; 4 dakikalık olan bitince ters çevirin; 7 dakikalık bitince (4 dakikalıkta 1 dakika kalmış olacak) 7 dakikalığı ters çevirin; 4 dakikalık bitince (8. dakikada) 7 dakikalığı ters çevirin ve 9 dakikaya ulaşın.",
+    "correctAnswer": "İkisini de başlatın; 4 dakikalık olan bitince ters çevirin; 7 dakikalık bitince 7 dakikalığı ters çevirin; 4 dakikalık bitince 7 dakikalığı ters çevirin ve 9 dakikaya ulaşın.",
     "explanation": "Kum akış aralıklarını farklılaştırmak, tek dakikalık artışlarla 9 dakikaya ulaşmayı sağlar."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Dört gezgin, yanabilen 1 meşale ile gece dar bir ip köprüsünden geçmek zorundadır ve meşalenin yanma süresi 17 dakikadır. Hızları 1, 2, 5 ve 10 dakikadır. En fazla 2 kişi birlikte geçebilir. Dört kişi tümüyle 17 dakikada nasıl geçer?",
     "options": [
-      "1 ve 2 geçer (2 dk), 1 geri döner (3 dk), 5 ve 10 geçer (13 dk), 2 geri döner (15 dk), 1 ve 2 geçer (17 dk)",
+      "1 ve 2 geçer, 1 geri döner, 5 ve 10 geçer, 2 geri döner, 1 ve 2 geçer",
       "1, herkesi teker teker geçirmeye rehberlik eder",
       "En hızlı kişi diğerlerini taşıyarak karşıya koşar",
       "Meşale olmadan geçerler"
     ],
-    "correctAnswer": "1 ve 2 geçer (2 dk), 1 geri döner (3 dk), 5 ve 10 geçer (13 dk), 2 geri döner (15 dk), 1 ve 2 geçer (17 dk)",
+    "correctAnswer": "1 ve 2 geçer, 1 geri döner, 5 ve 10 geçer, 2 geri döner, 1 ve 2 geçer",
     "explanation": "İki en yavaş gezgini (5 ve 10) birlikte eşleştirmek, meşaleyi geri getirmek için hızlı seyahatleri boşa harcamayı önler."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "100 kapalı dolabın bulunduğu bir okul koridorunda 100 öğrenci geçiyor. Öğrenci 1 hepsini açıyor. Öğrenci 2 her ikinciyi kapatıyor. Öğrenci 3 her üçüncüyü değiştiriyor, 100. öğrenciye kadar. Hangi dolaplar açık kalır?",
     "options": [
-      "Sadece tam kare numaralı dolaplar (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Sadece tam kare numaralı dolaplar",
       "Tüm asal sayılı dolaplar",
       "Tüm çift numaralı dolaplar",
       "Tüm tek numaralı dolaplar"
     ],
-    "correctAnswer": "Sadece tam kare numaralı dolaplar (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Sadece tam kare numaralı dolaplar",
     "explanation": "Sadece tam karelerin tek sayıda böleni vardır; diğer tüm sayılar, kapalı olmalarına neden olan çiftler halinde bölenlere sahiptir."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Bir televizyon sahnesinde, 3 kapıdan 1. kapıyı seçiyorsunuz. Sunucu 3. kapıyı açıyor ve bir keçi ortaya çıkıyor, ardından 2. kapıya geçmeyi teklif ediyor. Hangi seçenek spor arabayı kazanma olasılığınızı matematiksel olarak en yüksek yapar?",
     "options": [
-      "2. kapıya geçmek (kazanma şansı 2/3)",
-      "1. kapıda kalmak (kazanma şansı 1/3)",
+      "2. kapıya geçmek",
+      "1. kapıda kalmak",
       "Durumu 50/50, fark yok",
       "Madeni para atmak"
     ],
-    "correctAnswer": "2. kapıya geçmek (kazanma şansı 2/3)",
+    "correctAnswer": "2. kapıya geçmek",
     "explanation": "İlk seçiminizin şansı 1/3 idi; açılmamış kalan kapı, diğer iki kapının tüm 2/3 olasılığını devralır."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Bir tanık, mutfakta bulaşıkları yıkarken bir duvar aynasına baktığını ve şüphelinin bitişik yemek nişinde kurbanı bıçakladığını izlediğini iddia ediyor. Soruşturan bunu çürütüyor. Nasıl?",
     "options": [
-      "- Yansıma yasası (giriş açısı, yansıma açısına eşittir) nişin görüş hattı dışında olduğunu kanıtlar",
+      "- Yansıma yasası nişin görüş hattı dışında olduğunu kanıtlar",
       "- Ayna kirliydi",
       "- Aynalar suçu yansıtamaz",
       "- Mutfak karanlıktı"
     ],
-    "correctAnswer": "- Yansıma yasası (giriş açısı, yansıma açısına eşittir) nişin görüş hattı dışında olduğunu kanıtlar",
+    "correctAnswer": "- Yansıma yasası nişin görüş hattı dışında olduğunu kanıtlar",
     "explanation": "- Geometrik optik, gelen ve yansıyan açılar gözlemcinin gözü ile hedef alanın yansıtılması için hizalanmak zorunda olduğunu belirler."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Adli bir ölüm sebebi araştırıcısı, yoğun dairesel barut lekeleri ve dermise işlenmiş yanmamış barut taneleri ile çevrili bir ateşli silah giriş yarasını inceliyor. Bu, ateş mesafesi hakkında neyi gösterir?",
     "options": [
-      "Silah yakın mesafeden ateşlenmişti (genellikle hedefin bir ila üç feet uzaklığında)",
+      "Silah yakın mesafeden ateşlenmişti",
       "Atış uzak bir keskin nişancı tüfeğinden gelmiş",
       "Silah vakumda ateşlenmiş",
       "Mermide barut yok"
     ],
-    "correctAnswer": "Silah yakın mesafeden ateşlenmişti (genellikle hedefin bir ila üç feet uzaklığında)",
+    "correctAnswer": "Silah yakın mesafeden ateşlenmişti",
     "explanation": "Yanan barut parçacıkları ve buharlaşmış kurşun, çevre havasında dağılmadan önce sadece birkaç feet yol alır."
   },
   {
@@ -3878,12 +3878,12 @@
     "difficulty": "normal",
     "question": "Bir şüpheli, başkentte saat 20:30'da işlenen bir suçu işleyemeyeceğini iddia ederek, saat 20:00'de 200 mil uzaklıktaki bir gişede nakit ödediğini gösteren bir makbuz üretir. Kamera bunu nasıl çürütür?",
     "options": [
-      "Otomatik plaka tanıma (ALPR) kamerası farklı bir aracı yakaladı; o sadece düşürülmüş bir bileti aldı",
+      "Otomatik plaka tanıma kamerası farklı bir aracı yakaladı; o sadece düşürülmüş bir bileti aldı",
       "Gişelerde saat yok",
       "Gişeler güneş saatine göre çalışır",
       "Aracı elektrikliydi"
     ],
-    "correctAnswer": "Otomatik plaka tanıma (ALPR) kamerası farklı bir aracı yakaladı; o sadece düşürülmüş bir bileti aldı",
+    "correctAnswer": "Otomatik plaka tanıma kamerası farklı bir aracı yakaladı; o sadece düşürülmüş bir bileti aldı",
     "explanation": "ALPR otoyol üstü kameraları, fiziki zaman damgalarını yüksek çözünürlüklü plaka görüntüleri ve sürücü profil fotoğrafları ile eşleştirir."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Neden berrak bir üçgen cam prizma, beyaz güneş ışığı demetini gökkuşağı renkleri spektrumuna ayırır?",
     "options": [
-      "Farklı ışık dalga boyları, kromatik dispersiyon nedeniyle farklı açılarda kırılır (mavi kırmızıdan daha fazla kırılır)",
+      "Farklı ışık dalga boyları, kromatik dispersiyon nedeniyle farklı açılarda kırılır",
       "Prizma gökkuşağı boyası içeriyor",
       "Beyaz ışık camı ısıtır",
       "Prizmalar ışığı daireler halinde yansıtır"
     ],
-    "correctAnswer": "Farklı ışık dalga boyları, kromatik dispersiyon nedeniyle farklı açılarda kırılır (mavi kırmızıdan daha fazla kırılır)",
+    "correctAnswer": "Farklı ışık dalga boyları, kromatik dispersiyon nedeniyle farklı açılarda kırılır",
     "explanation": "Camın kırılma indisi dalga boyuyla ters orantılıdır; kısa mavi dalgalar kırmızı dalgalardan daha yavaş hareket eder ve daha keskin kırılır."
   },
   {
@@ -4216,12 +4216,12 @@
     "difficulty": "normal",
     "question": "Av tüfeklerinin çelik namlu iç deliğine niçin spiral helisel oluklar, yani dişleme, işlenir?",
     "options": [
-      "Mermiye eksenel jiroskopik dönüş kazandırarak, tumbling (dönme) hareketine karşı aerodinamik yörüngesini stabilize eder.",
+      "Mermiye eksenel jiroskopik dönüş kazandırarak, tumbling hareketine karşı aerodinamik yörüngesini stabilize eder.",
       "Ateşleme sırasında namluyu temizlemek için",
       "Merminin daha yavaş gitmesini sağlamak için",
       "Silah namlusunu soğutmak için"
     ],
-    "correctAnswer": "Mermiye eksenel jiroskopik dönüş kazandırarak, tumbling (dönme) hareketine karşı aerodinamik yörüngesini stabilize eder.",
+    "correctAnswer": "Mermiye eksenel jiroskopik dönüş kazandırarak, tumbling hareketine karşı aerodinamik yörüngesini stabilize eder.",
     "explanation": "Açısal momentumun korunması, dönen merminin aerodinamik sürüklenme merkezini yörünge yoluyla hizalı tutar."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Ticari deniz seyir gemileri neden geleneksel manyetik pusulalar yerine dönen jiroskop pusulalara güvenir?",
     "options": [
-      "Motorlu dönen bir jiroskop, gövde manyetik alanlarından etkilenmeden Dünya'nın coğrafi dönme ekseniyle (gerçek kuzey) hizalanır",
+      "Motorlu dönen bir jiroskop, gövde manyetik alanlarından etkilenmeden Dünya'nın coğrafi dönme ekseniyle hizalanır",
       "Jiroskop pusulalar enerji olmadan çalışır",
       "Manyetik pusulalar tuzlu suda donar",
       "Jiroskop pusulalar suda yüzer"
     ],
-    "correctAnswer": "Motorlu dönen bir jiroskop, gövde manyetik alanlarından etkilenmeden Dünya'nın coğrafi dönme ekseniyle (gerçek kuzey) hizalanır",
+    "correctAnswer": "Motorlu dönen bir jiroskop, gövde manyetik alanlarından etkilenmeden Dünya'nın coğrafi dönme ekseniyle hizalanır",
     "explanation": "Dünya'nın günlük eksenel dönüşünden kaynaklanan presesyon, bir sarkaçlı jiroskopun dönme eksenini gerçek coğrafi meridyen çizgileri boyunca stabilize eder."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "1856'da Büyük Trigonometrik Ölçüm tarafından resmen ölçülüp incelenmeden önce, dünyadaki en yüksek dağ hangisiydi?",
     "options": [
-      "Everest Dağı (insan keşfinden önce bile fiziksel olarak en yüksek dağdı)",
+      "Everest Dağı",
       "Kilimanjaro Dağı",
       "K2",
       "Mont Blanc"
     ],
-    "correctAnswer": "Everest Dağı (insan keşfinden önce bile fiziksel olarak en yüksek dağdı)",
+    "correctAnswer": "Everest Dağı",
     "explanation": "Jeolojik fiziksel yükseklik, insan haritacılık tanıması veya ölçümünden bağımsız olarak vardır."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Dünya çapında seyahat eden bir şüpheli, yerel saatle sabah 3:00'te Londra'daki dairesinde uyuyor olduğunu iddia ediyor. Mekanik kol saatinde hangi bulgu, Tokyo'dan yeni geldiğini ortaya koyuyor?",
     "options": [
-      "Kol saati tam olarak dokuz saat ilerideydi ve Tokyo yerel güneş saatine (12:00) uyuyordu",
+      "Kol saati tam olarak dokuz saat ilerideydi ve Tokyo yerel güneş saatine uyuyordu",
       "Saati bozuktu",
       "Saat İsviçre yapımıydı",
       "Kayışı ıslaktı"
     ],
-    "correctAnswer": "Kol saati tam olarak dokuz saat ilerideydi ve Tokyo yerel güneş saatine (12:00) uyuyordu",
+    "correctAnswer": "Kol saati tam olarak dokuz saat ilerideydi ve Tokyo yerel güneş saatine uyuyordu",
     "explanation": "Seyahat edenler genellikle analog saatlerinde kalkış saat dilimlerini korurlar, bu da son kıtalararası uçuşlarını ele verir."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "100 kapalı dolabın bulunduğu bir okul salonunda, 100 öğrenci geçiyor. Öğrenci 1 hepsini açar. Öğrenci 2 her ikinciyi kapatır. Öğrenci 3 her üçüncüyü değiştirir, 100. öğrenciye kadar devam eder. Hangi dolaplar açık kalır?",
     "options": [
-      "Sadece kare sayı numaralı dolaplar (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Sadece kare sayı numaralı dolaplar",
       "Tüm asal sayı numaralı dolaplar",
       "Tüm çift sayı numaralı dolaplar",
       "Tüm tek sayı numaralı dolaplar"
     ],
-    "correctAnswer": "Sadece kare sayı numaralı dolaplar (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Sadece kare sayı numaralı dolaplar",
     "explanation": "Sadece kare sayıların tek sayıda çarpanı vardır; diğer tüm sayılar çift çarpanlara sahiptir ve bu nedenle kapalı kalır."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "Bir yarışma programında, 3 kapıdan Kapı 1'i seçiyorsunuz. Sunucu Kapı 3'ü açıyor, bir keçi ortaya çıkıyor ve size Kapı 2'yi teklif ediyor. Arabayı kazanma olasılığınızı en yüksek yapan strateji hangisidir?",
     "options": [
-      "Kapıyı Kapı 2'yle değiştirmek (kazanma olasılığı 2/3)",
-      "Kapı 1'de kalmak (2/3 olasılık)",
+      "Kapıyı Kapı 2'yle değiştirmek",
+      "Kapı 1'de kalmak",
       "Bu tamamen %50/%50, fark yok",
       "Yazı tura atmak"
     ],
-    "correctAnswer": "Kapıyı Kapı 2'yle değiştirmek (kazanma olasılığı 2/3)",
+    "correctAnswer": "Kapıyı Kapı 2'yle değiştirmek",
     "explanation": "İlk seçiminizin olasılığı 1/3 idi; açılmamış diğer kapı, diğer iki kapının tüm 2/3 olasılığını devralır."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Bir beyzbol sopası ve bir top toplamda 1,10 $ tutmaktadır. Sopa, topun fiyatından 1,00 $ daha pahalıdır. Top kaç para eder?",
     "options": [
-      "0,05 $ (5 sent)",
-      "0,10 $ (10 sent)",
-      "0,01 $ (1 sent)",
-      "0,50 $ (50 sent)"
+      "0,05 $",
+      "0,10 $",
+      "0,01 $",
+      "0,50 $"
     ],
-    "correctAnswer": "0,05 $ (5 sent)",
+    "correctAnswer": "0,05 $",
     "explanation": "Sopa + Top = 1,10; Sopa = Top + 1,00; bu nedenle 2*Top + 1,00 = 1,10, yani Top = 0,05 $ ve Sopa = 1,05 $."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Bir doktor size üç ilaç tableti verir ve her 30 dakikada bir tablet almanızı söyler. Tabletler kaç dakika sürecektir?",
     "options": [
-      "60 dakika (1 saat)",
+      "60 dakika",
       "90 dakika",
       "30 dakika",
       "120 dakika"
     ],
-    "correctAnswer": "60 dakika (1 saat)",
+    "correctAnswer": "60 dakika",
     "explanation": "1. tableti 0. dakikada, 2. tableti 30. dakikada ve 3. tableti 60. dakikada yutarsınız; toplam geçen süre 60 dakikadır."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "İki kardeş, birbirinin daha büyük dilimi aldığını düşünmeyecek şekilde, püsküllü bir doğum günü pastasını adil bir şekilde nasıl bölebilir?",
     "options": [
-      "Bir kardeş pastayı iki parçaya böler ve diğer kardeş önce kendi parçasını seçer ('Ben keserim, sen seçersin')",
+      "Bir kardeş pastayı iki parçaya böler ve diğer kardeş önce kendi parçasını seçer",
       "Her parçayı posta terazisinde tartın",
       "Bir ebeveynin gözleri kapalı şekilde kesmesini sağlayın",
       "Tüm pastayı birlikte yiyin"
     ],
-    "correctAnswer": "Bir kardeş pastayı iki parçaya böler ve diğer kardeş önce kendi parçasını seçer ('Ben keserim, sen seçersin')",
+    "correctAnswer": "Bir kardeş pastayı iki parçaya böler ve diğer kardeş önce kendi parçasını seçer",
     "explanation": "Kesici, her iki yarıyı mümkün olduğunca aynı yapmaya motive olurken, seçici ise tercih ettiği dilimi garanti eder."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "6 odacıklı bir revolver ile 2 bitişik merminin yüklü olduğu Rus ruleti oyununda, oyuncu 1 boş bir odaya tetiği çeker. Oyuncu 2 silindiri çevirmeli mi yoksa doğrudan tetiği çekmeli mi?",
     "options": [
-      "Silindiri çevirmeden doğrudan tetiği çek (ateşlenme şansı 1/4, çevrilirse 2/6 = 1/3)",
+      "Silindiri çevirmeden doğrudan tetiği çek",
       "Odaçıkları karıştırmak için silindiri çevir",
       "Matematiksel olarak bir fark yok",
       "Mermileri çıkar"
     ],
-    "correctAnswer": "Silindiri çevirmeden doğrudan tetiği çek (ateşlenme şansı 1/4, çevrilirse 2/6 = 1/3)",
+    "correctAnswer": "Silindiri çevirmeden doğrudan tetiği çek",
     "explanation": "Sırayla dört boş oda kaldı; boştan sonraki 4 odadan sadece 1’i mermiye gider (yüzde 25 vs 33)."
   },
   {
@@ -5555,12 +5555,12 @@
     "difficulty": "normal",
     "question": "Otomobil yan aynaları neden uyarı gösterir: 'Aynadaki nesneler göründüğünden daha yakındır'?",
     "options": [
-      "Küresel (konkav) kavisli cam, sanal görüntü boyutunu küçültürken görüş alanını genişletir",
+      "Küresel kavisli cam, sanal görüntü boyutunu küçültürken görüş alanını genişletir",
       "Konkav aynalar sol ve sağ yönünü ters çevirir",
       "Düz cam perspektifi bozar",
       "Cam UV koruması için renklendirilmiştir"
     ],
-    "correctAnswer": "Küresel (konkav) kavisli cam, sanal görüntü boyutunu küçültürken görüş alanını genişletir",
+    "correctAnswer": "Küresel kavisli cam, sanal görüntü boyutunu küçültürken görüş alanını genişletir",
     "explanation": "Küresel aynalar yansıyan ışınları dağıtır, daha geniş bir arka panoroma gösterir, ancak uzak araçları daha küçük ve daha uzakta gösterir."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Saf zeytinyağı, standart bir ev buzdolabında saklandığında neden bulanıklaşır ve yarı katı hale gelir?",
     "options": [
-      "Daha yüksek erime noktalarına sahip tekli doymamış yağ asitleri buzdolabı sıcaklıklarında (yaklaşık 4°C) kristalleşir",
+      "Daha yüksek erime noktalarına sahip tekli doymamış yağ asitleri buzdolabı sıcaklıklarında kristalleşir",
       "Yağdaki su donarak buz oluşturur",
       "Soğuk hava trigliseridleri oksitler",
       "Proteinler bakteriyel etkiyle pıhtılaşır"
     ],
-    "correctAnswer": "Daha yüksek erime noktalarına sahip tekli doymamış yağ asitleri buzdolabı sıcaklıklarında (yaklaşık 4°C) kristalleşir",
+    "correctAnswer": "Daha yüksek erime noktalarına sahip tekli doymamış yağ asitleri buzdolabı sıcaklıklarında kristalleşir",
     "explanation": "Oleik asit ve triacylglyceroller 0°C ile 5°C arasında donma noktalarına sahip olduğundan, yağı bozmadan katılaşmalarına neden olur."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Modern binek otomobillerin ön darbe emici bölgeleri, şiddetli bir çarpışma sırasında kolayca ezilecek şekilde neden tasarlanmıştır?",
     "options": [
-      "Çarpışma etkisi süresini uzatmak, yolculara aktarılan maksimum ivmelenme kuvvetini azaltır (F = dp/dt)",
+      "Çarpışma etkisi süresini uzatmak, yolculara aktarılan maksimum ivmelenme kuvvetini azaltır",
       "Araçları daha ucuz üretmek için",
       "Motor parçalarının fırlamasını önlemek için",
       "Benzin dökülmelerini güvenli bir şekilde emmek için"
     ],
-    "correctAnswer": "Çarpışma etkisi süresini uzatmak, yolculara aktarılan maksimum ivmelenme kuvvetini azaltır (F = dp/dt)",
+    "correctAnswer": "Çarpışma etkisi süresini uzatmak, yolculara aktarılan maksimum ivmelenme kuvvetini azaltır",
     "explanation": "Darbelere kademeli olarak deform olarak tepki veren emici bölgeler, kinetik enerjiyi daha uzun bir süre boyunca emer ve ölümcül ivmelenme zirvelerini hafifletir."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Bir ayna neden bizim bakış açımıza göre sol ve sağı ters çevirir, ama asla yukarı ve aşağıyı ters çevirtmez?",
     "options": [
-      "Bir ayna aslında önden arkaya (derinlik ekseni) ters çevirir, ki bunu beynimiz sol-sağ değişimi olarak algılar.",
+      "Bir ayna aslında önden arkaya ters çevirir, ki bunu beynimiz sol-sağ değişimi olarak algılar.",
       "Yerçekimi fotonları dikey olarak hizalar.",
       "İnsan gözleri yatay olarak yerleştirilmiştir.",
       "Ayna camının yatay polaritesi vardır."
     ],
-    "correctAnswer": "Bir ayna aslında önden arkaya (derinlik ekseni) ters çevirir, ki bunu beynimiz sol-sağ değişimi olarak algılar.",
+    "correctAnswer": "Bir ayna aslında önden arkaya ters çevirir, ki bunu beynimiz sol-sağ değişimi olarak algılar.",
     "explanation": "Yansımalar z eksenini (ayna düzlemine dik olan) ters çevirir. Kendimize bakmak için zihinsel olarak 180 derece döndüğümüzü hayal ederiz, bu da görünür yanlara doğru ters çevirme oluşmasını sağlar."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Keskin bir mutfak bıçağı neden çiğ sebzeleri körelmiş, keskin olmayan bir bıçaktan çok daha kolay keser?",
     "options": [
-      "Çok küçük bir kesici yüzey alanı uygulanan aşağıya doğru kuvveti çok daha yüksek bir kesme basıncına yoğunlaştırır (P = F/A)",
+      "Çok küçük bir kesici yüzey alanı uygulanan aşağıya doğru kuvveti çok daha yüksek bir kesme basıncına yoğunlaştırır",
       "Keskin çelik daha yüksek yoğunluğa sahiptir",
       "Kör bıçaklar sürtünme ısısı üretir",
       "Sebzeler keskin kenarları kimyasal olarak çeker"
     ],
-    "correctAnswer": "Çok küçük bir kesici yüzey alanı uygulanan aşağıya doğru kuvveti çok daha yüksek bir kesme basıncına yoğunlaştırır (P = F/A)",
+    "correctAnswer": "Çok küçük bir kesici yüzey alanı uygulanan aşağıya doğru kuvveti çok daha yüksek bir kesme basıncına yoğunlaştırır",
     "explanation": "Basınç alan ile ters orantılıdır. Mikroskobik bir jilet ucu, inç kare başına binlerce pound basınç oluşturur."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Neden kuru sodyum klorür tuzunu buzlu kaldırımlara serpmek, donma sıcaklığının altındaki sıcaklıklarda katı buzun erimesine neden olur?",
     "options": [
-      "Çözünmüş tuz iyonları, suyun donma noktasını sıfırın altına düşürür (donma noktası düşüşü)",
+      "Çözünmüş tuz iyonları, suyun donma noktasını sıfırın altına düşürür",
       "Tuz kimyasal olarak buzun üzerinde ekzotermik asit gibi yanar",
       "Tuz güneş ışığını emer ve 50 dereceye kadar ısınır",
       "Tuz kristalleri buzu mekanik olarak aşındırır"
     ],
-    "correctAnswer": "Çözünmüş tuz iyonları, suyun donma noktasını sıfırın altına düşürür (donma noktası düşüşü)",
+    "correctAnswer": "Çözünmüş tuz iyonları, suyun donma noktasını sıfırın altına düşürür",
     "explanation": "Çözünen iyonlar, buz kristali oluşumunun termodinamik dengesini bozar ve suyun yaklaşık -21°C’ye kadar sıvı kalmasını sağlar."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Bir tencere suyun dibinde, suyun 100 derece Santigrat kaynama noktasına ulaşmasından çok önce neden baloncuklar oluşur?",
     "options": [
-      "Çözünmüş atmosfer gazları (azot ve oksijen), suyun sıcaklığı arttıkça çözeltiden çöker.",
+      "Çözünmüş atmosfer gazları, suyun sıcaklığı arttıkça çözeltiden çöker.",
       "Su molekülleri hidrojen gazına ayrılır.",
       "Metal taban buhara dönüşerek erir.",
       "Hava paslanmaz çelikten sızar."
     ],
-    "correctAnswer": "Çözünmüş atmosfer gazları (azot ve oksijen), suyun sıcaklığı arttıkça çözeltiden çöker.",
+    "correctAnswer": "Çözünmüş atmosfer gazları, suyun sıcaklığı arttıkça çözeltiden çöker.",
     "explanation": "Gazın çözünürlüğü ısınmayla ani şekilde azalır, bu da önceden çözünmüş havanın 50-70°C'de görünür baloncuklar olarak çekirdeklenmesine neden olur."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Su neden mutfak musluğundan düzgün bir şekilde akarken düşerken daha ince bir akış haline gelir?",
     "options": [
-      "Yerçekimi ivmesi suyun hızını artırır, hacimsel akış hızını korumak için daha küçük bir kesit alanı gerektirir (A1*v1 = A2*v2)",
+      "Yerçekimi ivmesi suyun hızını artırır, hacimsel akış hızını korumak için daha küçük bir kesit alanı gerektirir",
       "Hava basıncı akışı sıkıştırır",
       "Yüzey gerilimi suyu içe çeker",
       "Buharlaşma hacmi küçültür"
     ],
-    "correctAnswer": "Yerçekimi ivmesi suyun hızını artırır, hacimsel akış hızını korumak için daha küçük bir kesit alanı gerektirir (A1*v1 = A2*v2)",
+    "correctAnswer": "Yerçekimi ivmesi suyun hızını artırır, hacimsel akış hızını korumak için daha küçük bir kesit alanı gerektirir",
     "explanation": "Sıkıştırılamayan akışkanlar için süreklilik denklemi, hız yerçekimi nedeniyle arttıkça kesit alanının azalması gerektiğini belirtir."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Bir buz patencisi kollarını göğsüne doğru sıkıca çektiğinde neden çok daha hızlı döner?",
     "options": [
-      "Açısal momentumun korunumu, eylemsizlik momentinin azaltılmasının açısal dönüş hızını artıracağını belirtir (L = I * omega)",
+      "Açısal momentumun korunumu, eylemsizlik momentinin azaltılmasının açısal dönüş hızını artıracağını belirtir",
       "Hava sürtünmesi onun kollarına karşı azalıyor",
       "Santrifüj kuvvet onu etrafında iter",
       "Her kasları dönen tork üretir"
     ],
-    "correctAnswer": "Açısal momentumun korunumu, eylemsizlik momentinin azaltılmasının açısal dönüş hızını artıracağını belirtir (L = I * omega)",
+    "correctAnswer": "Açısal momentumun korunumu, eylemsizlik momentinin azaltılmasının açısal dönüş hızını artıracağını belirtir",
     "explanation": "Sıfır dış tork ile açısal momentum sabit kalır. Kütleyi dönme eksenine yaklaştırmak atalet momentini azaltır."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Ses neden katı çelik raylarda açık atmosfer havasına göre yaklaşık dört kat daha hızlı ilerler?",
     "options": [
-      "Çelik, daha yüksek yoğunluğa rağmen yerinden oynayan atomları hızla eski konumuna getiren çok daha yüksek bir elastik modüle (hacimsel sertlik) sahiptir",
+      "Çelik, daha yüksek yoğunluğa rağmen yerinden oynayan atomları hızla eski konumuna getiren çok daha yüksek bir elastik modüle sahiptir",
       "Çelik, elektrik akustik dalgaları iletir",
       "Hava molekülleri titreşmek için çok ağırdır",
       "Çelikte ses, ışık dalgaları olarak yayılır"
     ],
-    "correctAnswer": "Çelik, daha yüksek yoğunluğa rağmen yerinden oynayan atomları hızla eski konumuna getiren çok daha yüksek bir elastik modüle (hacimsel sertlik) sahiptir",
+    "correctAnswer": "Çelik, daha yüksek yoğunluğa rağmen yerinden oynayan atomları hızla eski konumuna getiren çok daha yüksek bir elastik modüle sahiptir",
     "explanation": "Akustik hız, elastik sertliğin yoğunluğa oranına bağlıdır: c = sqrt(E / rho). Çeliğin muazzam sertliği baskındır."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Elektrikli bir ekmek kızartma teli neden parlak kırmızı-turuncu ışık saçarken, duvar prizine takılı olan güç kablosu soğuk kalır?",
     "options": [
-      "Nikròm teli, bakıra göre çok daha yüksek elektriksel direnç gösterir ve önemli miktarda Joule ısısı (P = I^2 * R) yayar.",
+      "Nikròm teli, bakıra göre çok daha yüksek elektriksel direnç gösterir ve önemli miktarda Joule ısısı yayar.",
       "Güç kabloları soğutucu sıvı içerir",
       "Duvar prizleri ısıyı dışarı filtre eder",
       "Bakır teller elektrik enerjisini iter"
     ],
-    "correctAnswer": "Nikròm teli, bakıra göre çok daha yüksek elektriksel direnç gösterir ve önemli miktarda Joule ısısı (P = I^2 * R) yayar.",
+    "correctAnswer": "Nikròm teli, bakıra göre çok daha yüksek elektriksel direnç gösterir ve önemli miktarda Joule ısısı yayar.",
     "explanation": "Seri devrede akım aynıdır. Bakırın düşük direnci ihmal edilebilir ısı üretirken, nikromun yüksek direnci parlar."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Bir dalgıç, yüksek bir platformdan çoklu dönüşlü takla atarken dizlerini neden göğsüne sıkıca çeker?",
     "options": [
-      "Dönme yarıçapını küçültmek, eylemsizlik momentini azaltarak dönüş hızını dramatik şekilde artırır (Açısal Momentumun Korunumu)",
+      "Dönme yarıçapını küçültmek, eylemsizlik momentini azaltarak dönüş hızını dramatik şekilde artırır",
       "Yüze karşı rüzgar basıncına direnmek için",
       "Yüksek düşüşlerde sıcak kalmak için",
       "Suya çarpma etkisini yumuşatmak için"
     ],
-    "correctAnswer": "Dönme yarıçapını küçültmek, eylemsizlik momentini azaltarak dönüş hızını dramatik şekilde artırır (Açısal Momentumun Korunumu)",
+    "correctAnswer": "Dönme yarıçapını küçültmek, eylemsizlik momentini azaltarak dönüş hızını dramatik şekilde artırır",
     "explanation": "Serbest uçuşta açısal momentum korunduğundan, dönme eylemsizliğini azaltmak açısal hızı artırır."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Bir damla su, çok sıcak bir tava üzerinde neden hemen kaynamadan metalin üzerinde cızırdar ve kayar?",
     "options": [
-      "Damlanın altına ince bir yalıtıcı buhar tabakası oluşur ve bu tabaka doğrudan ısı iletiminden korur (Leidenfrost etkisi)",
+      "Damlanın altına ince bir yalıtıcı buhar tabakası oluşur ve bu tabaka doğrudan ısı iletiminden korur",
       "Su katı kuru buz haline gelir",
       "Metal genişler ve suyu manyetik olarak iter",
       "Aşırı sıcaklık su yüzeyini dondurur"
     ],
-    "correctAnswer": "Damlanın altına ince bir yalıtıcı buhar tabakası oluşur ve bu tabaka doğrudan ısı iletiminden korur (Leidenfrost etkisi)",
+    "correctAnswer": "Damlanın altına ince bir yalıtıcı buhar tabakası oluşur ve bu tabaka doğrudan ısı iletiminden korur",
     "explanation": "Leidenfrost noktasının üzerinde, alt kısımdaki su kötü ısı iletkenliğine sahip buhara hızlıca dönüşerek damlayı asılı tutar."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Bir elektrik jeneratörü, metal tel bobini bir manyetik alan içinde döndürüldüğünde neden elektrik üretir?",
     "options": [
-      "Dönen bobinden geçen manyetik akı değişimi elektromotor kuvvet indükler (Faraday’ın Elektromanyetik İndüksiyon Yasası)",
+      "Dönen bobinden geçen manyetik akı değişimi elektromotor kuvvet indükler",
       "Mıknatıs telin ısınmasına ve kıvılcım çıkarmasına neden olur",
       "Bakır ve demir arasındaki sürtünme elektriğe neden olur",
       "Hava iyonizasyonu devreyi besler"
     ],
-    "correctAnswer": "Dönen bobinden geçen manyetik akı değişimi elektromotor kuvvet indükler (Faraday’ın Elektromanyetik İndüksiyon Yasası)",
+    "correctAnswer": "Dönen bobinden geçen manyetik akı değişimi elektromotor kuvvet indükler",
     "explanation": "Faraday’ın Yasası, zamanla değişen manyetik alanın hareketli elektronlar üzerinde Lorentz kuvvetleri uyguladığını ve elektriksel voltaj ürettiğini belirtir."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Sıradan bir el pompası kullanan bir kişi, bisiklet lastiği tamamen şiştikçe pompayı aşağı itmenin neden çok daha zor hale geldiğini neden hisseder?",
     "options": [
-      "Yüksek iç lastik basıncı, pompa piston yüzüne daha büyük bir karşılıklı pnömatik kuvvetle geri iter (F = P * A)",
+      "Yüksek iç lastik basıncı, pompa piston yüzüne daha büyük bir karşılıklı pnömatik kuvvetle geri iter",
       "Pompa metali ısıdan dolayı genleşir",
       "Lastik kauçuk, pompa yağı emer",
       "Hava katı sürtünmeye dönüşür"
     ],
-    "correctAnswer": "Yüksek iç lastik basıncı, pompa piston yüzüne daha büyük bir karşılıklı pnömatik kuvvetle geri iter (F = P * A)",
+    "correctAnswer": "Yüksek iç lastik basıncı, pompa piston yüzüne daha büyük bir karşılıklı pnömatik kuvvetle geri iter",
     "explanation": "Lastik vanasını açmak için, pompa silindir basıncı lastik basıncını aşmalıdır; yüksek geri basınca karşı itmek daha büyük kuvvet gerektirir."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Bir gemi Salı sabahı Japonya limanından ayrılır ve 24 saat boyunca Pasifik Okyanusu’nu doğuya doğru yelken açar. Varış noktasına vardığında, yerel takvimde günlerden hangisidir?",
     "options": [
-      "Salı sabahı (veya Pazartesi)",
+      "Salı sabahı",
       "Çarşamba sabahı",
       "Perşembe sabahı",
       "Cuma sabahı"
     ],
-    "correctAnswer": "Salı sabahı (veya Pazartesi)",
+    "correctAnswer": "Salı sabahı",
     "explanation": "Uluslararası Tarih Değişim Çizgisi’ni doğuya geçmek, tam bir takvim gününü (24 saat) çıkarır ve geminin aynı takvim tarihini tekrar etmesine neden olur."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Bir kasanın 0'dan 9'a kadar numaralandırılmış 3 kadranlı bir kombinasyon kilidi vardır. Bir hırsız doğru kombinasyon rakamlarının toplamının 25 olduğunu ve üç rakamın da tek sayı olduğunu bilmektedir. Kaç olası kombinasyonu denemesi gerekir?",
     "options": [
-      "Sadece 3 kombinasyon (9-9-7, 9-7-9, 7-9-9)",
+      "Sadece 3 kombinasyon",
       "10 kombinasyon",
       "27 kombinasyon",
       "1 kombinasyon"
     ],
-    "correctAnswer": "Sadece 3 kombinasyon (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Sadece 3 kombinasyon",
     "explanation": "Tek basamaklı tek sayılar 1, 3, 5, 7, 9’dur. Üç tek basamaklı sayının maksimum toplamı 9+9+9=27’dir. Üç tek basamaklı sayının toplamının 25 olması için tek yol {9, 9, 7}’dir ve bunun üç farklı permütasyonu vardır."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Parlak kırmızı mürekkeple basılmış 'MAVI' kelimesini okumak, insanların mürekkep rengini yüksek sesle söylemeden önce neden önemli ölçüde tereddüt etmesine neden olur?",
     "options": [
-      "Beyin, otomatik kelime okuma işlemini renk algısından daha hızlı gerçekleştirir ve bu bilişsel müdahaleye yol açar (Stroop Etkisi)",
+      "Beyin, otomatik kelime okuma işlemini renk algısından daha hızlı gerçekleştirir ve bu bilişsel müdahaleye yol açar",
       "Kırmızı ve mavi tamamlayıcı renklerdir",
       "Optik sinir kırmızı ışığı ters çevirir",
       "İnsan konuşma motor merkezleri renkler tarafından geciktirilir"
     ],
-    "correctAnswer": "Beyin, otomatik kelime okuma işlemini renk algısından daha hızlı gerçekleştirir ve bu bilişsel müdahaleye yol açar (Stroop Etkisi)",
+    "correctAnswer": "Beyin, otomatik kelime okuma işlemini renk algısından daha hızlı gerçekleştirir ve bu bilişsel müdahaleye yol açar",
     "explanation": "Otomatikleştirilmiş anlamsal metin işleme, pigment tonunu tanımlama gibi daha yavaş duyusal görevle müdahale eder ve tepki sürelerini yavaşlatır."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Bir dedektif, bir suç mahallinde kırık bir kol saati bulur. Saatin akrebi tamamen kopmuş, ancak yelkovan tam olarak saatin 48. dakikasını göstermektedir. Eksik olan akrebin tam konumu neydi?",
     "options": [
-      "İki sayı arasının beşte dördü (saat çevriminin tam 288 derecesi)",
+      "İki sayı arasının beşte dördü",
       "Doğrudan 9 sayısının üzerinde",
       "İki sayı arasının tam ortasında",
       "Doğrudan 10 sayısının üzerinde"
     ],
-    "correctAnswer": "İki sayı arasının beşte dördü (saat çevriminin tam 288 derecesi)",
+    "correctAnswer": "İki sayı arasının beşte dördü",
     "explanation": "48 dakika, tam saatin 48/60 = 4/5 (0,8) kısmını temsil eder; akrep, bir sonraki saate kadar olan açısal mesafeyi orantılı olarak 4/5 kadar hareket eder."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Bir mahkumun önüne iki özdeş urn ve 50 beyaz misket ile 50 siyah misket konulur. Cellat rastgele bir urn seçecek ve sonra rastgele bir misket çekecektir. Beyaz gelirse mahkum serbest bırakılır; siyah gelirse idam edilir. Mahkum, hayatta kalma şansını maksimize etmek için misketleri nasıl dağıtmalıdır?",
     "options": [
-      "Bir beyaz misketi Urn A'ya, kalan 99 misketi (49 beyaz, 50 siyah) Urn B'ye koyun.",
+      "Bir beyaz misketi Urn A'ya, kalan 99 misketi Urn B'ye koyun.",
       "Her urn'a 25 beyaz ve 25 siyah koyun.",
       "Tüm 50 beyazı Urn A'ya, tüm 50 siyahı Urn B'ye koyun.",
       "50 siyahı Urn A'ya, 50 beyazı Urn B'ye koyun."
     ],
-    "correctAnswer": "Bir beyaz misketi Urn A'ya, kalan 99 misketi (49 beyaz, 50 siyah) Urn B'ye koyun.",
+    "correctAnswer": "Bir beyaz misketi Urn A'ya, kalan 99 misketi Urn B'ye koyun.",
     "explanation": "Bu durumda: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~%74,7 hayatta kalma olasılığı sağlar, eşit dağılım için %50 ile karşılaştırıldığında."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Bir madeni para 9 kez atılıyor ve her seferinde yazı geliyor. Dürüst ve adil bir madeni para varsayıldığında, 10. atışın yazı gelme olasılığı tam olarak nedir?",
     "options": [
-      "Tam olarak yüzde 50 (2'de 1)",
+      "Tam olarak yüzde 50",
       "Yüzde 1'den az",
       "Yüzde 90",
       "Yüzde 75"
     ],
-    "correctAnswer": "Tam olarak yüzde 50 (2'de 1)",
+    "correctAnswer": "Tam olarak yüzde 50",
     "explanation": "Kumarbazın Yanılması insanları tura 'gelmeli' diye inandırır. Bağımsız rastgele denemelerin hafızası yoktur; her atış yine 50/50'dir."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Bir dedektif, bir çarpıp kaçma kazasına karışan üç görgü tanığını sorguluyor. Tanık A, arabanın mavi olduğunu söylüyor; Tanık B, koyu gri olduğunu söylüyor; Tanık C, koyu mavi olduğunu söylüyor. Çarpışma saat 02:00’de, düşük basınçlı sodyum sarısı sokak lambalarının altında gerçekleşti. Arabanın gerçek rengi neydi?",
     "options": [
-      "Mavi (sodyumun tek renkli sarı ışığı, saf maviyi çok koyu veya kömür grisi gösterir)",
+      "Mavi",
       "Parlak sarı",
       "Beyaz",
       "Parlak kırmızı"
     ],
-    "correctAnswer": "Mavi (sodyumun tek renkli sarı ışığı, saf maviyi çok koyu veya kömür grisi gösterir)",
+    "correctAnswer": "Mavi",
     "explanation": "Düşük basınçlı sodyum buhar lambaları yaklaşık 589 nm civarında dar bir tek renkli ışık yayar; mavi pigmentler sarı ışığı yansıtmaz, neredeyse siyah veya koyu gri görünür."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Neden elektrik tellerine oturan kuşlar, bir deprem sarsıntısı insanlar tarafından hissedilmeden saniyeler önce hep birlikte uçar?",
     "options": [
-      "Kuşların bacaklarındaki somatosensoriyel mekanoreseptörler (Herbst cisimcikleri) yıkıcı S-dalgaları gelmeden çok önce hızlı yüksek frekanslı birincil P-dalgalarını tespit eder",
+      "Kuşların bacaklarındaki somatosensoriyel mekanoreseptörler yıkıcı S-dalgaları gelmeden çok önce hızlı yüksek frekanslı birincil P-dalgalarını tespit eder",
       "Kuşlar fay hatlarından gelen elektromanyetik radyasyonu görür",
       "Kuşlar çatlamış topraktan salınan ozonu koklar",
       "Kuşlar Dünya'nın çekirdeğinden gelen infrasonu duyar"
     ],
-    "correctAnswer": "Kuşların bacaklarındaki somatosensoriyel mekanoreseptörler (Herbst cisimcikleri) yıkıcı S-dalgaları gelmeden çok önce hızlı yüksek frekanslı birincil P-dalgalarını tespit eder",
+    "correctAnswer": "Kuşların bacaklarındaki somatosensoriyel mekanoreseptörler yıkıcı S-dalgaları gelmeden çok önce hızlı yüksek frekanslı birincil P-dalgalarını tespit eder",
     "explanation": "Birincil sıkıştırıcı sismik P-dalgaları, kesme S-dalgalarından neredeyse iki kat hızlı hareket eder ve hassas hayvan sensörlerinde uyarı davranışlarını tetikler."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Bir kurye, bir çölü 4 günde geçerek bir paketi teslim etmekle görevlidir. Bir kişi sadece 3 günlük su erzakı taşıyabilir. Paketi güvenli bir şekilde teslim etmek ve herkesin sağ salim geri dönmesini sağlamak için minimum kaç kişi gereklidir?",
     "options": [
-      "2 kişi (yardımcı 1 gün yürür, 1 günlük erzakı kuryeye verir, kalan 1 günü geri dönmek için kullanır)",
+      "2 kişi",
       "3 kişi",
       "1 kişi",
       "4 kişi"
     ],
-    "correctAnswer": "2 kişi (yardımcı 1 gün yürür, 1 günlük erzakı kuryeye verir, kalan 1 günü geri dönmek için kullanır)",
+    "correctAnswer": "2 kişi",
     "explanation": "1. Gün: İkisi de 1 günlük su tüketir. Yardımcı 1 günlük erzakı kuryeye verir (kurye toplam 3 gün için dolu olur). Yardımcı kalan 1 günü geri dönmek için kullanır. Kurye kalan 3 günü geçer."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Bir kimyager, açılmamış bir diyet kola kutusunu ve açılmamış bir normal şekerli kola kutusunu bir kova suyun içine koyar. Diyet kola yüzerken, normal kola dibe batar. Neden?",
     "options": [
-      "Normal kola, yoğun çözünmüş yüksek fruktozlu mısır şurubu (yaklaşık 39 gram şeker) içerir ve bu, kutunun genel yoğunluğunu suyun üzerine çıkarır.",
+      "Normal kola, yoğun çözünmüş yüksek fruktozlu mısır şurubu içerir ve bu, kutunun genel yoğunluğunu suyun üzerine çıkarır.",
       "Diyet kola helyum gazı içerir.",
       "Normal kola kutuları daha kalın alüminyum kullanır.",
       "Diyet kutuları daha az sıvı hacmi içerir."
     ],
-    "correctAnswer": "Normal kola, yoğun çözünmüş yüksek fruktozlu mısır şurubu (yaklaşık 39 gram şeker) içerir ve bu, kutunun genel yoğunluğunu suyun üzerine çıkarır.",
+    "correctAnswer": "Normal kola, yoğun çözünmüş yüksek fruktozlu mısır şurubu içerir ve bu, kutunun genel yoğunluğunu suyun üzerine çıkarır.",
     "explanation": "Şeker, kutu hacmini artırmadan yaklaşık 39 g yoğun kütle ekleyerek, normal kolanın kütle yoğunluğunu 1,0 g/cm³'ten büyük yapar."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Bulutlu bir günde ormanda kaybolmuş bir yürüyüşçü, bir pusula veya görünen güneş olmadan kuzeyi doğru bir şekilde belirler. Ağaç gövdelerindeki yosunları kontrol eder ve yosunların eşit dağıldığını görür, ancak ağaç dallarının büyümesinin sürekli olarak bir tarafta daha kalın olduğunu fark eder. Hangi taraf?",
     "options": [
-      "Güney (Kuzey Yarımküre'de ağaçlar güneşten gelen doğrudan ışığı daha çok güneyden alır, bu da güçlü yaprak büyümesini teşvik eder)",
+      "Güney",
       "Kuzey",
       "Doğu",
       "Batı"
     ],
-    "correctAnswer": "Güney (Kuzey Yarımküre'de ağaçlar güneşten gelen doğrudan ışığı daha çok güneyden alır, bu da güçlü yaprak büyümesini teşvik eder)",
+    "correctAnswer": "Güney",
     "explanation": "Fotosentetik heliotropizm, dalları ve yaprak yoğunluğunu güneşin yörüngesine doğru yönlendirir; kuzey ılıman enlemlerde bu yörünge güneye düşer."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Neden sıradan bir buzdolabı mıknatısı, çelik buzdolabı kapısına sıkıca yapışırken, aralarına tek bir ağır karton levha konulursa yavaş yavaş kayar?",
     "options": [
-      "Manyetik alan gücü mesafe arttıkça dramatik şekilde azalır (yaklaşık olarak uzaklığın küpü veya dördüncü kuvvetiyle ters orantılı).",
+      "Manyetik alan gücü mesafe arttıkça dramatik şekilde azalır.",
       "Karton mıknatısı demanyetize eder.",
       "Karton elektromanyetik koruma sağlar.",
       "Karton üzerine yerçekimi artar."
     ],
-    "correctAnswer": "Manyetik alan gücü mesafe arttıkça dramatik şekilde azalır (yaklaşık olarak uzaklığın küpü veya dördüncü kuvvetiyle ters orantılı).",
+    "correctAnswer": "Manyetik alan gücü mesafe arttıkça dramatik şekilde azalır.",
     "explanation": "Dipol manyetik çekim mesafe ile hızla azalır (F ~ 1/r^4); hava boşluğu kalınlığının artması manyetik tutma kuvvetini büyük ölçüde düşürür."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Akustik bir gitarın köprüye yakın telleri çekildiğinde, gövde deliği üzerinde telleri çekmeye kıyasla neden belirgin şekilde farklı bir ses çıkardığı nedir?",
     "options": [
-      "Köprüye yakın çekme, yüksek frekanslı harmonik modları (tiz) uyarırken, ortadan çekme sıcak temel frekansları uyarır.",
+      "Köprüye yakın çekme, yüksek frekanslı harmonik modları uyarırken, ortadan çekme sıcak temel frekansları uyarır.",
       "Teller köprüye yakın daha kalındır.",
       "Parmaklar telleri köprüde ısıtır.",
       "Köprüden çekme sadece manyetik pikap kullanır."
     ],
-    "correctAnswer": "Köprüye yakın çekme, yüksek frekanslı harmonik modları (tiz) uyarırken, ortadan çekme sıcak temel frekansları uyarır.",
+    "correctAnswer": "Köprüye yakın çekme, yüksek frekanslı harmonik modları uyarırken, ortadan çekme sıcak temel frekansları uyarır.",
     "explanation": "İlk tel yer değiştirme geometrisi Fourier harmonik katsayılarını belirler; sınır yakını kısa dalga boylarını (parlak, ince tını) destekler."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Yaşlı bir sarkaçlı saat, yüksek bir dağın zirvesine taşındığında neden ileri gider ve hızlı çalışır?",
     "options": [
-      "Aslında, yüksek dağ irtifasında sarkaçlı saat daha yavaş çalışır çünkü yerçekimi ivmesi g, Dünya'nın merkezinden uzaklaştıkça azalır (T = 2*pi*sqrt(L/g))",
+      "Aslında, yüksek dağ irtifasında sarkaçlı saat daha yavaş çalışır çünkü yerçekimi ivmesi g, Dünya'nın merkezinden uzaklaştıkça azalır)",
       "Hızlı çalışır çünkü hava daha incedir",
       "Soğuk dağ havası dişlileri küçültür",
       "Atmosfer basıncı sarkacı çeker"
     ],
-    "correctAnswer": "Aslında, yüksek dağ irtifasında sarkaçlı saat daha yavaş çalışır çünkü yerçekimi ivmesi g, Dünya'nın merkezinden uzaklaştıkça azalır (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Aslında, yüksek dağ irtifasında sarkaçlı saat daha yavaş çalışır çünkü yerçekimi ivmesi g, Dünya'nın merkezinden uzaklaştıkça azalır)",
     "explanation": "Yerçekimi çekimi g irtifa ile zayıflar; çünkü periyot T, sqrt(g) ile ters orantılıdır, periyot uzar ve saat yavaşlar."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Bir okyanus tsunamisi, neredeyse hiç görünür dalga yüksekliği olmadan neden jet yolcu uçağı hızında (500 mph) derin açık okyanusta hareket eder?",
     "options": [
-      "Tsunamiler, muazzam dalga boylarına (yüzlerce mil) kıyasla sığ su dalgalarıdır; dalga hızı √(g * derinlik) ile eşittir.",
+      "Tsunamiler, muazzam dalga boylarına kıyasla sığ su dalgalarıdır; dalga hızı √ ile eşittir.",
       "Okyanus rüzgarları onları ses hızını aşan hızlarda iter.",
       "Su altı volkanik ısı suyu öne doğru kaynatır.",
       "Depremler okyanus havzasını eğtirir."
     ],
-    "correctAnswer": "Tsunamiler, muazzam dalga boylarına (yüzlerce mil) kıyasla sığ su dalgalarıdır; dalga hızı √(g * derinlik) ile eşittir.",
+    "correctAnswer": "Tsunamiler, muazzam dalga boylarına kıyasla sığ su dalgalarıdır; dalga hızı √ ile eşittir.",
     "explanation": "Dalga boyu 200 km’ye kadar uzandığından, okyanus derinliği (4 km) nispeten sığdır. Dalga hızı v = √(9.8 * 4000) ~ 200 m/s (~720 km/s)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Soğuk motoru çalıştırdıktan hemen sonra sıradan bir otomobil egzoz borusu neden soğuk bir sabah sıvı su damlacıkları sızdırır?",
     "options": [
-      "Hidrokarbon yakıtın yanması doğal olarak su buharı (H2O) ve karbondioksit üretir, bu da soğuk metal egzoz duvarlarında yoğunlaşır",
+      "Hidrokarbon yakıtın yanması doğal olarak su buharı ve karbondioksit üretir, bu da soğuk metal egzoz duvarlarında yoğunlaşır",
       "Radyatör egzoza sızıyor",
       "Benzin musluk suyu ile karıştırılır",
       "Katalitik konvertör yağmur yaratır"
     ],
-    "correctAnswer": "Hidrokarbon yakıtın yanması doğal olarak su buharı (H2O) ve karbondioksit üretir, bu da soğuk metal egzoz duvarlarında yoğunlaşır",
+    "correctAnswer": "Hidrokarbon yakıtın yanması doğal olarak su buharı ve karbondioksit üretir, bu da soğuk metal egzoz duvarlarında yoğunlaşır",
     "explanation": "Tam yanma reaksiyonu: C_n H_2n+2 + O2 -> CO2 + H2O. Egzoz borusu soğukken, sıcak egzoz nemi sıvı damlalar halinde yoğuşur."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Derin okyanus sularında bir dalgıç neden her şeyi derin mavi ve turkuaz tonlarında görür, canlı kırmızı tamamen yok olur?",
     "options": [
-      "Su molekülleri uzun dalga boyu ışıkları (kırmızı, turuncu, sarı) ilk 10-15 metre derinlikte soğurur",
+      "Su molekülleri uzun dalga boyu ışıkları ilk 10-15 metre derinlikte soğurur",
       "Su altı gözlükleri kırmızı ışığı filtreler",
       "Balıklar kırmızı ışık fotonlarını tüketir",
       "Derin okyanus suyu mavi ışımayı üretir"
     ],
-    "correctAnswer": "Su molekülleri uzun dalga boyu ışıkları (kırmızı, turuncu, sarı) ilk 10-15 metre derinlikte soğurur",
+    "correctAnswer": "Su molekülleri uzun dalga boyu ışıkları ilk 10-15 metre derinlikte soğurur",
     "explanation": "Sıvı suyun elektromanyetik spektrumu farklı şekilde soğurması kırmızı dalga boylarını hızla azaltır; sadece yüksek enerjili mavi derine nüfuz eder."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Kuru buz (katı karbondioksit) neden masa üzerinde herhangi bir sıvı gölet bırakmadan doğrudan buhara dönüşür?",
     "options": [
-      "Deniz seviyesindeki atmosfer basıncı (1 atm), karbondioksitin üçlü nokta basıncının (5,1 atm) çok altındadır, bu da doğrudan süblimasyona neden olur.",
+      "Deniz seviyesindeki atmosfer basıncı, karbondioksitin üçlü nokta basıncının çok altındadır, bu da doğrudan süblimasyona neden olur.",
       "Kuru buz sıkıştırılmış havadan yapılmaz.",
       "Sıvı nano saniyelerde buharlaşır.",
       "Oda ısısı sıvı karbonu yok eder."
     ],
-    "correctAnswer": "Deniz seviyesindeki atmosfer basıncı (1 atm), karbondioksitin üçlü nokta basıncının (5,1 atm) çok altındadır, bu da doğrudan süblimasyona neden olur.",
+    "correctAnswer": "Deniz seviyesindeki atmosfer basıncı, karbondioksitin üçlü nokta basıncının çok altındadır, bu da doğrudan süblimasyona neden olur.",
     "explanation": "Maddeler yalnızca üçlü nokta basınçlarının üzerinde sıvı fazda bulunabilir. Standart basınçta, katı CO2 -78,5°C’de doğrudan gaz haline süblime olur."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Neden normal bir makas kullanan bir kişi menteşe ekseni yakınında sert kumaşı kolayca kesebilir, ancak bıçakların en uç kısmında keserken zorlanır?",
     "options": [
-      "Menteşeye daha kısa mesafe, daha yüksek mekanik avantaj ve daha yüksek sıkma kesme kuvveti sağlar (Tork = Kuvvet * Mesafe)",
+      "Menteşeye daha kısa mesafe, daha yüksek mekanik avantaj ve daha yüksek sıkma kesme kuvveti sağlar",
       "Bıçaklar menteşe yakınında daha keskindir",
       "Uçlarda sürtünme daha fazladır",
       "Kumaş uçlarda gerilir"
     ],
-    "correctAnswer": "Menteşeye daha kısa mesafe, daha yüksek mekanik avantaj ve daha yüksek sıkma kesme kuvveti sağlar (Tork = Kuvvet * Mesafe)",
+    "correctAnswer": "Menteşeye daha kısa mesafe, daha yüksek mekanik avantaj ve daha yüksek sıkma kesme kuvveti sağlar",
     "explanation": "Makas, birinci sınıf kaldıraç gibi davranır. Yük kolu destek noktasına yakın en kısadır, bu da maksimum mekanik kesme kuvveti oranını sağlar."
   },
   {
@@ -7739,12 +7739,12 @@
     "difficulty": "normal",
     "question": "Bir okyanus tsunami'sı, dev dalga çarpmadan dakikalar önce sahildeki deniz suyunun aniden çekilip yüzlerce metre deniz yatağını ortaya çıkarmasına neden olur?",
     "options": [
-      "Eğer tsunami dalgasının tepesi, önündeki çukurlukla (trough) takip ediliyorsa, okyanuslar üzerindeki bu çukur, dalga genliğini beslemek için kıyı suyunu denize doğru çeker",
+      "Eğer tsunami dalgasının tepesi, önündeki çukurlukla takip ediliyorsa, okyanuslar üzerindeki bu çukur, dalga genliğini beslemek için kıyı suyunu denize doğru çeker",
       "Deniz tabanı dev çatlaklar açar",
       "Buharlaşma kıyıyı kurutur",
       "Okyanus rüzgarları suyu geriye iter"
     ],
-    "correctAnswer": "Eğer tsunami dalgasının tepesi, önündeki çukurlukla (trough) takip ediliyorsa, okyanuslar üzerindeki bu çukur, dalga genliğini beslemek için kıyı suyunu denize doğru çeker",
+    "correctAnswer": "Eğer tsunami dalgasının tepesi, önündeki çukurlukla takip ediliyorsa, okyanuslar üzerindeki bu çukur, dalga genliğini beslemek için kıyı suyunu denize doğru çeker",
     "explanation": "Bir tsunami bir dalga dizisidir; bir dalma depremi başlangıçta kabukta aşağıya doğru bir hareket oluşturduğunda, ön çukur ilk olarak gelir ve kıyıyı kurutur."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Uçak kabini neden kuru hissedilir ve uzun bir kıtalararası uçuş sırasında yolcuların boğazı ve cildi hızlıca nem kaybeder?",
     "options": [
-      "Seyir irtifasında (−50°C) kabine çekilen dış hava neredeyse hiç mutlak nem içermez, ısıtıldığında da kuruluğunu korur.",
+      "Seyir irtifasında kabine çekilen dış hava neredeyse hiç mutlak nem içermez, ısıtıldığında da kuruluğunu korur.",
       "Klima insan nemini emer.",
       "Jet yakıtının yanması havayı kurutur.",
       "Kabin hava basıncı teri anında buharlaştırır."
     ],
-    "correctAnswer": "Seyir irtifasında (−50°C) kabine çekilen dış hava neredeyse hiç mutlak nem içermez, ısıtıldığında da kuruluğunu korur.",
+    "correctAnswer": "Seyir irtifasında kabine çekilen dış hava neredeyse hiç mutlak nem içermez, ısıtıldığında da kuruluğunu korur.",
     "explanation": "35.000 feette, ortam havası çok soğuktur ve nem tutamaz; bu havayı 22°C'ye ısıtmak, kabin bağıl nemini %10-15'in altına düşürür, bu çoğu çölden daha kurudur."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Bir banka kasası kombinasyon kadranında 40 numara vardır. Standart 3 numaralı bir kilit için kaç olası kombinasyon vardır?",
     "options": [
-      "64.000 kombinasyon (40 * 40 * 40)",
+      "64.000 kombinasyon",
       "120 kombinasyon",
       "400 kombinasyon",
       "1.600 kombinasyon"
     ],
-    "correctAnswer": "64.000 kombinasyon (40 * 40 * 40)",
+    "correctAnswer": "64.000 kombinasyon",
     "explanation": "Her biri 3 bağımsız konumu olan 40 olasılık vardır: 40^3 = 64.000 ayrı kombinasyon."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Bir denizaltı komutanı, üç ay boyunca su yüzüne çıkmadan denizin altında seyahat eder. Atom denizaltıları, mürettebat için deniz suyundan taze solunabilir oksijeni nasıl üretir?",
     "options": [
-      "Tuzsuzlaştırılmış suyun elektrolizi, H2O moleküllerini solunabilir oksijen gazı ve serbest bırakılan hidrojen olarak ayırır (2 H2O -> 2 H2 + O2)",
+      "Tuzsuzlaştırılmış suyun elektrolizi, H2O moleküllerini solunabilir oksijen gazı ve serbest bırakılan hidrojen olarak ayırır",
       "Sadece sıkıştırılmış hava tankları taşırlar",
       "Kimyasal yosun CO2 emer",
       "Balıklarda çözünmüş oksijeni filtre ederler"
     ],
-    "correctAnswer": "Tuzsuzlaştırılmış suyun elektrolizi, H2O moleküllerini solunabilir oksijen gazı ve serbest bırakılan hidrojen olarak ayırır (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Tuzsuzlaştırılmış suyun elektrolizi, H2O moleküllerini solunabilir oksijen gazı ve serbest bırakılan hidrojen olarak ayırır",
     "explanation": "Nükleer reaktör elektriği, su moleküllerini kırarak sınırsız saf oksijen sağlamak için elektroliz hücrelerini çalıştırır."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Kuşlar telefon tellerine konduğunda neden kendilerini birbirlerinden yaklaşık eşit mesafede ayarlarlar?",
     "options": [
-      "Bireysel görsel kişisel alan (bireysel mesafe), sosyal sürü içgüdüsü ile gagalamadan kaçınma toprak payını dengeler",
+      "Bireysel görsel kişisel alan, sosyal sürü içgüdüsü ile gagalamadan kaçınma toprak payını dengeler",
       "Elektriksel itme tüylerini ayırır",
       "Tellerde eşit manyetik çıkıntılar vardır",
       "Telin fiziksel yükünü dengelemek için"
     ],
-    "correctAnswer": "Bireysel görsel kişisel alan (bireysel mesafe), sosyal sürü içgüdüsü ile gagalamadan kaçınma toprak payını dengeler",
+    "correctAnswer": "Bireysel görsel kişisel alan, sosyal sürü içgüdüsü ile gagalamadan kaçınma toprak payını dengeler",
     "explanation": "Etolojik bireysel mesafe, her kuşun komşusunun gagalama menziline girmeden sürü güvenliğini korumasını sağlar."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Doğal kıvrımlı nehirler, düz ovalarda düz bir hat üzerinde akmak yerine neden doğal olarak döngüsel kıvrımlar (meanderler) geliştirir?",
     "options": [
-      "Su, nehrin dış kıvrımı etrafında en hızlı akar, dış kıyıyı aşındırırken yavaş iç kıvrımda tortu biriktirir (helisel akış)",
+      "Su, nehrin dış kıvrımı etrafında en hızlı akar, dış kıyıyı aşındırırken yavaş iç kıvrımda tortu biriktirir",
       "Ağaç kökleri nehir yollarını saptırır",
       "Depremler nehir yataklarını eğer",
       "Balık yuvaları düz akıntıları engeller"
     ],
-    "correctAnswer": "Su, nehrin dış kıvrımı etrafında en hızlı akar, dış kıyıyı aşındırırken yavaş iç kıvrımda tortu biriktirir (helisel akış)",
+    "correctAnswer": "Su, nehrin dış kıvrımı etrafında en hızlı akar, dış kıyıyı aşındırırken yavaş iç kıvrımda tortu biriktirir",
     "explanation": "İkincil helisel akış, kanal boyunca taşımayı sağlar: dış kıyı santrifüjsel aşınma (kesme kıyı) yaşarken, iç kıyı nokta barı teli biriktirir."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Tamamen karanlıkta yönlerini bulan yarasalar neden bir odanın üzerinden gerilmiş ince balıkçılık tellerine hiç çarpmazlar?",
     "options": [
-      "Yüksek frekanslı ultrasonik tıklamalar (20-100 kHz) yayarlar ve küçük Doppler yankı gecikmelerini yüksek çözünürlüklü 3D akustik görüntüleme şeklinde işlerler",
+      "Yüksek frekanslı ultrasonik tıklamalar yayarlar ve küçük Doppler yankı gecikmelerini yüksek çözünürlüklü 3D akustik görüntüleme şeklinde işlerler",
       "Yarasa gece görüşlü kızılötesi gözlere sahiptir",
       "Kablolar manyetik alanları yansıtır",
       "Yarasalar tüyleriyle hava akımlarını hisseder"
     ],
-    "correctAnswer": "Yüksek frekanslı ultrasonik tıklamalar (20-100 kHz) yayarlar ve küçük Doppler yankı gecikmelerini yüksek çözünürlüklü 3D akustik görüntüleme şeklinde işlerler",
+    "correctAnswer": "Yüksek frekanslı ultrasonik tıklamalar yayarlar ve küçük Doppler yankı gecikmelerini yüksek çözünürlüklü 3D akustik görüntüleme şeklinde işlerler",
     "explanation": "Laringeal eko-lokasyon darbeleri milimetre ölçeğinde akustik dalga boylarına sahiptir, bu da yarasanın işitsel korteksinin ince engelleri yeniden oluşturmasına olanak tanır."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Adli balistikte, soruşturmacılar iki ateşlenmiş kurşunun tam olarak aynı tüfek namlusundan geldiğini nasıl kanıtlar?",
     "options": [
-      "Yumuşak kurşun kılıfına işlenen mikroskobik çizgi ve oluk işaretleri (toprak ve oluklar), benzersiz mikroskobik bireysel özelliklerle eşleşir",
+      "Yumuşak kurşun kılıfına işlenen mikroskobik çizgi ve oluk işaretleri, benzersiz mikroskobik bireysel özelliklerle eşleşir",
       "Kurşunlar aynı seri numaralarına sahiptir",
       "Her iki kurşunun ağırlığı tam olarak sıfır gramdır",
       "Barutun kimyasal formülü kurşuna özgüdür"
     ],
-    "correctAnswer": "Yumuşak kurşun kılıfına işlenen mikroskobik çizgi ve oluk işaretleri (toprak ve oluklar), benzersiz mikroskobik bireysel özelliklerle eşleşir",
+    "correctAnswer": "Yumuşak kurşun kılıfına işlenen mikroskobik çizgi ve oluk işaretleri, benzersiz mikroskobik bireysel özelliklerle eşleşir",
     "explanation": "Namlu çiziği açma aletleri, namlu çeliğinde mikroskobik araç izleri bırakır; bu benzersiz çizikler her kurşun kılıfına eşleşen çizgileri kazır."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Bir mermi camdan delik açtığında, neden çıkış tarafında içecek değil de delik çevresinde konsantrik kırılma halkaları oluşur?",
     "options": [
-      "Çarpma şok dalgaları, kırılgan camı arka yüzeyde gerilme altında dışa doğru büker ve daha geniş koni şeklinde kırılmalar oluşturur (Hertz koni kırılması).",
+      "Çarpma şok dalgaları, kırılgan camı arka yüzeyde gerilme altında dışa doğru büker ve daha geniş koni şeklinde kırılmalar oluşturur.",
       "Cam, merminin ısısıyla çözülür.",
       "Hava basıncı camı içeri doğru çeker.",
       "Mermiler sadece saat yönünde döner."
     ],
-    "correctAnswer": "Çarpma şok dalgaları, kırılgan camı arka yüzeyde gerilme altında dışa doğru büker ve daha geniş koni şeklinde kırılmalar oluşturur (Hertz koni kırılması).",
+    "correctAnswer": "Çarpma şok dalgaları, kırılgan camı arka yüzeyde gerilme altında dışa doğru büker ve daha geniş koni şeklinde kırılmalar oluşturur.",
     "explanation": "Cam sıkışma yerine gerilme altında kırılır. Çarpma, arka yüzeyi gerilme altında büker ve dışa doğru yayılan konik bir kırılmanın oluşmasını sağlar."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Bir dizel motoru, yanma odalarında herhangi bir buji gerektirmeden neden olağanüstü yakıt verimliliği ile çalışır?",
     "options": [
-      "Yüksek sıkıştırma oranı (16:1 ila 22:1), silindir havasını 550°C'nin üzerine ısıtarak enjekte edilen yakıtın kendiliğinden tutuşmasını sağlar",
+      "Yüksek sıkıştırma oranı, silindir havasını 550°C'nin üzerine ısıtarak enjekte edilen yakıtın kendiliğinden tutuşmasını sağlar",
       "Dizel yakıt radyoaktif parçacıklar içerir",
       "Pistonlar sürekli elektrik kıvılcımları üretir",
       "Dizel motorlarında egzoz valfleri yoktur"
     ],
-    "correctAnswer": "Yüksek sıkıştırma oranı (16:1 ila 22:1), silindir havasını 550°C'nin üzerine ısıtarak enjekte edilen yakıtın kendiliğinden tutuşmasını sağlar",
+    "correctAnswer": "Yüksek sıkıştırma oranı, silindir havasını 550°C'nin üzerine ısıtarak enjekte edilen yakıtın kendiliğinden tutuşmasını sağlar",
     "explanation": "Havanın adyabatik sıkıştırılması sıcaklığı dizelin kendi kendine tutuşma eşiğinin üzerine çıkarır; direkt yakıt enjeksiyonu, elektrikli ateşleme olmadan anında yanmayı başlatır."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Bir okyanus buzdağı, devasa kütlesinin yaklaşık yüzde 90'ı su yüzeyinin altında gizli şekilde neden yüzer?",
     "options": [
-      "Saf buzul buzunun yoğunluğu (0,917 g/cm^3), soğuk deniz suyunun yoğunluğunun (1,025 g/cm^3) yaklaşık dokuzda dokuzudur",
+      "Saf buzul buzunun yoğunluğu, soğuk deniz suyunun yoğunluğunun yaklaşık dokuzda dokuzudur",
       "Buzullar okyanus deniz tabanına manyetize olmuştur",
       "Su altı akıntıları buzdağlarını aşağı çeker",
       "Üst soğuk havada buharlaşır"
     ],
-    "correctAnswer": "Saf buzul buzunun yoğunluğu (0,917 g/cm^3), soğuk deniz suyunun yoğunluğunun (1,025 g/cm^3) yaklaşık dokuzda dokuzudur",
+    "correctAnswer": "Saf buzul buzunun yoğunluğu, soğuk deniz suyunun yoğunluğunun yaklaşık dokuzda dokuzudur",
     "explanation": "Arşimet prensibi: batırılmış hacim fraksiyonu, buz yoğunluğunun deniz suyu yoğunluğuna oranına eşittir (0,917 / 1,025 = ~%89,5)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Bir uçak kabin ekibi, gece kalkışı veya inişi sırasında kabin içi ışıkları neden kısar?",
     "options": [
-      "Acil bir durum tahliyesi sırasında yolcuların ve ekibin gözlerinin karanlığa uyum sağlaması için (rodopsin çubuk hücresi adaptasyonu)",
+      "Acil bir durum tahliyesi sırasında yolcuların ve ekibin gözlerinin karanlığa uyum sağlaması için",
       "Uçak batarya gücünü korumak için",
       "Yolcuların uyumasına yardımcı olmak için",
       "Yer radar tespitini önlemek için"
     ],
-    "correctAnswer": "Acil bir durum tahliyesi sırasında yolcuların ve ekibin gözlerinin karanlığa uyum sağlaması için (rodopsin çubuk hücresi adaptasyonu)",
+    "correctAnswer": "Acil bir durum tahliyesi sırasında yolcuların ve ekibin gözlerinin karanlığa uyum sağlaması için",
     "explanation": "Karanlığa adaptasyon 20-30 dakika sürebilir; kabin ışıklarının kısılması, ani bir gece inişi sırasında ışıklar çalışmazsa anında gece görüşü sağlar."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Uzak bir köyde, berber tüm erkekleri tıraş eder ve yalnızca kendilerini tıraş etmeyen erkekleri tıraş eder. Berberi kim tıraş eder?",
     "options": [
-      "Bu mantıksal olarak imkânsız bir paradokstur (Russell Paradoksu)",
+      "Bu mantıksal olarak imkânsız bir paradokstur",
       "Berber kendini tıraş eder",
       "Kasaba belediye başkanı onu tıraş eder",
       "Çırağı onu tıraş eder"
     ],
-    "correctAnswer": "Bu mantıksal olarak imkânsız bir paradokstur (Russell Paradoksu)",
+    "correctAnswer": "Bu mantıksal olarak imkânsız bir paradokstur",
     "explanation": "Eğer kendini tıraş ederse, kendini tıraş eden bir erkeği tıraş ederek kuralı ihlal etmiş olur. Eğer tıraş etmezse, kendini tıraş etmek zorundadır. Önermenin kendisi çelişkilidir."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Asansör kablosu 40. katta kopuyor. Kabin zemin kata çarptığı anda yukarı doğru zıplayarak bir yolcu terminal darbeyi atlatabilir mi?",
     "options": [
-      "Hayır, insanın zıplama hızı (2-3 m/s) felaket niteliğindeki düşüş hızını (30+ m/s) neredeyse hiç dengeler",
+      "Hayır, insanın zıplama hızı felaket niteliğindeki düşüş hızını neredeyse hiç dengeler",
       "Evet, zıplamak momentumu tamamen iptal eder",
       "Sadece asansör köpük ile kaplanmışsa",
       "Evet, eğer yatay olarak zıplarlarsa"
     ],
-    "correctAnswer": "Hayır, insanın zıplama hızı (2-3 m/s) felaket niteliğindeki düşüş hızını (30+ m/s) neredeyse hiç dengeler",
+    "correctAnswer": "Hayır, insanın zıplama hızı felaket niteliğindeki düşüş hızını neredeyse hiç dengeler",
     "explanation": "40. kattan serbest düşüş, kabini ve yolcuyu yaklaşık 35 m/s hıza ulaştırır. Yukarı doğru 3 m/s'lik bir zıplama, ölümcül net darbe hızını 32 m/s olarak bırakır."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Eğer ışığın %99 ışık hızıyla hareket eden bir uzay aracının ön tamponundan öne doğru bir el feneri ile ışık tutarsanız, ışık hüzmesi hangi hızda ilerler?",
     "options": [
-      "Tüm eylemsiz referans çerçevelerinde ışık hızı (c) ile",
+      "Tüm eylemsiz referans çerçevelerinde ışık hızı ile",
       "Işık hızının 1,99 katı ile",
       "Işık hızının 0,99 katı ile",
       "Ses hızının iki katı ile"
     ],
-    "correctAnswer": "Tüm eylemsiz referans çerçevelerinde ışık hızı (c) ile",
+    "correctAnswer": "Tüm eylemsiz referans çerçevelerinde ışık hızı ile",
     "explanation": "Einstein'ın Özel Görelilik Teorisi varsayımı: Boşluktaki ışık hızı c (300.000 km/s) tüm eylemsiz referans çerçevelerinde sabittir."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Nükleer bir reaktör çekirdeği su altında neden ürkütücü, doğaüstü mavi bir ışıkla parlar (Çerenkov radyasyonu)?",
     "options": [
-      "Yüklü beta parçacıkları, bu ortamda ışığın faz hızından (c / 1,33) daha hızlı su içinde hareket eder.",
+      "Yüklü beta parçacıkları, bu ortamda ışığın faz hızından daha hızlı su içinde hareket eder.",
       "Uranyum mavi lazer ışığı yayar.",
       "Su radyoaktif hale gelir ve parlar.",
       "Kurşun zırh su altında kıvılcım saçar."
     ],
-    "correctAnswer": "Yüklü beta parçacıkları, bu ortamda ışığın faz hızından (c / 1,33) daha hızlı su içinde hareket eder.",
+    "correctAnswer": "Yüklü beta parçacıkları, bu ortamda ışığın faz hızından daha hızlı su içinde hareket eder.",
     "explanation": "Suda ışık, 0,75c (~225.000 km/s) hızla hareket eder. Bu yerel hızı aşan rölatif elektronlar, ses patlamasına benzer optik bir şok dalgası üretir."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Uluslararası Uzay İstasyonu içindeki astronotlar neden ağırlıksız bir şekilde süzülürler, oysa Dünya'nın bu yükseklikteki (400 km) yerçekimi yüzey yerçekiminin yaklaşık %90'ıdır?",
     "options": [
-      "Uzay istasyonu ve astronotlar, yörüngesel hızla (saatte 17.500 mil) yanlamasına hareket ederken dünyaya doğru sürekli serbest düşüştedir.",
+      "Uzay istasyonu ve astronotlar, yörüngesel hızla yanlamasına hareket ederken dünyaya doğru sürekli serbest düşüştedir.",
       "Dünya'nın yerçekimi 100 km'de sona erer",
       "Roket iticileri sürekli yerçekimine karşı itme uygular",
       "Uzay istasyonu kalkanları yerçekimini engeller"
     ],
-    "correctAnswer": "Uzay istasyonu ve astronotlar, yörüngesel hızla (saatte 17.500 mil) yanlamasına hareket ederken dünyaya doğru sürekli serbest düşüştedir.",
+    "correctAnswer": "Uzay istasyonu ve astronotlar, yörüngesel hızla yanlamasına hareket ederken dünyaya doğru sürekli serbest düşüştedir.",
     "explanation": "Merkezcil ivme, yerel yerçekimi ivmesine eşittir (v^2 / R = g). Uzay aracı sürekli olarak Dünya etrafında düşer ve görünür sıfır yerçekimi üretir."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Minik peygamber yengeci karidesi, ağır akvaryum cam duvarlarını parçalayacak kadar patlayıcı bir hızla suda nasıl vurabilir?",
     "options": [
-      "Topuzu, bir tüfek mermisinden daha hızlı ivmelenir (10.000 G), çöküşüyle muazzam akustik şok dalgaları ve 4.000°C sıcaklık üreten kavitasyon kabarcıkları oluşturur.",
+      "Topuzu, bir tüfek mermisinden daha hızlı ivmelenir, çöküşüyle muazzam akustik şok dalgaları ve 4.000°C sıcaklık üreten kavitasyon kabarcıkları oluşturur.",
       "Yılan balığı gibi elektrikle sersemletme organlarına sahiptir.",
       "Basımlı zehir iğneleri fırlatır.",
       "Elmas dişleriyle cam keser."
     ],
-    "correctAnswer": "Topuzu, bir tüfek mermisinden daha hızlı ivmelenir (10.000 G), çöküşüyle muazzam akustik şok dalgaları ve 4.000°C sıcaklık üreten kavitasyon kabarcıkları oluşturur.",
+    "correctAnswer": "Topuzu, bir tüfek mermisinden daha hızlı ivmelenir, çöküşüyle muazzam akustik şok dalgaları ve 4.000°C sıcaklık üreten kavitasyon kabarcıkları oluşturur.",
     "explanation": "Yay yüklü biyolojik daktikular, depolanan elastik enerjiyi mikro saniyeler içinde serbest bırakır; hidrodinamik kavitasyon vakum kabarcığı çöküşü ikincil yıkıcı şok dalgaları yaratır."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Neden bir kaşığın içe doğru kavisli tarafı akan musluk suyunun altına yerleştirildiğinde su akıntısından uzaklaşmak yerine güçlü bir şekilde su akıntısına çekilir?",
     "options": [
-      "Sıvı, dışbükey yüzeye yapışır ve sapmış akış, kaşığı çeken düşük basınçlı bir bölge oluşturur (Coandă etkisi)",
+      "Sıvı, dışbükey yüzeye yapışır ve sapmış akış, kaşığı çeken düşük basınçlı bir bölge oluşturur",
       "Su, paslanmaz çeliği manyetize eder",
       "Yüzey gerilimi kaşığı iter",
       "Hava basıncı suyu dışarı iter"
     ],
-    "correctAnswer": "Sıvı, dışbükey yüzeye yapışır ve sapmış akış, kaşığı çeken düşük basınçlı bir bölge oluşturur (Coandă etkisi)",
+    "correctAnswer": "Sıvı, dışbükey yüzeye yapışır ve sapmış akış, kaşığı çeken düşük basınçlı bir bölge oluşturur",
     "explanation": "Coandă etkisi, sıvının kavisli bir yüzeye yapışmasını tanımlar; Newton'un Üçüncü Yasasına göre, akışkanın dışa doğru sapması kaşığa eşit büyüklükte bir içe doğru kuvvet uygular."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Bir beyzbol atıcısının eğik topu, yüksek üst spin veya yan spin ile atıldığında havada neden dramatik bir şekilde yanlara doğru sapan bir hareket yapar?",
     "options": [
-      "Hava, uçuş yönünde dönen tarafın üzerinde daha hızlı hareket eder, basıncı düşürür ve yan aerodinamik kuvvet yaratır (Magnus etkisi)",
+      "Hava, uçuş yönünde dönen tarafın üzerinde daha hızlı hareket eder, basıncı düşürür ve yan aerodinamik kuvvet yaratır",
       "Atıcının parmakları topu yağlar",
       "Rüzgar akımları dikişleri takip eder",
       "Dünya'nın yerçekimi topu yana doğru büküyor"
     ],
-    "correctAnswer": "Hava, uçuş yönünde dönen tarafın üzerinde daha hızlı hareket eder, basıncı düşürür ve yan aerodinamik kuvvet yaratır (Magnus etkisi)",
+    "correctAnswer": "Hava, uçuş yönünde dönen tarafın üzerinde daha hızlı hareket eder, basıncı düşürür ve yan aerodinamik kuvvet yaratır",
     "explanation": "Magnus etkisi: dönmekte olan yüzey ince bir hava sınır tabakasını sürükler, bir tarafta hava akışını hızlandırır, diğer tarafta yavaşlatır ve net bir yan basınç dengesizliği oluşturur."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Mısır nişastası ve su karışımı (Oobleck) neden nazikçe karıştırıldığında sıvı gibi davranır, ama bir yumrukla vurulduğunda kaya gibi sert bir yüzeye dönüşür?",
     "options": [
-      "Yüksek kesme gerilmesi, nişasta granüllerini mekanik olarak sıkışıp rijit, birbirine kenetlenmiş kristalin bir ağ oluşturacak şekilde zorlar (kesme kalınlaşan dilatan sıvı)",
+      "Yüksek kesme gerilmesi, nişasta granüllerini mekanik olarak sıkışıp rijit, birbirine kenetlenmiş kristalin bir ağ oluşturacak şekilde zorlar",
       "Su basınç altında anında buharlaşır",
       "Sürtünme nişastayı yapıştırıcıya ısıtır",
       "Hava kabarcıkları darbe altında genişler"
     ],
-    "correctAnswer": "Yüksek kesme gerilmesi, nişasta granüllerini mekanik olarak sıkışıp rijit, birbirine kenetlenmiş kristalin bir ağ oluşturacak şekilde zorlar (kesme kalınlaşan dilatan sıvı)",
+    "correctAnswer": "Yüksek kesme gerilmesi, nişasta granüllerini mekanik olarak sıkışıp rijit, birbirine kenetlenmiş kristalin bir ağ oluşturacak şekilde zorlar",
     "explanation": "Newton olmayan dilatant sıvılarda, yüksek gerilme oranları, süspansiyon halindeki mikro parçacıklar arasındaki yağlayıcı su tabakasını zorla dışarı çıkarır ve bu da fiziksel parçacık sıkışmasına neden olur."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Sıradan esnek plastik bir sifon hortumu, vakumlanmış bir boşluk odasının içinde bile yüksek bir engelin üzerinden sıvıyı neden aktarmaya devam eder?",
     "options": [
-      "Kohezyonel moleküler bağlar (sıvı çekme dayanımı), sıvıyı hortum boyunca sürekli hareket eden bir zincir gibi yukarı çeker",
+      "Kohezyonel moleküler bağlar, sıvıyı hortum boyunca sürekli hareket eden bir zincir gibi yukarı çeker",
       "Atmosfer basıncı sıvıyı yukarı iter",
       "Yer çekimi rezervuarı aşağı doğru çeker",
       "Sadece kapiler etki sifonu çalıştırır"
     ],
-    "correctAnswer": "Kohezyonel moleküler bağlar (sıvı çekme dayanımı), sıvıyı hortum boyunca sürekli hareket eden bir zincir gibi yukarı çeker",
+    "correctAnswer": "Kohezyonel moleküler bağlar, sıvıyı hortum boyunca sürekli hareket eden bir zincir gibi yukarı çeker",
     "explanation": "Atmosfer basıncı havadaki sifonlara yardımcı olurken, deneyler sifonların yüksek vakumda bile sıvı kohezyonu ve yer çekimi dengesizliği sayesinde çalıştığını kanıtlar."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Yoğun sülfür hekzaflorür (SF6) gazını solumak bir kişinin sesini dramatik şekilde derin, bariton ve şeytani yapıyor çünkü:",
     "options": [
-      "Ses, ağır SF6 gazında (yaklaşık 150 m/s) çok daha yavaş hareket eder, bu da ses yolu rezonans formantlarını derin bas kayıtlarına doğru kaydırır.",
+      "Ses, ağır SF6 gazında çok daha yavaş hareket eder, bu da ses yolu rezonans formantlarını derin bas kayıtlarına doğru kaydırır.",
       "SF6, ses tellerini açık pozisyonda felç eder.",
       "SF6, gırtlağı soğuk hale getirir.",
       "SF6, sesin sönümlenmesine neden olan enzimler içerir."
     ],
-    "correctAnswer": "Ses, ağır SF6 gazında (yaklaşık 150 m/s) çok daha yavaş hareket eder, bu da ses yolu rezonans formantlarını derin bas kayıtlarına doğru kaydırır.",
+    "correctAnswer": "Ses, ağır SF6 gazında çok daha yavaş hareket eder, bu da ses yolu rezonans formantlarını derin bas kayıtlarına doğru kaydırır.",
     "explanation": "SF6, havadan beş kat daha yoğundur; daha düşük ses hızı, akustik dalga boylarını sıkıştırır ve rezonans formant frekanslarını bir oktavdan fazla düşürür."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Saf suyun tek bir kapta aynı anda fiziksel denge içinde katı buz, sıvı su ve su buharı olarak bulunmasına olanak tanıyan benzersiz termodinamik durum nedir?",
     "options": [
-      "Su üçlü noktası (0,01°C ve 611,65 Pa)",
+      "Su üçlü noktası",
       "Suyun kritik noktası",
       "Mutlak sıfır sıcaklığı",
       "Leidenfrost eşiği"
     ],
-    "correctAnswer": "Su üçlü noktası (0,01°C ve 611,65 Pa)",
+    "correctAnswer": "Su üçlü noktası",
     "explanation": "Gibbs faz kuralına göre, saf bir maddenin üç fazı tam olarak sıfır derece serbestlikle dengede bir arada bulunabilir: 273,16 K ve 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Kara karanlıkta bir wintergreen Lifesaver şekeri veya kuru şeker kristalini pense ile ezmek neden canlı bir mavi-yeşil ışık patlaması üretir?",
     "options": [
-      "Asimetrik kristallerin kırılması, havadaki azotu iyonize eden elektrik yüklerini ayırır ve floresans oluşturur (tribolüminesans).",
+      "Asimetrik kristallerin kırılması, havadaki azotu iyonize eden elektrik yüklerini ayırır ve floresans oluşturur.",
       "Sürtünme, mini şeker patlamalarını ateşler.",
       "Pense statik indüksiyonla kıvılcım çıkarır.",
       "Şeker radyoaktif fosfora dönüşür."
     ],
-    "correctAnswer": "Asimetrik kristallerin kırılması, havadaki azotu iyonize eden elektrik yüklerini ayırır ve floresans oluşturur (tribolüminesans).",
+    "correctAnswer": "Asimetrik kristallerin kırılması, havadaki azotu iyonize eden elektrik yüklerini ayırır ve floresans oluşturur.",
     "explanation": "Tribolüminesans, mekanik kırılma asimetrik kristal düzlemleri keserken yüksek voltajlar ürettiğinde meydana gelir; bu voltajlar mikro-yıldırım gibi boşalır ve azot emisyonunu uyarır."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Albert Einstein, 1921 Nobel Fizik Ödülü'nü ünlü Görelilik Teorisi yerine Fotoelektrik Etkiyi açıkladığı için mi kazandı?",
     "options": [
-      "Işığın enerjiyi ayrık kuantal paketler (fotonlar) halinde ilettiğini kanıtladı ve modern kuantum mekaniğini başlattı",
+      "Işığın enerjiyi ayrık kuantal paketler halinde ilettiğini kanıtladı ve modern kuantum mekaniğini başlattı",
       "Nobel komitesi, Göreliliğin bir optik illüzyon olduğunu düşündü",
       "Fotoelektrik Etki atom bombalarının ortaya çıkmasına yol açtı",
       "Görelilik daha önce zaten kazanmıştı"
     ],
-    "correctAnswer": "Işığın enerjiyi ayrık kuantal paketler (fotonlar) halinde ilettiğini kanıtladı ve modern kuantum mekaniğini başlattı",
+    "correctAnswer": "Işığın enerjiyi ayrık kuantal paketler halinde ilettiğini kanıtladı ve modern kuantum mekaniğini başlattı",
     "explanation": "Einstein, elektron emisyonunun dalga yoğunluğuna değil, gelen foton frekansına (E = hf) bağlı olduğunu göstererek dalga-parçacık ikiliğini ortaya koydu."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Werner Heisenberg'in Belirsizlik Prensibi neden bir alt-atomik parçacığın hem tam konumunu hem de tam momentumunu aynı anda asla bilemeyeceğinizi dikte eder?",
     "options": [
-      "Konum ve momentum, değişmeyen kuantum operatörleriyle yönetilen Fourier dönüşümü çift değişkenlerdir (Delta x * Delta p >= h-bar / 2)",
+      "Konum ve momentum, değişmeyen kuantum operatörleriyle yönetilen Fourier dönüşümü çift değişkenlerdir",
       "Mikroskoplar henüz yeterince keskin yapılmamıştır",
       "Işık ve ısı parçacığı itiyor",
       "Alt-atomik parçacıklar ölçüm araçlarını yok eder"
     ],
-    "correctAnswer": "Konum ve momentum, değişmeyen kuantum operatörleriyle yönetilen Fourier dönüşümü çift değişkenlerdir (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Konum ve momentum, değişmeyen kuantum operatörleriyle yönetilen Fourier dönüşümü çift değişkenlerdir",
     "explanation": "Belirsizlik prensibi ölçüm araçlarının bir sınırlaması değildir, ancak maddenin özünde bir dalga özelliğidir: lokalize bir dalga paketi geniş bir dalga boyu spektrumu içerir."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Neden gece gökyüzü, her yönde trilyonlarca yıldız olmasına rağmen Güneş'in yüzeyi kadar parlak değil de karanlıktır (Olbers Paradoksu)?",
     "options": [
-      "Evrenin sınırlı bir yaşı vardır (13,8 milyar yıl) ve genişlemektedir, bu da ışığın kırmızıya kaymasına ve gözlemlenebilir ufkun sınırlanmasına yol açar.",
+      "Evrenin sınırlı bir yaşı vardır ve genişlemektedir, bu da ışığın kırmızıya kaymasına ve gözlemlenebilir ufkun sınırlanmasına yol açar.",
       "Yıldızlararası toz, yıldız ışığının %100'ünü engeller.",
       "Yıldızlar yalnızca gündüz saatlerinde parlar.",
       "Karanlık madde, tüm uzak ışığı emer."
     ],
-    "correctAnswer": "Evrenin sınırlı bir yaşı vardır (13,8 milyar yıl) ve genişlemektedir, bu da ışığın kırmızıya kaymasına ve gözlemlenebilir ufkun sınırlanmasına yol açar.",
+    "correctAnswer": "Evrenin sınırlı bir yaşı vardır ve genişlemektedir, bu da ışığın kırmızıya kaymasına ve gözlemlenebilir ufkun sınırlanmasına yol açar.",
     "explanation": "Eğer evren durağan, sonsuz yaşta ve sonsuz olsaydı, her bakış hattı bir yıldızda sonlanırdı. Sınırlı yaş ve kozmolojik kırmızıya kayma paradoksu çözer."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Neden Ay'ın tam olarak aynı yüzü her zaman Dünya'ya dönük kalır ve uzak tarafı karasal gözlemcilerden sürekli olarak gizli olur?",
     "options": [
-      "Gravitasyonel gelgit sürtünmesi, Ay'ın dönme enerjisini tüketti ve Ay'ın dönme süresi yörünge süresiyle senkron hale geldi (gelgit kilitlenmesi).",
+      "Gravitasyonel gelgit sürtünmesi, Ay'ın dönme enerjisini tüketti ve Ay'ın dönme süresi yörünge süresiyle senkron hale geldi.",
       "Uzak taraf dönmek için çok ağırdır.",
       "Dünya'nın manyetik kutbu Ay'ı sabitler.",
       "Ay kendi ekseni etrafında hiç dönmez."
     ],
-    "correctAnswer": "Gravitasyonel gelgit sürtünmesi, Ay'ın dönme enerjisini tüketti ve Ay'ın dönme süresi yörünge süresiyle senkron hale geldi (gelgit kilitlenmesi).",
+    "correctAnswer": "Gravitasyonel gelgit sürtünmesi, Ay'ın dönme enerjisini tüketti ve Ay'ın dönme süresi yörünge süresiyle senkron hale geldi.",
     "explanation": "Dünya'nın gelgit kabartıları, milyarlarca yıl boyunca Ay üzerinde gravite torku uygulayarak dönmesini yavaşlattı ve yörüngesel periyodu eksenel dönüşü ile eşit olana kadar (1:1 rezonans) devam etti."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Aerogel (donmuş duman)—%99'dan fazla boş hava içeren—bir hava üfleme fırınının doğrudan alevinden insan cildini ısınmadan nasıl koruyabiliyor?",
     "options": [
-      "Son derece kıvrımlı silika nanoporlu ağı, ısı iletkenliğini bastırırken, gözenek çapları (20 nm) havanın ortalama serbest yolu olan Knudsen etkisinden daha küçüktür",
+      "Son derece kıvrımlı silika nanoporlu ağı, ısı iletkenliğini bastırırken, gözenek çapları havanın ortalama serbest yolu olan Knudsen etkisinden daha küçüktür",
       "Aerojel katı buzdan yapılmıştır",
       "Alev makinesi aerogelden yansıyor",
       "Aerogel içindeki hava sıvı helyuma dönüşüyor"
     ],
-    "correctAnswer": "Son derece kıvrımlı silika nanoporlu ağı, ısı iletkenliğini bastırırken, gözenek çapları (20 nm) havanın ortalama serbest yolu olan Knudsen etkisinden daha küçüktür",
+    "correctAnswer": "Son derece kıvrımlı silika nanoporlu ağı, ısı iletkenliğini bastırırken, gözenek çapları havanın ortalama serbest yolu olan Knudsen etkisinden daha küçüktür",
     "explanation": "Knudsen etkisi: 20 nm gözeneklerdeki gaz molekülleri birbirleriyle değil, gözenek duvarlarıyla çarpışır ve bu durum iletken ve konvektif gaz ısı transferini tamamen tıkar."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "One-Time Pad (Vernam şifresi) neden matematiksel olarak sonsuz hesaplama gücüne sahip bir düşmana karşı bile %100 kırılamaz olarak kanıtlanmıştır?",
     "options": [
-      "Gerçekten rastgele ve yalnızca bir kez kullanılan, düz metin kadar uzun bir anahtar kullanıldığında, şifreli metin sıfır Shannon bilgisi açığa çıkarır (mükemmel gizlilik)",
+      "Gerçekten rastgele ve yalnızca bir kez kullanılan, düz metin kadar uzun bir anahtar kullanıldığında, şifreli metin sıfır Shannon bilgisi açığa çıkarır",
       "Anahtar kuantum mürekkebiyle yazılmıştır",
       "Kod bilgisayarları yok eder",
       "Evrenden büyük asal sayılar kullanır"
     ],
-    "correctAnswer": "Gerçekten rastgele ve yalnızca bir kez kullanılan, düz metin kadar uzun bir anahtar kullanıldığında, şifreli metin sıfır Shannon bilgisi açığa çıkarır (mükemmel gizlilik)",
+    "correctAnswer": "Gerçekten rastgele ve yalnızca bir kez kullanılan, düz metin kadar uzun bir anahtar kullanıldığında, şifreli metin sıfır Shannon bilgisi açığa çıkarır",
     "explanation": "Claude Shannon bilgi-teorik gizliliği kanıtladı: H(M | C) = H(M). Eşit uzunluktaki herhangi bir düz metin eşit olasılıkla olduğundan, kaba kuvvetle kırma tüm olası metinleri verir."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "Olasılık kuramında, neden bir odada sadece 23 kişinin, iki kişinin tam olarak aynı doğum gününü paylaşma olasılığının yüzde 50'den fazla olması için yeterli olduğunu soruyoruz (Doğum Günü Paradoksu)?",
     "options": [
-      "İnsanları bir tarih ile karşılaştırmak yerine, insan çiftlerini (253 farklı eşleştirme) karşılaştırırsınız.",
+      "İnsanları bir tarih ile karşılaştırmak yerine, insan çiftlerini karşılaştırırsınız.",
       "Artık yıllar 366 gündür.",
       "Çoğu insan yaz aylarında doğar.",
       "İnsanlar gerçek doğum günlerini unuturlar."
     ],
-    "correctAnswer": "İnsanları bir tarih ile karşılaştırmak yerine, insan çiftlerini (253 farklı eşleştirme) karşılaştırırsınız.",
+    "correctAnswer": "İnsanları bir tarih ile karşılaştırmak yerine, insan çiftlerini karşılaştırırsınız.",
     "explanation": "23 birey olduğunda, farklı eşleştirme kombinasyonlarının sayısı 23*22/2 = 253 olur. Sıfır eşleşme olasılığının tamamlayıcı olasılığı 0,5'in altına düşer."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Uyuyan Güzel Problemi'nde, Güzel uyutulur ve Pazartesi günü uyandırılır (ve eğer bir madeni para Tura gelirse Salı günü de, hafızası silinmiş olarak). Uyandığında, madeni paranın Yazı gelmiş olmasına dair onun öznel inancı nedir?",
     "options": [
-      "'Yarımıcılar', ön olasılığın 1/2 olarak kaldığını savunurken, 'Üçlücülerin' ise onun 3 eşit olasılıklı uyanma olayından birinde olduğunu savunurlar (1/3)",
+      "'Yarımıcılar', ön olasılığın 1/2 olarak kaldığını savunurken, 'Üçlücülerin' ise onun 3 eşit olasılıklı uyanma olayından birinde olduğunu savunurlar",
       "O tam olarak 3/4 hesaplar",
       "Her inanç sıfıra düşer",
       "Para atmak yasaktır"
     ],
-    "correctAnswer": "'Yarımıcılar', ön olasılığın 1/2 olarak kaldığını savunurken, 'Üçlücülerin' ise onun 3 eşit olasılıklı uyanma olayından birinde olduğunu savunurlar (1/3)",
+    "correctAnswer": "'Yarımıcılar', ön olasılığın 1/2 olarak kaldığını savunurken, 'Üçlücülerin' ise onun 3 eşit olasılıklı uyanma olayından birinde olduğunu savunurlar",
     "explanation": "Üççüler, üç ayırt edilemez uyanma senaryosu olduğunu (Pzt/Kupa, Pzt/Yazı, Sal/Yazı) ve bunun Kupa olasılığını 1/3 yaptığını belirtiyor. Yariciler ise yeni ilgili bir kanıt elde edilmediğini savunuyor."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Beklenmedik İnfaz Paradoksunda, bir hâkim bir mahkûmu haftaiçi öğle vakti idamla cezalandırır, ancak günün tamamen sürpriz olacağını vaat eder. Geriye dönük tümdengelim neden mahkûmu kurtarmaz?",
     "options": [
-      "Bir sürpriz epistemolojik bir durumdur; mahkûmun bunun olamayacağına dair mantıksal çıkarsaması, Cuma günü (veya herhangi bir gün) gerçekten bir sürpriz olmasını sağlar",
+      "Bir sürpriz epistemolojik bir durumdur; mahkûmun bunun olamayacağına dair mantıksal çıkarsaması, Cuma günü gerçekten bir sürpriz olmasını sağlar",
       "Hâkim infazı iptal eder",
       "Hapishanede sadece 3 gün vardır",
       "Mahkûmlar net düşünemez"
     ],
-    "correctAnswer": "Bir sürpriz epistemolojik bir durumdur; mahkûmun bunun olamayacağına dair mantıksal çıkarsaması, Cuma günü (veya herhangi bir gün) gerçekten bir sürpriz olmasını sağlar",
+    "correctAnswer": "Bir sürpriz epistemolojik bir durumdur; mahkûmun bunun olamayacağına dair mantıksal çıkarsaması, Cuma günü gerçekten bir sürpriz olmasını sağlar",
     "explanation": "Mahkûm Cuma günü olamayacağını, sonra Perşembe ve diğer günleri çıkararak bunun imkânsız olduğunu sonucuna vardı. Çarşamba günü asıldığında tamamen şaşırdı ve hâkimin kararını doğrulamış oldu."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Wason Seçim Görevinde, neden insanların %80'inden fazlası 'Bir kartın bir yüzünde ünlü harf varsa, diğer yüzünde çift sayı olmalıdır' kuralını [A, K, 4, 7] kartlarıyla test etmekte başarısız olur?",
     "options": [
-      "Onay yanlılığı: İnsanlar kuralı yanlışlamaya (modus tollens) çalışmak yerine kuralı doğrulamak için '4' kartını çevirirler.",
+      "Onay yanlılığı: İnsanlar kuralı yanlışlamaya çalışmak yerine kuralı doğrulamak için '4' kartını çevirirler.",
       "İnsanlar harfleri ve sayıları karıştırır.",
       "Kartların arka yüzleri boş.",
       "Çift sayılar şanslıdır."
     ],
-    "correctAnswer": "Onay yanlılığı: İnsanlar kuralı yanlışlamaya (modus tollens) çalışmak yerine kuralı doğrulamak için '4' kartını çevirirler.",
+    "correctAnswer": "Onay yanlılığı: İnsanlar kuralı yanlışlamaya çalışmak yerine kuralı doğrulamak için '4' kartını çevirirler.",
     "explanation": "Kural P -> Q şeklindedir. Bunu test etmek için P'yi (A kartı) ve Q değil'i (7 kartı) kontrol etmek gerekir. '4'ü (Q) çevirmek, sonucun doğrulanması hatasına yol açar ve kuralı yanlışlamaz."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Kortikal Körlük (Görme Körlüğü) olan hastalar, mutfak boyunca hareket eden ışıklara doğru doğru şekilde işaret edebilirken neden tamamen karanlık bir görüş gördüklerinden emin olduklarını iddia ederler?",
     "options": [
-      "Subkortikal görsel yollar (üst colliculus), bilincin birincil görsel korteksinden (V1) bağımsız olarak mekansal konumu işler",
+      "Subkortikal görsel yollar, bilincin birincil görsel korteksinden bağımsız olarak mekansal konumu işler",
       "Işık alın derisinden geçer",
       "Hastalar fotonların uğultusunu duyar",
       "Bellek ışıkları yeniden yaratır"
     ],
-    "correctAnswer": "Subkortikal görsel yollar (üst colliculus), bilincin birincil görsel korteksinden (V1) bağımsız olarak mekansal konumu işler",
+    "correctAnswer": "Subkortikal görsel yollar, bilincin birincil görsel korteksinden bağımsız olarak mekansal konumu işler",
     "explanation": "V1'deki lezyonlar bilinçli görsel farkındalığı ortadan kaldırır, ancak eski retinotektal yollar V1'i doğrudan orta beyne atlayarak bilinçsiz motor navigasyonunu mümkün kılar."
   },
   {
@@ -10183,12 +10183,12 @@
     "difficulty": "tricky",
     "question": "Korpus kallosumu cerrahi olarak kesilmiş (beyin ikiye ayrılmış) bir kişi, sol eline yerleştirilen bir nesneyi gözleri kapalı iken neden sözlü olarak adlandıramaz?",
     "options": [
-      "Sol elden gelen duyusal bilgi sağ beyin yarım küresine gider ve burada konuşma merkezine (sol yarımkürede) doğrudan erişim yoktur.",
+      "Sol elden gelen duyusal bilgi sağ beyin yarım küresine gider ve burada konuşma merkezine doğrudan erişim yoktur.",
       "Sol el tüm dokunma hissini kaybeder.",
       "Sağ kulak sağırlaşır.",
       "Göz bantları konuşmayı felç eder."
     ],
-    "correctAnswer": "Sol elden gelen duyusal bilgi sağ beyin yarım küresine gider ve burada konuşma merkezine (sol yarımkürede) doğrudan erişim yoktur.",
+    "correctAnswer": "Sol elden gelen duyusal bilgi sağ beyin yarım küresine gider ve burada konuşma merkezine doğrudan erişim yoktur.",
     "explanation": "Sol eldeki dokunma sağ somatosensoriyal kortekse gider. Konuşma merkezleri (Broca/Wernicke) yalnızca sol yarımkürede bulunduğundan, sessiz sağ yarıküre nesneyi sözlü olarak ifade edemez."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "John Archibald Wheeler'in Gecikmeli Seçim Deneyi'nde, bir fotonun nasıl ölçüleceğine şimdiki zamanda karar vermek, milyarlarca yıl önceki geçmiş tarihini nasıl etkiliyormuş gibi görünür?",
     "options": [
-      "Foton, nihai makroskobik ölçüm konfigürasyonu seçilene kadar kesin bir geçmiş tarih (dalga veya parçacık yolu) edinmez",
+      "Foton, nihai makroskobik ölçüm konfigürasyonu seçilene kadar kesin bir geçmiş tarih edinmez",
       "Foton fiziksel olarak zaman içinde geriye doğru yol alır",
       "Gelecekteki detektörler takyon dalgaları yayar",
       "Lensler fotonları kristal boşluklarda depolar"
     ],
-    "correctAnswer": "Foton, nihai makroskobik ölçüm konfigürasyonu seçilene kadar kesin bir geçmiş tarih (dalga veya parçacık yolu) edinmez",
+    "correctAnswer": "Foton, nihai makroskobik ölçüm konfigürasyonu seçilene kadar kesin bir geçmiş tarih edinmez",
     "explanation": "Wheeler, uzak kuasarların fotonlarının kütleçekimsel mercekle bükülmesiyle yolların süperpozisyon halinde kaldığını ve astronomun bugün bir ışın bölücü yerleştirip yerleştirmemeye karar verene kadar bu süperpozisyonun bozulmadığını göstermiştir."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Kuantum Hall Etkisinde Hall direnci neden aşırı matematiksel hassasiyetle h / (n * e^2) değerinin tam plakaları şeklinde kuantize oluyor?",
     "options": [
-      "Topolojik değişmezler (Chern sayıları), kirli ve geometrik kusurlara karşı kiral kenar iletim kanallarını korur.",
+      "Topolojik değişmezler, kirli ve geometrik kusurlara karşı kiral kenar iletim kanallarını korur.",
       "Laboratuvarlar aletleri sabit sabitlere göre kalibre eder.",
       "Voltmetreler sayıları otomatik olarak yuvarlar.",
       "Sıvı azot bakır kusurlarını dondurur."
     ],
-    "correctAnswer": "Topolojik değişmezler (Chern sayıları), kirli ve geometrik kusurlara karşı kiral kenar iletim kanallarını korur.",
+    "correctAnswer": "Topolojik değişmezler, kirli ve geometrik kusurlara karşı kiral kenar iletim kanallarını korur.",
     "explanation": "Thouless, Kohmoto, Nightingale ve den Nijs (TKNN), Hall iletkenliğinin, sürekli deformasyonlar ve düzensizliklere karşı bağışık olan bir topolojik tamsayı olan birinci Chern sayısına doğrudan orantılı olduğunu gösterdi."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Baryon Asimetrisi Problemi'nde, evrenimiz neden neredeyse tamamen maddeden oluşuyor, eşit miktarda madde ve antimadde değil?",
     "options": [
-      "Sakharov koşulları: CP-ihlali, baryon sayısı ihlali ve termal denge durumundan sapma, maddede çok küçük bir fazlalığı tercih etti (milyarda 1)",
+      "Sakharov koşulları: CP-ihlali, baryon sayısı ihlali ve termal denge durumundan sapma, maddede çok küçük bir fazlalığı tercih etti",
       "Antimadde negatif kütleye sahipti ve uzaklaştı",
       "Antimadde kara delikler yoluyla buharlaştı",
       "Antimadde hiçbir zaman var olmadı"
     ],
-    "correctAnswer": "Sakharov koşulları: CP-ihlali, baryon sayısı ihlali ve termal denge durumundan sapma, maddede çok küçük bir fazlalığı tercih etti (milyarda 1)",
+    "correctAnswer": "Sakharov koşulları: CP-ihlali, baryon sayısı ihlali ve termal denge durumundan sapma, maddede çok küçük bir fazlalığı tercih etti",
     "explanation": "Erken baryogenez sırasında, her 1.000.000.000 antimadde parçacığı madde ile yok olurken, 1.000.000.001 madde parçacığı oluştu ve galaksilerimizi oluşturan artık madde geride kaldı."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Neden göreli hareket etkisiyle ışınlanan bir astrofizik jeti, doğrudan Dünya'ya bakıyorsa, tam tersine bakan aynı jete göre 1.000 kata kadar daha parlak görünür?",
     "options": [
-      "Lorentz dönüşümleri, foton yayılımını sıkı bir ileriye bakan koniye odaklar ve frekansı maviye kaydırır (Doppler güçlendirmesi)",
+      "Lorentz dönüşümleri, foton yayılımını sıkı bir ileriye bakan koniye odaklar ve frekansı maviye kaydırır",
       "Yaklaşan jet temiz hidrojen yakar",
       "Karşı jet karanlık bulutsulara girer",
       "Yerçekimi yaklaşan koniyi büyütür"
     ],
-    "correctAnswer": "Lorentz dönüşümleri, foton yayılımını sıkı bir ileriye bakan koniye odaklar ve frekansı maviye kaydırır (Doppler güçlendirmesi)",
+    "correctAnswer": "Lorentz dönüşümleri, foton yayılımını sıkı bir ileriye bakan koniye odaklar ve frekansı maviye kaydırır",
     "explanation": "Göreli hareket sapması ve Doppler kayması nedeniyle, gözlemlenen akı yoğunluğu S_obs = S_0 * delta^(3 + alpha) şeklinde ölçeklenir, bu da radyasyonu gözlemciye doğru güçlendirirken geri çekilen jeti karartır."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Ultra saf distile su, -10°C veya -15°C'de donmadan sıvı formda nasıl kalabilir (Aşırı soğutma)?",
     "options": [
-      "Su, kristal kafes faz geçişini tetiklemek için mikroskobik bir nükleasyon tohumu (toz veya buz çekirdeği) gerektirir.",
+      "Su, kristal kafes faz geçişini tetiklemek için mikroskobik bir nükleasyon tohumu gerektirir.",
       "Distile su, hidrojen atomlarına sahip değildir.",
       "Aşırı soğuk suyu ağır suya dönüştürür.",
       "Saf suyun donma noktası sıfırdır."
     ],
-    "correctAnswer": "Su, kristal kafes faz geçişini tetiklemek için mikroskobik bir nükleasyon tohumu (toz veya buz çekirdeği) gerektirir.",
+    "correctAnswer": "Su, kristal kafes faz geçişini tetiklemek için mikroskobik bir nükleasyon tohumu gerektirir.",
     "explanation": "Donma, yüzey enerjisi cezalarını aşmak için kritik bir nükleasyon yarıçapı gerektiren birinci dereceden bir faz geçişidir. Safsızlık olmadığında, homojen nükleasyon yalnızca -48°C altındaki sıcaklıklarda gerçekleşir."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "İki farklı metal tel birleştirildiğinde ve birleşim noktaları farklı sıcaklıklarda tutulduğunda bir termokupl elektrik voltajını nasıl üretir (Seebeck Etkisi)?",
     "options": [
-      "Sıcak birleşim noktasından soğuk birleşim noktasına doğru yük taşıyıcıları (elektronlar veya delikler) difüze olur ve termal potansiyel farkı oluşturur.",
+      "Sıcak birleşim noktasından soğuk birleşim noktasına doğru yük taşıyıcıları difüze olur ve termal potansiyel farkı oluşturur.",
       "Isı bakırı akü asidine eritir.",
       "Soğuk metal statik sürtünme üretir.",
       "Termal genleşme elektronları sıkıştırır."
     ],
-    "correctAnswer": "Sıcak birleşim noktasından soğuk birleşim noktasına doğru yük taşıyıcıları (elektronlar veya delikler) difüze olur ve termal potansiyel farkı oluşturur.",
+    "correctAnswer": "Sıcak birleşim noktasından soğuk birleşim noktasına doğru yük taşıyıcıları difüze olur ve termal potansiyel farkı oluşturur.",
     "explanation": "Thomas Johann Seebeck, bir sıcaklık gradyanının nabla T, termal taşıyıcı difüzyonunu tetiklediğini ve E = -S * nabla T elektrik alanını ürettiğini keşfetti; burada S, malzemenin Seebeck katsayısıdır."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Yüksek sıcaklık süperiletkeni bir kalıcı mıknatısın üzerine konulduğunda sadece onu itmekle kalmayıp, aynı zamanda her yönde havada kararlı bir şekilde nasıl kilitlenir (Akı Sabitleme)?",
     "options": [
-      "Manyetik alan çizgileri, Tip-II süperiletkenlerde mikroskopik kusur kanalları (vorteksler) aracılığıyla geçer ve manyetik akı çizgilerini yerinde sabitler",
+      "Manyetik alan çizgileri, Tip-II süperiletkenlerde mikroskopik kusur kanalları aracılığıyla geçer ve manyetik akı çizgilerini yerinde sabitler",
       "Statik elektrik yükü mıknatısı yapıştırır",
       "Soğuk azot vantuzlar oluşturur",
       "Yerçekimi vakum tarafından ortadan kaldırılır"
     ],
-    "correctAnswer": "Manyetik alan çizgileri, Tip-II süperiletkenlerde mikroskopik kusur kanalları (vorteksler) aracılığıyla geçer ve manyetik akı çizgilerini yerinde sabitler",
+    "correctAnswer": "Manyetik alan çizgileri, Tip-II süperiletkenlerde mikroskopik kusur kanalları aracılığıyla geçer ve manyetik akı çizgilerini yerinde sabitler",
     "explanation": "Tip-II süperiletkenlerinde, H_c1 ve H_c2 arasında, manyetik akı kuantize Abrikosov girdapları olarak nüfuz eder. Malzeme safsızlıkları bu girdap çekirdeklerini sabitler ve mekansal ayrımı sıkıca kilitler."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Neden bir su damlası bir nilüfer yaprağında neredeyse mükemmel bir küresel inci oluşturur ve tüm kir partiküllerini taşıyarak yuvarlanır (Lotus Etkisi)?",
     "options": [
-      "Hidrofobik mumla kaplanmış mikroskobik epidermal papiller, damlanın altına hava cepleri hapseder (Cassie-Baxter ıslaklık durumu)",
+      "Hidrofobik mumla kaplanmış mikroskobik epidermal papiller, damlanın altına hava cepleri hapseder",
       "Nilüfer yaprakları sıvı Teflon salgılar",
       "Yaprak ultrasonik frekansta titreşir",
       "Su, yaprak proteinleriyle kimyasal olarak reaksiyona girer"
     ],
-    "correctAnswer": "Hidrofobik mumla kaplanmış mikroskobik epidermal papiller, damlanın altına hava cepleri hapseder (Cassie-Baxter ıslaklık durumu)",
+    "correctAnswer": "Hidrofobik mumla kaplanmış mikroskobik epidermal papiller, damlanın altına hava cepleri hapseder",
     "explanation": "Hiyerarşik mikro ve nano dokulu yüzey, sıvının altına hava yastıkları hapseder (Cassie-Baxter durumu). Temas açıları 160 dereceyi aşar, böylece yuvarlanan damlalar yüzey yapışması yoluyla tozu toplar."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "2 milimetrelik bir silika Aerogel plakası üzerine yerleştirilen bir çiçeğin, altında 1.000°C'lik bir kaynak alevi olmasına rağmen neden tamamen yanmadan ve taze kalabileceği nasıl açıklanabilir?",
     "options": [
-      "Aerogel'in nanopozlu silika iskeleti %99,8 hava içerir ve gazı, hava moleküllerinin ortalama serbest yolu uzunluğundan daha küçük gözeneklerde hapseder (Knudsen Etkisi).",
+      "Aerogel'in nanopozlu silika iskeleti %99,8 hava içerir ve gazı, hava moleküllerinin ortalama serbest yolu uzunluğundan daha küçük gözeneklerde hapseder.",
       "Aerogel, ısıyı gümüş bir ayna gibi yansıtır.",
       "Jel, fotosentez yoluyla termal fotonları emer.",
       "Kaynak alevinin ısısı elektriğe dönüştürülür."
     ],
-    "correctAnswer": "Aerogel'in nanopozlu silika iskeleti %99,8 hava içerir ve gazı, hava moleküllerinin ortalama serbest yolu uzunluğundan daha küçük gözeneklerde hapseder (Knudsen Etkisi).",
+    "correctAnswer": "Aerogel'in nanopozlu silika iskeleti %99,8 hava içerir ve gazı, hava moleküllerinin ortalama serbest yolu uzunluğundan daha küçük gözeneklerde hapseder.",
     "explanation": "Çok karmaşık bir silika ağı ile birleştiğinde, gözenek boyutları (~20 nm) hava moleküllerinin ortalama serbest yolu uzunluğundan (~70 nm) daha küçük olduğunda, gaz molekülleri kinetik enerjiyi aktarmak için çarpışamaz. Bu kombinasyonla, ısıl iletkenlik ~0,015 W/mK'dir."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Yapay optik metamaddeler, teorik görünmezlik pelerinlerini mümkün kılarak ışığı tamamen 'yanlış' yönde nasıl bükebilir?",
     "options": [
-      "Aynı anda negatif elektriksel izin (epsilon) ve manyetik geçirgenliğe (mu) sahiptirler, bu da negatif bir kırılma indisi üretir.",
+      "Aynı anda negatif elektriksel izin ve manyetik geçirgenliğe sahiptirler, bu da negatif bir kırılma indisi üretir.",
       "Binlerce lazeri yansıtan mikro ayna kullanırlar.",
       "Işığı emer ve radyo dalgaları olarak yeniden yayarlar.",
       "Hava ısıtarak seraplar oluştururlar."
     ],
-    "correctAnswer": "Aynı anda negatif elektriksel izin (epsilon) ve manyetik geçirgenliğe (mu) sahiptirler, bu da negatif bir kırılma indisi üretir.",
+    "correctAnswer": "Aynı anda negatif elektriksel izin ve manyetik geçirgenliğe sahiptirler, bu da negatif bir kırılma indisi üretir.",
     "explanation": "Victor Veselago, negatif indeksli malzemelerin (NIM'ler) Snell yasasını tersine çevirdiğini öngördü: ışık kırılma sırasında normale aynı tarafta bükülür. Dalga boyundan küçük yarık halka rezonatörleri, dalga cephelerini nesnelerin etrafında düzgün bir şekilde yönlendirir."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Neden güçlü bir manyetik alana yerleştirilmiş camdan geçerken doğrusal olarak polarize ışığın polarizasyon düzlemi döner (Faraday Etkisi)?",
     "options": [
-      "Manyetik alan atomik enerji seviyelerini böler (Zeeman etkisi), bu da sol ve sağ dairesel olarak polarize ışığın farklı faz hızlarında ilerlemesine neden olur",
+      "Manyetik alan atomik enerji seviyelerini böler, bu da sol ve sağ dairesel olarak polarize ışığın farklı faz hızlarında ilerlemesine neden olur",
       "Manyetik alan camı fiziksel olarak büker",
       "Işık elektriksel olarak iletken hale gelir",
       "Fotonlar manyetik iyonlarla çarpışır"
     ],
-    "correctAnswer": "Manyetik alan atomik enerji seviyelerini böler (Zeeman etkisi), bu da sol ve sağ dairesel olarak polarize ışığın farklı faz hızlarında ilerlemesine neden olur",
+    "correctAnswer": "Manyetik alan atomik enerji seviyelerini böler, bu da sol ve sağ dairesel olarak polarize ışığın farklı faz hızlarında ilerlemesine neden olur",
     "explanation": "Michael Faraday manyeto-optik olguyu keşfetti: uzunlamasına manyetik alan B, dairesel çift kırılmaya neden olur. Dönme açısı theta = V * B * L şeklindedir; burada V, Verdet sabitidir."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Neden sıradan cam optiklere sahip bir mikroskop yaklaşık 200 nanometre civarında temel, aşılması imkansız bir çözünürlük sınırına ulaşır (Abbe Kırınım Limiti)?",
     "options": [
-      "Kırınım: Sınırlı bir açıklıktan geçen ışık dalgaları yayılır ve Airy diskleri oluşturur; bu diskler lambda / (2 * NA) mesafesinden daha yakın olduğunda birbirine karışır.",
+      "Kırınım: Sınırlı bir açıklıktan geçen ışık dalgaları yayılır ve Airy diskleri oluşturur; bu diskler lambda / mesafesinden daha yakın olduğunda birbirine karışır.",
       "Cam lensler mikroskop lambaları altında erir.",
       "Mikroskop lamları odadaki seslerden titreşir.",
       "İnsan retinası yeterli çubuk hücreye sahip değildir."
     ],
-    "correctAnswer": "Kırınım: Sınırlı bir açıklıktan geçen ışık dalgaları yayılır ve Airy diskleri oluşturur; bu diskler lambda / (2 * NA) mesafesinden daha yakın olduğunda birbirine karışır.",
+    "correctAnswer": "Kırınım: Sınırlı bir açıklıktan geçen ışık dalgaları yayılır ve Airy diskleri oluşturur; bu diskler lambda / mesafesinden daha yakın olduğunda birbirine karışır.",
     "explanation": "Ernst Abbe, dalga kırınımının minimum çözünür mesafe d = lambda / (2 * n * sin alpha) getirdiğini kanıtladı. Görünür ışığın yarı dalga boyundan daha küçük özellikler, uzak alan optikleri kullanılarak çözülemez."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "GPS uydularındaki bir atom saati, düzeltilmezse Dünya yüzeyindeki saatlere göre günde yaklaşık 38 mikro saniye neden sapar?",
     "options": [
-      "Özel Görelilik, uydu saatlerini 7 mikro saniye (hız nedeniyle) yavaşlatırken, Genel Görelilik onları 45 mikro saniye (daha zayıf yerçekimi nedeniyle) hızlandırır.",
+      "Özel Görelilik, uydu saatlerini 7 mikro saniye yavaşlatırken, Genel Görelilik onları 45 mikro saniye hızlandırır.",
       "Güneş rüzgarı uydu devrelerini iter.",
       "Uydular elektrik bataryası bitirir.",
       "Kozmik ışınlar sezyum sayımlarını karıştırır."
     ],
-    "correctAnswer": "Özel Görelilik, uydu saatlerini 7 mikro saniye (hız nedeniyle) yavaşlatırken, Genel Görelilik onları 45 mikro saniye (daha zayıf yerçekimi nedeniyle) hızlandırır.",
+    "correctAnswer": "Özel Görelilik, uydu saatlerini 7 mikro saniye yavaşlatırken, Genel Görelilik onları 45 mikro saniye hızlandırır.",
     "explanation": "Kinematik zaman genleşmesi hareketli saati yavaşlatır: -7 mikro saniye/gün. Yerçekimsel mavi kayma yüksek irtifa saatini hızlandırır: +45 mikro saniye/gün. Net sapma +38 mikro saniye/gün olup, dikkate alınmazsa günlük 11 km navigasyon hatasına yol açar."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "'Kendi kendini iyileştiren beton', yağmur suyu bina çatlaklarına sızdığında kendi iç çatlaklarını nasıl otonom şekilde kapatabilir?",
     "options": [
-      "Uyku halinde bakteri sporları (Bacillus pseudofirmus), besin ve oksijen tüketerek katı kalsiyum karbonat (kireçtaşı) çökeltiler.",
+      "Uyku halinde bakteri sporları, besin ve oksijen tüketerek katı kalsiyum karbonat çökeltiler.",
       "Beton mikroskobik hidrolik yapıştırıcı içerir.",
       "Çelik donatı, çatlakları kaynaştırmak için erir.",
       "Yağmur suyu beton çimentosunu genişletir."
     ],
-    "correctAnswer": "Uyku halinde bakteri sporları (Bacillus pseudofirmus), besin ve oksijen tüketerek katı kalsiyum karbonat (kireçtaşı) çökeltiler.",
+    "correctAnswer": "Uyku halinde bakteri sporları, besin ve oksijen tüketerek katı kalsiyum karbonat çökeltiler.",
     "explanation": "Henk Jonkers, alkaliye dayanıklı bakteri sporlarını ve kalsiyum laktatı betona karıştırdı. Sızan su bakterileri uyandırır ve çatlakları 0,8 mm genişliğe kadar kapatan kireçtaşı (CaCO3) çökelir."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Brewster açısı, tüp pencereleri üzerinden yansıma kaybı olmadan yüzde 100 ışık iletimi sağlamak için yüksek güçlü gaz lazerlerinde neden kullanılır?",
     "options": [
-      "Geliş düzlemine paralel olarak polarize edilmiş ışık (p-polarize), Brewster açısında sıfır yansıma yapar ve %100 oranında ortama iletilir",
+      "Geliş düzlemine paralel olarak polarize edilmiş ışık, Brewster açısında sıfır yansıma yapar ve %100 oranında ortama iletilir",
       "Lazer camı görünmez elmaslarla kaplanmıştır",
       "Brewster açısında ışık sonsuz hızlanır",
       "Aynalar kırılan ışınları absorbe eder"
     ],
-    "correctAnswer": "Geliş düzlemine paralel olarak polarize edilmiş ışık (p-polarize), Brewster açısında sıfır yansıma yapar ve %100 oranında ortama iletilir",
+    "correctAnswer": "Geliş düzlemine paralel olarak polarize edilmiş ışık, Brewster açısında sıfır yansıma yapar ve %100 oranında ortama iletilir",
     "explanation": "θ_B = arctan(n2/n1) olduğunda, yansıyan ve kırılan ışınlar dik açı (90 derece) yapar. Yüzeyde salınan elektrik dipolleri salınım ekseni boyunca ışımayamaz, bu da sıfır yansımaya yol açar."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Alan Turing neden herhangi bir programın çalışmayı bitirip bitirmeyeceğini veya sonsuza dek çalışmaya devam edip etmeyeceğini belirleyebilen bir ana bilgisayar programı yazmanın matematiksel olarak imkansız olduğunu kanıtladı (Durdurma Problemi)?",
     "options": [
-      "Özreferanslı çelişki: ters çevrilmiş bir programı kendisine vermek kaçınılmaz bir mantıksal paradoks yaratır (diyagonalizasyon)",
+      "Özreferanslı çelişki: ters çevrilmiş bir programı kendisine vermek kaçınılmaz bir mantıksal paradoks yaratır",
       "Bilgisayar bellek çipleri ısınır",
       "Derleyiciler while döngülerini okuyamaz",
       "Turing makinelerinin yeterli saat hızı yoktur"
     ],
-    "correctAnswer": "Özreferanslı çelişki: ters çevrilmiş bir programı kendisine vermek kaçınılmaz bir mantıksal paradoks yaratır (diyagonalizasyon)",
+    "correctAnswer": "Özreferanslı çelişki: ters çevrilmiş bir programı kendisine vermek kaçınılmaz bir mantıksal paradoks yaratır",
     "explanation": "Turing, Cantor'un diyagonalizasyonunu kullandı: H(P, i) programının durmayı karar verdiğini varsayalım. H 'nin döndüğünü söylediğinde duran, duracağını söylediğinde döngüye giren D programını oluşturun. D(D)'yi çalıştırmak doğrudan bir çelişki oluşturur."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Teorik bilgisayar biliminde, milyon dolarlık Millennium Ödülü problemi 'P ve NP' tarafından ortaya atılan temel soru nedir?",
     "options": [
-      "Önerilen çözümü hızla (polinomal zaman içinde) doğrulanabilen her hesaplama problemi de hızlı bir şekilde çözülebilir mi?",
+      "Önerilen çözümü hızla doğrulanabilen her hesaplama problemi de hızlı bir şekilde çözülebilir mi?",
       "Bilgisayarlar insan gibi düşünebilir mi?",
       "Kuantum bilgisayarlar camı kırabilir mi?",
       "İnternet hızları ışığı aşabilir mi?"
     ],
-    "correctAnswer": "Önerilen çözümü hızla (polinomal zaman içinde) doğrulanabilen her hesaplama problemi de hızlı bir şekilde çözülebilir mi?",
+    "correctAnswer": "Önerilen çözümü hızla doğrulanabilen her hesaplama problemi de hızlı bir şekilde çözülebilir mi?",
     "explanation": "P, polinomal zamanda çözülebilen problemlerin sınıfıdır; NP, polinomal zamanda doğrulanabilen problemlerin sınıfıdır. Eğer P = NP ise, samanlıkta iğne bulmak, bulunduğunda iğneyi tanımak kadar hesaplamalı olarak kolaydır."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Frank Jackson'ın 'Mary'nin Odası' düşünce deneyinde, siyah-beyaz bir odadan tüm fiziksel renk bilgisine sahip olan Mary—bir nörobilimci—dışarı çıkar ve kırmızı bir gül gördüğünde, hangi felsefi farkındalık ortaya çıkar?",
     "options": [
-      "Mary fiziksel olmayan deneyimsel bilgi (qualia) kazanır ve bu, fizikçiliğin bilinçli deneyimi tamamen tanımlayamayacağını gösterir.",
+      "Mary fiziksel olmayan deneyimsel bilgi kazanır ve bu, fizikçiliğin bilinçli deneyimi tamamen tanımlayamayacağını gösterir.",
       "Güllerin mumdan yapıldığını keşfeder.",
       "Optik sinirleri güneş ışığından kör olur.",
       "Kırmızının akustik bir illüzyon olduğunu fark eder."
     ],
-    "correctAnswer": "Mary fiziksel olmayan deneyimsel bilgi (qualia) kazanır ve bu, fizikçiliğin bilinçli deneyimi tamamen tanımlayamayacağını gösterir.",
+    "correctAnswer": "Mary fiziksel olmayan deneyimsel bilgi kazanır ve bu, fizikçiliğin bilinçli deneyimi tamamen tanımlayamayacağını gösterir.",
     "explanation": "Bilgi Argümanı, tüm objektif fiziksel bilgileri (dalga boyları, nöral ateşlenme) bilmesine rağmen, kırmızıyı görmenin Mary’ye kırmızıyı görmenin nasıl bir şey olduğunu (qualia) deneyimleyerek yeni bilgi sağladığını savunur."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Bertrand Russell'ün 'kendi kendisini içermeyen tüm kümelerin kümesi' hakkındaki ünlü paradoksu, küme teorisinin temellerini neden sarstı?",
     "options": [
-      "Eğer küme kendisine aitse, tanımını ihlal eder; eğer kendisine ait değilse, kendisine ait olmalıdır (R in R <=> R not in R)",
+      "Eğer küme kendisine aitse, tanımını ihlal eder; eğer kendisine ait değilse, kendisine ait olmalıdır",
       "Kümeler matematik için çok ağırdır",
       "Cantor'un kalemleri hesaplama sırasında kırıldı",
       "Sıfır izin verilen bir matematiksel sayı değildir"
     ],
-    "correctAnswer": "Eğer küme kendisine aitse, tanımını ihlal eder; eğer kendisine ait değilse, kendisine ait olmalıdır (R in R <=> R not in R)",
+    "correctAnswer": "Eğer küme kendisine aitse, tanımını ihlal eder; eğer kendisine ait değilse, kendisine ait olmalıdır",
     "explanation": "Saf küme teorisi sınırsız kapsama izni veriyordu {x : P(x)}. Russell'ın paradoksu saf kapsamanın ölümcül çelişkilerle sonuçlandığını kanıtladı, bu da tür hiyerarşileriyle aksiyomatik Zermelo-Fraenkel küme teorisini gerekli kıldı."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Rolf Landauer, Maxwell'in Cini'nin (Landauer Prensibi) görünüşteki termodinamik paradoksunu nasıl çözdü?",
     "options": [
-      "Bilgisayar hafızasında 1 bit fiziksel bilginin silinmesi veya sıfırlanması, ortama en az k_B * T * ln(2) miktarında ısı salar.",
+      "Bilgisayar hafızasında 1 bit fiziksel bilginin silinmesi veya sıfırlanması, ortama en az k_B * T * ln miktarında ısı salar.",
       "Cin açlıktan ölür.",
       "Havayla sürtünmeden tuzak kapıları donar.",
       "Moleküller manyetik şifreler taşır."
     ],
-    "correctAnswer": "Bilgisayar hafızasında 1 bit fiziksel bilginin silinmesi veya sıfırlanması, ortama en az k_B * T * ln(2) miktarında ısı salar.",
+    "correctAnswer": "Bilgisayar hafızasında 1 bit fiziksel bilginin silinmesi veya sıfırlanması, ortama en az k_B * T * ln miktarında ısı salar.",
     "explanation": "Bilgi fizikseldir. Cin molekülleri iş yapmadan ayırabilirken, hangi moleküllerin geçtiğine dair iç hafızasını silmek çevresel entropiyi artırır ve İkinci Yasayı mükemmel bir şekilde korur."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Fitch'in Bilinebilirlik Paradoksu, eğer tüm doğrular potansiyel olarak bilinebilir olsaydı, her bir doğrunun şu anda zaten bilinmiş olması gerektiğini neden mantıksal olarak kanıtlar?",
     "options": [
-      "Bilinmeyen bir doğru (p ve not-Kp) varsayımı, bilinebilirlik operatörü uygulandığında mantıksal bir çelişkiye yol açar.",
+      "Bilinmeyen bir doğru varsayımı, bilinebilirlik operatörü uygulandığında mantıksal bir çelişkiye yol açar.",
       "İnsan bilgisi kuantum bilgisayarlarda saklanır.",
       "Kitaplar tüm evrensel gerçekleri içerir.",
       "Beyin yanlış ifadeleri işleyemez."
     ],
-    "correctAnswer": "Bilinmeyen bir doğru (p ve not-Kp) varsayımı, bilinebilirlik operatörü uygulandığında mantıksal bir çelişkiye yol açar.",
+    "correctAnswer": "Bilinmeyen bir doğru varsayımı, bilinebilirlik operatörü uygulandığında mantıksal bir çelişkiye yol açar.",
     "explanation": "Frederic Fitch, eğer 'tüm p için: p -> Poss(Kp)' doğruysa, bilinmeyen doğru 'p ve not-Kp'yi eklemenin, birinin hem p'yi hem de p'yi bilmediğini bilmesinin imkansız sonucuna yol açacağını kanıtlamıştır."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Curry Paradoksu, bir kişinin kendine atıf yaparak herhangi bir saçmalığı ('Ay yeşil peynirden yapılmıştır' gibi) herhangi bir olumsuzlama kullanmadan mantıksal olarak kanıtlamasına neden olur?",
     "options": [
-      "Kendine atıf yapan koşullu bir ifade ('Bu cümle doğruysa, o zaman X doğrudur') doğal çıkarım yoluyla kendini doğrular.",
+      "Kendine atıf yapan koşullu bir ifade doğal çıkarım yoluyla kendini doğrular.",
       "Peynirle ilgili cümleler dilbilgisi kurallarını atlar.",
       "Ay sarı ışığı yansıtır.",
       "Yalanlar kışın doğrulara dönüşür."
     ],
-    "correctAnswer": "Kendine atıf yapan koşullu bir ifade ('Bu cümle doğruysa, o zaman X doğrudur') doğal çıkarım yoluyla kendini doğrular.",
+    "correctAnswer": "Kendine atıf yapan koşullu bir ifade doğal çıkarım yoluyla kendini doğrular.",
     "explanation": "Haskell Curry, C cümlesini = 'C -> B' olarak tanımlamanın, mantıksal olumsuzlama (~) kullanmadan koşullu çıkarım ve modus ponens yoluyla B'yi türetmeyi sağladığını göstererek, saf mantıkta paradoksları ortaya koydu."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Peter Ward ve Donald Brownlee'nin 'Nadir Dünya Hipotezi'ne göre, karmaşık çok hücreli hayvan yaşamı Samanyolu galaksisinde neden son derece nadir olabilir?",
     "options": [
-      "Basit mikrobiyal yaşam yaygın olabilir, ancak karmaşık yaşam, hassas bir astrofiziksel ve jeolojik tesadüfler zinciri gerektirir (levha tektoniği, büyük Ay, Jüpiter kalkanı).",
+      "Basit mikrobiyal yaşam yaygın olabilir, ancak karmaşık yaşam, hassas bir astrofiziksel ve jeolojik tesadüfler zinciri gerektirir.",
       "Galaksimiz DNA için çok sıcaktır.",
       "Yabancı medeniyetler tüm gezegenleri kolonileştirdi.",
       "Yıldızlar toksik antimadde yayar."
     ],
-    "correctAnswer": "Basit mikrobiyal yaşam yaygın olabilir, ancak karmaşık yaşam, hassas bir astrofiziksel ve jeolojik tesadüfler zinciri gerektirir (levha tektoniği, büyük Ay, Jüpiter kalkanı).",
+    "correctAnswer": "Basit mikrobiyal yaşam yaygın olabilir, ancak karmaşık yaşam, hassas bir astrofiziksel ve jeolojik tesadüfler zinciri gerektirir.",
     "explanation": "Hipotez, zeki yaşamın dar bir Galaktik Yaşanabilir Bölge, eksen eğikliği için dengeleyici bir Ay, karbon döngüsü için levha tektoniği ve kuyruklu yıldız çarpmalarını saptıracak Jüpiter gibi bir gaz devi gerektirdiğini savunur."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Nikolai Kardashev kozmik uygarlıklar ölçeğinde, Tip II bir uygarlığı Tip I bir uygarlıktan ayıran nedir?",
     "options": [
-      "Tip II bir uygarlık, ev sahibi yıldızının tüm enerji çıktısını (10^26 Watt) kullanırken, Tip I sadece kendi gezegeninin enerjisini kullanır.",
+      "Tip II bir uygarlık, ev sahibi yıldızının tüm enerji çıktısını kullanırken, Tip I sadece kendi gezegeninin enerjisini kullanır.",
       "Tip II uygarlıklar yeraltında yaşar.",
       "Tip II uygarlıkların iki güneşi vardır.",
       "Tip II uygarlıklar petrolle yerine kömür kullanır."
     ],
-    "correctAnswer": "Tip II bir uygarlık, ev sahibi yıldızının tüm enerji çıktısını (10^26 Watt) kullanırken, Tip I sadece kendi gezegeninin enerjisini kullanır.",
+    "correctAnswer": "Tip II bir uygarlık, ev sahibi yıldızının tüm enerji çıktısını kullanırken, Tip I sadece kendi gezegeninin enerjisini kullanır.",
     "explanation": "Kardashev, uygarlıkları enerji tüketimine göre sınıflandırdı: Tip I tüm gezegensel enerjiyi (~10^16 W) kullanır, Tip II yıldızının toplam parlaklığını (~10^26 W Dyson küreleri aracılığıyla) yakalar ve Tip III tüm bir galaksiyi (~10^37 W) yakalar."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Zaman yolculuğu fiziğinde, Novikov Öz-Tutarlılık Prensibi, paralel zaman çizelgeleri yaratmadan Büyükbaba Paradoksunu nasıl çözer?",
     "options": [
-      "Sıfır mantıksal çelişkiye sahip yalnızca kendi kendine tutarlı tarihler kapalı zamansal eğrilerde fiziksel olarak meydana gelebilir (çelişki olasılığı kesinlikle sıfırdır)",
+      "Sıfır mantıksal çelişkiye sahip yalnızca kendi kendine tutarlı tarihler kapalı zamansal eğrilerde fiziksel olarak meydana gelebilir",
       "Zaman makineleri kroniton yakıtını bitirir",
       "Büyükbabalar geçmişte kurşun geçirmez olur",
       "Zaman yolcuları hafızalarını kaybeder"
     ],
-    "correctAnswer": "Sıfır mantıksal çelişkiye sahip yalnızca kendi kendine tutarlı tarihler kapalı zamansal eğrilerde fiziksel olarak meydana gelebilir (çelişki olasılığı kesinlikle sıfırdır)",
+    "correctAnswer": "Sıfır mantıksal çelişkiye sahip yalnızca kendi kendine tutarlı tarihler kapalı zamansal eğrilerde fiziksel olarak meydana gelebilir",
     "explanation": "Igor Novikov, yerel fizik yasalarının kapalı zamansal eğrilerde küresel olarak uygulandığını önerdi. Bir zaman yolcusunun herhangi bir eylemi, geçmiş tarihinin zaten bütünleşmiş, çelişkisiz bir parçası olmalıdır."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Neden yüksek enerjili bir gamma ışını fotonu, bir atom çekirdeğinin yakınında tamamen yok olup bir elektron ve pozitron çiftine dönüşebilir (Çift Üretimi)?",
     "options": [
-      "Einstein'ın kütle-enerji eşdeğerliliği (E = mc^2), 1,022 MeV'yi aşan foton enerjisinin Coulomb alanında parçacık duran kütlesine dönüşmesine izin verir.",
+      "Einstein'ın kütle-enerji eşdeğerliliği, 1,022 MeV'yi aşan foton enerjisinin Coulomb alanında parçacık duran kütlesine dönüşmesine izin verir.",
       "Fotonlar mekanik olarak ikiye bölünür.",
       "Atom çekirdekleri parçacık fabrikaları gibi davranır.",
       "Gamma ışınları hapsolmuş elektronlar içerir."
     ],
-    "correctAnswer": "Einstein'ın kütle-enerji eşdeğerliliği (E = mc^2), 1,022 MeV'yi aşan foton enerjisinin Coulomb alanında parçacık duran kütlesine dönüşmesine izin verir.",
+    "correctAnswer": "Einstein'ın kütle-enerji eşdeğerliliği, 1,022 MeV'yi aşan foton enerjisinin Coulomb alanında parçacık duran kütlesine dönüşmesine izin verir.",
     "explanation": "Dirac denklemi, enerjisi E >= 2 * m_e * c^2 (1,022 MeV) olan bir fotonun bir elektron ve pozitrona dönüşebileceğini belirtir. Bir gözlemci çekirdek, korunum yasalarını sağlamak için tepki momentumunu absorbe eder."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Teorik astrofizikte, 'Kugelblitz' nedir?",
     "options": [
-      "Tamamen maddeden ziyade yoğunlaştırılmış elektromanyetik radyasyon (ışık) nedeniyle oluşan bir kara delik",
+      "Tamamen maddeden ziyade yoğunlaştırılmış elektromanyetik radyasyon nedeniyle oluşan bir kara delik",
       "Sıvı helyum içinde donmuş bir yıldırım",
       "Deniz gemileri tarafından kullanılan bir plazma silahı",
       "Uranyumdan oluşan bir asteroid"
     ],
-    "correctAnswer": "Tamamen maddeden ziyade yoğunlaştırılmış elektromanyetik radyasyon (ışık) nedeniyle oluşan bir kara delik",
+    "correctAnswer": "Tamamen maddeden ziyade yoğunlaştırılmış elektromanyetik radyasyon nedeniyle oluşan bir kara delik",
     "explanation": "Genel Görelilikte, enerji, stres-enerji tensörü T_munu aracılığıyla uzayzamanı eğriltir. Yeterli radyasyonun küçük bir hacimde yoğunlaştırılması, ışığı kendi kütleçekimsel Schwarzschild yarıçapı içinde hapseder ve bir Kugelblitz oluşturur."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Bir roket motoru, periapsiste (en yakın yaklaşım ve en yüksek yörünge hızı) ateşlendiğinde apoapsise göre (Oberth Etkisi) neden önemli ölçüde daha fazla toplam kinetik enerji üretir?",
     "options": [
-      "Kazandığı kinetik enerji, aracın anlık hızıyla doğru orantılıdır: ΔKE = m * v * Δv + 0.5 * m * (Δv)^2",
+      "Kazandığı kinetik enerji, aracın anlık hızıyla doğru orantılıdır: ΔKE = m * v * Δv + 0.5 * m *^2",
       "Periapsiste atmosferik hava direnci sıfırdır",
       "Gezegenin çekim kuvveti roket yakıtı gibi hareket eder",
       "Roket nozülleri yüksek hızlarda genişler"
     ],
-    "correctAnswer": "Kazandığı kinetik enerji, aracın anlık hızıyla doğru orantılıdır: ΔKE = m * v * Δv + 0.5 * m * (Δv)^2",
+    "correctAnswer": "Kazandığı kinetik enerji, aracın anlık hızıyla doğru orantılıdır: ΔKE = m * v * Δv + 0.5 * m *^2",
     "explanation": "Hermann Oberth, kinetik enerjinin v^2 ile orantılı olduğunu keşfetti; Δv, yüksek hız v iken uygulandığında, kimyasal itici potansiyeli aracın kinetik enerjisine çok daha verimli bir şekilde dönüştürür."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Derin Uzay iyon iticileri neden sadece bir kağıt kadar ağırlığa eşdeğer nazik bir itme sağlar, ancak sondaları uzak gezegenlere kimyasal roketlerden daha hızlı gönderir?",
     "options": [
-      "İyon iticileri olağanüstü spesifik itki ve egzoz hızları (30 ila 50 km/s) elde eder ve yıllarca sürekli çalışır.",
+      "İyon iticileri olağanüstü spesifik itki ve egzoz hızları elde eder ve yıllarca sürekli çalışır.",
       "Kimyasal roketler derin uzayda yasaktır.",
       "İyon motorları, güneş ışığını yansıtmak için güneş panelleri kullanır.",
       "Uzay vakumu ksenon gazını çözer."
     ],
-    "correctAnswer": "İyon iticileri olağanüstü spesifik itki ve egzoz hızları (30 ila 50 km/s) elde eder ve yıllarca sürekli çalışır.",
+    "correctAnswer": "İyon iticileri olağanüstü spesifik itki ve egzoz hızları elde eder ve yıllarca sürekli çalışır.",
     "explanation": "İtme F = m_dot * v_e düşük kütle debisi m_dot nedeniyle çok küçük olmasına rağmen, egzoz hızı v_e kimyasal yanmadan 10 kat daha yüksektir. Kesintisiz 10.000 saat ateşlenmesi, muazzam toplam Delta v biriktirir."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Bir Güneş Yelkeni, gemide tek bir damla yakıt taşımadan nasıl bir uzay aracını yıldızlararası uzayda ilerletebilir?",
     "options": [
-      "Fotonların yansıması, elektromanyetik radyasyon basıncı ile yansıtıcı yelken üzerine momentumlarının iki katını (p = 2E/c) aktarır.",
+      "Fotonların yansıması, elektromanyetik radyasyon basıncı ile yansıtıcı yelken üzerine momentumlarının iki katını aktarır.",
       "Güneş rüzgarı, yelkeni okyanus rüzgarı tuvalde olduğu gibi savurur.",
       "Yelken elektrostatik şimşekler üretir.",
       "Güneş ışığı, fanları çalıştırmak için güneş pillerini şarj eder."
     ],
-    "correctAnswer": "Fotonların yansıması, elektromanyetik radyasyon basıncı ile yansıtıcı yelken üzerine momentumlarının iki katını (p = 2E/c) aktarır.",
+    "correctAnswer": "Fotonların yansıması, elektromanyetik radyasyon basıncı ile yansıtıcı yelken üzerine momentumlarının iki katını aktarır.",
     "explanation": "Fotonlar, p = E/c momentumunu taşır. Mükemmel yansıtan bir ayna fotonları geri çevirir ve Delta p = 2 * E / c momentum kazandırır. Sürekli radyasyon basıncı (~Dünya yakınında m^2 başına 9 mikro-Newton) uzay aracını sürekli hızlandırır."
   },
   {
@@ -12718,12 +12718,12 @@
     "difficulty": "tricky",
     "question": "2019'da M87 galaksisindeki süper kütleli kara deliğin tarihi ilk doğrudan görüntüsünü Olay Ufku Teleskobu nasıl yakaladı?",
     "options": [
-      "Dünya çapındaki senkronize radyo antenlerini Çok Uzun Bazlı Girişimleme (VLBI) kullanarak birleştirerek Dünya büyüklüğünde sanal bir teleskop oluşturmak",
+      "Dünya çapındaki senkronize radyo antenlerini Çok Uzun Bazlı Girişimleme kullanarak birleştirerek Dünya büyüklüğünde sanal bir teleskop oluşturmak",
       "Bir robotik sondayı M87 olay ufkuna göndermek",
       "Dev bir uzay lazer reflektörü kullanmak",
       "Astronot vizörlerinden gelen X-ışınlarını ölçmek"
     ],
-    "correctAnswer": "Dünya çapındaki senkronize radyo antenlerini Çok Uzun Bazlı Girişimleme (VLBI) kullanarak birleştirerek Dünya büyüklüğünde sanal bir teleskop oluşturmak",
+    "correctAnswer": "Dünya çapındaki senkronize radyo antenlerini Çok Uzun Bazlı Girişimleme kullanarak birleştirerek Dünya büyüklüğünde sanal bir teleskop oluşturmak",
     "explanation": "Açısal çözünürlük theta ~ lambda / D. Hawaii, Şili, Avrupa ve Güney Kutbu'ndaki radyo gözlemevlerini atom saatleri aracılığıyla senkronize ederek, EHT, Dünya çapına eşdeğer bir açıklık D sentezleyerek 20 mikroark saniye çözünürlük sağladı."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Devrim niteliğindeki Optogenetik, nörobilimcilerin belirli anıları ve davranışları mavi lazer ışığı darbeleriyle nasıl açıp kapamasına olanak tanır?",
     "options": [
-      "Işığa duyarlı mikrobiyal opsin iyon kanalları (Channelrhodopsin-2), belirli nöronlara genetik olarak eklenir ve bu nöronlar mavi ışık altında ateşlenir.",
+      "Işığa duyarlı mikrobiyal opsin iyon kanalları, belirli nöronlara genetik olarak eklenir ve bu nöronlar mavi ışık altında ateşlenir.",
       "Işık kötü anıları ısıl olarak yakar",
       "Mavi lazerler nöronları ısıtarak nörotransmitterleri tetikler",
       "Fotonlar beyin damarlarındaki kan hücrelerinin yerini alır"
     ],
-    "correctAnswer": "Işığa duyarlı mikrobiyal opsin iyon kanalları (Channelrhodopsin-2), belirli nöronlara genetik olarak eklenir ve bu nöronlar mavi ışık altında ateşlenir.",
+    "correctAnswer": "Işığa duyarlı mikrobiyal opsin iyon kanalları, belirli nöronlara genetik olarak eklenir ve bu nöronlar mavi ışık altında ateşlenir.",
     "explanation": "Ed Boyden ve Karl Deisseroth, ChR2 genlerini viral vektörler aracılığıyla tanıttılar. Mavi ışık (470 nm) opsin iyon kanalını açar ve hedef nöronu milisaniyeler içinde depolarize eden hızlı bir içe Na+ akışı başlatır."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Mikroskobik Tardigradlar (Su Ayıları) tam kuraklık, uzay vakumu ve insanların maruz kaldığından binlerce kat daha fazla radyasyona nasıl dayanabilir (Kriyobiyoz)?",
     "options": [
-      "Vücutlarındaki suyu özel olarak düzensiz koruyucu cam proteinleri (TDP'ler) ile değiştirirler ve camlaşmış askıda animasyon durumuna girerler",
+      "Vücutlarındaki suyu özel olarak düzensiz koruyucu cam proteinleri ile değiştirirler ve camlaşmış askıda animasyon durumuna girerler",
       "Ağır titanyum zırh pulları büyütürler",
       "Özdeş sporlar halinde bölünürler",
       "Kozmik radyasyonu gıda olarak emerler"
     ],
-    "correctAnswer": "Vücutlarındaki suyu özel olarak düzensiz koruyucu cam proteinleri (TDP'ler) ile değiştirirler ve camlaşmış askıda animasyon durumuna girerler",
+    "correctAnswer": "Vücutlarındaki suyu özel olarak düzensiz koruyucu cam proteinleri ile değiştirirler ve camlaşmış askıda animasyon durumuna girerler",
     "explanation": "Tardigradlar tardigrad-düzensiz proteinler (TDP'ler) ve trehaloz üretir. Dehidrasyon, hücresel iç yapıyı biyolojik cam haline getirir, makromolekülleri hareketsiz kılar ve metabolik aktiviteyi (tun durumu) süresiz olarak durdurur."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Neden 2.500 metre derinlikteki derin deniz hidrotermal bacalarının etrafında yaşayan dev tüp solucanları, herhangi bir güneş ışığı olmadan tamamen karanlık ortamda gelişir?",
     "options": [
-      "Simbiyotik kemotrofik bakteriler, volkanik bacalardan çıkan toksik hidrojen sülfürü oksitleyerek organik besinler sentezler (Kemoyntesiz).",
+      "Simbiyotik kemotrofik bakteriler, volkanik bacalardan çıkan toksik hidrojen sülfürü oksitleyerek organik besinler sentezler.",
       "Tüp solucanları, düşen ölü balinalarla beslenir.",
       "Volkanik bacalar fotosentez için ultraviyole ışık yayar.",
       "Solucanlar solungaçları aracılığıyla termal magma enerjisini emer."
     ],
-    "correctAnswer": "Simbiyotik kemotrofik bakteriler, volkanik bacalardan çıkan toksik hidrojen sülfürü oksitleyerek organik besinler sentezler (Kemoyntesiz).",
+    "correctAnswer": "Simbiyotik kemotrofik bakteriler, volkanik bacalardan çıkan toksik hidrojen sülfürü oksitleyerek organik besinler sentezler.",
     "explanation": "Riftia pachyptila sindirim sistemine sahip değildir. Bir trophosome organında, inorganik karbonu sülfür oksidasyonu yoluyla sabitleyen milyarlarca endosimbiyont bakteri barındırır: H2S + 2O2 -> SO4^2- + 2H+ + enerji; bu, ekosistemlerin güneş enerjisinden bağımsız olarak sürdürülmesini sağlar."
   },
   {
@@ -12939,12 +12939,12 @@
     "difficulty": "tricky",
     "question": "Neden insanlar, gürültülü bir televizyon ekranına veya bulut oluşumuna bakarken kolayca net insan yüzlerini görebilir, ama ekmek kızartma makinesi gibi rastgele mekanik nesneleri nadiren görürler (Pareidolia)?",
     "options": [
-      "Evrimsel hayatta kalma, Yüz Tanıma Alanını (Fusiform Face Area) yüzleri tespit etmede yanlış negatifler yerine yanlış pozitifleri agresif bir şekilde tercih edecek şekilde programlamıştır.",
+      "Evrimsel hayatta kalma, Yüz Tanıma Alanını yüzleri tespit etmede yanlış negatifler yerine yanlış pozitifleri agresif bir şekilde tercih edecek şekilde programlamıştır.",
       "Bulutlar yüz ile ilişkili nem proteinleri içerir.",
       "Televizyon pikselleri insan yüzleri ile programlanmıştır.",
       "İnsan retinası bir yüz şeklindedir."
     ],
-    "correctAnswer": "Evrimsel hayatta kalma, Yüz Tanıma Alanını (Fusiform Face Area) yüzleri tespit etmede yanlış negatifler yerine yanlış pozitifleri agresif bir şekilde tercih edecek şekilde programlamıştır.",
+    "correctAnswer": "Evrimsel hayatta kalma, Yüz Tanıma Alanını yüzleri tespit etmede yanlış negatifler yerine yanlış pozitifleri agresif bir şekilde tercih edecek şekilde programlamıştır.",
     "explanation": "Yüz algısı, özel nöral mimariye (FFA) dayanır. Hata yönetimi teorisi, bir bulutu yaklaşan bir avcı/insan olarak yanlış tanımlamanın evrimsel maliyetinin sıfır olduğunu, gerçek bir yüzü kaçırmanın ise ölümcül olabileceğini belirtir."
   },
   {

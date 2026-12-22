@@ -2305,12 +2305,12 @@
     "difficulty": "easy",
     "question": "Hvilken tilpasning gjør at et rundt frøhode av modne løvetannfrø kan spre frø over miles av landsbygd?",
     "options": [
-      "Silkemyke fallskjermhår (pappus) som fanger stigende termiske vindstrømmer",
+      "Silkemyke fallskjermhår som fanger stigende termiske vindstrømmer",
       "Fjærbelastede frøkapsler",
       "Tunge frø som ruller ned skråninger",
       "Klebende, klissete torner"
     ],
-    "correctAnswer": "Silkemyke fallskjermhår (pappus) som fanger stigende termiske vindstrømmer",
+    "correctAnswer": "Silkemyke fallskjermhår som fanger stigende termiske vindstrømmer",
     "explanation": "En ring av fine børstehår skaper en stabil, resirkulerende vorteksring av luft over frøet, som løfter det på lette briser."
   },
   {
@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Hvordan kan en hvilende rød kenguru stå oppreist på bakbena uten å falle bakover?",
     "options": [
-      "Ved å bruke sin muskuløse, tunge hale som et stabilt tredje støtteben (en tripod-stilling)",
+      "Ved å bruke sin muskuløse, tunge hale som et stabilt tredje støtteben",
       "Låse kneledd med pinner",
       "Grave klørne i jorden",
       "Lene seg mot eukalyptusbuster"
     ],
-    "correctAnswer": "Ved å bruke sin muskuløse, tunge hale som et stabilt tredje støtteben (en tripod-stilling)",
+    "correctAnswer": "Ved å bruke sin muskuløse, tunge hale som et stabilt tredje støtteben",
     "explanation": "Den tykke muskuløse halen bærer betydelig gravitasjonskroppsvekt, og skaper en tre-punkts tripod-base av støtte."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Hvilken unik anatomisk form har en dromedarens røde blodceller for å tåle alvorlig dehydrering?",
     "options": [
-      "Oval (elliptisk) form som flyter lett gjennom tykt, viskøst dehydrert blod",
+      "Oval form som flyter lett gjennom tykt, viskøst dehydrert blod",
       "Firkantet form",
       "Stjerneform",
       "Hul ringform"
     ],
-    "correctAnswer": "Oval (elliptisk) form som flyter lett gjennom tykt, viskøst dehydrert blod",
+    "correctAnswer": "Oval form som flyter lett gjennom tykt, viskøst dehydrert blod",
     "explanation": "Elliptiske erytrocytter orienterer seg med mikrovaskulær blodstrøm, og motstår osmotisk hevelse når kamelen drikker 30 gallon vann."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Hvilken maksimal vedvarende terrestrisk sprintfart kan en vill afrikansk struts oppnå på savannegressletter?",
     "options": [
-      "Opptil 43 miles per time (70 km/t)",
+      "Opptil 43 miles per time",
       "Rundt 15 miles per time",
       "Over 90 miles per time",
       "Omtrent 25 miles per time"
     ],
-    "correctAnswer": "Opptil 43 miles per time (70 km/t)",
+    "correctAnswer": "Opptil 43 miles per time",
     "explanation": "Elastiske sener og lange skrittlengder på 15 fot gjør strutsen til det raskeste tobeinte dyret på jorden."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Du har en timeglass med 7 minutter og en timeglass med 4 minutter. Hvordan kan du måle nøyaktig 9 minutter for å koke en delikatesse?",
     "options": [
-      "Start begge; når 4-min slutter, snu den; når 7-min slutter (1 min igjen på 4-min), snu 7-min; når 4-min slutter (8 min), snu 7-min for å nå 9",
+      "Start begge; når 4-min slutter, snu den; når 7-min slutter, snu 7-min; når 4-min slutter, snu 7-min for å nå 9",
       "Løp 7 minutter to ganger",
       "Gjett midten av 7-min",
       "Løp 4 minutter to ganger"
     ],
-    "correctAnswer": "Start begge; når 4-min slutter, snu den; når 7-min slutter (1 min igjen på 4-min), snu 7-min; når 4-min slutter (8 min), snu 7-min for å nå 9",
+    "correctAnswer": "Start begge; når 4-min slutter, snu den; når 7-min slutter, snu 7-min; når 4-min slutter, snu 7-min for å nå 9",
     "explanation": "Overraskende sandstrømsintervaller isolerer enkeltminuttintervaller til totalt 9 minutter."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Fire reisende må krysse en smal taubro om natten med 1 fakkel som brenner i 17 minutter. Hastighetene er 1, 2, 5 og 10 minutter. Maksimalt 2 kan krysse sammen. Hvordan krysser alle fire på 17 minutter?",
     "options": [
-      "1 og 2 krysser (2 min), 1 returnerer (3 min), 5 og 10 krysser (13 min), 2 returnerer (15 min), 1 og 2 krysser (17 min)",
+      "1 og 2 krysser, 1 returnerer, 5 og 10 krysser, 2 returnerer, 1 og 2 krysser",
       "1 følger hver person over én etter én",
       "Den raskeste løper over med de andre",
       "De krysser uten faklen"
     ],
-    "correctAnswer": "1 og 2 krysser (2 min), 1 returnerer (3 min), 5 og 10 krysser (13 min), 2 returnerer (15 min), 1 og 2 krysser (17 min)",
+    "correctAnswer": "1 og 2 krysser, 1 returnerer, 5 og 10 krysser, 2 returnerer, 1 og 2 krysser",
     "explanation": "Å pares de to tregeste reisende (5 og 10) sammen unngår å kaste bort raske turer på å returnere faklen."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "I en skolekorridor med 100 lukkede skap, går 100 elever gjennom. Elev 1 åpner alle. Elev 2 lukker hvert 2., elev 3 bytter tilstand på hvert 3., og så videre opp til elev 100. Hvilke skap forblir åpne?",
     "options": [
-      "Kun skap med perfekt kvadrattall (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Kun skap med perfekt kvadrattall",
       "Alle skap med primtall",
       "Alle skap med partall",
       "Alle skap med oddetall"
     ],
-    "correctAnswer": "Kun skap med perfekt kvadrattall (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Kun skap med perfekt kvadrattall",
     "explanation": "Kun perfekt kvadrattall har et oddetall antall faktorer; alle andre tall har parvise faktorer som gjør at de forblir lukket."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "På en tv-scene velger du Dør 1 av 3. Programlederen åpner Dør 3, som avslører en geit, og tilbyr å bytte til Dør 2. Hva gir deg den høyeste matematiske sannsynligheten for å vinne sportsbilen?",
     "options": [
-      "Bytte til Dør 2 (2/3 sjanse for å vinne)",
-      "Bli med Dør 1 (2/3 sjanse)",
+      "Bytte til Dør 2",
+      "Bli med Dør 1",
       "Det er strengt 50/50, ingen forskjell",
       "Kaste en mynt"
     ],
-    "correctAnswer": "Bytte til Dør 2 (2/3 sjanse for å vinne)",
+    "correctAnswer": "Bytte til Dør 2",
     "explanation": "Ditt opprinnelige valg hadde 1/3 sjanse; den uåpnede gjenværende døren arver hele 2/3 sannsynligheten fra de andre to dørene."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Et vitne hevder at mens hun vasket opp i kjøkkenet, så hun inn i et veggspeil og så mistenkte stikke offeret i den tilstøtende spiseanliggen. Etterforskeren motbeviser henne. Hvordan?",
     "options": [
-      "Loven om refleksjon (innfallsvinkel lik refleksjonsvinkel) viser at nisjen er utenfor synsfeltet",
+      "Loven om refleksjon viser at nisjen er utenfor synsfeltet",
       "Speilet var skittent",
       "Speil kan ikke reflektere kriminalitet",
       "Kjøkkenet var mørkt"
     ],
-    "correctAnswer": "Loven om refleksjon (innfallsvinkel lik refleksjonsvinkel) viser at nisjen er utenfor synsfeltet",
+    "correctAnswer": "Loven om refleksjon viser at nisjen er utenfor synsfeltet",
     "explanation": "Geometrisk optikk dikterer at innfallsvinkler og refleksjonsvinkler må samsvare med observatørens øye for å reflektere en målområde."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "En rettsmedisinsk rettslege undersøker et kuleinngangssår omgitt av tett sirkulær kruttstøvmønster og uforbrente kruttpartikler tatovert inn i dermis. Hva viser dette om skyteavstanden?",
     "options": [
-      "Skytevåpenet ble avfyrt på kort avstand (vanligvis innen en til tre fot fra målet)",
+      "Skytevåpenet ble avfyrt på kort avstand",
       "Skuddet kom fra en fjern sniper-rifle",
       "Våpenet ble avfyrt i vakuum",
       "Kulen hadde ikke krutt"
     ],
-    "correctAnswer": "Skytevåpenet ble avfyrt på kort avstand (vanligvis innen en til tre fot fra målet)",
+    "correctAnswer": "Skytevåpenet ble avfyrt på kort avstand",
     "explanation": "Brennende kruttflak og fordampet bly reiser bare noen få fot før de forsvinner i omgivelsesluften."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Hvorfor deler et klart trekantet glassprisme en stråle av hvitt sollys inn i et spektrum av regnbuefarger?",
     "options": [
-      "Ulike bølgelengder av lys bøyes med forskjellige vinkler på grunn av kromatisk dispersjon (blått bøyes mer enn rødt)",
+      "Ulike bølgelengder av lys bøyes med forskjellige vinkler på grunn av kromatisk dispersjon",
       "Prismen inneholder regnbuefarge",
       "Hvitt lys varmer glasset",
       "Prisme reflekterer lys i sirkler"
     ],
-    "correctAnswer": "Ulike bølgelengder av lys bøyes med forskjellige vinkler på grunn av kromatisk dispersjon (blått bøyes mer enn rødt)",
+    "correctAnswer": "Ulike bølgelengder av lys bøyes med forskjellige vinkler på grunn av kromatisk dispersjon",
     "explanation": "Brytningsindeksen til glass varierer omvendt med bølgelengden; korte blå bølger bremser opp og brytes skarpere enn røde bølger."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Hvorfor stoler kommersielle sjøfartsskip på roterende gyrokompass fremfor tradisjonelle magnetkompass?",
     "options": [
-      "En motorisert roterende gyroskop justerer seg med Jordens geografiske rotasjonsakse (sann nord), og påvirkes ikke av hullens magnetfelt",
+      "En motorisert roterende gyroskop justerer seg med Jordens geografiske rotasjonsakse, og påvirkes ikke av hullens magnetfelt",
       "Gyrokompass fungerer uten strøm",
       "Magnetkompass fryser i saltvann",
       "Gyrokompass flyter på vann"
     ],
-    "correctAnswer": "En motorisert roterende gyroskop justerer seg med Jordens geografiske rotasjonsakse (sann nord), og påvirkes ikke av hullens magnetfelt",
+    "correctAnswer": "En motorisert roterende gyroskop justerer seg med Jordens geografiske rotasjonsakse, og påvirkes ikke av hullens magnetfelt",
     "explanation": "Presesjon forårsaket av Jordens daglige aksiale rotasjon får aksen til et pendulært gyroskop til å stabilisere seg langs de sanne geografiske meridianslinjene."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Før Mount Everest ble offisielt målt og kartlagt av den Store Trigonometriske Undersøkelsen i 1856, hva var det høyeste fjellet på jorden?",
     "options": [
-      "Mount Everest (det var fortsatt fysisk det høyeste fjellet, selv før menneskelig oppdagelse)",
+      "Mount Everest",
       "Mount Kilimanjaro",
       "K2",
       "Mount Blanc"
     ],
-    "correctAnswer": "Mount Everest (det var fortsatt fysisk det høyeste fjellet, selv før menneskelig oppdagelse)",
+    "correctAnswer": "Mount Everest",
     "explanation": "Geologisk fysisk høyde eksisterer uavhengig av menneskelig kartografisk anerkjennelse eller måling."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "En globetrottende mistenkt hevder at han sov i leiligheten sin i London kl. 03.00 lokal tid. Hvilket funn på hans mekaniske armbåndsur avslører at han nettopp hadde fløyet inn fra Tokyo?",
     "options": [
-      "Hans armbåndsur var nøyaktig ni timer foran, tilsvarende tokyo lokal soltid (12:00)",
+      "Hans armbåndsur var nøyaktig ni timer foran, tilsvarende tokyo lokal soltid",
       "Klokken hans var ødelagt",
       "Klokken var laget i Sveits",
       "Remmen var våt"
     ],
-    "correctAnswer": "Hans armbåndsur var nøyaktig ni timer foran, tilsvarende tokyo lokal soltid (12:00)",
+    "correctAnswer": "Hans armbåndsur var nøyaktig ni timer foran, tilsvarende tokyo lokal soltid",
     "explanation": "Reisende beholder ofte avreisens tidssoner på analoge klokker, noe som avslører nylige interkontinentale flyvninger."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "I en skolehall med 100 lukkede skap, passerer 100 elever. Elev 1 åpner alle. Elev 2 lukker hvert 2. Elev 3 bytter tilstand på hvert 3., opp til elev 100. Hvilke skap blir stående åpne?",
     "options": [
-      "Kun skap med perfekt kvadrattall (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Kun skap med perfekt kvadrattall",
       "Alle skap med primtall",
       "Alle skap med partall",
       "Alle skap med oddetall"
     ],
-    "correctAnswer": "Kun skap med perfekt kvadrattall (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Kun skap med perfekt kvadrattall",
     "explanation": "Kun perfekte kvadrater har et oddetall av faktorer; alle andre tall har par av faktorer som gjør at de blir lukket."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "På et spillshow velger du Dør 1 av 3. Programlederen åpner Dør 3, som avslører en geit, og tilbyr deg Dør 2. Hva gir deg høyest matematisk sannsynlighet for å vinne bilen?",
     "options": [
-      "Bytte til Dør 2 (2/3 sjanse for å vinne)",
-      "Bli med Dør 1 (2/3 sjanse)",
+      "Bytte til Dør 2",
+      "Bli med Dør 1",
       "Det er strengt 50/50, ingen forskjell",
       "Kaste en mynt"
     ],
-    "correctAnswer": "Bytte til Dør 2 (2/3 sjanse for å vinne)",
+    "correctAnswer": "Bytte til Dør 2",
     "explanation": "Ditt opprinnelige valg hadde 1/3 sjanse; den uåpnede gjenværende døren arver hele 2/3 sannsynligheten til de andre to dørene."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "En baseballkølle og en ball koster totalt $1,10. Køllen koster $1,00 mer enn ballen. Hvor mye koster ballen?",
     "options": [
-      "$0,05 (5 cent)",
-      "$0,10 (10 cent)",
-      "$0,01 (1 cent)",
-      "$0,50 (50 cent)"
+      "$0,05",
+      "$0,10",
+      "$0,01",
+      "$0,50"
     ],
-    "correctAnswer": "$0,05 (5 cent)",
+    "correctAnswer": "$0,05",
     "explanation": "Kølle + Ball = 1,10; Kølle = Ball + 1,00; derfor 2*Ball + 1,00 = 1,10, så Ball = $0,05 og Kølle = $1,05."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "En lege gir deg tre medisinpiller og instruerer deg om å ta en pille hver 30. minutt. Hvor mange minutter varer pillene?",
     "options": [
-      "60 minutter (1 time)",
+      "60 minutter",
       "90 minutter",
       "30 minutter",
       "120 minutter"
     ],
-    "correctAnswer": "60 minutter (1 time)",
+    "correctAnswer": "60 minutter",
     "explanation": "Du svelger pille 1 ved minutt 0, pille 2 ved minutt 30, og pille 3 ved minutt 60; total forløpt tid er 60 minutter."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Hvordan kan to søsken dele en glasert bursdagskake rettferdig slik at ingen tror den andre fikk den største biten?",
     "options": [
-      "En søsken skjærer kaken i to biter, og det andre søsken velger sin bit først ('Jeg skjærer, du velger')",
+      "En søsken skjærer kaken i to biter, og det andre søsken velger sin bit først",
       "Vei hver bit på en postvekt",
       "La en forelder skjære den med bind for øynene",
       "Spis hele kaken sammen"
     ],
-    "correctAnswer": "En søsken skjærer kaken i to biter, og det andre søsken velger sin bit først ('Jeg skjærer, du velger')",
+    "correctAnswer": "En søsken skjærer kaken i to biter, og det andre søsken velger sin bit først",
     "explanation": "Den som skjærer, er motivert for å gjøre begge halvdelene så like som mulig, mens den som velger, sikrer seg sin foretrukne bit."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "I russisk rulett med en 6-lommers revolver lastet med 2 tilstøtende kuler, trekker spiller 1 avtrekkeren på et tomt kammer. Bør spiller 2 spinne trommelen eller trekke avtrekkeren direkte?",
     "options": [
-      "Trekk avtrekkeren direkte uten å spinne (1/4 sjanse for å fyre vs 2/6 = 1/3 hvis spinnet)",
+      "Trekk avtrekkeren direkte uten å spinne",
       "Spin trommelen for å blande kamrene",
       "Det gjør ingen matematisk forskjell",
       "Fjern kulene"
     ],
-    "correctAnswer": "Trekk avtrekkeren direkte uten å spinne (1/4 sjanse for å fyre vs 2/6 = 1/3 hvis spinnet)",
+    "correctAnswer": "Trekk avtrekkeren direkte uten å spinne",
     "explanation": "Fire tomme kamre gjenstår i rekkefølge; av de 4 kamrene som følger etter et tomt, fører bare 1 til en kule (25 % vs 33 %)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Hvorfor blir ren olivenolje uklar og halvfast når den oppbevares i et vanlig husholdningskjøleskap?",
     "options": [
-      "Enumettede fettsyrer med høyere smeltepunkt krystalliserer ved kjøleskapstemperaturer (rundt 4°C)",
+      "Enumettede fettsyrer med høyere smeltepunkt krystalliserer ved kjøleskapstemperaturer",
       "Vann i oljen fryser til frost",
       "Den kalde luften oksiderer triglyseridene",
       "Proteiner koagulerer på grunn av bakteriell aktivitet"
     ],
-    "correctAnswer": "Enumettede fettsyrer med høyere smeltepunkt krystalliserer ved kjøleskapstemperaturer (rundt 4°C)",
+    "correctAnswer": "Enumettede fettsyrer med høyere smeltepunkt krystalliserer ved kjøleskapstemperaturer",
     "explanation": "Olesyre og triacylglyseroler har frysepunkt mellom 0°C og 5°C, noe som får dem til å stivne uten å ødelegge oljen."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Hvorfor har moderne personbiler frontkollisjonssoner som er designet for å knuses lett under en alvorlig ulykke?",
     "options": [
-      "Å forlenge kollisjonsvarigheten reduserer toppdeselerasjonskraften som overføres til passasjerene (F = dp/dt)",
+      "Å forlenge kollisjonsvarigheten reduserer toppdeselerasjonskraften som overføres til passasjerene",
       "For å gjøre kjøretøyene billigere å produsere",
       "For å forhindre at motordeler flyr av gårde",
       "For å absorbere bensinutslipp på en sikker måte"
     ],
-    "correctAnswer": "Å forlenge kollisjonsvarigheten reduserer toppdeselerasjonskraften som overføres til passasjerene (F = dp/dt)",
+    "correctAnswer": "Å forlenge kollisjonsvarigheten reduserer toppdeselerasjonskraften som overføres til passasjerene",
     "explanation": "Ved å deformeres gradvis absorberer kollisjonssonene kinetisk energi over en lengre tidsperiode, noe som reduserer dødelige deselerasjonstopper."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Hvorfor speiler et speil venstre og høyre fra vårt perspektiv, men aldri opp og ned?",
     "options": [
-      "Et speil speiler faktisk foran-til-bak (dybdeakse), som hjernen vår oppfatter som en venstre-høyre-vending",
+      "Et speil speiler faktisk foran-til-bak, som hjernen vår oppfatter som en venstre-høyre-vending",
       "Tyngdekraften justerer fotoner vertikalt",
       "Menneskelige øyne er plassert horisontalt",
       "Speilglass har horisontal polaritet"
     ],
-    "correctAnswer": "Et speil speiler faktisk foran-til-bak (dybdeakse), som hjernen vår oppfatter som en venstre-høyre-vending",
+    "correctAnswer": "Et speil speiler faktisk foran-til-bak, som hjernen vår oppfatter som en venstre-høyre-vending",
     "explanation": "Refleksjoner inverterer z-aksen (vinkelrett på speilplanet). Vi forestiller oss mentalt å rotere 180 grader for å møte oss selv, noe som produserer tilsynelatende lateral inversjon."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Hvorfor kutter en skarp kjøkkenkniv rå grønnsaker mye mer lettvint enn en sløv kniv?",
     "options": [
-      "Et mikroskopisk eggområde konsentrerer påført nedadgående kraft til langt høyere skjæretrykk (P = F/A)",
+      "Et mikroskopisk eggområde konsentrerer påført nedadgående kraft til langt høyere skjæretrykk",
       "Skarpt stål har høyere tetthet",
       "Sløve blader genererer friksjonsvarme",
       "Grønnsaker tiltrekker kjemisk skarpe egg"
     ],
-    "correctAnswer": "Et mikroskopisk eggområde konsentrerer påført nedadgående kraft til langt høyere skjæretrykk (P = F/A)",
+    "correctAnswer": "Et mikroskopisk eggområde konsentrerer påført nedadgående kraft til langt høyere skjæretrykk",
     "explanation": "Trykk er omvendt proporsjonalt med området. En mikroskopisk barberbladkant skaper tusenvis av pund trykk per kvadrattomme."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Hvorfor forårsaker strøing av tørr natriumklorid (salt) på isete fortau at den faste isen smelter ved temperaturer under null?",
     "options": [
-      "Oppløste saltioner senker frysepunktet for vann under null grader Celsius (frysepunktnedsettelse)",
+      "Oppløste saltioner senker frysepunktet for vann under null grader Celsius",
       "Salt brenner kjemisk på isen med eksoterm syre",
       "Salt absorberer sollys og varmes opp til 50 grader",
       "Saltet krystaller sliper is mekanisk"
     ],
-    "correctAnswer": "Oppløste saltioner senker frysepunktet for vann under null grader Celsius (frysepunktnedsettelse)",
+    "correctAnswer": "Oppløste saltioner senker frysepunktet for vann under null grader Celsius",
     "explanation": "Løste ioner forstyrrer den termodynamiske likevekten for iskrystallformasjon, og tvinger vannet til å forbli flytende ned til omtrent -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Hvorfor dannes bobler på bunnen av en gryte med vann lenge før vannet når sitt kokepunkt på 100 grader Celsius?",
     "options": [
-      "Oppløste atmosfæriske gasser (nitrogen og oksygen) faller ut av løsningen når vanntemperaturen stiger",
+      "Oppløste atmosfæriske gasser faller ut av løsningen når vanntemperaturen stiger",
       "Vannmolekyler spaltes til hydrogen gass",
       "Metallbunnen smelter til damp",
       "Luft lekker gjennom rustfritt stål"
     ],
-    "correctAnswer": "Oppløste atmosfæriske gasser (nitrogen og oksygen) faller ut av løsningen når vanntemperaturen stiger",
+    "correctAnswer": "Oppløste atmosfæriske gasser faller ut av løsningen når vanntemperaturen stiger",
     "explanation": "Gassens løselighet minker kraftig ved oppvarming, noe som gjør at tidligere oppløst luft danner synlige bobler ved 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Hvorfor smalner vannet som renner jevnt ut av en kjøkkenkran til en tynnere stråle når det faller nedover?",
     "options": [
-      "Gravitasjonsakselerasjon øker vannets hastighet, noe som krever et mindre tverrsnitt for å bevare volumstrømmen (A1*v1 = A2*v2)",
+      "Gravitasjonsakselerasjon øker vannets hastighet, noe som krever et mindre tverrsnitt for å bevare volumstrømmen",
       "Lufttrykk presser strålen sammen",
       "Overflatespenning trekker vannet innover",
       "Fordamping reduserer volumet"
     ],
-    "correctAnswer": "Gravitasjonsakselerasjon øker vannets hastighet, noe som krever et mindre tverrsnitt for å bevare volumstrømmen (A1*v1 = A2*v2)",
+    "correctAnswer": "Gravitasjonsakselerasjon øker vannets hastighet, noe som krever et mindre tverrsnitt for å bevare volumstrømmen",
     "explanation": "Kontinuitetsligningen for inkompressible væsker tilsier at når hastigheten øker på grunn av tyngdekraften, må tverrsnittsarealet minke."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Hvorfor spinner en kunstløper mye raskere når hun trekker de utstrakte armene tett inn mot brystet sitt?",
     "options": [
-      "Bevaringen av vinklemomentet dikterer at reduksjon av treghetsmomentet øker den roterende vinkelhastigheten (L = I * omega)",
+      "Bevaringen av vinklemomentet dikterer at reduksjon av treghetsmomentet øker den roterende vinkelhastigheten",
       "Luftmotstanden mot armene hennes minker",
       "Sentrifugalkraften skyver henne rundt",
       "Musklene hennes genererer roterende dreiemoment"
     ],
-    "correctAnswer": "Bevaringen av vinklemomentet dikterer at reduksjon av treghetsmomentet øker den roterende vinkelhastigheten (L = I * omega)",
+    "correctAnswer": "Bevaringen av vinklemomentet dikterer at reduksjon av treghetsmomentet øker den roterende vinkelhastigheten",
     "explanation": "Med null ekstern dreiemoment forblir vinklemomentet konstant. Å bringe masse nærmere rotasjonsaksen reduserer treghetsmomentet."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Hvorfor beveger lyd seg omtrent fire ganger raskere gjennom solide stålskinner enn gjennom åpen atmosfærisk luft?",
     "options": [
-      "Stål har en langt høyere elastisk modul (bulkstivhet) som raskt gjenoppretter forskjøvede atomer til tross for høyere tetthet",
+      "Stål har en langt høyere elastisk modul som raskt gjenoppretter forskjøvede atomer til tross for høyere tetthet",
       "Stål leder elektriske akustiske bølger",
       "Luftmolekyler er for tunge til å vibrere",
       "Lyd i stål beveger seg som lysbølger"
     ],
-    "correctAnswer": "Stål har en langt høyere elastisk modul (bulkstivhet) som raskt gjenoppretter forskjøvede atomer til tross for høyere tetthet",
+    "correctAnswer": "Stål har en langt høyere elastisk modul som raskt gjenoppretter forskjøvede atomer til tross for høyere tetthet",
     "explanation": "Akustisk hastighet avhenger av forholdet mellom elastisk stivhet og tetthet: c = sqrt(E / rho). Stålets enorme stivhet dominerer."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Hvorfor gløder en elektrisk brødrosters varmeledning i lys rød-oransje mens strømkabelen som er plugget inn i stikkontakten forblir kald?",
     "options": [
-      "Nichrome-tråd har mye høyere elektrisk motstand enn kobber, og avgir betydelig Joule-varme (P = I^2 * R)",
+      "Nichrome-tråd har mye høyere elektrisk motstand enn kobber, og avgir betydelig Joule-varme",
       "Strømkabler inneholder kjølevæske",
       "Stikkontakter filtrerer ut varme",
       "Kobberledninger frastøter elektrisk energi"
     ],
-    "correctAnswer": "Nichrome-tråd har mye høyere elektrisk motstand enn kobber, og avgir betydelig Joule-varme (P = I^2 * R)",
+    "correctAnswer": "Nichrome-tråd har mye høyere elektrisk motstand enn kobber, og avgir betydelig Joule-varme",
     "explanation": "Strømmen I er identisk gjennom hele seriekretsen. Kobbers lave motstand gir ubetydelig varme, mens nichromes høye motstand gløder."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Hvorfor trekker en dykker knærne tett mot brystet når de utfører multi-rotasjonssalt fra en høy plattform?",
     "options": [
-      "Å minimere gyrasjonsradien reduserer treghetsmomentet, noe som dramatisk øker rotasjonshastigheten (Bevaring av vinkelmoment)",
+      "Å minimere gyrasjonsradien reduserer treghetsmomentet, noe som dramatisk øker rotasjonshastigheten",
       "For å motstå vindtrykk mot ansiktet",
       "For å holde seg varm under høye fall",
       "For å myke opp vannpåvirkningen"
     ],
-    "correctAnswer": "Å minimere gyrasjonsradien reduserer treghetsmomentet, noe som dramatisk øker rotasjonshastigheten (Bevaring av vinkelmoment)",
+    "correctAnswer": "Å minimere gyrasjonsradien reduserer treghetsmomentet, noe som dramatisk øker rotasjonshastigheten",
     "explanation": "Fordi vinkelmomentet bevares når man er i fritt fall, øker reduksjon av rotasjonsinerti vinkelhastigheten."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Hvorfor freser og sklir en vanndråpe på en varm stekepanne over metallet uten å koke bort umiddelbart hvis pannen er ekstremt varm?",
     "options": [
-      "Et tynt isolerende damplag dannes under dråpen og isolerer den fra direkte varmeledning (Leidenfrost-effekten)",
+      "Et tynt isolerende damplag dannes under dråpen og isolerer den fra direkte varmeledning",
       "Vann blir til fast tørris",
       "Metallet utvider seg og frastøter vannet magnetisk",
       "Ekstrem varme fryser vannoverflaten"
     ],
-    "correctAnswer": "Et tynt isolerende damplag dannes under dråpen og isolerer den fra direkte varmeledning (Leidenfrost-effekten)",
+    "correctAnswer": "Et tynt isolerende damplag dannes under dråpen og isolerer den fra direkte varmeledning",
     "explanation": "Over Leidenfrost-punktet fordamper bunnen av vannet umiddelbart til damp med dårlig varmeledning, og holder dråpen svevende."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Hvorfor produserer en elektrisk generator elektrisitet når metalltrådslykken dens roteres inne i et magnetfelt?",
     "options": [
-      "Endring av magnetisk fluks gjennom den roterende løkken induserer en elektromotorisk kraft (Faradays lov om elektromagnetisk induksjon)",
+      "Endring av magnetisk fluks gjennom den roterende løkken induserer en elektromotorisk kraft",
       "Magneten varmer opp tråden til gnister flyr",
       "Friksjon mellom kobber og jern lager elektrisitet",
       "Luftionisering driver kretsen"
     ],
-    "correctAnswer": "Endring av magnetisk fluks gjennom den roterende løkken induserer en elektromotorisk kraft (Faradays lov om elektromagnetisk induksjon)",
+    "correctAnswer": "Endring av magnetisk fluks gjennom den roterende løkken induserer en elektromotorisk kraft",
     "explanation": "Faradays lov dikterer at det tidvarierende magnetfeltet utøver Lorentzkrefter på bevegelige elektroner, og genererer elektrisk spenning."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Hvorfor føler en person som bruker en vanlig håndpumpe at det blir mye vanskeligere å trykke ned når sykkeldekket blir fullt oppblåst?",
     "options": [
-      "Høyere intern dekktrykk presser tilbake mot pumpekolbens flate med større motstående pneumatisk kraft (F = P * A)",
+      "Høyere intern dekktrykk presser tilbake mot pumpekolbens flate med større motstående pneumatisk kraft",
       "Pumpens metall utvider seg av varme",
       "Dekkets gummi absorberer pumpeolje",
       "Luft blir til fast friksjon"
     ],
-    "correctAnswer": "Høyere intern dekktrykk presser tilbake mot pumpekolbens flate med større motstående pneumatisk kraft (F = P * A)",
+    "correctAnswer": "Høyere intern dekktrykk presser tilbake mot pumpekolbens flate med større motstående pneumatisk kraft",
     "explanation": "For å åpne dekkventilen må pumpe-sylindertykket overstige dekktrykket; å trykke mot høyt tilbaketrykk krever større kraft."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Et skip forlater havnen i Japan tirsdag morgen og seiler rett øst over Stillehavet i 24 timer. Når det ankommer bestemmelsesstedet, hvilken ukedag er det på den lokale kalenderen?",
     "options": [
-      "Tirsdag morgen (eller mandag)",
+      "Tirsdag morgen",
       "Onsdag morgen",
       "Torsdag morgen",
       "Fredag morgen"
     ],
-    "correctAnswer": "Tirsdag morgen (eller mandag)",
+    "correctAnswer": "Tirsdag morgen",
     "explanation": "Å krysse den internasjonale datolinjen østover trekker fra en hel kalenderdag (24 timer), noe som får fartøyet til å gjenta den samme kalenderdatoen."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Et skap har en 3-dels kombinasjonslås, hver skive nummerert 0 til 9. En tyv vet at de riktige kombinasjonssifrene summerer til 25 og at alle tre sifrene er oddetall. Hvor mange mulige kombinasjoner må han prøve?",
     "options": [
-      "Bare 3 kombinasjoner (9-9-7, 9-7-9, 7-9-9)",
+      "Bare 3 kombinasjoner",
       "10 kombinasjoner",
       "27 kombinasjoner",
       "1 kombinasjon"
     ],
-    "correctAnswer": "Bare 3 kombinasjoner (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Bare 3 kombinasjoner",
     "explanation": "De enkeltsifrede oddetallene er 1, 3, 5, 7, 9. Den maksimale summen av tre enkeltsifrede oddetall er 9+9+9=27. Den eneste måten tre enkeltsifrede oddetall summerer til 25 på, er {9, 9, 7} i tre permutasjoner."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Hvorfor får det mennesker til å nøle betydelig før de sier fargen på blekket høyt når de leser ordet 'BLÅ' trykt med lys rød blekk?",
     "options": [
-      "Hjernen behandler automatisk lesing av ord raskere enn fargeoppfattelse, noe som skaper kognitiv interferens (Stroop-effekten)",
+      "Hjernen behandler automatisk lesing av ord raskere enn fargeoppfattelse, noe som skaper kognitiv interferens",
       "Rødt og blått er komplementærfarger",
       "Synsnerven inverterer rødt lys",
       "Menneskelige tale-motoriske sentre forsinkes av farger"
     ],
-    "correctAnswer": "Hjernen behandler automatisk lesing av ord raskere enn fargeoppfattelse, noe som skaper kognitiv interferens (Stroop-effekten)",
+    "correctAnswer": "Hjernen behandler automatisk lesing av ord raskere enn fargeoppfattelse, noe som skaper kognitiv interferens",
     "explanation": "Automatisert semantisk tekstbehandling forstyrrer den tregere sensoriske oppgaven med å identifisere pigmentfarge, noe som senker reaksjonstiden."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "En detektiv oppdager en ødelagt armbåndsur på et åsted. Timeviseren er helt avbrutt, men minuttviseren peker nøyaktig på 48 minutter over hel time. Hva var den nøyaktige posisjonen til den manglende timeviseren?",
     "options": [
-      "Fire femtedeler av veien mellom to tall (nøyaktig 288 grader i time-syklusen)",
+      "Fire femtedeler av veien mellom to tall",
       "Direkte på tallet 9",
       "Midtveis mellom to tall",
       "Direkte på tallet 10"
     ],
-    "correctAnswer": "Fire femtedeler av veien mellom to tall (nøyaktig 288 grader i time-syklusen)",
+    "correctAnswer": "Fire femtedeler av veien mellom to tall",
     "explanation": "48 minutter representerer 48/60 = 4/5 (0,8) av en hel time; timeviseren beveger seg proporsjonalt 4/5 av den vinkelmessige avstanden til neste time."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "En fange blir presentert med to identiske urner og 50 hvite kuler og 50 svarte kuler. Henrettelsesmannen vil tilfeldig velge en urne, og deretter trekke en tilfeldig kule. Hvis den er hvit, blir fangen løslatt; hvis svart, henrettet. Hvordan bør fangen fordele kulene for å maksimere sjansen for overlevelse?",
     "options": [
-      "Legg 1 hvit kule i Urn A, og alle de resterende 99 kulene (49 hvite, 50 svarte) i Urn B",
+      "Legg 1 hvit kule i Urn A, og alle de resterende 99 kulene i Urn B",
       "Legg 25 hvite og 25 svarte i hver urne",
       "Legg alle 50 hvite i Urn A og alle 50 svarte i Urn B",
       "Legg 50 svarte i Urn A og 50 hvite i Urn B"
     ],
-    "correctAnswer": "Legg 1 hvit kule i Urn A, og alle de resterende 99 kulene (49 hvite, 50 svarte) i Urn B",
+    "correctAnswer": "Legg 1 hvit kule i Urn A, og alle de resterende 99 kulene i Urn B",
     "explanation": "Dette gir: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% overlevelsessannsynlighet, sammenlignet med 50% ved lik fordeling."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Et myntkast gjøres 9 ganger og landet på kron hver eneste gang. Hva er den nøyaktige matematiske sannsynligheten for at det 10. kastet lander på kron, forutsatt at det er en ærlig, rettferdig mynt?",
     "options": [
-      "Nøyaktig 50 prosent (1 av 2)",
+      "Nøyaktig 50 prosent",
       "Mindre enn 1 prosent",
       "90 prosent",
       "75 prosent"
     ],
-    "correctAnswer": "Nøyaktig 50 prosent (1 av 2)",
+    "correctAnswer": "Nøyaktig 50 prosent",
     "explanation": "Gamblers feilslutning får folk til å tro at mynt er 'forventet'. Uavhengige tilfeldige forsøk har ingen hukommelse; hvert kast forblir 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "En detektiv intervjuer tre vitner etter en påkjørsel der gjerningsbil stakk av. Vitne A sier bilen var blå; vitne B sier den var mørkegrå; vitne C sier den var mørk blå. Kollisjonen skjedde kl. 02.00 under lavtrykks natriummiksgule gatelys. Hva var bilens ekte farge?",
     "options": [
-      "Blå (natriummiksgult monokromatisk lys gjør ren blå til svært mørk eller kullgrå)",
+      "Blå",
       "Lys gul",
       "Hvit",
       "Klar rød"
     ],
-    "correctAnswer": "Blå (natriummiksgult monokromatisk lys gjør ren blå til svært mørk eller kullgrå)",
+    "correctAnswer": "Blå",
     "explanation": "Lavtrykks natriumdamper avgir smalt monokromatisk lys rundt 589 nm; blå pigmenter reflekterer ikke gult lys og fremstår nesten svarte eller mørkegrå."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Hvorfor flyr fugler som sitter på elektriske ledninger bort i takt sekunder før et jordskjelv merkes av mennesker på bakken?",
     "options": [
-      "Avian benets somatosensoriske mekanoreseptorer (Herbst-kulsusler) oppdager raske høyfrekvente primære P-bølger lenge før destruktive S-bølger ankommer.",
+      "Avian benets somatosensoriske mekanoreseptorer oppdager raske høyfrekvente primære P-bølger lenge før destruktive S-bølger ankommer.",
       "Fugler ser elektromagnetisk stråling fra forkastninger.",
       "Fugler lukter ozon frigjort fra sprukket jord.",
       "Fugler hører infralyd fra Jordens kjerne."
     ],
-    "correctAnswer": "Avian benets somatosensoriske mekanoreseptorer (Herbst-kulsusler) oppdager raske høyfrekvente primære P-bølger lenge før destruktive S-bølger ankommer.",
+    "correctAnswer": "Avian benets somatosensoriske mekanoreseptorer oppdager raske høyfrekvente primære P-bølger lenge før destruktive S-bølger ankommer.",
     "explanation": "Primære kompressive seismiske P-bølger beveger seg nesten dobbelt så raskt som skjærende S-bølger, og utløser varselsatferd i sensitive dyresensorer."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "En bud har fått i oppgave å levere en pakke over en ørken på 4 dager. Én person kan bare bære 3 dagers vannrasjoner. Hvor mange personer er minimum nødvendig for å levere pakken trygt med alle tilbake i live?",
     "options": [
-      "2 personer (hjelper går ut 1 dag, overfører 1 dags rasjon til budet, beholder 1 dag for å gå tilbake)",
+      "2 personer",
       "3 personer",
       "1 person",
       "4 personer"
     ],
-    "correctAnswer": "2 personer (hjelper går ut 1 dag, overfører 1 dags rasjon til budet, beholder 1 dag for å gå tilbake)",
+    "correctAnswer": "2 personer",
     "explanation": "Dag 1: Begge bruker 1 dags vann. Hjelperen overfører 1 rasjon til budet (budet full med 3). Hjelperen bruker gjenværende 1 til å gå tilbake. Budet krysser de resterende 3 dagene."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "En kjemiker plasserer en uåpnet boks med lettbrus og en uåpnet boks med vanlig sukkerrik brus i en bøtte med vann. Lettbrusen flyter, mens den vanlige brusen synker til bunnen. Hvorfor?",
     "options": [
-      "Vanlig brus inneholder tett oppløst høyfruktosemais sirup (omtrent 39 gram sukker), noe som øker den totale boksens tetthet over vann",
+      "Vanlig brus inneholder tett oppløst høyfruktosemais sirup, noe som øker den totale boksens tetthet over vann",
       "Lettbrus inneholder heliumgass",
       "Bokser med vanlig brus bruker tykkere aluminium",
       "Lettbrusbokser inneholder mindre væskemengde"
     ],
-    "correctAnswer": "Vanlig brus inneholder tett oppløst høyfruktosemais sirup (omtrent 39 gram sukker), noe som øker den totale boksens tetthet over vann",
+    "correctAnswer": "Vanlig brus inneholder tett oppløst høyfruktosemais sirup, noe som øker den totale boksens tetthet over vann",
     "explanation": "Sukkeret tilfører omtrent 39 g tett masse uten å øke boksvolumet, noe som gjør at den samlede tettheten til vanlig brus blir større enn 1,0 g/cm³."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "En turgåer som har gått seg vill i skogen på en overskyet dag, bestemmer nord nøyaktig uten kompass eller synlig sol. Han sjekker mose på trestammer og finner den jevnt fordelt, men legger merke til at greinveksten konsistent er tykkere på den ene siden. Hvilken side?",
     "options": [
-      "Sør (på den nordlige halvkule får trærne mer direkte sollys fra sør, noe som fremmer kraftig bladvekst)",
+      "Sør",
       "Nord",
       "Øst",
       "Vest"
     ],
-    "correctAnswer": "Sør (på den nordlige halvkule får trærne mer direkte sollys fra sør, noe som fremmer kraftig bladvekst)",
+    "correctAnswer": "Sør",
     "explanation": "Fotosyntetisk heliotropisme driver greiner og bladtetthet mot solens bane, som ligger mot sør i nordlige tempererte breddegrader."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Hvorfor klamrer en vanlig kjøleskapsmagnet seg tett til ståldøren på kjøleskapet, men glir sakte ned hvis et enkelt ark med tykt papp legges mellom dem?",
     "options": [
-      "Magnetfeltstyrken avtar dramatisk med avstand (omvendt proporsjonal med omtrent kuben eller fjerde potens av separasjonen)",
+      "Magnetfeltstyrken avtar dramatisk med avstand",
       "Papp demagnetiserer magneten",
       "Papp skaper elektromagnetisk skjerming",
       "Tyngdekraften øker på papp"
     ],
-    "correctAnswer": "Magnetfeltstyrken avtar dramatisk med avstand (omvendt proporsjonal med omtrent kuben eller fjerde potens av separasjonen)",
+    "correctAnswer": "Magnetfeltstyrken avtar dramatisk med avstand",
     "explanation": "Dipol magnetisk tiltrekning faller raskt med avstand (F ~ 1/r^4); å øke luftgapets tykkelse reduserer den magnetiske holderkraften drastisk."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Hvorfor høres en akustisk gitar betydelig annerledes ut når den blir plukket nær broen sammenlignet med å plukke over lydhullet?",
     "options": [
-      "Plukking nær den stive broen aktiverer høyfrekvente harmoniske moduser (diskant), mens plukking i midten aktiverer varme grunnfrekvenser.",
+      "Plukking nær den stive broen aktiverer høyfrekvente harmoniske moduser, mens plukking i midten aktiverer varme grunnfrekvenser.",
       "Strengene er tykkere nær broen.",
       "Fingrene varmer strengene ved broen.",
       "Plukking ved broen bruker bare magnetisk pickup."
     ],
-    "correctAnswer": "Plukking nær den stive broen aktiverer høyfrekvente harmoniske moduser (diskant), mens plukking i midten aktiverer varme grunnfrekvenser.",
+    "correctAnswer": "Plukking nær den stive broen aktiverer høyfrekvente harmoniske moduser, mens plukking i midten aktiverer varme grunnfrekvenser.",
     "explanation": "Den opprinnelige strengforskyvningsgeometrien bestemmer Fourier-harmoniske koeffisienter; nærhet til grense favoriserer korte bølgelengder (lyst, metallisk tone)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Hvorfor går en gammel pendelklokke raskere når den bæres til toppen av et høyt fjell?",
     "options": [
-      "Faktisk går den langsommere i høy fjellhøyde fordi gravitasjonsakselerasjonen g avtar med avstanden fra jordens sentrum (T = 2*pi*sqrt(L/g))",
+      "Faktisk går den langsommere i høy fjellhøyde fordi gravitasjonsakselerasjonen g avtar med avstanden fra jordens sentrum)",
       "Den går raskere fordi luften er tynnere",
       "Kald fjelluften krymper tannhjulene",
       "Atmosfærisk trykk trekker i pendelen"
     ],
-    "correctAnswer": "Faktisk går den langsommere i høy fjellhøyde fordi gravitasjonsakselerasjonen g avtar med avstanden fra jordens sentrum (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Faktisk går den langsommere i høy fjellhøyde fordi gravitasjonsakselerasjonen g avtar med avstanden fra jordens sentrum)",
     "explanation": "Gravitasjonskraften g svekkes med høyden; fordi perioden T er omvendt proporsjonal med sqrt(g), forlenges perioden, noe som gjør at klokken går saktere."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Hvorfor beveger en hav-tsunami seg over det dype åpne havet med den forbløffende farten til et jetfly (500 mph) med knapt synlig bølgehøyde?",
     "options": [
-      "Tsunamier er bølger i grunt vann i forhold til deres enorme bølgelengde (hundrevis av miles), der bølgefarten er lik sqrt(g * dybde)",
+      "Tsunamier er bølger i grunt vann i forhold til deres enorme bølgelengde, der bølgefarten er lik sqrt",
       "Havvindene skyver dem i supersoniske hastigheter",
       "Undervanns vulkansk varme koker vann fremover",
       "Jordskjelv vipper havbassenget"
     ],
-    "correctAnswer": "Tsunamier er bølger i grunt vann i forhold til deres enorme bølgelengde (hundrevis av miles), der bølgefarten er lik sqrt(g * dybde)",
+    "correctAnswer": "Tsunamier er bølger i grunt vann i forhold til deres enorme bølgelengde, der bølgefarten er lik sqrt",
     "explanation": "Fordi bølgelengden strekker seg opp til 200 km, er havdybden (4 km) brøkdelvis grunn. Bølgehastighet v = sqrt(9,8 * 4000) ~ 200 m/s (~720 km/t)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Hvorfor drypper en vanlig bils eksosrør væskedråper av vann en kald morgen rett etter å ha startet den kalde motoren?",
     "options": [
-      "Forbrenning av hydrokarbonbrennstoff produserer naturlig vanndamp (H2O) og karbondioksid, som kondenserer på kalde metallvegger i eksosen.",
+      "Forbrenning av hydrokarbonbrennstoff produserer naturlig vanndamp og karbondioksid, som kondenserer på kalde metallvegger i eksosen.",
       "Radiatoren lekker inn i eksosen.",
       "Bensin er blandet med springvann.",
       "Katalysatoren lager regn."
     ],
-    "correctAnswer": "Forbrenning av hydrokarbonbrennstoff produserer naturlig vanndamp (H2O) og karbondioksid, som kondenserer på kalde metallvegger i eksosen.",
+    "correctAnswer": "Forbrenning av hydrokarbonbrennstoff produserer naturlig vanndamp og karbondioksid, som kondenserer på kalde metallvegger i eksosen.",
     "explanation": "Fullstendig forbrenningsreaksjon: C_n H_2n+2 + O2 -> CO2 + H2O. Når eksosrøret er kaldt, kondenserer fuktigheten fra eksosen til flytende dråper."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Hvorfor ser en dykker i dype havvann alt badet i dype blå og turkise nyanser, med tydelig rød helt fraværende?",
     "options": [
-      "Vannmolekyler absorberer lange bølgelengder av lys (rød, oransje, gul) innen de første 10-15 meter av dybden",
+      "Vannmolekyler absorberer lange bølgelengder av lys innen de første 10-15 meter av dybden",
       "Undervannsbriller filtrerer ut rødt lys",
       "Fisk konsumerer fotoner av rødt lys",
       "Dyp havvann produserer blå luminescens"
     ],
-    "correctAnswer": "Vannmolekyler absorberer lange bølgelengder av lys (rød, oransje, gul) innen de første 10-15 meter av dybden",
+    "correctAnswer": "Vannmolekyler absorberer lange bølgelengder av lys innen de første 10-15 meter av dybden",
     "explanation": "Differensiell absorpsjon av det elektromagnetiske spekteret av flytende vann demper røde bølgelengder raskt; bare høyenergi blått lys trenger dypt."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Hvorfor går tørris (fast karbondioksid) direkte over i damp uten å etterlate noen væskedam på bordet?",
     "options": [
-      "Atmosfærisk trykk ved havnivå (1 atm) er godt under karbondioksids trippelpunkttrykk (5,1 atm), noe som forårsaker direkte sublimering",
+      "Atmosfærisk trykk ved havnivå er godt under karbondioksids trippelpunkttrykk, noe som forårsaker direkte sublimering",
       "Tørris er laget av komprimert luft",
       "Væsken fordamper på nanosekunder",
       "Romvarme ødelegger flytende karbon"
     ],
-    "correctAnswer": "Atmosfærisk trykk ved havnivå (1 atm) er godt under karbondioksids trippelpunkttrykk (5,1 atm), noe som forårsaker direkte sublimering",
+    "correctAnswer": "Atmosfærisk trykk ved havnivå er godt under karbondioksids trippelpunkttrykk, noe som forårsaker direkte sublimering",
     "explanation": "Stoffer kan bare eksistere i væskeform over sitt trippelpunkttrykk. Ved standardtrykk sublimerer fast CO2 direkte til gass ved -78,5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Hvorfor klarer en person som bruker et vanlig sett med sakser å klippe tykk stoff lett nær hengselsområdet, men sliter når han klipper helt i tuppene av bladene?",
     "options": [
-      "Kortere avstand fra pivot gir større mekanisk fordel og høyere klemstyrke (Moment = Kraft * Avstand)",
+      "Kortere avstand fra pivot gir større mekanisk fordel og høyere klemstyrke",
       "Bladene er skarpere nær hengslet",
       "Spisser har høyere friksjon",
       "Stoffet strekker seg på tuppene"
     ],
-    "correctAnswer": "Kortere avstand fra pivot gir større mekanisk fordel og høyere klemstyrke (Moment = Kraft * Avstand)",
+    "correctAnswer": "Kortere avstand fra pivot gir større mekanisk fordel og høyere klemstyrke",
     "explanation": "Sakser fungerer som en klasse-1 spak. Lastarmen er kortest nær støttepunktet, noe som gir maksimal mekanisk skjærekraftforhold."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Hvorfor føles et flykabinett tørt og får passasjerers hals og hud til å tørke ut raskt under en lang interkontinental flyvning?",
     "options": [
-      "Uteluft som trekkes inn i kabinen i marsjhøyde (-50°C) inneholder praktisk talt null absolutt fuktighet, som forblir tørr når den varmes opp",
+      "Uteluft som trekkes inn i kabinen i marsjhøyde inneholder praktisk talt null absolutt fuktighet, som forblir tørr når den varmes opp",
       "Klimaanlegg absorberer menneskelig fuktighet",
       "Brennstoff fra jetmotorer tørker ut luften",
       "Kabinens lufttrykk får svette til å fordampe umiddelbart"
     ],
-    "correctAnswer": "Uteluft som trekkes inn i kabinen i marsjhøyde (-50°C) inneholder praktisk talt null absolutt fuktighet, som forblir tørr når den varmes opp",
+    "correctAnswer": "Uteluft som trekkes inn i kabinen i marsjhøyde inneholder praktisk talt null absolutt fuktighet, som forblir tørr når den varmes opp",
     "explanation": "På 35 000 fot er den omgivende luften iskald og kan ikke holde på fuktighet; å varme den opp til 22°C senker den relative fuktigheten i kabinen til under 10-15 %, tørrere enn de fleste ørkener."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "En bankhvelv-kombinasjonsratt har 40 tall. Hvor mange mulige kombinasjoner finnes for en standard 3-talls lås?",
     "options": [
-      "64 000 kombinasjoner (40 * 40 * 40)",
+      "64 000 kombinasjoner",
       "120 kombinasjoner",
       "400 kombinasjoner",
       "1 600 kombinasjoner"
     ],
-    "correctAnswer": "64 000 kombinasjoner (40 * 40 * 40)",
+    "correctAnswer": "64 000 kombinasjoner",
     "explanation": "Hver av de 3 uavhengige posisjonene har 40 muligheter: 40^3 = 64 000 separate kombinasjoner."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "En ubåtkommandør navigerer under vann i tre måneder uten å stige til overflaten. Hvordan lager atomubåter fersk, pustbar oksygen for mannskapet fra sjøvann?",
     "options": [
-      "Elektrolyse av avsaltet vann splitter H2O-molekyler til pustbar oksygen og utsendt hydrogen (2 H2O -> 2 H2 + O2)",
+      "Elektrolyse av avsaltet vann splitter H2O-molekyler til pustbar oksygen og utsendt hydrogen",
       "De har bare trykklufttanker",
       "Kjemiske alger absorberer CO2",
       "De filtrerer oksygen oppløst i fisk"
     ],
-    "correctAnswer": "Elektrolyse av avsaltet vann splitter H2O-molekyler til pustbar oksygen og utsendt hydrogen (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Elektrolyse av avsaltet vann splitter H2O-molekyler til pustbar oksygen og utsendt hydrogen",
     "explanation": "Kjernekraftreaktorens elektrisitet driver elektrolyseceller som spalter vannmolekyler for å gi et ubegrenset tilførsel av ren oksygen."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Hvorfor sitter fugler på telefonledninger med omtrent lik avstand fra hverandre?",
     "options": [
-      "Individuell visuell personlig rom (individuell avstand) balanserer sosial flokkinstinkt med territorielt margin for å unngå hakk",
+      "Individuell visuell personlig rom balanserer sosial flokkinstinkt med territorielt margin for å unngå hakk",
       "Elektrisk frastøtning separerer fjærene deres",
       "Ledninger har like magnetiske hakk",
       "For å balansere den fysiske belastningen på tråden"
     ],
-    "correctAnswer": "Individuell visuell personlig rom (individuell avstand) balanserer sosial flokkinstinkt med territorielt margin for å unngå hakk",
+    "correctAnswer": "Individuell visuell personlig rom balanserer sosial flokkinstinkt med territorielt margin for å unngå hakk",
     "explanation": "Etnologisk individuell avstand sikrer at hver fugl holder seg rett utenfor knekkområdet til sin nabo samtidig som flokkens sikkerhet opprettholdes."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Hvorfor utvikler naturlige slyngete elver naturlig løkkesvinger (meandere) i stedet for å flyte i en rett linje over flate sletter?",
     "options": [
-      "Vann flyter raskest rundt den ytre elvsving, og eroderer den ytre bredden samtidig som sedimenter avsettes på den langsommere indre sving (heliakal strømning).",
+      "Vann flyter raskest rundt den ytre elvsving, og eroderer den ytre bredden samtidig som sedimenter avsettes på den langsommere indre sving.",
       "Tretøtter avleder elvens løp.",
       "Jordskjelv bøyer elveleier.",
       "Fiskenes reir blokkerer rette strømmer."
     ],
-    "correctAnswer": "Vann flyter raskest rundt den ytre elvsving, og eroderer den ytre bredden samtidig som sedimenter avsettes på den langsommere indre sving (heliakal strømning).",
+    "correctAnswer": "Vann flyter raskest rundt den ytre elvsving, og eroderer den ytre bredden samtidig som sedimenter avsettes på den langsommere indre sving.",
     "explanation": "Sekundær heliakal strømning forårsaker tverrkanal transport: den ytre bredden opplever sentrifugal erosjon (cut-bank), mens den indre bredden akkumulerer punkt-bare silt."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Hvorfor kolliderer ikke flaggermus som navigerer i total bekmørke med tynt fiskesnøre som er strukket over et rom?",
     "options": [
-      "De sender ut høyfrekvente ultrasoniske klikk (20-100 kHz) og bearbeider små Doppler-ekko-forsinkelser til høyoppløst 3D-akustisk bilde.",
+      "De sender ut høyfrekvente ultrasoniske klikk og bearbeider små Doppler-ekko-forsinkelser til høyoppløst 3D-akustisk bilde.",
       "Flaggermus har nattesyns infrarøde øyne.",
       "Ledninger reflekterer magnetiske felt.",
       "Flaggermus føler luftstrømmer med pelsen."
     ],
-    "correctAnswer": "De sender ut høyfrekvente ultrasoniske klikk (20-100 kHz) og bearbeider små Doppler-ekko-forsinkelser til høyoppløst 3D-akustisk bilde.",
+    "correctAnswer": "De sender ut høyfrekvente ultrasoniske klikk og bearbeider små Doppler-ekko-forsinkelser til høyoppløst 3D-akustisk bilde.",
     "explanation": "Laryngeale ekkolokasjonspulser har akustiske bølgelengder på millimeternivå, noe som gjør det mulig for flaggermusens auditive cortex å rekonstruere fine hindringer."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "I rettsmedisinsk ballistikk, hvordan beviser etterforskere at to avfyrte kuler kom fra nøyaktig samme rifleløp?",
     "options": [
-      "Mikroskopiske rissemønstre fra verktøymerker (lands and grooves) preget på den myke kulemantelen samsvarer med unike mikroskopiske individuelle kjennetegn",
+      "Mikroskopiske rissemønstre fra verktøymerker preget på den myke kulemantelen samsvarer med unike mikroskopiske individuelle kjennetegn",
       "Kuler deler identiske serienumre",
       "Begge kulene veier nøyaktig null gram",
       "Kruttets kjemiske formel er unik for hver kule"
     ],
-    "correctAnswer": "Mikroskopiske rissemønstre fra verktøymerker (lands and grooves) preget på den myke kulemantelen samsvarer med unike mikroskopiske individuelle kjennetegn",
+    "correctAnswer": "Mikroskopiske rissemønstre fra verktøymerker preget på den myke kulemantelen samsvarer med unike mikroskopiske individuelle kjennetegn",
     "explanation": "Rifling-brokker etterlater mikroskopiske verktøymerkeimperfeksjoner i løpsstålet; disse unike rissene preger matchende rissemønstre på hver kulemantel."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Hvorfor produserer et kulehull gjennom en glassrute konsentriske bruddlinjer rundt hullet på utgangssiden i stedet for inngangssiden?",
     "options": [
-      "Innvirkningssjokkbølger bøyer det sprø glasset utover i spenning på bakoverflaten, og skaper bredere kjeglesplitting (Hertzsk kjeglebrudd).",
+      "Innvirkningssjokkbølger bøyer det sprø glasset utover i spenning på bakoverflaten, og skaper bredere kjeglesplitting.",
       "Glass løses opp av kulevarme.",
       "Lufttrykk suger glasset innover.",
       "Kuler roterer kun med klokken."
     ],
-    "correctAnswer": "Innvirkningssjokkbølger bøyer det sprø glasset utover i spenning på bakoverflaten, og skaper bredere kjeglesplitting (Hertzsk kjeglebrudd).",
+    "correctAnswer": "Innvirkningssjokkbølger bøyer det sprø glasset utover i spenning på bakoverflaten, og skaper bredere kjeglesplitting.",
     "explanation": "Glass bryter under strekk i stedet for trykk. Påvirkningen bøyer bakflaten i strekk, og sprer et konisk brudd som stråler utover."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Hvorfor fungerer en dieselmotor med eksepsjonell drivstoffeffektivitet uten å kreve noen tennplugger i forbrenningskamrene?",
     "options": [
-      "Høy kompresjonsforhold (16:1 til 22:1) varmer sylinderluften over 550°C, noe som får injisert drivstoff til å selvantennes spontant",
+      "Høy kompresjonsforhold varmer sylinderluften over 550°C, noe som får injisert drivstoff til å selvantennes spontant",
       "Diesel drivstoff inneholder radioaktive partikler",
       "Pistonene skaper evige elektriske gnister",
       "Dieselmotorer har ingen eksosventiler"
     ],
-    "correctAnswer": "Høy kompresjonsforhold (16:1 til 22:1) varmer sylinderluften over 550°C, noe som får injisert drivstoff til å selvantennes spontant",
+    "correctAnswer": "Høy kompresjonsforhold varmer sylinderluften over 550°C, noe som får injisert drivstoff til å selvantennes spontant",
     "explanation": "Adiabatisk kompresjon av luft øker temperaturen over diesels selvantennelsestemperatur; direkte drivstoffinnsprøytning setter i gang umiddelbar forbrenning uten elektrisk tenning."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Hvorfor flyter et havisfjell med omtrent 90 prosent av sin massive mengde nedsenket skjult under vannlinjen?",
     "options": [
-      "Ren is fra isbreer har en tetthet (0,917 g/cm^3) som er omtrent ni tideler av tettheten til kaldt sjøvann (1,025 g/cm^3)",
+      "Ren is fra isbreer har en tetthet som er omtrent ni tideler av tettheten til kaldt sjøvann",
       "Isfjell er magnetisert til havbunnen",
       "Undervannsstrømmer trekker isfjell ned",
       "Toppen fordamper i kald luft"
     ],
-    "correctAnswer": "Ren is fra isbreer har en tetthet (0,917 g/cm^3) som er omtrent ni tideler av tettheten til kaldt sjøvann (1,025 g/cm^3)",
+    "correctAnswer": "Ren is fra isbreer har en tetthet som er omtrent ni tideler av tettheten til kaldt sjøvann",
     "explanation": "Arkimedes' prinsipp: den nedsenkede volumsfraksjonen tilsvarer forholdet mellom isens tetthet og sjøvannets tetthet (0,917 / 1,025 = ~89,5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Hvorfor dimmer et flys kabinpersonale innvendige lys under en nattavgang eller landing?",
     "options": [
-      "For å la passasjerers og mannskapets øyne tilpasse seg mørket (rhodopsin-stavtilpasning) i tilfelle en nødevakuering i mørket",
+      "For å la passasjerers og mannskapets øyne tilpasse seg mørket i tilfelle en nødevakuering i mørket",
       "For å spare flyets batteristrøm",
       "For å hjelpe passasjerene med å sovne",
       "For å forhindre oppdagelse av bakken radar"
     ],
-    "correctAnswer": "For å la passasjerers og mannskapets øyne tilpasse seg mørket (rhodopsin-stavtilpasning) i tilfelle en nødevakuering i mørket",
+    "correctAnswer": "For å la passasjerers og mannskapets øyne tilpasse seg mørket i tilfelle en nødevakuering i mørket",
     "explanation": "Mørketilpasning tar opptil 20-30 minutter; dimming av kabinelys sikrer umiddelbart nattsyn hvis lysene svikter under en plutselig nattlig nødlanding."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "I en avsidesliggende landsby barberer barbereren alle menn, og bare de mennene, som ikke barberer seg selv. Hvem barberer barbereren?",
     "options": [
-      "Det er en logisk umulig paradoks (Russells paradoks)",
+      "Det er en logisk umulig paradoks",
       "Barberen barberer seg selv",
       "Byens ordfører barberer ham",
       "Lærlingen hans barberer ham"
     ],
-    "correctAnswer": "Det er en logisk umulig paradoks (Russells paradoks)",
+    "correctAnswer": "Det er en logisk umulig paradoks",
     "explanation": "Hvis han barberer seg selv, bryter han regelen ved å barbere en mann som barberer seg selv. Hvis han ikke gjør det, må han barbere seg selv. Premisset er selv-motsigende."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "En heiskabel ryker i 40. etasje. Kan en passasjer overleve det terminale støtet ved å hoppe opp akkurat når heiskabinen treffer første etasje?",
     "options": [
-      "Nei, menneskelig hoppehastighet (2-3 m/s) oppveier knapt den katastrofale nedadgående støtfarten (30+ m/s)",
+      "Nei, menneskelig hoppehastighet oppveier knapt den katastrofale nedadgående støtfarten",
       "Ja, hopping kansellerer momentet helt",
       "Bare hvis heisen er polstret med skum",
       "Ja, hvis de hopper horisontalt"
     ],
-    "correctAnswer": "Nei, menneskelig hoppehastighet (2-3 m/s) oppveier knapt den katastrofale nedadgående støtfarten (30+ m/s)",
+    "correctAnswer": "Nei, menneskelig hoppehastighet oppveier knapt den katastrofale nedadgående støtfarten",
     "explanation": "Fritt fall fra 40. etasje akselererer heiskabinen og passasjeren til ~35 m/s. Et oppadgående hopp på 3 m/s etterlater en dødelig netto støtfart på 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Hvis du skinner en lommelykt fremover fra fronten av et romskip som reiser med 99 prosent av lysets hastighet, med hvilken hastighet beveger lysstrålen seg?",
     "options": [
-      "Med lysets hastighet (c) i alle treghetsreferanserammer",
+      "Med lysets hastighet i alle treghetsreferanserammer",
       "Med 1,99 ganger lysets hastighet",
       "Med 0,99 ganger lysets hastighet",
       "Med dobbelt lydens hastighet"
     ],
-    "correctAnswer": "Med lysets hastighet (c) i alle treghetsreferanserammer",
+    "correctAnswer": "Med lysets hastighet i alle treghetsreferanserammer",
     "explanation": "Einsteins spesielle relativitetsteori postulat: vakuumlysets hastighet c (300 000 km/s) er konstant i alle treghetsreferanserammer."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor gløder en kjerne i en kjernekraftreaktor med et uhyggelig, utenomjordisk blått lys under vann (Cherenkov-stråling)?",
     "options": [
-      "Ladede beta-partikler beveger seg gjennom vann raskere enn fasehastigheten til lys i dette mediet (c / 1,33)",
+      "Ladede beta-partikler beveger seg gjennom vann raskere enn fasehastigheten til lys i dette mediet",
       "Uran sender ut blå laserlys",
       "Vann blir radioaktivt og gløder",
       "Blybeskyttelse gir gnister under vann"
     ],
-    "correctAnswer": "Ladede beta-partikler beveger seg gjennom vann raskere enn fasehastigheten til lys i dette mediet (c / 1,33)",
+    "correctAnswer": "Ladede beta-partikler beveger seg gjennom vann raskere enn fasehastigheten til lys i dette mediet",
     "explanation": "I vann beveger lys seg med 0,75c (~225 000 km/s). Relativistiske elektroner som overskrider denne lokale hastigheten, produserer en optisk sjokkbølge som er analog med en sonisk boom."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor svever astronauter inne i Den internasjonale romstasjonen i vektløshet, selv om Jordens gravitasjon på deres høyde (400 km) er omtrent 90 prosent av overflategravitasjonen?",
     "options": [
-      "Romstasjonen og astronautene er i kontinuerlig fritt fall mot Jorden mens de beveger seg sidelengs med orbital hastighet (17 500 mph).",
+      "Romstasjonen og astronautene er i kontinuerlig fritt fall mot Jorden mens de beveger seg sidelengs med orbital hastighet.",
       "Jordens gravitasjon stopper ved 100 km.",
       "Rakettmotorer skyver konstant mot gravitasjonen.",
       "Romstasjonen skjermblokkeringer blokkerer gravitasjonen."
     ],
-    "correctAnswer": "Romstasjonen og astronautene er i kontinuerlig fritt fall mot Jorden mens de beveger seg sidelengs med orbital hastighet (17 500 mph).",
+    "correctAnswer": "Romstasjonen og astronautene er i kontinuerlig fritt fall mot Jorden mens de beveger seg sidelengs med orbital hastighet.",
     "explanation": "Sentripetalakselerasjonen er lik lokal gravitasjon (v^2 / R = g). Romfartøyet faller kontinuerlig rundt Jorden, noe som skaper tilsynelatende null-G."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Hvordan kan den lille mantiskrepsen slå med nok eksplosiv hastighet under vann til å knuse tunge akvarieglassvegger?",
     "options": [
-      "Klubben dens akselererer raskere enn en riflekule (10 000 G), og skaper kavitasjonsbobler hvis kollaps produserer enorme akustiske sjokkbølger og temperaturer på 4 000 °C",
+      "Klubben dens akselererer raskere enn en riflekule, og skaper kavitasjonsbobler hvis kollaps produserer enorme akustiske sjokkbølger og temperaturer på 4 000 °C",
       "Den har elektriske støtorganer som en ål",
       "Den skyter trykkatte giftpigger",
       "Den skjærer glass med diamenttenner"
     ],
-    "correctAnswer": "Klubben dens akselererer raskere enn en riflekule (10 000 G), og skaper kavitasjonsbobler hvis kollaps produserer enorme akustiske sjokkbølger og temperaturer på 4 000 °C",
+    "correctAnswer": "Klubben dens akselererer raskere enn en riflekule, og skaper kavitasjonsbobler hvis kollaps produserer enorme akustiske sjokkbølger og temperaturer på 4 000 °C",
     "explanation": "Fjærbelastede biologiske dactylklubber frigjør lagret elastisk energi i mikrosekunder; kollapsen av hydrodynamiske kavitasjonsvakuumbobler skaper sekundære destruktive sjokkbølger."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor blir en skje med den buede siden plassert under en jevn strøm av rennende vann sterkt trukket inn i vannstrålen i stedet for å bli skjøvet bort?",
     "options": [
-      "Væske fester seg til den konvekse overflaten, og den avbøyde strømmen skaper en lavtrykkssone som trekker skjeen inn (Coandă-effekten)",
+      "Væske fester seg til den konvekse overflaten, og den avbøyde strømmen skaper en lavtrykkssone som trekker skjeen inn",
       "Vann magnetiserer rustfritt stål",
       "Overflatespenning skyver skjeen",
       "Lufttrykk skyver vannet ut"
     ],
-    "correctAnswer": "Væske fester seg til den konvekse overflaten, og den avbøyde strømmen skaper en lavtrykkssone som trekker skjeen inn (Coandă-effekten)",
+    "correctAnswer": "Væske fester seg til den konvekse overflaten, og den avbøyde strømmen skaper en lavtrykkssone som trekker skjeen inn",
     "explanation": "Coandă-effekten beskriver væskefeste til en buet overflate; ifølge Newtons tredje lov vil avbøyning av væske utover utøve en like stor kraft innover på skjeen."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor svinger en baseballkaster sin curveball dramatisk til siden i luften når den kastes med høy topspin eller sidespin?",
     "options": [
-      "Luft beveger seg raskere over siden som spinner i flyretningen, noe som senker trykket og skaper lateral aerodynamisk kraft (Magnus-effekten)",
+      "Luft beveger seg raskere over siden som spinner i flyretningen, noe som senker trykket og skaper lateral aerodynamisk kraft",
       "Kasterens fingre smører ballen",
       "Vindstrømmer følger sømmene",
       "Jordens gravitasjon bøyer ballen til siden"
     ],
-    "correctAnswer": "Luft beveger seg raskere over siden som spinner i flyretningen, noe som senker trykket og skaper lateral aerodynamisk kraft (Magnus-effekten)",
+    "correctAnswer": "Luft beveger seg raskere over siden som spinner i flyretningen, noe som senker trykket og skaper lateral aerodynamisk kraft",
     "explanation": "Magnus-effekten: den roterende overflaten drar et tynt luftlag, akselererer luftstrømmen på den ene siden og senker den på den andre, og skaper en netto lateral trykkubalanse."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor oppfører en blanding av maisstivelse og vann (Oobleck) seg som en rennende væske når den røres forsiktig, men blir til en steinhard overflate når den slås med en knyttneve?",
     "options": [
-      "Høy skjærspenning tvinger stivelsesgranuler til å blokkere mekanisk inn i et stivt sammenkoblet krystallinsk nettverk (skjær-tykkende dilatant væske)",
+      "Høy skjærspenning tvinger stivelsesgranuler til å blokkere mekanisk inn i et stivt sammenkoblet krystallinsk nettverk",
       "Vannet fordamper umiddelbart under trykk",
       "Friksjon varmer stivelsen til lim",
       "Luftbobler utvider seg under påvirkning"
     ],
-    "correctAnswer": "Høy skjærspenning tvinger stivelsesgranuler til å blokkere mekanisk inn i et stivt sammenkoblet krystallinsk nettverk (skjær-tykkende dilatant væske)",
+    "correctAnswer": "Høy skjærspenning tvinger stivelsesgranuler til å blokkere mekanisk inn i et stivt sammenkoblet krystallinsk nettverk",
     "explanation": "I ikke-Newtonske dilatante væsker tvinger høye skjærhastigheter det smørende vannlaget ut fra mellom suspenderte mikropartikler, noe som forårsaker fysisk partikkelstopp."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor fortsetter en vanlig fleksibel plastsifonslange å overføre væske over en høy barriere selv inne i et evakuert vakuumkammer?",
     "options": [
-      "Kohesive intermolekylære bindinger (væskens strekkfasthet) trekker væsken opp langs slangen som en kontinuerlig bevegelig kjede",
+      "Kohesive intermolekylære bindinger trekker væsken opp langs slangen som en kontinuerlig bevegelig kjede",
       "Atmosfærisk trykk skyver væsken opp",
       "Tyngdekraften trekker reservoaret ned",
       "Kun kapillærvirkning driver sifonen"
     ],
-    "correctAnswer": "Kohesive intermolekylære bindinger (væskens strekkfasthet) trekker væsken opp langs slangen som en kontinuerlig bevegelig kjede",
+    "correctAnswer": "Kohesive intermolekylære bindinger trekker væsken opp langs slangen som en kontinuerlig bevegelig kjede",
     "explanation": "Selv om atmosfærisk trykk hjelper sifoner i luft, viser eksperimenter at sifoner fungerer i høyt vakuum gjennom væskens kohesjon og ubalanse i tyngdekraften."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor får innånding av tett svovelheksafluorid (SF6) gass en persons stemme til å høres dramatisk dyp, baryton og demonisk ut?",
     "options": [
-      "Lyd beveger seg mye saktere i tung SF6-gass (omtrent 150 m/s), noe som forskyver vokaltraktens resonansformanter ned i dype bassregister",
+      "Lyd beveger seg mye saktere i tung SF6-gass, noe som forskyver vokaltraktens resonansformanter ned i dype bassregister",
       "SF6 lammer stemmebåndene i en åpen posisjon",
       "SF6 kjøler strupehodet til frysepunktet",
       "SF6 inneholder lyd-dempende enzymer"
     ],
-    "correctAnswer": "Lyd beveger seg mye saktere i tung SF6-gass (omtrent 150 m/s), noe som forskyver vokaltraktens resonansformanter ned i dype bassregister",
+    "correctAnswer": "Lyd beveger seg mye saktere i tung SF6-gass, noe som forskyver vokaltraktens resonansformanter ned i dype bassregister",
     "explanation": "SF6 er fem ganger tettere enn luft; lavere lydhastighet komprimerer akustiske bølgelengder, og senker resonansformantfrekvensene med over en oktav."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Hvilken unik termodynamisk tilstand gjør at rent vann kan eksistere samtidig i fysisk likevekt som fast is, flytende vann og vanndamp i samme kolbe?",
     "options": [
-      "Trippelpunktet for vann (0,01°C ved 611,65 Pa)",
+      "Trippelpunktet for vann",
       "Kritisk punkt for vann",
       "Absolutt null temperatur",
       "Leidenfrost-grensen"
     ],
-    "correctAnswer": "Trippelpunktet for vann (0,01°C ved 611,65 Pa)",
+    "correctAnswer": "Trippelpunktet for vann",
     "explanation": "Ifølge Gibbs' faseregel kan tre faser av et rent stoff eksistere i likevekt med nøyaktig null frihetsgrader: 273,16 K og 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor produserer knusing av en wintergreen Lifesaver-godteri eller tørre sukkerkrystaller med tang i totalt mørke et tydelig glimt av synlig blågrønt lys?",
     "options": [
-      "Brudd på asymmetriske krystaller skiller elektriske ladninger som ioniserer nitrogen i luften, og eksiterer fluorescens (triboluminescens).",
+      "Brudd på asymmetriske krystaller skiller elektriske ladninger som ioniserer nitrogen i luften, og eksiterer fluorescens.",
       "Friksjon antenner små sukkereksplosjoner.",
       "Tang gnistrer fra statisk induksjon.",
       "Sukker blir til radioaktivt fosfor."
     ],
-    "correctAnswer": "Brudd på asymmetriske krystaller skiller elektriske ladninger som ioniserer nitrogen i luften, og eksiterer fluorescens (triboluminescens).",
+    "correctAnswer": "Brudd på asymmetriske krystaller skiller elektriske ladninger som ioniserer nitrogen i luften, og eksiterer fluorescens.",
     "explanation": "Triboluminescens oppstår når mekanisk brudd skjærer asymmetriske krystall-planer, og genererer høye spenninger som utladner som mikrolyn, og eksiterer nitrogenutslipp."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor vant Albert Einstein Nobelprisen i fysikk i 1921 for å forklare den fotoelektriske effekten heller enn for sin berømte relativitetsteori?",
     "options": [
-      "Han beviste at lys leverer energi i diskrete kvantiserte pakker (fotoner), noe som lanserte moderne kvantemekanikk",
+      "Han beviste at lys leverer energi i diskrete kvantiserte pakker, noe som lanserte moderne kvantemekanikk",
       "Nobelkomiteen mente relativitet var en optisk illusjon",
       "Den fotoelektriske effekten skapte atombomber",
       "Relativitet hadde allerede vunnet tidligere"
     ],
-    "correctAnswer": "Han beviste at lys leverer energi i diskrete kvantiserte pakker (fotoner), noe som lanserte moderne kvantemekanikk",
+    "correctAnswer": "Han beviste at lys leverer energi i diskrete kvantiserte pakker, noe som lanserte moderne kvantemekanikk",
     "explanation": "Einstein demonstrerte at elektronemisjon avhenger av frekvensen til innkommende fotoner (E = hf), ikke bølgeintensiteten, og etablerte bølge-partikkel dualitet."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor dikterer Werner Heisenbergs usikkerhetsprinsipp at du aldri samtidig kan kjenne både den eksakte posisjonen og den eksakte bevegelsesmengden til en subatomær partikkel?",
     "options": [
-      "Posisjon og bevegelsesmengde er Fourier-transformerte konjugerte variabler styrt av ikke-kommuterende kvanteoperatorer (Delta x * Delta p >= h-bar / 2)",
+      "Posisjon og bevegelsesmengde er Fourier-transformerte konjugerte variabler styrt av ikke-kommuterende kvanteoperatorer",
       "Mikroskoper er ennå ikke bygget skarpe nok",
       "Lysvarme skyver partikkelen bort",
       "Subatomære partikler ødelegger måleinstrumenter"
     ],
-    "correctAnswer": "Posisjon og bevegelsesmengde er Fourier-transformerte konjugerte variabler styrt av ikke-kommuterende kvanteoperatorer (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Posisjon og bevegelsesmengde er Fourier-transformerte konjugerte variabler styrt av ikke-kommuterende kvanteoperatorer",
     "explanation": "Usikkerhetsprinsippet er ikke en begrensning av måleinstrumenter, men en iboende bølgeegenskap ved materie: en lokalisert bølgepakke inneholder et bredt spektrum av bølgelengder."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor er nattehimmelen mørk i stedet for å lyse like sterkt som solens overflate, selv om det er trillioner av stjerner i alle retninger (Olbers' paradoks)?",
     "options": [
-      "Universet har en begrenset alder (13,8 milliarder år) og utvider seg, noe som rødforskyver lys og begrenser det observerbare horisont.",
+      "Universet har en begrenset alder og utvider seg, noe som rødforskyver lys og begrenser det observerbare horisont.",
       "Mellomstjernestøv blokkerer 100 prosent av stjernelyset.",
       "Stjerner skinner bare i dagtimer.",
       "Mørk materie absorberer alt fjernt lys."
     ],
-    "correctAnswer": "Universet har en begrenset alder (13,8 milliarder år) og utvider seg, noe som rødforskyver lys og begrenser det observerbare horisont.",
+    "correctAnswer": "Universet har en begrenset alder og utvider seg, noe som rødforskyver lys og begrenser det observerbare horisont.",
     "explanation": "Hvis universet var statisk, uendelig gammelt og uendelig, ville hvert synsfelt ende på en stjerne. Begrenset alder og kosmologisk rødforskyvning løser paradokset."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor peker alltid den nøyaktig samme siden av Månen mot Jorden, og etterlater den langt siden permanent skjult for observatører på jorden?",
     "options": [
-      "Gravitasjonell tidefriksjon gjorde at rotasjonsenergien forsvant til Månen sin rotasjonsperiode ble synkronisert med dens omløpsperiode (tidevannslåsing)",
+      "Gravitasjonell tidefriksjon gjorde at rotasjonsenergien forsvant til Månen sin rotasjonsperiode ble synkronisert med dens omløpsperiode",
       "Den fjerne siden er for tung til å snu",
       "Jordens magnetiske pol fester Månen",
       "Månen roterer ikke på sin akse i det hele tatt"
     ],
-    "correctAnswer": "Gravitasjonell tidefriksjon gjorde at rotasjonsenergien forsvant til Månen sin rotasjonsperiode ble synkronisert med dens omløpsperiode (tidevannslåsing)",
+    "correctAnswer": "Gravitasjonell tidefriksjon gjorde at rotasjonsenergien forsvant til Månen sin rotasjonsperiode ble synkronisert med dens omløpsperiode",
     "explanation": "Jordens tidevannsbuler utøvde gravitasjonelt dreiemoment på Månen over milliarder av år, noe som sakte ned dens rotasjon til dens omløpsperiode ble lik dens aksiale rotasjon (1:1-resonans)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor kan Aerogel (frossen røyk)—som består av over 99 prosent tom luft—beskytte menneskelig hud mot direkte flamme fra en blåselampe uten å bli varm?",
     "options": [
-      "Dets svært kronglete silika-nanoporenettverk undertrykker varmeledning, mens porenes diameter (20 nm) er mindre enn luftens gjennomsnittlige frie bane (Knudsen-effekt)",
+      "Dets svært kronglete silika-nanoporenettverk undertrykker varmeledning, mens porenes diameter er mindre enn luftens gjennomsnittlige frie bane",
       "Aerogel er laget av fast is",
       "Loddeblussen reflekteres av aerogel",
       "Luft inne i aerogel blir til flytende helium"
     ],
-    "correctAnswer": "Dets svært kronglete silika-nanoporenettverk undertrykker varmeledning, mens porenes diameter (20 nm) er mindre enn luftens gjennomsnittlige frie bane (Knudsen-effekt)",
+    "correctAnswer": "Dets svært kronglete silika-nanoporenettverk undertrykker varmeledning, mens porenes diameter er mindre enn luftens gjennomsnittlige frie bane",
     "explanation": "Knudsen-effekten: gassmolekyler i 20 nm porer kolliderer med porevegger i stedet for med hverandre, noe som fullstendig stopper ledende og konvektiv varmeoverføring i gass."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor er One-Time Pad (Vernam-kryptering) matematisk bevist å være 100 prosent ubrytelig selv for en motstander med uendelig datakraft?",
     "options": [
-      "Når man bruker en virkelig tilfeldig nøkkel som er like lang som klarteksten og bare brukes én gang, avslører chifferteksten null Shannon-informasjon (perfekt hemmelighold)",
+      "Når man bruker en virkelig tilfeldig nøkkel som er like lang som klarteksten og bare brukes én gang, avslører chifferteksten null Shannon-informasjon",
       "Nøkkelen er skrevet med kvanteblekk",
       "Koden ødelegger datamaskiner",
       "Den bruker primtall større enn universet"
     ],
-    "correctAnswer": "Når man bruker en virkelig tilfeldig nøkkel som er like lang som klarteksten og bare brukes én gang, avslører chifferteksten null Shannon-informasjon (perfekt hemmelighold)",
+    "correctAnswer": "Når man bruker en virkelig tilfeldig nøkkel som er like lang som klarteksten og bare brukes én gang, avslører chifferteksten null Shannon-informasjon",
     "explanation": "Claude Shannon beviste informasjonsteoretisk hemmelighold: H(M | C) = H(M). Fordi enhver klartekst av lik lengde er like sannsynlig, gir brute-force-knekking alle mulige tekster."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "I sannsynlighetsteori, hvorfor trenger man bare 23 personer i et rom for å ha mer enn 50 prosent sjanse for at to personer har eksakt samme bursdag (Bursdagsparadokset)?",
     "options": [
-      "Du sammenligner par av personer (253 forskjellige par) i stedet for å sammenligne enkeltpersoner med en enkelt dato",
+      "Du sammenligner par av personer i stedet for å sammenligne enkeltpersoner med en enkelt dato",
       "Skuddår har 366 dager",
       "De fleste blir født om sommeren",
       "Folk glemmer sine faktiske bursdager"
     ],
-    "correctAnswer": "Du sammenligner par av personer (253 forskjellige par) i stedet for å sammenligne enkeltpersoner med en enkelt dato",
+    "correctAnswer": "Du sammenligner par av personer i stedet for å sammenligne enkeltpersoner med en enkelt dato",
     "explanation": "Med 23 individer er antallet forskjellige paringskombinasjoner 23*22/2 = 253. Komplementær sannsynlighet for null treff faller under 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "I Problemet om Tornerose blir skjønnheten satt i søvn og vekket på mandag (og også på tirsdag hvis en mynt lander på krone, med minnet hennes slettet). Når hun våkner, hva er hennes subjektive sannsynlighet for at mynten landet på kron?",
     "options": [
-      "'Halverne' hevder at den tidligere sannsynligheten forblir 1/2, mens 'Tredjedelsene' hevder at hun er i 1 av 3 like sannsynlige oppvåkningshendelser (1/3)",
+      "'Halverne' hevder at den tidligere sannsynligheten forblir 1/2, mens 'Tredjedelsene' hevder at hun er i 1 av 3 like sannsynlige oppvåkningshendelser",
       "Hun beregner nøyaktig 3/4",
       "Hennes sannsynlighet faller til null",
       "Myntkast er forbudt"
     ],
-    "correctAnswer": "'Halverne' hevder at den tidligere sannsynligheten forblir 1/2, mens 'Tredjedelsene' hevder at hun er i 1 av 3 like sannsynlige oppvåkningshendelser (1/3)",
+    "correctAnswer": "'Halverne' hevder at den tidligere sannsynligheten forblir 1/2, mens 'Tredjedelsene' hevder at hun er i 1 av 3 like sannsynlige oppvåkningshendelser",
     "explanation": "Tredjedelsene påpeker at det er tre ugjenkjennelige oppvåkningsscenarier (man/kron, man/mynte, tir/mynte), noe som gjør at kron er 1/3. Halverne hevder at ingen ny relevant informasjon er ervervet."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "I paradokset med den uventede henrettelsen dømmer en dommer en fange til å bli hengt en ukedag klokken tolv, men lover at dagen vil være en total overraskelse. Hvorfor mislykkes baklengs induksjon i å redde fangen?",
     "options": [
-      "En overraskelse er en epistemologisk tilstand; fangens logiske slutning om at det ikke kan skje gjør fredag (eller hvilken som helst dag) til en ekte overraskelse",
+      "En overraskelse er en epistemologisk tilstand; fangens logiske slutning om at det ikke kan skje gjør fredag til en ekte overraskelse",
       "Dommeren avlyser henrettelsen",
       "Fengselet har bare 3 dager",
       "Fanger kan ikke tenke klart"
     ],
-    "correctAnswer": "En overraskelse er en epistemologisk tilstand; fangens logiske slutning om at det ikke kan skje gjør fredag (eller hvilken som helst dag) til en ekte overraskelse",
+    "correctAnswer": "En overraskelse er en epistemologisk tilstand; fangens logiske slutning om at det ikke kan skje gjør fredag til en ekte overraskelse",
     "explanation": "Fangen slo fast at det ikke kunne skje på fredag, så torsdag, og så videre, og konkluderte med at det var umulig. Når han ble hengt på onsdag, ble han helt overrasket, noe som bekrefter dommerens kjennelse."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "I Wason-utvalgsoppgaven, hvorfor mislykkes over 80 prosent av folk i å teste regelen 'Hvis et kort viser en vokal på den ene siden, må det vise et partall på den andre' med kortene [A, K, 4, 7]?",
     "options": [
-      "Bekreftelsesbias: folk snur kortet '4' for å bekrefte regelen i stedet for å snu '7' for å forsøke å falsifisere den (modus tollens)",
+      "Bekreftelsesbias: folk snur kortet '4' for å bekrefte regelen i stedet for å snu '7' for å forsøke å falsifisere den",
       "Folk forveksler bokstaver og tall",
       "Kortene har blanke bakside",
       "Partall er heldige"
     ],
-    "correctAnswer": "Bekreftelsesbias: folk snur kortet '4' for å bekrefte regelen i stedet for å snu '7' for å forsøke å falsifisere den (modus tollens)",
+    "correctAnswer": "Bekreftelsesbias: folk snur kortet '4' for å bekrefte regelen i stedet for å snu '7' for å forsøke å falsifisere den",
     "explanation": "Regelen er P -> Q. For å teste den må man sjekke P (kort 'A') og ikke-Q (kort '7'). Å snu '4' (Q) begår affirming the consequent og kan ikke falsifisere regelen."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor kan pasienter med kortikal blindhet (blindsight) nøyaktig peke på bevegelige lys over et rom samtidig som de sverger på at de ser helt svart mørke?",
     "options": [
-      "Subkortikale visuelle baner (colliculus superior) bearbeider romlig plassering uavhengig av bevisst primær visuell cortex (V1)",
+      "Subkortikale visuelle baner bearbeider romlig plassering uavhengig av bevisst primær visuell cortex",
       "Lys beveger seg gjennom huden på pannen",
       "Pasienter hører fotonene summe",
       "Minne gjenskaper lysene"
     ],
-    "correctAnswer": "Subkortikale visuelle baner (colliculus superior) bearbeider romlig plassering uavhengig av bevisst primær visuell cortex (V1)",
+    "correctAnswer": "Subkortikale visuelle baner bearbeider romlig plassering uavhengig av bevisst primær visuell cortex",
     "explanation": "Lesjoner i V1 slukker bevisst visuell oppmerksomhet, men gamle retinotektale baner omgår V1 direkte til midthjernen, noe som muliggjør ubevisst motorisk navigasjon."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "I John Archibald Wheelers forsinkede-vals-eksperiment, hvordan ser det ut til at det å velge hvordan man skal måle et foton i nåtiden påvirker dets tidligere historie for milliarder av år siden?",
     "options": [
-      "Fotonet tilegner seg ikke en bestemt tidligere historie (bølge- eller partikkelbane) før den endelige makroskopiske målekonfigurasjonen er valgt",
+      "Fotonet tilegner seg ikke en bestemt tidligere historie før den endelige makroskopiske målekonfigurasjonen er valgt",
       "Fotonet reiser fysisk bakover i tid",
       "Fremtidige detektorer sender ut takyonbølger",
       "Linser lagrer fotoner i krystallkavitet"
     ],
-    "correctAnswer": "Fotonet tilegner seg ikke en bestemt tidligere historie (bølge- eller partikkelbane) før den endelige makroskopiske målekonfigurasjonen er valgt",
+    "correctAnswer": "Fotonet tilegner seg ikke en bestemt tidligere historie før den endelige makroskopiske målekonfigurasjonen er valgt",
     "explanation": "Wheeler viste at fotoner fra fjerne kvasarer, bøyd av gravitasjonslinsering, forblir i en superposisjon av baner inntil astronomen bestemmer seg for om han skal sette inn en strålesplitt i dag."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor er Hall-motstanden i den kvantiserte Hall-effekten kvantisert med ekstrem matematisk presisjon til eksakte platåer av h / (n * e^2)?",
     "options": [
-      "Topologiske invariant (Chern-tall) beskytter de kirale kantledningene mot alle urenheter og geometriske ufullkommenheter.",
+      "Topologiske invariant beskytter de kirale kantledningene mot alle urenheter og geometriske ufullkommenheter.",
       "Laboratorier kalibrerer instrumenter til faste konstanter.",
       "Voltmeter runder automatisk tall.",
       "Flytende nitrogen fryser kobberfeil."
     ],
-    "correctAnswer": "Topologiske invariant (Chern-tall) beskytter de kirale kantledningene mot alle urenheter og geometriske ufullkommenheter.",
+    "correctAnswer": "Topologiske invariant beskytter de kirale kantledningene mot alle urenheter og geometriske ufullkommenheter.",
     "explanation": "Thouless, Kohmoto, Nightingale og den Nijs (TKNN) viste at Hall-konduktansen er direkte proporsjonal med det første Chern-tallet, et topologisk heltall som er immun mot kontinuerlige deformasjoner og uorden."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "I problemet med barionasymmetri, hvorfor består vårt univers nesten utelukkende av materie i stedet for like deler materie og antimaterie?",
     "options": [
-      "Sakharovs betingelser: CP-brudd, brudd på bariontall og avvik fra termisk likevekt favoriserte et lite overskudd av materie (1 av en milliard)",
+      "Sakharovs betingelser: CP-brudd, brudd på bariontall og avvik fra termisk likevekt favoriserte et lite overskudd av materie",
       "Antimaterie har negativ gravitasjonsmasse og falt bort",
       "Antimaterie fordampet gjennom svarte hull",
       "Antimaterie eksisterte aldri"
     ],
-    "correctAnswer": "Sakharovs betingelser: CP-brudd, brudd på bariontall og avvik fra termisk likevekt favoriserte et lite overskudd av materie (1 av en milliard)",
+    "correctAnswer": "Sakharovs betingelser: CP-brudd, brudd på bariontall og avvik fra termisk likevekt favoriserte et lite overskudd av materie",
     "explanation": "Under tidlig bariondannelse, for hver 1 000 000 000 antimateriepartikler som utslettet med materie, ble 1 000 000 001 materiepartikler dannet, noe som etterlot den gjenværende materien som danner våre galakser."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor gjør relativistisk beaming en astrofysisk jet som peker direkte mot jorden opptil 1 000 ganger lysere enn den identiske jeten som peker bort?",
     "options": [
-      "Lorentz-transformasjoner fokuserer fotonutstråling i en tett fremovervendt kjegle og blåforskyver frekvensen (Doppler-boosting)",
+      "Lorentz-transformasjoner fokuserer fotonutstråling i en tett fremovervendt kjegle og blåforskyver frekvensen",
       "Den tilnærmende jeten brenner rent hydrogen",
       "Motjeten går inn i mørke tåker",
       "Gravitasjon forstørrer den tilnærmende kjeglen"
     ],
-    "correctAnswer": "Lorentz-transformasjoner fokuserer fotonutstråling i en tett fremovervendt kjegle og blåforskyver frekvensen (Doppler-boosting)",
+    "correctAnswer": "Lorentz-transformasjoner fokuserer fotonutstråling i en tett fremovervendt kjegle og blåforskyver frekvensen",
     "explanation": "På grunn av relativistisk aberrasjon og Doppler-forskyvning skalerer den observerte flukstettheten som S_obs = S_0 * delta^(3 + alpha), noe som øker strålingen mot observatøren samtidig som den gjør den tilbaketrekkende jeten svakere."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Hvordan kan ultrarent destillert vann forbli i flytende form ved -10°C eller -15°C uten å fryse (underkjøling)?",
     "options": [
-      "Vann krever et mikroskopisk nukleasjonssådd (støv eller iskjerne) for å utløse krystallgitterets fasetransisjon.",
+      "Vann krever et mikroskopisk nukleasjonssådd for å utløse krystallgitterets fasetransisjon.",
       "Destillert vann mangler hydrogenatomer.",
       "Ekstrem kulde gjør vann om til tungtvann.",
       "Rent vann har frysepunkt på null."
     ],
-    "correctAnswer": "Vann krever et mikroskopisk nukleasjonssådd (støv eller iskjerne) for å utløse krystallgitterets fasetransisjon.",
+    "correctAnswer": "Vann krever et mikroskopisk nukleasjonssådd for å utløse krystallgitterets fasetransisjon.",
     "explanation": "Frysing er en faseovergang av første orden som krever en kritisk nukleasjonsradius for å overvinne overflateenergibestrafninger. Uten urenheter oppstår homogen nukleasjon kun under -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Hvordan genererer et termoelement en elektrisk spenning når to forskjellige metalltråder blir koblet sammen med deres skjøter holdt ved ulike temperaturer (Seebeck-effekten)?",
     "options": [
-      "Ladningsbærere (elektroner eller hull) diffunderer fra den varme skjøten mot den kalde skjøten, og skaper en termoelektrisk potensialforskjell",
+      "Ladningsbærere diffunderer fra den varme skjøten mot den kalde skjøten, og skaper en termoelektrisk potensialforskjell",
       "Varme smelter kobber til batterisyre",
       "Kaldt metall produserer statisk friksjon",
       "Termisk utvidelse komprimerer elektroner"
     ],
-    "correctAnswer": "Ladningsbærere (elektroner eller hull) diffunderer fra den varme skjøten mot den kalde skjøten, og skaper en termoelektrisk potensialforskjell",
+    "correctAnswer": "Ladningsbærere diffunderer fra den varme skjøten mot den kalde skjøten, og skaper en termoelektrisk potensialforskjell",
     "explanation": "Thomas Johann Seebeck oppdaget at en temperaturgradient nabla T driver termisk bærer-diffusjon, og genererer et elektrisk felt E = -S * nabla T, hvor S er materialets Seebeck-koeffisient."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor frastøter ikke en høytemperatursuperleder som plasseres over en permanent magnet den bare, men forblir stabilt låst i luften i hvilken som helst orientering (Flux Pinning)?",
     "options": [
-      "Magnetiske feltlinjer trenger gjennom mikroskopiske defekkanaler (virvler) i Type-II superledere, og låser de magnetiske fluks-linjene på plass.",
+      "Magnetiske feltlinjer trenger gjennom mikroskopiske defekkanaler i Type-II superledere, og låser de magnetiske fluks-linjene på plass.",
       "Statisk elektrisk ladning limer magneten.",
       "Kaldt nitrogen lager sugekopper.",
       "Tyngdekraften kanselleres av vakuum."
     ],
-    "correctAnswer": "Magnetiske feltlinjer trenger gjennom mikroskopiske defekkanaler (virvler) i Type-II superledere, og låser de magnetiske fluks-linjene på plass.",
+    "correctAnswer": "Magnetiske feltlinjer trenger gjennom mikroskopiske defekkanaler i Type-II superledere, og låser de magnetiske fluks-linjene på plass.",
     "explanation": "I Type-II superledere mellom H_c1 og H_c2 trenger magnetisk fluks inn som kvantiserte Abrikosov-virvler. Materialforurensninger fikserer disse virvelkjernene, og låser den romlige separasjonen rigid."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor danner en vanndråpe en nesten perfekt sfærisk perle på et lotusblad og ruller av med alle skittpartikler med seg (Lotus-effekten)?",
     "options": [
-      "Mikroskopiske epidermale papiller dekket med hydrofob voks fanger luftlommer under dråpen (Cassie-Baxter-våtningstilstanden)",
+      "Mikroskopiske epidermale papiller dekket med hydrofob voks fanger luftlommer under dråpen",
       "Lotusblader skiller ut flytende Teflon",
       "Bladet vibrerer ved ultralydfrekvenser",
       "Vann reagerer kjemisk med bladsproteiner"
     ],
-    "correctAnswer": "Mikroskopiske epidermale papiller dekket med hydrofob voks fanger luftlommer under dråpen (Cassie-Baxter-våtningstilstanden)",
+    "correctAnswer": "Mikroskopiske epidermale papiller dekket med hydrofob voks fanger luftlommer under dråpen",
     "explanation": "Overflaten med hierarkisk mikro- og nanotekstur fanger luftputer under væsken (Cassie-Baxter-tilstand). Kontaktvinkler overstiger 160 grader, noe som gjør at rullende dråper kan samle støv via overflateadhesjon."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor kan en blomst som hviler på toppen av en 2 millimeter tykk skive av silika Aerogel forbli helt uskadd og frisk mens en 1 000 °C blåselampe fyrer rett under den?",
     "options": [
-      "Aerogels nanoporøse silikaskjelett består av 99,8 prosent luft, som fanger gass i porer mindre enn den gjennomsnittlige frie banen til luftmolekyler (Knudsen-effekt).",
+      "Aerogels nanoporøse silikaskjelett består av 99,8 prosent luft, som fanger gass i porer mindre enn den gjennomsnittlige frie banen til luftmolekyler.",
       "Aerogel reflekterer varme som et sølvspeil.",
       "Gelen absorberer termiske fotoner via fotosyntese.",
       "Varme fra blåselampen omdannes til elektrisitet."
     ],
-    "correctAnswer": "Aerogels nanoporøse silikaskjelett består av 99,8 prosent luft, som fanger gass i porer mindre enn den gjennomsnittlige frie banen til luftmolekyler (Knudsen-effekt).",
+    "correctAnswer": "Aerogels nanoporøse silikaskjelett består av 99,8 prosent luft, som fanger gass i porer mindre enn den gjennomsnittlige frie banen til luftmolekyler.",
     "explanation": "Med porestørrelser (~20 nm) mindre enn den gjennomsnittlige frie banen til luftmolekyler (~70 nm), kan ikke gassmolekyler kollidere for å overføre kinetisk energi. Kombinert med et kronglete silikanettverk, er termisk ledningsevne ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Hvordan kan kunstige optiske metamaterialer bøye lys i helt «feil» retning, noe som muliggjør teoretiske usynlighetskapper?",
     "options": [
-      "De har samtidig negativ elektrisk permittivitet (epsilon) og magnetisk permeabilitet (mu), noe som gir en negativ brytningsindeks.",
+      "De har samtidig negativ elektrisk permittivitet og magnetisk permeabilitet, noe som gir en negativ brytningsindeks.",
       "De bruker tusenvis av mikrospeil som reflekterer lasere.",
       "De absorberer lys og sender ut radiobølger.",
       "De varmer opp luften for å skape luftspeilinger."
     ],
-    "correctAnswer": "De har samtidig negativ elektrisk permittivitet (epsilon) og magnetisk permeabilitet (mu), noe som gir en negativ brytningsindeks.",
+    "correctAnswer": "De har samtidig negativ elektrisk permittivitet og magnetisk permeabilitet, noe som gir en negativ brytningsindeks.",
     "explanation": "Victor Veselago forutså at materialer med negativ indeks (NIMs) reverserer Snells lov: lys bøyes til samme side av normalen ved refraksjon. Sub-bølgelengde splitt-ring resonatorer styrer bølgefronter jevnt rundt objekter."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor fører det å sende en stråle med lineært polarisert lys gjennom glass plassert i et sterkt magnetfelt til at polarisasjonsplanet roteres (Faraday-effekten)?",
     "options": [
-      "Magnetfeltet splitter atomenerginivåene (Zeeman-effekten), noe som gjør at venstre- og høyresirkulært polarisert lys reiser med forskjellige fasehastigheter",
+      "Magnetfeltet splitter atomenerginivåene, noe som gjør at venstre- og høyresirkulært polarisert lys reiser med forskjellige fasehastigheter",
       "Magnetfeltet bøyer glasset fysisk",
       "Lys blir elektrisk ledende",
       "Fotoner kolliderer med magnetiske ioner"
     ],
-    "correctAnswer": "Magnetfeltet splitter atomenerginivåene (Zeeman-effekten), noe som gjør at venstre- og høyresirkulært polarisert lys reiser med forskjellige fasehastigheter",
+    "correctAnswer": "Magnetfeltet splitter atomenerginivåene, noe som gjør at venstre- og høyresirkulært polarisert lys reiser med forskjellige fasehastigheter",
     "explanation": "Michael Faraday oppdaget magneto-optikk: longitudinelt magnetfelt B induserer sirkulær dobbelbrytning. Rotasjonsvinkelen er theta = V * B * L, hvor V er Verdet-konstanten."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor når et mikroskop med vanlige glassoptikker en grunnleggende, uoverstigelig oppløsningsgrense på omtrent 200 nanometer (Abbe-diffraksjonsgrensen)?",
     "options": [
-      "Diffraksjon: lysbølger som passerer gjennom en begrenset åpning sprer seg ut og danner Airy-skiver som glir sammen når de er nærmere enn lambda / (2 * NA)",
+      "Diffraksjon: lysbølger som passerer gjennom en begrenset åpning sprer seg ut og danner Airy-skiver som glir sammen når de er nærmere enn lambda /",
       "Glasslinser smelter under mikroskoplamper",
       "Mikroskopglass vibrerer av lyder i rommet",
       "Menneskelige netthinner mangler tilstrekkelig med staver"
     ],
-    "correctAnswer": "Diffraksjon: lysbølger som passerer gjennom en begrenset åpning sprer seg ut og danner Airy-skiver som glir sammen når de er nærmere enn lambda / (2 * NA)",
+    "correctAnswer": "Diffraksjon: lysbølger som passerer gjennom en begrenset åpning sprer seg ut og danner Airy-skiver som glir sammen når de er nærmere enn lambda /",
     "explanation": "Ernst Abbe beviste at bølgediffraksjon pålegger en minimumsoppløselig avstand d = lambda / (2 * n * sin alpha). Strukturer mindre enn halve bølgelengden av synlig lys kan ikke oppløses ved bruk av fjernfeltsoptikk."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor driver et atomur i GPS-satellitter med omtrent 38 mikrosekunder per dag i forhold til klokker på jordens overflate hvis det ikke korrigeres?",
     "options": [
-      "Spesiell relativitet bremser satellittklokker med 7 mikrosekunder (hastighet), mens generell relativitet gjør dem 45 mikrosekunder raskere (svakere gravitasjon)",
+      "Spesiell relativitet bremser satellittklokker med 7 mikrosekunder, mens generell relativitet gjør dem 45 mikrosekunder raskere",
       "Solvind skyver satellittkretser",
       "Satellitter går tom for elektrisk batteri",
       "Kosmiske stråler forvrenger cesiumtall"
     ],
-    "correctAnswer": "Spesiell relativitet bremser satellittklokker med 7 mikrosekunder (hastighet), mens generell relativitet gjør dem 45 mikrosekunder raskere (svakere gravitasjon)",
+    "correctAnswer": "Spesiell relativitet bremser satellittklokker med 7 mikrosekunder, mens generell relativitet gjør dem 45 mikrosekunder raskere",
     "explanation": "Kinematisk tidsutvidelse senker den bevegelige klokken: -7 mikrosekunder/dag. Gravitasjonsblåforskyvning øker hastigheten på klokken i høyden: +45 mikrosekunder/dag. Netto forskyvning er +38 mikrosekunder/dag, noe som forårsaker 11 km daglige navigasjonsfeil hvis det ignoreres."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Hvordan kan 'selvhelende betong' autonoamt lukke sine egne indre sprekker når regnvann siver inn i bygningens sprekker?",
     "options": [
-      "Dvalende bakteriesporer (Bacillus pseudofirmus) bruker næringsstoffer og oksygen til å felle fast kalsiumkarbonat-limestone",
+      "Dvalende bakteriesporer bruker næringsstoffer og oksygen til å felle fast kalsiumkarbonat-limestone",
       "Betongen inneholder mikroskopisk hydraulisk lim",
       "Stålarmering smelter for å sveise sprekker",
       "Regnvann får betongsement til å utvide seg"
     ],
-    "correctAnswer": "Dvalende bakteriesporer (Bacillus pseudofirmus) bruker næringsstoffer og oksygen til å felle fast kalsiumkarbonat-limestone",
+    "correctAnswer": "Dvalende bakteriesporer bruker næringsstoffer og oksygen til å felle fast kalsiumkarbonat-limestone",
     "explanation": "Henk Jonkers blandet alkalieresistente bakteriesporer og kalsiumlaktat i betongen. Inntrengende vann vekker bakteriene, som feller kalkstein (CaCO3) som tetter sprekker opptil 0,8 mm brede."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor brukes Brewsters vinkel i høy-effekt gasslasere for å oppnå 100 prosent lysgjennomgang gjennom rørvinduer uten refleksjonstap?",
     "options": [
-      "Lys som er polarisert parallelt med innfallplanet (p-polarisert) har null refleksjon ved Brewsters vinkel, og transmitterer 100 prosent inn i mediet",
+      "Lys som er polarisert parallelt med innfallplanet har null refleksjon ved Brewsters vinkel, og transmitterer 100 prosent inn i mediet",
       "Laserglass er belagt med usynlige diamanter",
       "Ved Brewsters vinkel øker lyshastigheten til uendelig",
       "Speil absorberer refrakterte stråler"
     ],
-    "correctAnswer": "Lys som er polarisert parallelt med innfallplanet (p-polarisert) har null refleksjon ved Brewsters vinkel, og transmitterer 100 prosent inn i mediet",
+    "correctAnswer": "Lys som er polarisert parallelt med innfallplanet har null refleksjon ved Brewsters vinkel, og transmitterer 100 prosent inn i mediet",
     "explanation": "Ved θ_B = arctan(n2/n1) er de reflekterte og refrakterte strålene perpendikulære (90 grader). Elektriske dipoler som oscillerer i overflaten kan ikke stråle langs sin oscillasjonsakse, noe som gir null refleksjon."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor beviste Alan Turing at det er matematisk umulig å skrive et masterdataprogram som kan avgjøre om et vilkårlig program vil fullføre kjøringen eller kjøre evig (Halting-problemet)?",
     "options": [
-      "Selvrefererende motsigelse: å mate et invertert program inn i seg selv skaper en uunngåelig logisk paradoks (diagonaliseringsmetoden)",
+      "Selvrefererende motsigelse: å mate et invertert program inn i seg selv skaper en uunngåelig logisk paradoks",
       "Dataminnebrikker overopphetes",
       "Kompilatorer kan ikke lese while-løkker",
       "Turing-maskiner mangler tilstrekkelig klokkefrekvens"
     ],
-    "correctAnswer": "Selvrefererende motsigelse: å mate et invertert program inn i seg selv skaper en uunngåelig logisk paradoks (diagonaliseringsmetoden)",
+    "correctAnswer": "Selvrefererende motsigelse: å mate et invertert program inn i seg selv skaper en uunngåelig logisk paradoks",
     "explanation": "Turing brukte Cantors diagonaliseringsmetode: anta at programmet H(P, i) avgjør stopp. Konstruer programmet D som stopper hvis H sier det løkker, og løkker hvis H sier det stopper. Å kjøre D(D) gir en direkte motsigelse."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "I teoretisk informatikk, hvilket kjerne-spørsmål stilles av million-dollar Millennium-prisproblemet 'P versus NP'?",
     "options": [
-      "Om hvert beregningsproblem hvis foreslåtte løsning kan verifiseres raskt (i polynomisk tid) også kan løses raskt",
+      "Om hvert beregningsproblem hvis foreslåtte løsning kan verifiseres raskt også kan løses raskt",
       "Om datamaskiner kan tenke som mennesker",
       "Om kvantedatamaskiner kan knuse glass",
       "Om internett-hastigheter kan overstige lysets hastighet"
     ],
-    "correctAnswer": "Om hvert beregningsproblem hvis foreslåtte løsning kan verifiseres raskt (i polynomisk tid) også kan løses raskt",
+    "correctAnswer": "Om hvert beregningsproblem hvis foreslåtte løsning kan verifiseres raskt også kan løses raskt",
     "explanation": "P er klassen av problemer som kan løses i polynomisk tid; NP er klassen som kan verifiseres i polynomisk tid. Hvis P = NP, er det å finne en nål i en høystakk beregningsmessig like lett som å gjenkjenne nålen når den er funnet."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "I Frank Jacksons tankeeksperiment 'Marys rom', hvilken filosofisk åpenbaring skjer når Mary—en nevrovitenskapskvinne som kjenner alle fysiske fakta om farger fra et svart-hvitt rom—går ut og ser en rød rose?",
     "options": [
-      "Hun får ikke-fysisk erfaringskunnskap (qualia), noe som viser at fysiskhet ikke kan beskrive bevisst opplevelse fullstendig",
+      "Hun får ikke-fysisk erfaringskunnskap, noe som viser at fysiskhet ikke kan beskrive bevisst opplevelse fullstendig",
       "Hun oppdager at roser er laget av voks",
       "Hennes synsnerver blir blinde av sollys",
       "Hun innser at rødt er en akustisk illusjon"
     ],
-    "correctAnswer": "Hun får ikke-fysisk erfaringskunnskap (qualia), noe som viser at fysiskhet ikke kan beskrive bevisst opplevelse fullstendig",
+    "correctAnswer": "Hun får ikke-fysisk erfaringskunnskap, noe som viser at fysiskhet ikke kan beskrive bevisst opplevelse fullstendig",
     "explanation": "Kunnskapsargumentet hevder at til tross for at hun kjenner alle objektive fysiske fakta (bølgelengder, nevral fyring), gir det å se rødt Mary ny erfaringskunnskap om 'hvordan det er' å se rødt (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor rystet Bertrand Russells berømte paradoks om 'mengden av alle mengder som ikke inneholder seg selv' grunnlaget for mengdelæren?",
     "options": [
-      "Hvis mengden tilhører seg selv, bryter den sin egen definisjon; hvis den ikke tilhører seg selv, må den tilhøre seg selv (R i R <=> R ikke i R)",
+      "Hvis mengden tilhører seg selv, bryter den sin egen definisjon; hvis den ikke tilhører seg selv, må den tilhøre seg selv",
       "Mengder er for tunge for matematikk",
       "Cantors blyanter brøt under beregning",
       "Null er ikke et tillatt matematisk tall"
     ],
-    "correctAnswer": "Hvis mengden tilhører seg selv, bryter den sin egen definisjon; hvis den ikke tilhører seg selv, må den tilhøre seg selv (R i R <=> R ikke i R)",
+    "correctAnswer": "Hvis mengden tilhører seg selv, bryter den sin egen definisjon; hvis den ikke tilhører seg selv, må den tilhøre seg selv",
     "explanation": "Naiv mengdelære tillot ubegrenset forståelse {x : P(x)}. Russells paradoks beviste at naiv forståelse fører til fatale motsigelser, og nødvendiggjorde aksiomatisk Zermelo-Fraenkel-mengdelære med typehierarkier."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Hvordan løste Rolf Landauer det tilsynelatende termodynamiske paradokset med Maxwells demon (Landauers prinsipp)?",
     "options": [
-      "Å slette eller tilbakestille 1 bit fysisk informasjon i dataminnet avgir minimum k_B * T * ln(2) varme til omgivelsene",
+      "Å slette eller tilbakestille 1 bit fysisk informasjon i dataminnet avgir minimum k_B * T * ln varme til omgivelsene",
       "Demonen dør av sult",
       "Feller fryser på grunn av luftmotstand",
       "Molekyler bærer magnetiske passord"
     ],
-    "correctAnswer": "Å slette eller tilbakestille 1 bit fysisk informasjon i dataminnet avgir minimum k_B * T * ln(2) varme til omgivelsene",
+    "correctAnswer": "Å slette eller tilbakestille 1 bit fysisk informasjon i dataminnet avgir minimum k_B * T * ln varme til omgivelsene",
     "explanation": "Informasjon er fysisk. Mens demonen kan sortere molekyler uten arbeid, øker sletting av dens interne minne om hvilke molekyler som passerte miljøets entropi, og bevarer perfekt den andre loven."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor beviser Fitchs paradoks om kjennerbarhet logisk at hvis alle sannheter potensielt kunne vært kjent, så må hver eneste sannhet allerede være kjent akkurat nå?",
     "options": [
-      "Å anta at en ukjent sannhet eksisterer (p og ikke-Kp) fører til en logisk selvmotsigelse når kjennerbarhetsoperatoren anvendes.",
+      "Å anta at en ukjent sannhet eksisterer fører til en logisk selvmotsigelse når kjennerbarhetsoperatoren anvendes.",
       "Menneskelig kunnskap lagres i kvantedatamaskiner.",
       "Bøker inneholder alle universelle fakta.",
       "Hjernen kan ikke prosessere falske utsagn."
     ],
-    "correctAnswer": "Å anta at en ukjent sannhet eksisterer (p og ikke-Kp) fører til en logisk selvmotsigelse når kjennerbarhetsoperatoren anvendes.",
+    "correctAnswer": "Å anta at en ukjent sannhet eksisterer fører til en logisk selvmotsigelse når kjennerbarhetsoperatoren anvendes.",
     "explanation": "Frederic Fitch beviste at hvis 'for alle p: p -> Mulig(Kp)', så fører innsettingen av den ukjente sannheten 'p og ikke-Kp' til den umulige konklusjonen at man kunne vite både p og at man ikke vet p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor tillater Currys paradoks en person å logisk bevise enhver vilkårlig absurditet (som 'Månen er laget av grønn ost') ved bruk av selvreferanse uten noen negasjon?",
     "options": [
-      "En selvrefererende betinget setning ('Hvis denne setningen er sann, så er X sant') validerer seg selv gjennom naturlig deduksjon",
+      "En selvrefererende betinget setning validerer seg selv gjennom naturlig deduksjon",
       "Setninger om ost omgår grammatikkregler",
       "Månen reflekterer gult lys",
       "Usannheter blir til sannheter om vinteren"
     ],
-    "correctAnswer": "En selvrefererende betinget setning ('Hvis denne setningen er sann, så er X sant') validerer seg selv gjennom naturlig deduksjon",
+    "correctAnswer": "En selvrefererende betinget setning validerer seg selv gjennom naturlig deduksjon",
     "explanation": "Haskell Curry viste at å definere setning C = 'C -> B' tillater å utlede B gjennom betinget bevis og modus ponens uten å noen gang bruke logisk negasjon (~), og avslører paradokser i naiv logikk."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Ifølge Peter Ward og Donald Brownlees 'Rare Earth Hypothesis', hvorfor kan komplekst flercellet dyreliv være usedvanlig sjeldent i Melkeveien?",
     "options": [
-      "Mens enkel mikrobiell liv kan være vanlig, krever komplekst liv en skjør kjede av astrofysiske og geologiske tilfeldigheter (platetektonikk, stor måne, Jupiters skjold)",
+      "Mens enkel mikrobiell liv kan være vanlig, krever komplekst liv en skjør kjede av astrofysiske og geologiske tilfeldigheter",
       "Vår galakse er for varm for DNA",
       "Utenomjordiske sivilisasjoner koloniserte alle planeter",
       "Stjerner avgir giftig antimaterie"
     ],
-    "correctAnswer": "Mens enkel mikrobiell liv kan være vanlig, krever komplekst liv en skjør kjede av astrofysiske og geologiske tilfeldigheter (platetektonikk, stor måne, Jupiters skjold)",
+    "correctAnswer": "Mens enkel mikrobiell liv kan være vanlig, krever komplekst liv en skjør kjede av astrofysiske og geologiske tilfeldigheter",
     "explanation": "Hypotesen hevder at intelligent liv krever en smal galaktisk beboelig sone, en stabiliserende måne for aksial helning, platetektonikk for karbonkretsløp, og en gassgigant som Jupiter for å avlede kometnedslag."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "På Nikolai Kardashevs skala for kosmiske sivilisasjoner, hva skiller en Type II-sivilisasjon fra en Type I-sivilisasjon?",
     "options": [
-      "En Type II-sivilisasjon utnytter hele energien fra sin verts-stjerne (10^26 watt), mens Type I kun utnytter energien fra sin hjemlige planet",
+      "En Type II-sivilisasjon utnytter hele energien fra sin verts-stjerne, mens Type I kun utnytter energien fra sin hjemlige planet",
       "Type II-sivilisasjoner lever under jorden",
       "Type II-sivilisasjoner har to soler",
       "Type II-sivilisasjoner bruker kull i stedet for olje"
     ],
-    "correctAnswer": "En Type II-sivilisasjon utnytter hele energien fra sin verts-stjerne (10^26 watt), mens Type I kun utnytter energien fra sin hjemlige planet",
+    "correctAnswer": "En Type II-sivilisasjon utnytter hele energien fra sin verts-stjerne, mens Type I kun utnytter energien fra sin hjemlige planet",
     "explanation": "Kardashev klassifiserte sivilisasjoner etter energiforbruk: Type I bruker all planetarisk energi (~10^16 W), Type II fanger stjernens totale lysstyrke (~10^26 W via Dyson-sfærer), og Type III fanger energi fra en hel galakse (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "I tidsreisefysikk, hvordan løser Novikovs prinsipp om selvkonsistens bestefarparadokset uten å skape parallelle tidslinjer?",
     "options": [
-      "Kun selvkonsistente historier med null logiske motsigelser kan fysisk forekomme på lukkede tidslignende kurver (sannsynligheten for motsigelse er strengt null)",
+      "Kun selvkonsistente historier med null logiske motsigelser kan fysisk forekomme på lukkede tidslignende kurver",
       "Tidsmaskiner går tom for kronitondrivstoff",
       "Bestefedre blir skuddsikre i fortiden",
       "Tidsreisende mister hukommelsen"
     ],
-    "correctAnswer": "Kun selvkonsistente historier med null logiske motsigelser kan fysisk forekomme på lukkede tidslignende kurver (sannsynligheten for motsigelse er strengt null)",
+    "correctAnswer": "Kun selvkonsistente historier med null logiske motsigelser kan fysisk forekomme på lukkede tidslignende kurver",
     "explanation": "Igor Novikov foreslo at lokale fysiske lover gjelder globalt på lukkede tidslignende kurver. Enhver handling av en tidsreisende må allerede være en integrert, ikke-motsigende del av fortidshistorien."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor kan en høy-energi gamma-foton fullstendig forsvinne og materialisere seg til et elektron og et positron-par nær en atomkjerne (Parproduksjon)?",
     "options": [
-      "Einsteins masse-energi-ekvivalens (E = mc^2) tillater fotonenergi som overstiger 1,022 MeV å omdannes til partikkelens hvilemasse i et Coulomb-felt",
+      "Einsteins masse-energi-ekvivalens tillater fotonenergi som overstiger 1,022 MeV å omdannes til partikkelens hvilemasse i et Coulomb-felt",
       "Fotoner deles i to mekanisk",
       "Atomkjerner fungerer som partikkelfabrikker",
       "Gammagstråler inneholder fangede elektroner"
     ],
-    "correctAnswer": "Einsteins masse-energi-ekvivalens (E = mc^2) tillater fotonenergi som overstiger 1,022 MeV å omdannes til partikkelens hvilemasse i et Coulomb-felt",
+    "correctAnswer": "Einsteins masse-energi-ekvivalens tillater fotonenergi som overstiger 1,022 MeV å omdannes til partikkelens hvilemasse i et Coulomb-felt",
     "explanation": "Dirac-ligningen dikterer at et foton med energi E >= 2 * m_e * c^2 (1,022 MeV) kan omdannes til en elektron og en positron. En tilskuernukleus absorberer tilbakeslagmoment for å tilfredsstille bevaringslover."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "I teoretisk astrofysikk, hva er en 'Kugelblitz'?",
     "options": [
-      "Et svart hull dannet helt og holdent fra en ekstrem konsentrasjon av fokusert elektromagnetisk stråling (lys) i stedet for materie",
+      "Et svart hull dannet helt og holdent fra en ekstrem konsentrasjon av fokusert elektromagnetisk stråling i stedet for materie",
       "Et lyn fryst i flytende helium",
       "Et plasma-våpen brukt av marinefartøy",
       "En asteroide sammensatt av uran"
     ],
-    "correctAnswer": "Et svart hull dannet helt og holdent fra en ekstrem konsentrasjon av fokusert elektromagnetisk stråling (lys) i stedet for materie",
+    "correctAnswer": "Et svart hull dannet helt og holdent fra en ekstrem konsentrasjon av fokusert elektromagnetisk stråling i stedet for materie",
     "explanation": "I generell relativitetsteori krummer energi tidrommet via stress-energi-tensoren T_munu. Å fokusere tilstrekkelig stråling inn i et lite volum fanger lyset innenfor sin egen gravitasjonelle Schwarzschild-radius, og danner en Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor genererer en rakettmotor betydelig mer total kinetisk energi når den fyrer ved periapsis (nærmeste tilnærming og høyeste omløpshastighet) enn ved apoapsis (Oberth-effekten)?",
     "options": [
-      "Den kinetiske energien som oppnås skaleres med fartøyets øyeblikkelige hastighet: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+      "Den kinetiske energien som oppnås skaleres med fartøyets øyeblikkelige hastighet: Delta KE = m * v * Delta v + 0,5 * m *^2",
       "Periapsis har null atmosfærisk luftmotstand",
       "Planetarisk tyngdekraft fungerer som rakettdrivstoff",
       "Rakettmunnstykker ekspanderer ved høye hastigheter"
     ],
-    "correctAnswer": "Den kinetiske energien som oppnås skaleres med fartøyets øyeblikkelige hastighet: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+    "correctAnswer": "Den kinetiske energien som oppnås skaleres med fartøyets øyeblikkelige hastighet: Delta KE = m * v * Delta v + 0,5 * m *^2",
     "explanation": "Hermann Oberth oppdaget at fordi kinetisk energi er proporsjonal med v^2, omdannes kjemisk drivstoffpotensial til fartøyets kinetiske energi mye mer effektivt når Delta v påføres ved høyere hastighet v."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor gir Deep Space-ionetrykkmotorer bare den milde skyvekraften som tilsvarer vekten av et ark papir, men kan likevel drive sonder til fjerne planeter raskere enn kjemiske raketter?",
     "options": [
-      "Ionemotorer oppnår ekstraordinær spesifikk impuls og eksosfart (30 til 50 km/s), og fungerer kontinuerlig i årevis.",
+      "Ionemotorer oppnår ekstraordinær spesifikk impuls og eksosfart, og fungerer kontinuerlig i årevis.",
       "Kjemiske raketter er ulovlige i dypt rom.",
       "Ionemotorer bruker solcellepaneler til å reflektere sollys.",
       "Romvakuum løser opp xenongass."
     ],
-    "correctAnswer": "Ionemotorer oppnår ekstraordinær spesifikk impuls og eksosfart (30 til 50 km/s), og fungerer kontinuerlig i årevis.",
+    "correctAnswer": "Ionemotorer oppnår ekstraordinær spesifikk impuls og eksosfart, og fungerer kontinuerlig i årevis.",
     "explanation": "Selv om skyvekraften F = m_dot * v_e er liten på grunn av lav massestrøm m_dot, er eksoshastigheten v_e 10 ganger høyere enn ved kjemisk forbrenning. Ved kontinuerlig fyring i 10 000 timer akkumuleres enorm total Delta v."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Hvordan kan et solseil drive et romfartøy gjennom interstellar rom uten å ha med en eneste dråpe drivstoff om bord?",
     "options": [
-      "Reflekterende fotoner overfører dobbelt så mye impuls (p = 2E/c) til det reflekterende seilet via elektromagnetisk strålingstrykk",
+      "Reflekterende fotoner overfører dobbelt så mye impuls til det reflekterende seilet via elektromagnetisk strålingstrykk",
       "Solvinden blåser seilet som havvinden på et seil",
       "Seilet genererer elektrostatisk lynnedslag",
       "Sollys lader solbatterier for å drive vifter"
     ],
-    "correctAnswer": "Reflekterende fotoner overfører dobbelt så mye impuls (p = 2E/c) til det reflekterende seilet via elektromagnetisk strålingstrykk",
+    "correctAnswer": "Reflekterende fotoner overfører dobbelt så mye impuls til det reflekterende seilet via elektromagnetisk strålingstrykk",
     "explanation": "Fotoner bærer impuls p = E/c. Et perfekt reflekterende speil spretter fotonene tilbake, og gir impuls Delta p = 2 * E / c. Kontinuerlig strålingstrykk (~9 mikro-Newton/m^2 nær jorden) akselererer romfartøyet kontinuerlig."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Hvordan gjør revolusjonerende optogenetikk det mulig for nevrovitenskapsmenn å slå bestemte minner og atferd på og av ved hjelp av pulser av blå laserlys?",
     "options": [
-      "Lysfølsomme mikrobielle opsin-ionekanaler (Channelrhodopsin-2) blir genetisk satt inn i spesifikke nevroner, noe som får dem til å fyre ved blå belysning",
+      "Lysfølsomme mikrobielle opsin-ionekanaler blir genetisk satt inn i spesifikke nevroner, noe som får dem til å fyre ved blå belysning",
       "Lys brenner bort dårlige minner termisk",
       "Blå lasere varmer opp nevroner for å utløse nevrotransmittere",
       "Fotoner erstatter blodceller i hjernens vener"
     ],
-    "correctAnswer": "Lysfølsomme mikrobielle opsin-ionekanaler (Channelrhodopsin-2) blir genetisk satt inn i spesifikke nevroner, noe som får dem til å fyre ved blå belysning",
+    "correctAnswer": "Lysfølsomme mikrobielle opsin-ionekanaler blir genetisk satt inn i spesifikke nevroner, noe som får dem til å fyre ved blå belysning",
     "explanation": "Ed Boyden og Karl Deisseroth introduserte ChR2-gener via virale vektorer. Blått lys (470 nm) åpner opsin-ionekanalen, og driver en rask innadgående Na+-strøm som depolariserer måleneuronen innen millisekunder."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Hvordan kan mikroskopiske Tardigrader (Vannbjørner) overleve fullstendig uttørking, vakuum i verdensrommet og tusen ganger mer stråling enn mennesker (Kryptobiose)?",
     "options": [
-      "De erstatter kroppsvann med spesialiserte intrinsisk uordnede beskyttende glassproteiner (TDP-er), og går inn i en vetrisert suspenderingsanimasjonstilstand.",
+      "De erstatter kroppsvann med spesialiserte intrinsisk uordnede beskyttende glassproteiner, og går inn i en vetrisert suspenderingsanimasjonstilstand.",
       "De utvikler tunge titanpanser-skalaer.",
       "De deler seg i dupliserte sporer.",
       "De absorberer kosmisk stråling som mat."
     ],
-    "correctAnswer": "De erstatter kroppsvann med spesialiserte intrinsisk uordnede beskyttende glassproteiner (TDP-er), og går inn i en vetrisert suspenderingsanimasjonstilstand.",
+    "correctAnswer": "De erstatter kroppsvann med spesialiserte intrinsisk uordnede beskyttende glassproteiner, og går inn i en vetrisert suspenderingsanimasjonstilstand.",
     "explanation": "Tardigrader uttrykker tardigrad-uordnede proteiner (TDP-er) og trehalose. Uttørking vetriserer deres cellulære indre til biologisk glass, immobiliserer makromolekyler og stopper metabolsk aktivitet (tun-tilstand) på ubestemt tid."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Hvorfor trives gigantiske rørormer som lever rundt dype hydrotermiske skorsteiner på 2 500 meters dyp, i totalt mørke uten noe sollys?",
     "options": [
-      "Symbiotiske kjemotrofe bakterier oksiderer giftig hydrogensulfid fra vulkanske skorsteiner for å syntetisere organiske næringsstoffer (Kjemosyntese)",
+      "Symbiotiske kjemotrofe bakterier oksiderer giftig hydrogensulfid fra vulkanske skorsteiner for å syntetisere organiske næringsstoffer",
       "Rørormer lever utelukkende av døde hvaler som faller ned",
       "Vulkanske skorsteiner avgir ultrafiolett lys for fotosyntese",
       "Ormer absorberer termisk magmaenergi gjennom gjeller"
     ],
-    "correctAnswer": "Symbiotiske kjemotrofe bakterier oksiderer giftig hydrogensulfid fra vulkanske skorsteiner for å syntetisere organiske næringsstoffer (Kjemosyntese)",
+    "correctAnswer": "Symbiotiske kjemotrofe bakterier oksiderer giftig hydrogensulfid fra vulkanske skorsteiner for å syntetisere organiske næringsstoffer",
     "explanation": "Riftia pachyptila mangler fordøyelsessystemer. De huser milliarder av endosymbiontiske bakterier i et trofosomorgan som fikserer uorganisk karbon via sulfidoksidasjon: H2S + 2O2 -> SO4^2- + 2H+ + energi, og opprettholder økosystemer uavhengig av solenergi."
   },
   {

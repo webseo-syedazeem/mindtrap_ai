@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Hur står en vilande röd känguru upprätt på sina bakben utan att välta bakåt?",
     "options": [
-      "Genom att använda sin muskulösa, tunga svans som ett stabilt tredje stödben (en tripodställning)",
+      "Genom att använda sin muskulösa, tunga svans som ett stabilt tredje stödben",
       "Låsa knäleder med stift",
       "Gräva klor i marken",
       "Luta sig mot eukalyptusbusskar"
     ],
-    "correctAnswer": "Genom att använda sin muskulösa, tunga svans som ett stabilt tredje stödben (en tripodställning)",
+    "correctAnswer": "Genom att använda sin muskulösa, tunga svans som ett stabilt tredje stödben",
     "explanation": "Den tjocka muskulösa svansen bär en betydande del av kroppsvikten, vilket skapar en trepunkts tripodbas av stöd."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Vilken unik anatomisk form har en dromedarens röda blodkroppar för att klara av svår uttorkning?",
     "options": [
-      "Oval (elliptisk) form som flyter lätt genom tjockt, visköst uttorkat blod",
+      "Oval form som flyter lätt genom tjockt, visköst uttorkat blod",
       "Fyrkantig form",
       "Stjärnform",
       "Ihålig ringform"
     ],
-    "correctAnswer": "Oval (elliptisk) form som flyter lätt genom tjockt, visköst uttorkat blod",
+    "correctAnswer": "Oval form som flyter lätt genom tjockt, visköst uttorkat blod",
     "explanation": "Elliptiska erytrocyter orienterar sig med mikrovaskulär blodflöde och motstår osmotisk svullnad när kamelen dricker 30 gallon vatten."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Vilken högsta uthålliga markbundna sprintfart kan en vild afrikansk struts uppnå över savanngräsmarker?",
     "options": [
-      "Upp till 43 miles per timme (70 km/h)",
+      "Upp till 43 miles per timme",
       "Runt 15 miles per timme",
       "Över 90 miles per timme",
       "Ungefär 25 miles per timme"
     ],
-    "correctAnswer": "Upp till 43 miles per timme (70 km/h)",
+    "correctAnswer": "Upp till 43 miles per timme",
     "explanation": "Elastiska senors studs och långa steglängder på 15 fot gör strutsen till det snabbaste tvåbenta djuret på jorden."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Du har ett 7-minuters timglas och ett 4-minuters timglas. Hur mäter du exakt 9 minuter för att laga en delikatess?",
     "options": [
-      "Starta båda; när 4-minuters timglaset är slut, vänd det; när 7-minuters timglaset är slut (1 minut kvar i 4-minuters), vänd 7-minuters; när 4-minuters är slut (8 minuter), vänd 7-minuters för att nå 9",
+      "Starta båda; när 4-minuters timglaset är slut, vänd det; när 7-minuters timglaset är slut, vänd 7-minuters; när 4-minuters är slut, vänd 7-minuters för att nå 9",
       "Kör 7-minuters två gånger",
       "Gissa mitten på 7-minuters",
       "Kör 4-minuters två gånger"
     ],
-    "correctAnswer": "Starta båda; när 4-minuters timglaset är slut, vänd det; när 7-minuters timglaset är slut (1 minut kvar i 4-minuters), vänd 7-minuters; när 4-minuters är slut (8 minuter), vänd 7-minuters för att nå 9",
+    "correctAnswer": "Starta båda; när 4-minuters timglaset är slut, vänd det; när 7-minuters timglaset är slut, vänd 7-minuters; när 4-minuters är slut, vänd 7-minuters för att nå 9",
     "explanation": "Att flytta sandflödesintervallen isolerar en-minuts intervaller för att totalt nå 9 minuter."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Fyra resenärer behöver korsa en smal repbro på natten med 1 fackla som brinner i 17 minuter. Hastigheterna är 1, 2, 5 och 10 minuter. Högst 2 kan korsa tillsammans. Hur korsar alla fyra på 17 minuter?",
     "options": [
-      "1 och 2 korsar (2 min), 1 återvänder (3 min), 5 och 10 korsar (13 min), 2 återvänder (15 min), 1 och 2 korsar (17 min)",
+      "1 och 2 korsar, 1 återvänder, 5 och 10 korsar, 2 återvänder, 1 och 2 korsar",
       "1 följer med varje person över en i taget",
       "Den snabbaste springer över och bär de andra",
       "De korsar utan facklan"
     ],
-    "correctAnswer": "1 och 2 korsar (2 min), 1 återvänder (3 min), 5 och 10 korsar (13 min), 2 återvänder (15 min), 1 och 2 korsar (17 min)",
+    "correctAnswer": "1 och 2 korsar, 1 återvänder, 5 och 10 korsar, 2 återvänder, 1 och 2 korsar",
     "explanation": "Genom att para ihop de två långsammaste resenärerna (5 och 10) tillsammans undviks onödiga snabba resor tillbaka med facklan."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "I en skolgång med 100 stängda skåp passerar 100 elever. Elev 1 öppnar alla. Elev 2 stänger varannan. Elev 3 växlar var tredje, upp till elev 100. Vilka skåp förblir öppna?",
     "options": [
-      "Endast skåp med nummer som är perfekta kvadrater (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Endast skåp med nummer som är perfekta kvadrater",
       "Alla skåp med primtal som nummer",
       "Alla skåp med jämna nummer",
       "Alla skåp med udda nummer"
     ],
-    "correctAnswer": "Endast skåp med nummer som är perfekta kvadrater (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Endast skåp med nummer som är perfekta kvadrater",
     "explanation": "Endast perfekta kvadrater har ett udda antal faktorer; alla andra nummer har par av faktorer vilket gör att de stängs."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "På en tv-scen väljer du Dörr 1 av 3. Programledaren öppnar Dörr 3, som visar en get, och erbjuder att byta till Dörr 2. Vad ger dig den högsta matematiska sannolikheten att vinna sportbilen?",
     "options": [
-      "Byta till Dörr 2 (2/3 chans att vinna)",
-      "Stanna vid Dörr 1 (2/3 chans)",
+      "Byta till Dörr 2",
+      "Stanna vid Dörr 1",
       "Det är strikt 50/50, ingen skillnad",
       "Kasta ett mynt"
     ],
-    "correctAnswer": "Byta till Dörr 2 (2/3 chans att vinna)",
+    "correctAnswer": "Byta till Dörr 2",
     "explanation": "Ditt ursprungliga val hade 1/3 chans; den oöppnade återstående dörren ärver hela 2/3 sannolikheten från de andra två dörrarna."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Ett vittne hävdar att medan hon diskade i köket, tittade hon i en väggspegel och såg misstänkte hugga offret i den intilliggande matplatsnischen. Utredaren motbevisar henne. Hur?",
     "options": [
-      "Lagen om reflektion (infallsvinkel är lika med reflektionsvinkel) visar att nischen ligger utanför siktlinjen",
+      "Lagen om reflektion visar att nischen ligger utanför siktlinjen",
       "Spegeln var smutsig",
       "Speglar kan inte reflektera brott",
       "Köket var mörkt"
     ],
-    "correctAnswer": "Lagen om reflektion (infallsvinkel är lika med reflektionsvinkel) visar att nischen ligger utanför siktlinjen",
+    "correctAnswer": "Lagen om reflektion visar att nischen ligger utanför siktlinjen",
     "explanation": "Geometrisk optik dikterar att infallsvinklar och reflektionsvinklar måste stämma överens med observatörens öga för att reflektera ett målområde."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "En rättsmedicinsk rättsläkare undersöker ett skottskademynning som omges av tät cirkulär krutprickning och oberörd krutkorn tatuerade in i dermis. Vad fastställer detta om avfyrningsavståndet?",
     "options": [
-      "Vapnet avfyrades på nära håll (vanligtvis inom en till tre fot från målet)",
+      "Vapnet avfyrades på nära håll",
       "Skottet kom från ett avlägset prickskyttegevär",
       "Vapnet avfyrades i ett vakuum",
       "Kulan hade inget krut"
     ],
-    "correctAnswer": "Vapnet avfyrades på nära håll (vanligtvis inom en till tre fot från målet)",
+    "correctAnswer": "Vapnet avfyrades på nära håll",
     "explanation": "Brinnande krutflingor och förångat bly färdas bara några fot innan de försvinner i den omgivande luften."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Varför delar ett klart triangulärt glasprisma upp en stråle av vitt solljus i ett spektrum av regnbågens färger?",
     "options": [
-      "Olika våglängder av ljus böjs med olika vinklar på grund av kromatisk dispersion (blått böjs mer än rött)",
+      "Olika våglängder av ljus böjs med olika vinklar på grund av kromatisk dispersion",
       "Prismen innehåller regnbågsfärg",
       "Vitt ljus värmer glaset",
       "Prismor reflekterar ljus i cirklar"
     ],
-    "correctAnswer": "Olika våglängder av ljus böjs med olika vinklar på grund av kromatisk dispersion (blått böjs mer än rött)",
+    "correctAnswer": "Olika våglängder av ljus böjs med olika vinklar på grund av kromatisk dispersion",
     "explanation": "Glasets brytningsindex varierar omvänt med våglängden; korta blå vågor saktar ner och bryts mer skarpt än röda vågor."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Varför förlitar sig kommersiella marina navigationsfartyg på roterande gyrokompasser snarare än traditionella magnetkompasser?",
     "options": [
-      "En motoriserad roterande gyroskop anpassar sig efter Jordens geografiska rotationsaxel (sanna norr), opåverkad av skrovets magnetfält",
+      "En motoriserad roterande gyroskop anpassar sig efter Jordens geografiska rotationsaxel, opåverkad av skrovets magnetfält",
       "Gyrokompasser fungerar utan ström",
       "Magnetkompasser fryser i saltvatten",
       "Gyrokompasser flyter på vatten"
     ],
-    "correctAnswer": "En motoriserad roterande gyroskop anpassar sig efter Jordens geografiska rotationsaxel (sanna norr), opåverkad av skrovets magnetfält",
+    "correctAnswer": "En motoriserad roterande gyroskop anpassar sig efter Jordens geografiska rotationsaxel, opåverkad av skrovets magnetfält",
     "explanation": "Precession orsakad av Jordens dagliga axelrotation tvingar en pendelgyroskops spinnaxel att stabilisera sig längs sanna geografiska meridianlinjer."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Innan Mount Everest officiellt undersöktes och mättes av den stora trigonometriska undersökningen 1856, vilket var världens högsta berg?",
     "options": [
-      "Mount Everest (det var fortfarande fysiskt det högsta berget, även innan människan upptäckte det)",
+      "Mount Everest",
       "Mount Kilimanjaro",
       "K2",
       "Mont Blanc"
     ],
-    "correctAnswer": "Mount Everest (det var fortfarande fysiskt det högsta berget, även innan människan upptäckte det)",
+    "correctAnswer": "Mount Everest",
     "explanation": "Geologisk fysisk höjd existerar oberoende av mänsklig kartografisk erkännande eller mätning."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "En misstänkt som reser jorden runt hävdar att han sov i sin lägenhet i London klockan 03:00 lokal tid. Vilket fynd på hans mekaniska armbandsur avslöjar att han precis hade flugit in från Tokyo?",
     "options": [
-      "Hans armbandsur var ställt exakt nio timmar före, vilket motsvarar Tokyos lokala soltiden (12:00)",
+      "Hans armbandsur var ställt exakt nio timmar före, vilket motsvarar Tokyos lokala soltiden",
       "Hans klocka var trasig",
       "Klockan var tillverkad i Schweiz",
       "Remmen var blöt"
     ],
-    "correctAnswer": "Hans armbandsur var ställt exakt nio timmar före, vilket motsvarar Tokyos lokala soltiden (12:00)",
+    "correctAnswer": "Hans armbandsur var ställt exakt nio timmar före, vilket motsvarar Tokyos lokala soltiden",
     "explanation": "Resenärer behåller ofta avgångstider på analoga klockor, vilket avslöjar nyligen genomförda interkontinentala flygningar."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "I en skolhall med 100 stängda skåp passerar 100 elever igenom. Elev 1 öppnar alla. Elev 2 stänger varannan. Elev 3 växlar var tredje, upp till elev 100. Vilka skåp förblir öppna?",
     "options": [
-      "Endast skåp med nummer som är perfekta kvadrater (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Endast skåp med nummer som är perfekta kvadrater",
       "Alla skåp med primtal",
       "Alla skåp med jämna nummer",
       "Alla skåp med udda nummer"
     ],
-    "correctAnswer": "Endast skåp med nummer som är perfekta kvadrater (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Endast skåp med nummer som är perfekta kvadrater",
     "explanation": "Endast perfekta kvadrater har ett udda antal faktorer; alla andra nummer har par av faktorer vilket gör att de stängs."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "På ett frågesportprogram väljer du Dörr 1 av 3. Programvärden öppnar Dörr 3 och visar en get, och erbjuder dig Dörr 2. Vad ger dig den högsta matematiska sannolikheten att vinna bilen?",
     "options": [
-      "Byta till Dörr 2 (2/3 chans att vinna)",
-      "Stanna vid Dörr 1 (2/3 chans)",
+      "Byta till Dörr 2",
+      "Stanna vid Dörr 1",
       "Det är strikt 50/50, ingen skillnad",
       "Kasta ett mynt"
     ],
-    "correctAnswer": "Byta till Dörr 2 (2/3 chans att vinna)",
+    "correctAnswer": "Byta till Dörr 2",
     "explanation": "Ditt ursprungliga val hade 1/3 chans; den oöppnade återstående dörren ärver hela 2/3 sannolikheten från de andra två dörrarna."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "En basebollträ och en boll kostar totalt 1,10 dollar. Träet kostar 1,00 dollar mer än bollen. Hur mycket kostar bollen?",
     "options": [
-      "0,05 $ (5 cent)",
-      "0,10 $ (10 cent)",
-      "0,01 $ (1 cent)",
-      "0,50 $ (50 cent)"
+      "0,05 $",
+      "0,10 $",
+      "0,01 $",
+      "0,50 $"
     ],
-    "correctAnswer": "0,05 $ (5 cent)",
+    "correctAnswer": "0,05 $",
     "explanation": "Trä + Boll = 1,10; Trä = Boll + 1,00; därför 2*Boll + 1,00 = 1,10, så Boll = 0,05 $ och Trä = 1,05 $."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "En läkare ger dig tre medicinpiller och instruerar dig att ta ett piller var 30:e minut. Hur många minuter kommer pillren att räcka?",
     "options": [
-      "60 minuter (1 timme)",
+      "60 minuter",
       "90 minuter",
       "30 minuter",
       "120 minuter"
     ],
-    "correctAnswer": "60 minuter (1 timme)",
+    "correctAnswer": "60 minuter",
     "explanation": "Du sväljer piller 1 vid minut 0, piller 2 vid minut 30 och piller 3 vid minut 60; total förfluten tid är 60 minuter."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Hur kan två syskon dela en tårta med frosting på ett rättvist sätt så att ingen tror att den andra fick en större bit?",
     "options": [
-      "Ett syskon skär tårtan i två bitar, och det andra syskonet väljer sin bit först ('Jag skär, du väljer')",
+      "Ett syskon skär tårtan i två bitar, och det andra syskonet väljer sin bit först",
       "Väg varje bit på en postvåg",
       "Låt en förälder skära den med förbundna ögon",
       "Ät hela tårtan tillsammans"
     ],
-    "correctAnswer": "Ett syskon skär tårtan i två bitar, och det andra syskonet väljer sin bit först ('Jag skär, du väljer')",
+    "correctAnswer": "Ett syskon skär tårtan i två bitar, och det andra syskonet väljer sin bit först",
     "explanation": "Den som skär är motiverad att göra båda halvorna så identiska som möjligt, medan den som väljer säkerställer sin föredragna bit."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "I rysk roulette med en revolver med 6 kammare laddad med 2 intilliggande kulor, drar spelare 1 avtryckaren på en tom kammare. Ska spelare 2 snurra på cylindern eller dra avtryckaren direkt?",
     "options": [
-      "Dra avtryckaren direkt utan att snurra (1/4 chans att avfyra mot 2/6 = 1/3 om den snurras)",
+      "Dra avtryckaren direkt utan att snurra",
       "Snurra cylindern för att blanda kammrarna",
       "Det spelar ingen matematisk roll",
       "Ta bort kulorna"
     ],
-    "correctAnswer": "Dra avtryckaren direkt utan att snurra (1/4 chans att avfyra mot 2/6 = 1/3 om den snurras)",
+    "correctAnswer": "Dra avtryckaren direkt utan att snurra",
     "explanation": "Fyra tomma kammare återstår i följd; av de 4 kammare som följer efter en tom, leder bara 1 till en kula (25% mot 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Varför blir ren olivolja grumlig och halvfast när den förvaras i ett vanligt hushållskylskåp?",
     "options": [
-      "Enkelomättade fettsyror med högre smältpunkter kristalliserar vid kylskåpstemperaturer (kring 4°C)",
+      "Enkelomättade fettsyror med högre smältpunkter kristalliserar vid kylskåpstemperaturer",
       "Vattnet i oljan fryser till frost",
       "Den kalla luften oxiderar triglyceriderna",
       "Proteiner koagulerar på grund av bakterieaktivitet"
     ],
-    "correctAnswer": "Enkelomättade fettsyror med högre smältpunkter kristalliserar vid kylskåpstemperaturer (kring 4°C)",
+    "correctAnswer": "Enkelomättade fettsyror med högre smältpunkter kristalliserar vid kylskåpstemperaturer",
     "explanation": "Olelinsyra och triacylglyceroler har fryspunkter mellan 0°C och 5°C, vilket gör att de stelnar utan att oljan förstörs."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Varför har moderna personbilar framtill krockzoner som är utformade för att krossas lätt vid en allvarlig kollision?",
     "options": [
-      "Att förlänga kraschtidens varaktighet minskar den maximala accelerationskraften som överförs till passagerarna (F = dp/dt)",
+      "Att förlänga kraschtidens varaktighet minskar den maximala accelerationskraften som överförs till passagerarna",
       "För att göra fordonen billigare att tillverka",
       "För att förhindra att motordelar flyger iväg",
       "För att absorbera bensinläckage på ett säkert sätt"
     ],
-    "correctAnswer": "Att förlänga kraschtidens varaktighet minskar den maximala accelerationskraften som överförs till passagerarna (F = dp/dt)",
+    "correctAnswer": "Att förlänga kraschtidens varaktighet minskar den maximala accelerationskraften som överförs till passagerarna",
     "explanation": "Genom att deformeras successivt absorberar krockzoner kinetisk energi över en längre tid, vilket minskar dödliga accelerationsspikar."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Varför vänder en spegel vänster och höger från vårt perspektiv, men aldrig upp och ner?",
     "options": [
-      "En spegel vänder faktiskt fram- och bakåt (djupaxeln), vilket vår hjärna uppfattar som en vänster-höger-omkastning",
+      "En spegel vänder faktiskt fram- och bakåt, vilket vår hjärna uppfattar som en vänster-höger-omkastning",
       "Gravitationen justerar fotoner vertikalt",
       "Människans ögon är placerade horisontellt",
       "Spegelglas har horisontell polaritet"
     ],
-    "correctAnswer": "En spegel vänder faktiskt fram- och bakåt (djupaxeln), vilket vår hjärna uppfattar som en vänster-höger-omkastning",
+    "correctAnswer": "En spegel vänder faktiskt fram- och bakåt, vilket vår hjärna uppfattar som en vänster-höger-omkastning",
     "explanation": "Reflektioner inverterar z-axeln (vinkelrät mot spegelplanet). Vi föreställer oss mentalt att vi roterar 180 grader för att se oss själva, vilket skapar en upplevd lateral inversion."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Varför skär en vass kökskniv råa grönsaker mycket mer lätt än en trubbig slö kniv?",
     "options": [
-      "En mikroskopisk eggyta koncentrerar applicerad nedåtriktad kraft till avsevärt högre skärkraft (P = F/A)",
+      "En mikroskopisk eggyta koncentrerar applicerad nedåtriktad kraft till avsevärt högre skärkraft",
       "Vass stål har högre densitet",
       "Slöa blad genererar friktionsvärme",
       "Grönsaker kemiskt attraherar vassa eggar"
     ],
-    "correctAnswer": "En mikroskopisk eggyta koncentrerar applicerad nedåtriktad kraft till avsevärt högre skärkraft (P = F/A)",
+    "correctAnswer": "En mikroskopisk eggyta koncentrerar applicerad nedåtriktad kraft till avsevärt högre skärkraft",
     "explanation": "Tryck är omvänt proportionellt mot area. En mikroskopisk rakbladsegg skapar tusentals pund tryck per kvadrattum."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Varför får ströning av torrt natriumkloridsalt på isiga trottoarer den fasta isen att smälta vid temperaturer under noll?",
     "options": [
-      "Upplösta saltjoner sänker fryspunkten för vatten under noll grader Celsius (fryspunktssänkning)",
+      "Upplösta saltjoner sänker fryspunkten för vatten under noll grader Celsius",
       "Salt bränner kemiskt isen med exotherm syra",
       "Salt absorberar solljus och blir upp till 50 grader varmt",
       "Saltkristaller maler is mekaniskt"
     ],
-    "correctAnswer": "Upplösta saltjoner sänker fryspunkten för vatten under noll grader Celsius (fryspunktssänkning)",
+    "correctAnswer": "Upplösta saltjoner sänker fryspunkten för vatten under noll grader Celsius",
     "explanation": "Lösta joner stör den termodynamiska jämvikten vid isbildning, vilket tvingar vattnet att förbli flytande ner till ungefär -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Varför bildas bubblor på botten av en kastrull med vatten långt innan vattnet når sin kokpunkt på 100 grader Celsius?",
     "options": [
-      "Upplösta atmosfäriska gaser (kväve och syre) fälls ut ur lösningen när vattentemperaturen stiger",
+      "Upplösta atmosfäriska gaser fälls ut ur lösningen när vattentemperaturen stiger",
       "Vattenmolekyler delas upp i vätgas",
       "Metallbotten smälter till ånga",
       "Luft läcker genom rostfritt stål"
     ],
-    "correctAnswer": "Upplösta atmosfäriska gaser (kväve och syre) fälls ut ur lösningen när vattentemperaturen stiger",
+    "correctAnswer": "Upplösta atmosfäriska gaser fälls ut ur lösningen när vattentemperaturen stiger",
     "explanation": "Gasens löslighet minskar kraftigt vid uppvärmning, vilket gör att tidigare upplöst luft bildar synliga bubblor vid 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Varför smalnar vatten som flyter smidigt ut ur en kökskran till en tunnare ström när det faller nedåt?",
     "options": [
-      "Gravitationsacceleration ökar vattenhastigheten, vilket kräver en mindre tvärsnittsarea för att bevara volymflödet (A1*v1 = A2*v2)",
+      "Gravitationsacceleration ökar vattenhastigheten, vilket kräver en mindre tvärsnittsarea för att bevara volymflödet",
       "Lufttryck pressar samman strömmen",
       "Ytspänning drar vattnet inåt",
       "Avdunstning minskar volymen"
     ],
-    "correctAnswer": "Gravitationsacceleration ökar vattenhastigheten, vilket kräver en mindre tvärsnittsarea för att bevara volymflödet (A1*v1 = A2*v2)",
+    "correctAnswer": "Gravitationsacceleration ökar vattenhastigheten, vilket kräver en mindre tvärsnittsarea för att bevara volymflödet",
     "explanation": "Kontinuitetsekvationen för inkompressibla vätskor styr att när hastigheten ökar på grund av gravitationen måste tvärsnittsarean minska."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Varför snurrar en konståkare mycket snabbare när hon drar sina utsträckta armar tätt in mot bröstet?",
     "options": [
-      "Bevarandet av vridmomentet (angular momentum) säger att minskning av tröghetsmomentet ökar rotationshastigheten (L = I * omega)",
+      "Bevarandet av vridmomentet säger att minskning av tröghetsmomentet ökar rotationshastigheten",
       "Luftmotståndet minskar mot hennes armar",
       "Centrifugalkraften skjuter henne runt",
       "Hennes muskler genererar spinnmoment"
     ],
-    "correctAnswer": "Bevarandet av vridmomentet (angular momentum) säger att minskning av tröghetsmomentet ökar rotationshastigheten (L = I * omega)",
+    "correctAnswer": "Bevarandet av vridmomentet säger att minskning av tröghetsmomentet ökar rotationshastigheten",
     "explanation": "Med noll yttre moment förblir vridmomentet konstant. Att föra massan närmare rotationsaxeln minskar tröghetsmomentet."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Varför färdas ljud ungefär fyra gånger snabbare genom solida stålrälsar än genom öppen atmosfärluft?",
     "options": [
-      "Stål har en mycket högre elastisk modul (bulkstyvhet) som snabbt återställer förskjutna atomer trots högre densitet",
+      "Stål har en mycket högre elastisk modul som snabbt återställer förskjutna atomer trots högre densitet",
       "Stål leder elektriska akustiska vågor",
       "Luftmolekyler är för tunga för att vibrera",
       "Ljud i stål färdas som ljusvågor"
     ],
-    "correctAnswer": "Stål har en mycket högre elastisk modul (bulkstyvhet) som snabbt återställer förskjutna atomer trots högre densitet",
+    "correctAnswer": "Stål har en mycket högre elastisk modul som snabbt återställer förskjutna atomer trots högre densitet",
     "explanation": "Akustisk hastighet beror på förhållandet mellan elastisk styvhet och densitet: c = sqrt(E / rho). Stålens enorma styvhet dominerar."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Varför glöder en elektrisk brödrosts värmetråd starkt röd-orange medan strömkabeln som är inkopplad i vägguttaget förblir sval?",
     "options": [
-      "Nichromtråd har mycket högre elektriskt motstånd än koppar och avger betydande Joule-värme (P = I^2 * R).",
+      "Nichromtråd har mycket högre elektriskt motstånd än koppar och avger betydande Joule-värme.",
       "Strömkablar innehåller kylvätska.",
       "Vägguttag filtrerar bort värme.",
       "Koppartrådar stöter bort elektrisk energi."
     ],
-    "correctAnswer": "Nichromtråd har mycket högre elektriskt motstånd än koppar och avger betydande Joule-värme (P = I^2 * R).",
+    "correctAnswer": "Nichromtråd har mycket högre elektriskt motstånd än koppar och avger betydande Joule-värme.",
     "explanation": "Strömmen I är identisk genom hela seriekretsen. Kopparets låga motstånd ger försumbar värme, medan nichromets höga motstånd glöder."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Varför drar en dykare upp knäna tätt mot bröstet när de utför multi-rotationsvolt från en hög plattform?",
     "options": [
-      "Att minimera gyrationsradien minskar tröghetsmomentet, vilket dramatiskt ökar rotationshastigheten (Bevarande av vinkelmoment)",
+      "Att minimera gyrationsradien minskar tröghetsmomentet, vilket dramatiskt ökar rotationshastigheten",
       "För att motstå vindtryck mot ansiktet",
       "För att hålla sig varm under höga hopp",
       "För att mjuka upp vattenpåverkan"
     ],
-    "correctAnswer": "Att minimera gyrationsradien minskar tröghetsmomentet, vilket dramatiskt ökar rotationshastigheten (Bevarande av vinkelmoment)",
+    "correctAnswer": "Att minimera gyrationsradien minskar tröghetsmomentet, vilket dramatiskt ökar rotationshastigheten",
     "explanation": "Eftersom vinkelmomentet bevaras när du är i fritt fall, ökar minskning av rotationsinertian vinkelhastigheten."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Varför fräser och glider en vattendroppe på en het stekpanna över metallen utan att koka bort direkt om pannan är extremt het?",
     "options": [
-      "Ett tunt isolerande ånglager bildas under droppen och isolerar den från direkt värmeledning (Leidenfrost-effekten)",
+      "Ett tunt isolerande ånglager bildas under droppen och isolerar den från direkt värmeledning",
       "Vatten förvandlas till fast torr-is",
       "Metallen expanderar och stöter bort vatten magnetiskt",
       "Extrem värme fryser vattenytan"
     ],
-    "correctAnswer": "Ett tunt isolerande ånglager bildas under droppen och isolerar den från direkt värmeledning (Leidenfrost-effekten)",
+    "correctAnswer": "Ett tunt isolerande ånglager bildas under droppen och isolerar den från direkt värmeledning",
     "explanation": "Över Leidenfrost-punkten förångas vattnet i botten till ånga med dålig värmeledningsförmåga, vilket håller droppen svävande."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Varför producerar en elektrisk generator elektricitet när dess metalltrådsspole snurras i ett magnetfält?",
     "options": [
-      "Att ändra det magnetiska flödet genom den roterande spolen inducerar en elektromotorisk kraft (Faradays lag om elektromagnetisk induktion)",
+      "Att ändra det magnetiska flödet genom den roterande spolen inducerar en elektromotorisk kraft",
       "Magneten värmer tråden tills det flyger gnistor",
       "Friktion mellan koppar och järn skapar elektricitet",
       "Luftjonisering driver kretsen"
     ],
-    "correctAnswer": "Att ändra det magnetiska flödet genom den roterande spolen inducerar en elektromotorisk kraft (Faradays lag om elektromagnetisk induktion)",
+    "correctAnswer": "Att ändra det magnetiska flödet genom den roterande spolen inducerar en elektromotorisk kraft",
     "explanation": "Faradays lag anger att det tidsvarierande magnetfältet utövar Lorentzkrafter på rörliga elektroner, vilket genererar elektrisk spänning."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Varför känns det mycket svårare för en person som använder en vanlig handpump att trycka ner den när cykeldäcket är fullpumpat?",
     "options": [
-      "Högre internt däcktryck trycker tillbaka mot pumpkolvens yta med större motsatt pneumatisk kraft (F = P * A)",
+      "Högre internt däcktryck trycker tillbaka mot pumpkolvens yta med större motsatt pneumatisk kraft",
       "Pumpens metall utvidgas av värme",
       "Däckgummi absorberar pumpolja",
       "Luft förvandlas till fast friktion"
     ],
-    "correctAnswer": "Högre internt däcktryck trycker tillbaka mot pumpkolvens yta med större motsatt pneumatisk kraft (F = P * A)",
+    "correctAnswer": "Högre internt däcktryck trycker tillbaka mot pumpkolvens yta med större motsatt pneumatisk kraft",
     "explanation": "För att öppna däckventilen måste trycket i pumpcylindern överstiga däcktrycket; att trycka mot högt mottryck kräver större kraft."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Ett skepp lämnar hamnen i Japan på tisdagsmorgonen och seglar rakt österut över Stilla havet i 24 timmar. När det anländer till sin destination, vilken veckodag är det då i den lokala kalendern?",
     "options": [
-      "Tisdagsmorgon (eller måndag)",
+      "Tisdagsmorgon",
       "Onsdagsmorgon",
       "Torsdagsmorgon",
       "Fredagsmorgon"
     ],
-    "correctAnswer": "Tisdagsmorgon (eller måndag)",
+    "correctAnswer": "Tisdagsmorgon",
     "explanation": "Att korsa den Internationella datumlinjen österut drar bort en hel kalenderdag (24 timmar), vilket gör att fartyget upprepar samma kalenderdatum."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Ett kassaskåp har ett kombinationslås med 3 rattar, varje ratt numrerad 0 till 9. En tjuv vet att de korrekta kombinationssiffrorna summerar till 25 och alla tre siffror är udda. Hur många möjliga kombinationer måste han prova?",
     "options": [
-      "Endast 3 kombinationer (9-9-7, 9-7-9, 7-9-9)",
+      "Endast 3 kombinationer",
       "10 kombinationer",
       "27 kombinationer",
       "1 kombination"
     ],
-    "correctAnswer": "Endast 3 kombinationer (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Endast 3 kombinationer",
     "explanation": "De ensiffriga udda talen är 1, 3, 5, 7, 9. Den högsta summan av tre udda ensiffriga tal är 9+9+9=27. Det enda sättet tre udda ensiffriga tal summerar till 25 är {9, 9, 7} i tre permutationer."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Varför får läsning av ordet 'BLÅ' tryckt i stark röd bläck människor att tveka avsevärt innan de säger bläckets färg högt?",
     "options": [
-      "Hjärnan bearbetar automatisk läsning av ord snabbare än färguppfattning, vilket skapar kognitiv störning (Stroop-effekten)",
+      "Hjärnan bearbetar automatisk läsning av ord snabbare än färguppfattning, vilket skapar kognitiv störning",
       "Rött och blått är komplementfärger",
       "Optiska nerven inverterar rött ljus",
       "Människans talmotoriska centra försenas av färger"
     ],
-    "correctAnswer": "Hjärnan bearbetar automatisk läsning av ord snabbare än färguppfattning, vilket skapar kognitiv störning (Stroop-effekten)",
+    "correctAnswer": "Hjärnan bearbetar automatisk läsning av ord snabbare än färguppfattning, vilket skapar kognitiv störning",
     "explanation": "Automatiserad semantisk textbearbetning stör den långsammare sensoriska uppgiften att identifiera pigmentnyans, vilket saktar ner reaktionstiderna."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "En detektiv upptäcker en trasig armbandsklocka vid en brottsplats. Timvisaren är helt avbruten, men minutvisaren pekar exakt på 48 minuter över timmen. Vad var den exakta positionen för den saknade timvisaren?",
     "options": [
-      "Fyra femtedelar av sträckan mellan två siffror (precis 288 grader av timcykeln)",
+      "Fyra femtedelar av sträckan mellan två siffror",
       "Direkt på siffran 9",
       "Mittemellan två siffror",
       "Direkt på siffran 10"
     ],
-    "correctAnswer": "Fyra femtedelar av sträckan mellan två siffror (precis 288 grader av timcykeln)",
+    "correctAnswer": "Fyra femtedelar av sträckan mellan två siffror",
     "explanation": "48 minuter representerar 48/60 = 4/5 (0,8) av en full timme; timvisaren rör sig proportionerligt 4/5 av den vinkelavstånd som till nästa timme."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "En fånge presenteras med två identiska urnor samt 50 vita kulor och 50 svarta kulor. Bödeln kommer slumpmässigt att välja en urn, och sedan slumpmässigt dra en kula. Om kulan är vit blir fången frigiven; om den är svart, avrättad. Hur bör fången fördela kulorna för att maximera sina chanser att överleva?",
     "options": [
-      "Lägg 1 vit kula i Urn A, och alla återstående 99 kulor (49 vita, 50 svarta) i Urn B",
+      "Lägg 1 vit kula i Urn A, och alla återstående 99 kulor i Urn B",
       "Lägg 25 vita och 25 svarta i varje urn",
       "Lägg alla 50 vita i Urn A och alla 50 svarta i Urn B",
       "Lägg 50 svarta i Urn A och 50 vita i Urn B"
     ],
-    "correctAnswer": "Lägg 1 vit kula i Urn A, och alla återstående 99 kulor (49 vita, 50 svarta) i Urn B",
+    "correctAnswer": "Lägg 1 vit kula i Urn A, och alla återstående 99 kulor i Urn B",
     "explanation": "Detta ger: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% sannolikhet att överleva, jämfört med 50% för lika fördelning."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Ett mynt kastas 9 gånger och landar på krona varje gång. Vad är den exakta matematiska sannolikheten att det 10:e kastet landar på krona, förutsatt att myntet är ärligt och rättvist?",
     "options": [
-      "Exakt 50 procent (1 på 2)",
+      "Exakt 50 procent",
       "Mindre än 1 procent",
       "90 procent",
       "75 procent"
     ],
-    "correctAnswer": "Exakt 50 procent (1 på 2)",
+    "correctAnswer": "Exakt 50 procent",
     "explanation": "Spelarens felslut leder människor att tro att klave är 'på tur'. Oberoende slumpmässiga försök har inget minne; varje kast förblir 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "En detektiv intervjuar tre vittnen till en smitningsolycka. Vittne A säger att bilen var blå; vittne B säger att den var mörkgrå; vittne C säger att den var mörkblå. Kollisionen inträffade klockan 2:00 under lågtrycksnatriumgula gatlyktor. Vad var bilens verkliga färg?",
     "options": [
-      "Blå (natriumljus med monokromatiskt gult ljus får rent blått att se mycket mörkt eller kolgrått ut)",
+      "Blå",
       "Ljusa gult",
       "Vit",
       "Klarröd"
     ],
-    "correctAnswer": "Blå (natriumljus med monokromatiskt gult ljus får rent blått att se mycket mörkt eller kolgrått ut)",
+    "correctAnswer": "Blå",
     "explanation": "Lågtrycksnatriumånga-lampor avger smalt monokromatiskt ljus runt 589 nm; blå pigment reflekterar inget gult ljus och ser nästan svart eller mörkgrå ut."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Varför flyger fåglar som sitter på kraftledningar iväg i samklang sekunder innan en jordbävningsskakning känns av människor på marken?",
     "options": [
-      "Fågels bensomatosensoriska mekanoreceptorer (Herbst-kroppar) upptäcker snabba högfrekventa primära P-vågor långt innan destruktiva S-vågor anländer",
+      "Fågels bensomatosensoriska mekanoreceptorer upptäcker snabba högfrekventa primära P-vågor långt innan destruktiva S-vågor anländer",
       "Fåglar ser elektromagnetisk strålning från sprickor",
       "Fåglar luktar ozon som frigörs från sprucken jord",
       "Fåglar hör infraljud från jordens kärna"
     ],
-    "correctAnswer": "Fågels bensomatosensoriska mekanoreceptorer (Herbst-kroppar) upptäcker snabba högfrekventa primära P-vågor långt innan destruktiva S-vågor anländer",
+    "correctAnswer": "Fågels bensomatosensoriska mekanoreceptorer upptäcker snabba högfrekventa primära P-vågor långt innan destruktiva S-vågor anländer",
     "explanation": "Primära kompressiva seismiska P-vågor färdas nästan dubbelt så snabbt som skjuvande S-vågor och utlöser varningsbeteenden i känsliga djursensorer."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "En kurir har i uppdrag att leverera ett paket över en öken på 4 dagar. En person kan bara bära 3 dagars vattenranson. Hur många personer behövs minst för att leverera paketet säkert med alla som återvänder levande?",
     "options": [
-      "2 personer (hjälparen går ut 1 dag, överför 1 dags ranson till kuriren, behåller 1 dag för att gå tillbaka)",
+      "2 personer",
       "3 personer",
       "1 person",
       "4 personer"
     ],
-    "correctAnswer": "2 personer (hjälparen går ut 1 dag, överför 1 dags ranson till kuriren, behåller 1 dag för att gå tillbaka)",
+    "correctAnswer": "2 personer",
     "explanation": "Dag 1: Båda konsumerar 1 dags vatten. Hjälparen överför 1 ranson till kurir (kuriren full med 3). Hjälparen använder återstående 1 för att gå tillbaka. Kuriren korsar de återstående 3 dagarna."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "En kemist placerar en oöppnad burk med light-cola och en oöppnad burk med vanlig sockerhaltig cola i en hink med vatten. Light-colan flyter, medan den vanliga colan sjunker till botten. Varför?",
     "options": [
-      "Vanlig cola innehåller tätt löst högfruktosmajssirap (ungefär 39 gram socker), vilket ökar burkens totala densitet över vattnets",
+      "Vanlig cola innehåller tätt löst högfruktosmajssirap, vilket ökar burkens totala densitet över vattnets",
       "Light-cola innehåller heliumgas",
       "Burkar med vanlig cola använder tjockare aluminium",
       "Light-color har mindre vätskevolym"
     ],
-    "correctAnswer": "Vanlig cola innehåller tätt löst högfruktosmajssirap (ungefär 39 gram socker), vilket ökar burkens totala densitet över vattnets",
+    "correctAnswer": "Vanlig cola innehåller tätt löst högfruktosmajssirap, vilket ökar burkens totala densitet över vattnets",
     "explanation": "Sockret tillför ungefär 39 g tät massa utan att öka burkens volym, vilket gör den genomsnittliga densiteten hos vanlig cola större än 1,0 g/cm³."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "En vandrare som gått vilse i skogen en mulen dag bestämmer riktningen norr noggrant utan kompass eller synlig sol. Han kontrollerar mossan på trädstammarna och upptäcker att den är jämnt fördelad, men märker att trädens grentillväxt konsekvent är tjockare på ena sidan. Vilken sida?",
     "options": [
-      "Syd (på norra halvklotet får träden mer direkt solljus från söder, vilket främjar kraftig bladtillväxt)",
+      "Syd",
       "Nord",
       "Öst",
       "Väst"
     ],
-    "correctAnswer": "Syd (på norra halvklotet får träden mer direkt solljus från söder, vilket främjar kraftig bladtillväxt)",
+    "correctAnswer": "Syd",
     "explanation": "Fotosyntetisk heliotropism driver grenar och bladtäthet mot solens bana, som ligger i söder på de norra tempererade breddgraderna."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Varför klibbar en vanlig kylskåpsmagnet tätt mot stålkylskåpsdörren, men glider sakta ner om ett enda ark tjock kartong läggs emellan dem?",
     "options": [
-      "Magnetfältets styrka minskar dramatiskt med avstånd (omvänt med ungefär kuben eller fjärde potensen av separation)",
+      "Magnetfältets styrka minskar dramatiskt med avstånd",
       "Kartong demagnetiserar magneten",
       "Kartong skapar elektromagnetisk skärmning",
       "Gravitationen ökar på kartongen"
     ],
-    "correctAnswer": "Magnetfältets styrka minskar dramatiskt med avstånd (omvänt med ungefär kuben eller fjärde potensen av separation)",
+    "correctAnswer": "Magnetfältets styrka minskar dramatiskt med avstånd",
     "explanation": "Dipolmagnetisk attraktion minskar snabbt över avstånd (F ~ 1/r^4); att öka luftgapets tjocklek minskar drastiskt den magnetiska hållkraften."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Varför låter en akustisk gitarr märkbart annorlunda när den knäpps nära stallet jämfört med att knäppa över ljudhålet?",
     "options": [
-      "Att plocka nära den styva stallbryggan exciterar högfrekventa harmoniska lägen (diskant), medan plockning i mitten exciterar varma grundtonsfrekvenser",
+      "Att plocka nära den styva stallbryggan exciterar högfrekventa harmoniska lägen, medan plockning i mitten exciterar varma grundtonsfrekvenser",
       "Strängarna är tjockare nära stall",
       "Fingrar värmer strängarna vid stallet",
       "Bryggplockning använder endast magnetisk pickup"
     ],
-    "correctAnswer": "Att plocka nära den styva stallbryggan exciterar högfrekventa harmoniska lägen (diskant), medan plockning i mitten exciterar varma grundtonsfrekvenser",
+    "correctAnswer": "Att plocka nära den styva stallbryggan exciterar högfrekventa harmoniska lägen, medan plockning i mitten exciterar varma grundtonsfrekvenser",
     "explanation": "Den initiala strängförskjutningsgeometrin bestämmer Fourier-harmoniska koefficienter; närhet till gränsen gynnar korta våglängder (ljus, tunn klang)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Varför går en gammal pendelur snabbare när det tas till toppen av ett högt berg?",
     "options": [
-      "Faktiskt går det långsammare på hög bergshöjd eftersom gravitationsaccelerationen g minskar med avståndet från jordens centrum (T = 2*pi*sqrt(L/g))",
+      "Faktiskt går det långsammare på hög bergshöjd eftersom gravitationsaccelerationen g minskar med avståndet från jordens centrum)",
       "Det går snabbt eftersom luften är tunnare",
       "Kall bergsluft krymper kugghjulen",
       "Atmosfärstrycket drar i pendeln"
     ],
-    "correctAnswer": "Faktiskt går det långsammare på hög bergshöjd eftersom gravitationsaccelerationen g minskar med avståndet från jordens centrum (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Faktiskt går det långsammare på hög bergshöjd eftersom gravitationsaccelerationen g minskar med avståndet från jordens centrum)",
     "explanation": "Gravitationskraften g försvagas med höjden; eftersom perioden T är omvänt proportionell mot sqrt(g), förlängs perioden och klockan går långsammare."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Varför färdas en havstsunami över det djupa öppna havet med den otroliga hastigheten av ett jetflygplan (500 mph) med knappt någon synlig våghöjd?",
     "options": [
-      "Tsunamier är grundvattensvågor i förhållande till deras enorma våglängd (hundratals mil), där våghastigheten är lika med sqrt(g * djup)",
+      "Tsunamier är grundvattensvågor i förhållande till deras enorma våglängd, där våghastigheten är lika med sqrt",
       "Havsvindar driver dem i överljudshastighet",
       "Underjordisk vulkanvärme kokar vattnet framåt",
       "Jordbävningar lutar havsbotten"
     ],
-    "correctAnswer": "Tsunamier är grundvattensvågor i förhållande till deras enorma våglängd (hundratals mil), där våghastigheten är lika med sqrt(g * djup)",
+    "correctAnswer": "Tsunamier är grundvattensvågor i förhållande till deras enorma våglängd, där våghastigheten är lika med sqrt",
     "explanation": "Eftersom våglängden sträcker sig upp till 200 km, är havets djup (4 km) bara bråkdels djupt. Våghastighet v = sqrt(9,8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Varför droppar ett vanligt bilavgassystem flytande vattendroppar på en kylig morgon precis efter att den kalla motorn har startats?",
     "options": [
-      "Förbränning av kolvätebränsle producerar naturligt vattenånga (H2O) och koldioxid, som kondenserar på kalla metallavgassidor",
+      "Förbränning av kolvätebränsle producerar naturligt vattenånga och koldioxid, som kondenserar på kalla metallavgassidor",
       "Kylaren läcker in i avgasen",
       "Bensin blandas med kranvatten",
       "Katalysatorn skapar regn"
     ],
-    "correctAnswer": "Förbränning av kolvätebränsle producerar naturligt vattenånga (H2O) och koldioxid, som kondenserar på kalla metallavgassidor",
+    "correctAnswer": "Förbränning av kolvätebränsle producerar naturligt vattenånga och koldioxid, som kondenserar på kalla metallavgassidor",
     "explanation": "Fullständig förbränningsreaktion: C_n H_2n+2 + O2 -> CO2 + H2O. När avgasröret är kallt kondenserar varm avgasmassa till vätskedroppar."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Varför ser en dykare i djupa havsvatten allt badat i djupblå och turkosa nyanser, med livfullt rött helt frånvarande?",
     "options": [
-      "Vattenmolekyler absorberar ljus med långa våglängder (rött, orange, gult) inom de första 10-15 meterna av djupet",
+      "Vattenmolekyler absorberar ljus med långa våglängder inom de första 10-15 meterna av djupet",
       "Underwater goggles filtrerar bort rött ljus",
       "Fiskar konsumerar fotoner av rött ljus",
       "Djuphavsvatten producerar blå bioluminiscens"
     ],
-    "correctAnswer": "Vattenmolekyler absorberar ljus med långa våglängder (rött, orange, gult) inom de första 10-15 meterna av djupet",
+    "correctAnswer": "Vattenmolekyler absorberar ljus med långa våglängder inom de första 10-15 meterna av djupet",
     "explanation": "Differentiell absorption av det elektromagnetiska spektrumet av flytande vatten dämpar snabbt de röda våglängderna; endast högenergetiskt blått ljus penetrerar djupt."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Varför omvandlas torr-is (fast koldioxid) direkt till ånga utan att lämna någon pöl av vätska på bordet?",
     "options": [
-      "Atmosfärstrycket vid havsnivå (1 atm) är långt under koldioxidens trippelpunktstryck (5,1 atm), vilket orsakar direkt sublimering",
+      "Atmosfärstrycket vid havsnivå är långt under koldioxidens trippelpunktstryck, vilket orsakar direkt sublimering",
       "Torr-is är gjord av komprimerad luft",
       "Vätskan förångas på nanosekunder",
       "Rumsvärmen förstör flytande kol"
     ],
-    "correctAnswer": "Atmosfärstrycket vid havsnivå (1 atm) är långt under koldioxidens trippelpunktstryck (5,1 atm), vilket orsakar direkt sublimering",
+    "correctAnswer": "Atmosfärstrycket vid havsnivå är långt under koldioxidens trippelpunktstryck, vilket orsakar direkt sublimering",
     "explanation": "Ämnen kan endast existera i flytande fas över sitt trippelpunktstryck. Vid standardtryck sublimerar fast CO2 direkt till gas vid -78,5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Varför kan en person som använder ett vanligt par saxar klippa tjockt tyg lätt nära gångjärnspivoten, men har svårt när hen klipper vid själva spetsarna på bladen?",
     "options": [
-      "Kortare avstånd från pivoten ger större mekanisk fördel och högre klämkraft (Vr = Kraft * Avstånd)",
+      "Kortare avstånd från pivoten ger större mekanisk fördel och högre klämkraft",
       "Bladen är vassare nära gångjärnet",
       "Spetsarna har högre friktion",
       "Tyget töjer sig vid spetsarna"
     ],
-    "correctAnswer": "Kortare avstånd från pivoten ger större mekanisk fördel och högre klämkraft (Vr = Kraft * Avstånd)",
+    "correctAnswer": "Kortare avstånd från pivoten ger större mekanisk fördel och högre klämkraft",
     "explanation": "Saxar fungerar som en hävstång av klass 1. Belastningsarmen är kortast nära stödjepunkten, vilket ger maximal mekanisk skärkraftförhållande."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Varför känns ett flygplanskabinen torr och får passagerarnas hals och hud att torka ut snabbt under en lång interkontinentell flygning?",
     "options": [
-      "Luft utanför som dras in i kabinen på kryssningshöjd (-50°C) innehåller praktiskt taget ingen absolut fuktighet, vilket förblir torrt när det värms upp.",
+      "Luft utanför som dras in i kabinen på kryssningshöjd innehåller praktiskt taget ingen absolut fuktighet, vilket förblir torrt när det värms upp.",
       "Luftkonditioneringen absorberar mänsklig fukt.",
       "Förbränning av jetbränsle torkar ut luften.",
       "Kabinkapacitetens lufttryck får svett att avdunsta omedelbart."
     ],
-    "correctAnswer": "Luft utanför som dras in i kabinen på kryssningshöjd (-50°C) innehåller praktiskt taget ingen absolut fuktighet, vilket förblir torrt när det värms upp.",
+    "correctAnswer": "Luft utanför som dras in i kabinen på kryssningshöjd innehåller praktiskt taget ingen absolut fuktighet, vilket förblir torrt när det värms upp.",
     "explanation": "På 35 000 fot är omgivande luft isande kall och kan inte hålla fukt; att värma den till 22°C sänker den relativa kabinfuktigheten till under 10-15%, torrare än de flesta öknar."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "En bankvalvs kombinationsratt har 40 siffror. Hur många möjliga kombinationer finns för ett standardlås med 3 siffror?",
     "options": [
-      "64 000 kombinationer (40 * 40 * 40)",
+      "64 000 kombinationer",
       "120 kombinationer",
       "400 kombinationer",
       "1 600 kombinationer"
     ],
-    "correctAnswer": "64 000 kombinationer (40 * 40 * 40)",
+    "correctAnswer": "64 000 kombinationer",
     "explanation": "Var och en av de 3 oberoende positionerna har 40 möjligheter: 40^3 = 64 000 diskreta kombinationer."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "En ubåtskommendör navigerar under vattnet i tre månader utan att gå upp till ytan. Hur genererar atomubåtar färskt andningsbart syre för besättningen från havsvatten?",
     "options": [
-      "Elektrolys av avsaltat vatten delar H2O-molekyler i andningsbart syrgas och frigjort väte (2 H2O -> 2 H2 + O2)",
+      "Elektrolys av avsaltat vatten delar H2O-molekyler i andningsbart syrgas och frigjort väte",
       "De har bara tryckluftstankar",
       "Kemisk alg absorberar CO2",
       "De filtrerar syre som är löst i fisk"
     ],
-    "correctAnswer": "Elektrolys av avsaltat vatten delar H2O-molekyler i andningsbart syrgas och frigjort väte (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Elektrolys av avsaltat vatten delar H2O-molekyler i andningsbart syrgas och frigjort väte",
     "explanation": "Kärnreaktor elektricitet driver elektrolysceller, som klyver vattenmolekyler för att tillhandahålla en obegränsad tillgång på ren syre."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Varför placerar sig fåglar som sitter på telefonledningar på ungefär lika avstånd från varandra?",
     "options": [
-      "Individuell visuell personlig plats (individuellt avstånd) balanserar social hjordinstinkt med näbb-undvikande territoriell marginal",
+      "Individuell visuell personlig plats balanserar social hjordinstinkt med näbb-undvikande territoriell marginal",
       "Elektrisk repulsion separerar deras fjädrar",
       "Ledningar har lika magnetiska skåror",
       "För att balansera ledningens fysiska belastning"
     ],
-    "correctAnswer": "Individuell visuell personlig plats (individuellt avstånd) balanserar social hjordinstinkt med näbb-undvikande territoriell marginal",
+    "correctAnswer": "Individuell visuell personlig plats balanserar social hjordinstinkt med näbb-undvikande territoriell marginal",
     "explanation": "Etologiskt individuellt avstånd säkerställer att varje fågel håller sig precis utanför räckvidden för sin grannes näbb samtidigt som hjordens säkerhet bibehålls."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Varför utvecklar naturligt slingrande floder naturligt loopformade böjar (meandrar) istället för att flyta i en rak linje över plana slätter?",
     "options": [
-      "Vatten flödar snabbast runt den yttre flodböjen och eroderar den yttre banken samtidigt som sediment avsätts på den långsamma inre böjen (helixtströmning).",
+      "Vatten flödar snabbast runt den yttre flodböjen och eroderar den yttre banken samtidigt som sediment avsätts på den långsamma inre böjen.",
       "Trädrötter styr flodens banor.",
       "Jordbävningar böjer flodfår.",
       "Fisken bon blockerar raka strömmar."
     ],
-    "correctAnswer": "Vatten flödar snabbast runt den yttre flodböjen och eroderar den yttre banken samtidigt som sediment avsätts på den långsamma inre böjen (helixtströmning).",
+    "correctAnswer": "Vatten flödar snabbast runt den yttre flodböjen och eroderar den yttre banken samtidigt som sediment avsätts på den långsamma inre böjen.",
     "explanation": "Sekundär helixtströmning orsakar tvärgående transport: den yttre banken upplever centrifugalerosion (skuren bank), medan den inre banken ackumulerar punktbankens silt."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Varför kolliderar inte fladdermöss som navigerar i total mörker med tunna fiskelinor som spänns över ett rum?",
     "options": [
-      "De avger högfrekventa ultraljudsklickar (20–100 kHz) och bearbetar små Dopplerekkodelay för att skapa högupplösta 3D-akustiska bilder.",
+      "De avger högfrekventa ultraljudsklickar och bearbetar små Dopplerekkodelay för att skapa högupplösta 3D-akustiska bilder.",
       "Fladdermöss har nattseende infraröda ögon.",
       "Trådar reflekterar magnetfält.",
       "Fladdermöss känner luftströmmar med sin päls."
     ],
-    "correctAnswer": "De avger högfrekventa ultraljudsklickar (20–100 kHz) och bearbetar små Dopplerekkodelay för att skapa högupplösta 3D-akustiska bilder.",
+    "correctAnswer": "De avger högfrekventa ultraljudsklickar och bearbetar små Dopplerekkodelay för att skapa högupplösta 3D-akustiska bilder.",
     "explanation": "Laryngeala ekolokationspulsar har millimeternivå akustiska våglängder, vilket gör att fladdermossens hörselcortex kan rekonstruera fina hinder."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Inom forensisk ballistik, hur bevisar utredare att två avfyrade kulor kom från exakt samma gevärspipa?",
     "options": [
-      "Mikroskopiska spår av verktygsmärken (land och rillor) som trycks in i den mjuka kuljakten matchar med unika mikroskopiska individuella egenskaper",
+      "Mikroskopiska spår av verktygsmärken som trycks in i den mjuka kuljakten matchar med unika mikroskopiska individuella egenskaper",
       "Kulor har identiska serienummer",
       "Båda kulorna väger exakt noll gram",
       "Krutets kemiska formel är unik för varje kula"
     ],
-    "correctAnswer": "Mikroskopiska spår av verktygsmärken (land och rillor) som trycks in i den mjuka kuljakten matchar med unika mikroskopiska individuella egenskaper",
+    "correctAnswer": "Mikroskopiska spår av verktygsmärken som trycks in i den mjuka kuljakten matchar med unika mikroskopiska individuella egenskaper",
     "explanation": "Rifling-broacher lämnar mikroskopiska verktygsmärken i pipstålet; dessa unika repor graverar matchande strieringar på varje ammunitionhylsa."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Varför producerar ett kulhål genom en fönsterruta koncentriska sprickringar runt hålet på utgångssidan snarare än på inträdesidan?",
     "options": [
-      "Stötvågor från påverkan böjer det spröda glaset utåt under spänning på bakre ytan, vilket skapar bredare koniskt avflagningssprickor (Hertziansk konfraktur)",
+      "Stötvågor från påverkan böjer det spröda glaset utåt under spänning på bakre ytan, vilket skapar bredare koniskt avflagningssprickor",
       "Glas löses upp av kulans värme",
       "Lufttryck suger glaset inåt",
       "Kulor roterar endast medurs"
     ],
-    "correctAnswer": "Stötvågor från påverkan böjer det spröda glaset utåt under spänning på bakre ytan, vilket skapar bredare koniskt avflagningssprickor (Hertziansk konfraktur)",
+    "correctAnswer": "Stötvågor från påverkan böjer det spröda glaset utåt under spänning på bakre ytan, vilket skapar bredare koniskt avflagningssprickor",
     "explanation": "Glas brister under spänning snarare än tryck. Påverkan böjer baksidan i spänning, vilket sprider en konisk spricka som strålar utåt."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Varför fungerar en dieselmotor med exceptionell bränsleeffektivitet utan att behöva tändstift i sina förbränningskammare?",
     "options": [
-      "Hög kompressionsgrad (16:1 till 22:1) värmer cylinderns luft över 550°C, vilket får insprutat bränsle att självantända spontant",
+      "Hög kompressionsgrad värmer cylinderns luft över 550°C, vilket får insprutat bränsle att självantända spontant",
       "Dieselbränsle innehåller radioaktiva partiklar",
       "Kolvarna skapar ständiga elektriska gnistor",
       "Dieselmotorer har inga avgasventiler"
     ],
-    "correctAnswer": "Hög kompressionsgrad (16:1 till 22:1) värmer cylinderns luft över 550°C, vilket får insprutat bränsle att självantända spontant",
+    "correctAnswer": "Hög kompressionsgrad värmer cylinderns luft över 550°C, vilket får insprutat bränsle att självantända spontant",
     "explanation": "Adabatisk kompression av luft höjer temperaturen över diesels självantändningströskel; direktinsprutning av bränsle initierar omedelbar förbränning utan elektrisk tändning."
   },
   {
@@ -8259,12 +8259,12 @@
     "difficulty": "normal",
     "question": "Varför flyger ett flygplan upp och ner under akrobatiska stunts utan att motorn omedelbart slutar få flygbränsle?",
     "options": [
-      "Akrobatiska flygplan använder inverterade bränsletankar med flexibla viktade slangar (flop tubes) som sjunker till där bränslet samlas under negativa G-krafter.",
+      "Akrobatiska flygplan använder inverterade bränsletankar med flexibla viktade slangar som sjunker till där bränslet samlas under negativa G-krafter.",
       "Bränslet trotsar gravitationen i flygplan.",
       "Piloter pumpar bränsle med fotpedaler.",
       "Akrobatiska motorer använder fast bränsle."
     ],
-    "correctAnswer": "Akrobatiska flygplan använder inverterade bränsletankar med flexibla viktade slangar (flop tubes) som sjunker till där bränslet samlas under negativa G-krafter.",
+    "correctAnswer": "Akrobatiska flygplan använder inverterade bränsletankar med flexibla viktade slangar som sjunker till där bränslet samlas under negativa G-krafter.",
     "explanation": "En viktad slang (flop tube) inuti bränslecellens bränsletank sjunker till toppen av tanken under negativa G, vilket håller bränsleintaget nedsänkt i inverterat bränsle."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Varför flyter ett oceanglaciärberg med ungefär 90 procent av sin massiva kropp nedsänkt under vattenytan?",
     "options": [
-      "Ren glaciärisdensitet (0,917 g/cm^3) är ungefär nio tiondelar av densiteten hos kallt havsvatten (1,025 g/cm^3)",
+      "Ren glaciärisdensitet är ungefär nio tiondelar av densiteten hos kallt havsvatten",
       "Isberg är magnetiserade mot havsbottnen",
       "Underströmningar drar isberg nedåt",
       "Toppen avdunstar i kall luft"
     ],
-    "correctAnswer": "Ren glaciärisdensitet (0,917 g/cm^3) är ungefär nio tiondelar av densiteten hos kallt havsvatten (1,025 g/cm^3)",
+    "correctAnswer": "Ren glaciärisdensitet är ungefär nio tiondelar av densiteten hos kallt havsvatten",
     "explanation": "Arkimedes princip: den nedsänkta volymfraktionen är lika med förhållandet mellan isens densitet och havsvatten densitet (0,917 / 1,025 = ~89,5 %)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Varför dämpar flygplanspersonal kabinbelysningen under en nattstart eller landning?",
     "options": [
-      "För att låta passagerarnas och personalens ögon anpassa sig till mörker (rhodopsinstavaranpassning) vid en nödevakuering i mörker",
+      "För att låta passagerarnas och personalens ögon anpassa sig till mörker vid en nödevakuering i mörker",
       "För att spara flygplansbatteriets ström",
       "För att hjälpa passagerare att somna",
       "För att förhindra upptäckt av markradar"
     ],
-    "correctAnswer": "För att låta passagerarnas och personalens ögon anpassa sig till mörker (rhodopsinstavaranpassning) vid en nödevakuering i mörker",
+    "correctAnswer": "För att låta passagerarnas och personalens ögon anpassa sig till mörker vid en nödevakuering i mörker",
     "explanation": "Mörkeranpassning tar upp till 20–30 minuter; att dämpa kabinbelysningen säkerställer omedelbar mörkerseende om lamporna slocknar vid en plötslig nattlandning."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "I en avlägsen by rakar barberaren alla män, och endast de män som inte rakar sig själva. Vem rakar barberaren?",
     "options": [
-      "Det är ett logiskt omöjligt paradox (Russells paradox)",
+      "Det är ett logiskt omöjligt paradox",
       "Barberaren rakar sig själv",
       "Stadens borgmästare rakar honom",
       "Hans lärling rakar honom"
     ],
-    "correctAnswer": "Det är ett logiskt omöjligt paradox (Russells paradox)",
+    "correctAnswer": "Det är ett logiskt omöjligt paradox",
     "explanation": "Om han rakar sig själv, bryter han mot regeln genom att raka en man som rakar sig själv. Om han inte gör det, måste han raka sig själv. Premissen är själv-contradictory."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "En hisskabel går av på 40:e våningen. Kan en passagerare överleva den slutliga kollisionen genom att hoppa uppåt precis när hissen når bottenvåningen?",
     "options": [
-      "Nej, människans hopphastighet (2-3 m/s) kompenserar knappt den katastrofala nedåthastigheten (30+ m/s)",
+      "Nej, människans hopphastighet kompenserar knappt den katastrofala nedåthastigheten",
       "Ja, att hoppa slår ut momentum helt",
       "Endast om hissen är vadderad med skum",
       "Ja, om de hoppar horisontellt"
     ],
-    "correctAnswer": "Nej, människans hopphastighet (2-3 m/s) kompenserar knappt den katastrofala nedåthastigheten (30+ m/s)",
+    "correctAnswer": "Nej, människans hopphastighet kompenserar knappt den katastrofala nedåthastigheten",
     "explanation": "Fritt fall från 40:e våningen accelererar hissen och passageraren till ~35 m/s. Ett uppåtgående hopp på 3 m/s ger en dödlig netto-kollisionshastighet på 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Om du lyser med en ficklampa framåt från fronten på ett rymdskepp som färdas med 99 procent av ljusets hastighet, med vilken hastighet färdas ljusstrålen?",
     "options": [
-      "Med ljusets hastighet (c) i alla inerita referensramar",
+      "Med ljusets hastighet i alla inerita referensramar",
       "Med 1,99 gånger ljusets hastighet",
       "Med 0,99 gånger ljusets hastighet",
       "Med dubbla ljudets hastighet"
     ],
-    "correctAnswer": "Med ljusets hastighet (c) i alla inerita referensramar",
+    "correctAnswer": "Med ljusets hastighet i alla inerita referensramar",
     "explanation": "Einsteins speciella relativitetsteori postulat: vakuumljusets hastighet c (300 000 km/s) är oförändrad i alla inerta referensramar."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Varför lyser en kärnreaktorkärna med ett kusligt, övernaturligt blått ljus under vatten (Cherenkov-strålning)?",
     "options": [
-      "Laddade betapartiklar färdas genom vatten snabbare än ljusets fas-hastighet i det mediet (c / 1,33)",
+      "Laddade betapartiklar färdas genom vatten snabbare än ljusets fas-hastighet i det mediet",
       "Uran avger blå laserljus",
       "Vatten blir radioaktivt och lyser",
       "Blyskydd gnistrar under vatten"
     ],
-    "correctAnswer": "Laddade betapartiklar färdas genom vatten snabbare än ljusets fas-hastighet i det mediet (c / 1,33)",
+    "correctAnswer": "Laddade betapartiklar färdas genom vatten snabbare än ljusets fas-hastighet i det mediet",
     "explanation": "I vatten färdas ljus med 0,75c (~225 000 km/s). Relativistiska elektroner som överstiger denna lokala hastighet producerar en optisk chockvåg liknande en sonisk boom."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Varför flyter astronauter inne i den internationella rymdstationen i viktlöshet, även om Jordens gravitation på deras höjd (400 km) är ungefär 90 procent av gravitationen vid ytan?",
     "options": [
-      "Rymdstationen och astronauterna är i konstant fritt fall mot jorden medan de färdas sidledes med orbitalhastighet (17 500 mph).",
+      "Rymdstationen och astronauterna är i konstant fritt fall mot jorden medan de färdas sidledes med orbitalhastighet.",
       "Jordens gravitation upphör vid 100 km.",
       "Raketmotorer trycker ständigt mot gravitationen.",
       "Rymdstationens sköldar blockerar gravitationen."
     ],
-    "correctAnswer": "Rymdstationen och astronauterna är i konstant fritt fall mot jorden medan de färdas sidledes med orbitalhastighet (17 500 mph).",
+    "correctAnswer": "Rymdstationen och astronauterna är i konstant fritt fall mot jorden medan de färdas sidledes med orbitalhastighet.",
     "explanation": "Centripetalacceleration är lika med lokal gravitationsacceleration (v^2 / R = g). Farkosten faller kontinuerligt runt jorden och skapar upplevd noll-G."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Hur kan den lilla mantisräkan slå med tillräcklig explosiv hastighet under vatten för att krossa tunga akvarieväggar?",
     "options": [
-      "Dess klubba accelererar snabbare än en gevärskula (10 000 G), vilket genererar kavitationbubblor vars kollaps producerar enorma akustiska stötvågor och temperaturer på 4 000°C",
+      "Dess klubba accelererar snabbare än en gevärskula, vilket genererar kavitationbubblor vars kollaps producerar enorma akustiska stötvågor och temperaturer på 4 000°C",
       "Den har elektriska bedövningsorgan som en ål",
       "Den skjuter trycksatta giftpilar",
       "Den skär glas med diamanttänder"
     ],
-    "correctAnswer": "Dess klubba accelererar snabbare än en gevärskula (10 000 G), vilket genererar kavitationbubblor vars kollaps producerar enorma akustiska stötvågor och temperaturer på 4 000°C",
+    "correctAnswer": "Dess klubba accelererar snabbare än en gevärskula, vilket genererar kavitationbubblor vars kollaps producerar enorma akustiska stötvågor och temperaturer på 4 000°C",
     "explanation": "Fjäderbelastade biologiska dactylklubbor frigör lagrad elastisk energi på mikrosekunder; kollapsen av vakuumbubblan från hydrodynamisk kavitation skapar sekundära destruktiva stötvågor."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Varför sugs en sked med den böjda sidan placerad under en jämn ström av rinnande kranvatten starkt in i vattenströmmen istället för att tryckas bort?",
     "options": [
-      "Vätska fastnar på den konvexa ytan, och den avledda strömmen skapar en lågtryckszon som drar in skeden (Coandă-effekten)",
+      "Vätska fastnar på den konvexa ytan, och den avledda strömmen skapar en lågtryckszon som drar in skeden",
       "Vatten magnetiserar rostfritt stål",
       "Ytspänning trycker på skeden",
       "Lufttryck trycker ut vatten"
     ],
-    "correctAnswer": "Vätska fastnar på den konvexa ytan, och den avledda strömmen skapar en lågtryckszon som drar in skeden (Coandă-effekten)",
+    "correctAnswer": "Vätska fastnar på den konvexa ytan, och den avledda strömmen skapar en lågtryckszon som drar in skeden",
     "explanation": "Coandă-effekten beskriver vätskors vidhäftning till en böjd yta; enligt Newtons tredje lag utövar avledande vätska utåt en lika stor inåtgående kraft på skeden."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Varför svänger en basebollkastares kurvboll dramatiskt åt sidan i luften när den kastas med hög topp- eller sidospinn?",
     "options": [
-      "Luften rör sig snabbare över sidan som snurrar i flyktriktningen, vilket sänker trycket och skapar en lateral aerodynamisk kraft (Magnuseffekten)",
+      "Luften rör sig snabbare över sidan som snurrar i flyktriktningen, vilket sänker trycket och skapar en lateral aerodynamisk kraft",
       "Kastarens fingrar smörjer bollen",
       "Vindströmmar följer sömmarna",
       "Jordens gravitation böjer bollen åt sidan"
     ],
-    "correctAnswer": "Luften rör sig snabbare över sidan som snurrar i flyktriktningen, vilket sänker trycket och skapar en lateral aerodynamisk kraft (Magnuseffekten)",
+    "correctAnswer": "Luften rör sig snabbare över sidan som snurrar i flyktriktningen, vilket sänker trycket och skapar en lateral aerodynamisk kraft",
     "explanation": "Magnuseffekten: den snurrande ytan drar med sig ett tunt luftskikt och accelererar luftflödet på ena sidan och saktar ner det på den andra, vilket skapar en netto lateral tryckobalans."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Varför beter sig en blandning av majsstärkelse och vatten (Oobleck) som en rinnande vätska när den rörs försiktigt, men blir till en helt fast yta när den slås med näven?",
     "options": [
-      "Högt skjuvspänning tvingar stärkelsekorn att mekaniskt fastna i ett styvt sammanlänkat kristallint nätverk (shear-tjocknande dilatant vätska)",
+      "Högt skjuvspänning tvingar stärkelsekorn att mekaniskt fastna i ett styvt sammanlänkat kristallint nätverk",
       "Vattnet avdunstar omedelbart under tryck",
       "Friktion värmer stärkelsen till lim",
       "Luftbubblor expanderar vid påverkan"
     ],
-    "correctAnswer": "Högt skjuvspänning tvingar stärkelsekorn att mekaniskt fastna i ett styvt sammanlänkat kristallint nätverk (shear-tjocknande dilatant vätska)",
+    "correctAnswer": "Högt skjuvspänning tvingar stärkelsekorn att mekaniskt fastna i ett styvt sammanlänkat kristallint nätverk",
     "explanation": "I icke-Newtonska dilatanta vätskor tvingar höga töjningshastigheter det smörjande vattenlagret ut från mellan de suspenderade mikropartiklarna, vilket orsakar fysisk partikelblockering."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Varför fortsätter en vanlig flexibel plastsifonslang att överföra vätska över en hög barriär även inne i en evakuerad vakuumkammare?",
     "options": [
-      "Kohesiva intermolekylära bindningar (vätskans draghållfasthet) drar upp vätskan längs slangen som en kontinuerligt rörlig kedja",
+      "Kohesiva intermolekylära bindningar drar upp vätskan längs slangen som en kontinuerligt rörlig kedja",
       "Atmosfärstrycket trycker upp vätskan",
       "Gravitationen drar reservoaren nedåt",
       "Endast kapillärverkan driver sifonen"
     ],
-    "correctAnswer": "Kohesiva intermolekylära bindningar (vätskans draghållfasthet) drar upp vätskan längs slangen som en kontinuerligt rörlig kedja",
+    "correctAnswer": "Kohesiva intermolekylära bindningar drar upp vätskan längs slangen som en kontinuerligt rörlig kedja",
     "explanation": "Även om atmosfärstrycket hjälper sifoner i luft, bevisar experiment att sifoner fungerar i högt vakuum genom vätskans kohesion och gravitationsobalans."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Varför får inandning av tät svavelhexafluorid (SF6) en persons röst att låta dramatiskt djup, baryton och demonisk?",
     "options": [
-      "Ljud färdas mycket långsammare i tung SF6-gas (ungefär 150 m/s), vilket flyttar resonansformanter i talröret nedåt till djupa basregister",
+      "Ljud färdas mycket långsammare i tung SF6-gas, vilket flyttar resonansformanter i talröret nedåt till djupa basregister",
       "SF6 förlamar stämbanden i ett öppet läge",
       "SF6 kyler struphuvudet till fryspunkten",
       "SF6 innehåller ljuddämpande enzymer"
     ],
-    "correctAnswer": "Ljud färdas mycket långsammare i tung SF6-gas (ungefär 150 m/s), vilket flyttar resonansformanter i talröret nedåt till djupa basregister",
+    "correctAnswer": "Ljud färdas mycket långsammare i tung SF6-gas, vilket flyttar resonansformanter i talröret nedåt till djupa basregister",
     "explanation": "SF6 är fem gånger tätare än luft; lägre ljudhastighet komprimerar akustiska våglängder, vilket sänker resonansformantfrekvenserna med mer än en oktav."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Vilket unikt termodynamiskt tillstånd tillåter rent vatten att existera samtidigt i fysisk jämvikt som fast is, flytande vatten och vattenånga i samma flaska?",
     "options": [
-      "Vattnets trippelpunkt (0,01°C vid 611,65 Pa)",
+      "Vattnets trippelpunkt",
       "Vattnets kritiska punkt",
       "Absolut nolltemperatur",
       "Leidenfrosttröskeln"
     ],
-    "correctAnswer": "Vattnets trippelpunkt (0,01°C vid 611,65 Pa)",
+    "correctAnswer": "Vattnets trippelpunkt",
     "explanation": "Enligt Gibbs fasregel kan tre faser av ett rent ämne samexistera i jämvikt vid exakt noll frihetsgrader: 273,16 K och 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Varför ger krossning av en vintergröna Lifesaver-godis eller torra socker kristaller med tång i totalt mörker en tydlig blixt av synligt blågrönt ljus?",
     "options": [
-      "Att bryta asymmetriska kristaller separerar elektriska laddningar som joniserar kväve i luften, vilket exciterar fluorescens (triboluminescens)",
+      "Att bryta asymmetriska kristaller separerar elektriska laddningar som joniserar kväve i luften, vilket exciterar fluorescens",
       "Friktion antänder miniatyr-sockerexplosioner",
       "Tång gnistrar från statisk induktion",
       "Socker omvandlas till radioaktivt fosfor"
     ],
-    "correctAnswer": "Att bryta asymmetriska kristaller separerar elektriska laddningar som joniserar kväve i luften, vilket exciterar fluorescens (triboluminescens)",
+    "correctAnswer": "Att bryta asymmetriska kristaller separerar elektriska laddningar som joniserar kväve i luften, vilket exciterar fluorescens",
     "explanation": "Triboluminescens uppstår när mekanisk fraktur skär asymmetriska kristall-plan, vilket genererar höga spänningar som urladdas som mikroåskväder och exciterar kväveutsläpp."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Varför vann Albert Einstein 1921 års Nobelpris i fysik för att ha förklarat den fotoelektriska effekten snarare än för sin berömda relativitetsteori?",
     "options": [
-      "Han bevisade att ljus levererar energi i diskreta kvantiserade paket (fotoner), vilket startade modern kvantmekanik",
+      "Han bevisade att ljus levererar energi i diskreta kvantiserade paket, vilket startade modern kvantmekanik",
       "Nobelkommittén ansåg att relativitet var en optisk illusion",
       "Den fotoelektriska effekten skapade atombomber",
       "Relativitetsteorin hade redan prisats tidigare"
     ],
-    "correctAnswer": "Han bevisade att ljus levererar energi i diskreta kvantiserade paket (fotoner), vilket startade modern kvantmekanik",
+    "correctAnswer": "Han bevisade att ljus levererar energi i diskreta kvantiserade paket, vilket startade modern kvantmekanik",
     "explanation": "Einstein visade att elektronemission beror på frekvensen hos inkommande fotoner (E = hf), inte på vågens intensitet, vilket etablerade våg-partikeldualitet."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Varför dikterar Werner Heisenbergs osäkerhetsprincip att du aldrig samtidigt kan känna till både den exakta positionen och den exakta rörelsemängden hos en subatomär partikel?",
     "options": [
-      "Position och rörelsemängd är Fourier-transform konjugerade variabler styrda av icke-kommuerande kvantoperatorer (Delta x * Delta p >= h-bar / 2)",
+      "Position och rörelsemängd är Fourier-transform konjugerade variabler styrda av icke-kommuerande kvantoperatorer",
       "Mikroskop är ännu inte byggda tillräckligt skarpa",
       "Ljusets värme trycker bort partikeln",
       "Subatomära partiklar förstör mätinstrument"
     ],
-    "correctAnswer": "Position och rörelsemängd är Fourier-transform konjugerade variabler styrda av icke-kommuerande kvantoperatorer (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Position och rörelsemängd är Fourier-transform konjugerade variabler styrda av icke-kommuerande kvantoperatorer",
     "explanation": "Osäkerhetsprincipen är inte en begränsning av mätinstrument, utan en inneboende vågegenskap hos materia: ett lokaliserat vågpaket innehåller ett brett spektrum av våglängder."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Varför är natthimlen mörk istället för bländande ljus som ytan på solen, även om det finns biljoner stjärnor i alla riktningar (Olbers paradox)?",
     "options": [
-      "Universum har en begränsad ålder (13,8 miljarder år) och expanderar, vilket rödskiftar ljus och begränsar det observerbara horisontområdet",
+      "Universum har en begränsad ålder och expanderar, vilket rödskiftar ljus och begränsar det observerbara horisontområdet",
       "Interstellärt damm blockerar 100 procent av stjärnljuset",
       "Stjärnor lyser bara under dagtid",
       "Mörk materia absorberar allt avlägset ljus"
     ],
-    "correctAnswer": "Universum har en begränsad ålder (13,8 miljarder år) och expanderar, vilket rödskiftar ljus och begränsar det observerbara horisontområdet",
+    "correctAnswer": "Universum har en begränsad ålder och expanderar, vilket rödskiftar ljus och begränsar det observerbara horisontområdet",
     "explanation": "Om universum vore statiskt, oändligt gammalt och oändligt skulle varje siktlinje sluta på en stjärna. Begränsad ålder och kosmologisk rödskift löser paradoxen."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Varför pekar samma sida av Månen alltid mot jorden, vilket lämnar den avlägsna sidan permanent dold för observatörer på jorden?",
     "options": [
-      "Gravitationskraftens tidvattenfriktion gjorde slut på rotationsenergin tills Månens rotationsperiod synkroniserades med dess omloppstid (tidvattenlåsning).",
+      "Gravitationskraftens tidvattenfriktion gjorde slut på rotationsenergin tills Månens rotationsperiod synkroniserades med dess omloppstid.",
       "Den avlägsna sidan är för tung för att rotera.",
       "Jordens magnetiska pol förankrar Månen.",
       "Månen roterar inte alls kring sin axel."
     ],
-    "correctAnswer": "Gravitationskraftens tidvattenfriktion gjorde slut på rotationsenergin tills Månens rotationsperiod synkroniserades med dess omloppstid (tidvattenlåsning).",
+    "correctAnswer": "Gravitationskraftens tidvattenfriktion gjorde slut på rotationsenergin tills Månens rotationsperiod synkroniserades med dess omloppstid.",
     "explanation": "Jordens tidvattensbuktningar utövade gravitationellt vridmoment på Månen under miljarder år, vilket saktade ner dess rotation tills dess omloppstid blev lika med dess axelrotation (1:1-resonans)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Varför kan Aerogel (frusen rök)—som består av över 99 procent tom luft—skärma mänsklig hud från direkt flammande låga från en blåslampa utan att bli varm?",
     "options": [
-      "Dess mycket krökta kisel-nanoporenätverk undertrycker värmeledning, medan porernas diametrar (20 nm) är mindre än luftens medelfria väg (Knudsens effekt)",
+      "Dess mycket krökta kisel-nanoporenätverk undertrycker värmeledning, medan porernas diametrar är mindre än luftens medelfria väg",
       "Aerogel är gjort av fast is",
       "Lödkolven speglas i aerogel",
       "Luft inne i aerogel omvandlas till flytande helium"
     ],
-    "correctAnswer": "Dess mycket krökta kisel-nanoporenätverk undertrycker värmeledning, medan porernas diametrar (20 nm) är mindre än luftens medelfria väg (Knudsens effekt)",
+    "correctAnswer": "Dess mycket krökta kisel-nanoporenätverk undertrycker värmeledning, medan porernas diametrar är mindre än luftens medelfria väg",
     "explanation": "Knudsen-effekten: gasmolekyler i 20 nm stora porer kolliderar med poreväggarna istället för med varandra, vilket helt blockerar ledande och konvektiv värmeöverföring i gasen."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Varför är One-Time Pad (Vernam-chiffer) matematiskt bevisat att vara 100 procent obegripligt även för en angripare med oändlig beräkningskraft?",
     "options": [
-      "När man använder en verkligt slumpmässig nyckel som är lika lång som klartexten och bara används en gång, avslöjar chiffertexten ingen Shannon-information (perfekt sekretess)",
+      "När man använder en verkligt slumpmässig nyckel som är lika lång som klartexten och bara används en gång, avslöjar chiffertexten ingen Shannon-information",
       "Nyckeln skrivs med kvantbläck",
       "Koden förstör datorer",
       "Den använder primtal större än universum"
     ],
-    "correctAnswer": "När man använder en verkligt slumpmässig nyckel som är lika lång som klartexten och bara används en gång, avslöjar chiffertexten ingen Shannon-information (perfekt sekretess)",
+    "correctAnswer": "När man använder en verkligt slumpmässig nyckel som är lika lång som klartexten och bara används en gång, avslöjar chiffertexten ingen Shannon-information",
     "explanation": "Claude Shannon bevisade informations-teoretisk sekretess: H(M | C) = H(M). Eftersom vilken som helst klartext av lika längd är lika sannolik, ger brute-force-attacker alla möjliga texter."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "I sannolikhetsteori, varför behöver man bara 23 personer i ett rum för att ha en större än 50 procents chans att två personer har exakt samma födelsedag (Födelsedagsparadoxen)?",
     "options": [
-      "Man jämför par av människor (253 olika parningar) snarare än att jämföra individer med ett enskilt datum",
+      "Man jämför par av människor snarare än att jämföra individer med ett enskilt datum",
       "Skottår har 366 dagar",
       "De flesta människor föds på sommaren",
       "Människor glömmer sina faktiska födelsedagar"
     ],
-    "correctAnswer": "Man jämför par av människor (253 olika parningar) snarare än att jämföra individer med ett enskilt datum",
+    "correctAnswer": "Man jämför par av människor snarare än att jämföra individer med ett enskilt datum",
     "explanation": "Med 23 individer är antalet olika parningskombinationer 23*22/2 = 253. Den komplementära sannolikheten för noll matchningar sjunker under 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "I problemet om Törnrosa förs Törnrosa i sömn och väcks på måndag (och också på tisdag om ett mynt visar klave, med hennes minne raderat). Vid uppvaknandet, vad är hennes subjektiva tro på att myntet visade krona?",
     "options": [
-      "'Halfers' hävdar att den ursprungliga sannolikheten fortfarande är 1/2, medan 'Thirders' hävdar att hon är i ett av tre lika troliga uppvaknanden (1/3).",
+      "'Halfers' hävdar att den ursprungliga sannolikheten fortfarande är 1/2, medan 'Thirders' hävdar att hon är i ett av tre lika troliga uppvaknanden.",
       "Hon räknar ut exakt 3/4.",
       "Hennes tro sjunker till noll.",
       "Myntkast är förbjudna."
     ],
-    "correctAnswer": "'Halfers' hävdar att den ursprungliga sannolikheten fortfarande är 1/2, medan 'Thirders' hävdar att hon är i ett av tre lika troliga uppvaknanden (1/3).",
+    "correctAnswer": "'Halfers' hävdar att den ursprungliga sannolikheten fortfarande är 1/2, medan 'Thirders' hävdar att hon är i ett av tre lika troliga uppvaknanden.",
     "explanation": "Thirders påpekar att det finns tre omöjliga att särskilja uppvaknandesituationer (Mån/Krona, Mån/Klave, Tis/Klave), vilket gör att Krona är 1/3. Halfers hävdar att ingen ny relevant information har erhållits."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "I paradokset med den oväntade hängningen dömer en domare en fånge till att hängas en vardag vid lunchtid, men lovar att dagen ska vara en total överraskning. Varför misslyckas bakåtinduktion med att rädda fången?",
     "options": [
-      "En överraskning är ett epistemologiskt tillstånd; fångens logiska slutsats att det inte kan hända gör fredagen (eller vilken dag som helst) till en verklig överraskning",
+      "En överraskning är ett epistemologiskt tillstånd; fångens logiska slutsats att det inte kan hända gör fredagen till en verklig överraskning",
       "Domaren avbryter avrättningen",
       "Fängelset har bara 3 dagar",
       "Fångar kan inte tänka klart"
     ],
-    "correctAnswer": "En överraskning är ett epistemologiskt tillstånd; fångens logiska slutsats att det inte kan hända gör fredagen (eller vilken dag som helst) till en verklig överraskning",
+    "correctAnswer": "En överraskning är ett epistemologiskt tillstånd; fångens logiska slutsats att det inte kan hända gör fredagen till en verklig överraskning",
     "explanation": "Fången drog slutsatsen att det inte kunde hända på fredag, sedan torsdag och så vidare, och kom fram till att det var omöjligt. När han hängdes på onsdag blev han helt överraskad, vilket bekräftade domarens beslut."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "I Wason Selection Task, varför misslyckas över 80 procent av människor med att testa regeln 'Om ett kort visar en vokal på ena sidan, måste det visa ett jämnt nummer på den andra' med korten [A, K, 4, 7]?",
     "options": [
-      "Bekräftelsebias: människor vänder kortet '4' för att bekräfta regeln snarare än att vända '7' för att försöka motbevisa den (modus tollens)",
+      "Bekräftelsebias: människor vänder kortet '4' för att bekräfta regeln snarare än att vända '7' för att försöka motbevisa den",
       "Folk blandar ihop bokstäver och siffror",
       "Kort har tomma baksidor",
       "Jämna nummer är lyckosamma"
     ],
-    "correctAnswer": "Bekräftelsebias: människor vänder kortet '4' för att bekräfta regeln snarare än att vända '7' för att försöka motbevisa den (modus tollens)",
+    "correctAnswer": "Bekräftelsebias: människor vänder kortet '4' för att bekräfta regeln snarare än att vända '7' för att försöka motbevisa den",
     "explanation": "Regeln är P -> Q. För att testa den måste man kontrollera P (kort 'A') och inte-Q (kort '7'). Att vända på '4' (Q) innebär att man bekräftar konsekventen och kan inte motbevisa regeln."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Varför kan patienter med kortikal blindhet (blindsight) korrekt peka på rörliga ljus över ett rum samtidigt som de svär att de ser totalt mörker?",
     "options": [
-      "Subkortikala visuella banor (superior colliculus) bearbetar rumslig plats oberoende av medveten primär visuella cortex (V1)",
+      "Subkortikala visuella banor bearbetar rumslig plats oberoende av medveten primär visuella cortex",
       "Ljus färdas genom pannans hud",
       "Patienter hör fotonerna surra",
       "Minne återskapar ljusen"
     ],
-    "correctAnswer": "Subkortikala visuella banor (superior colliculus) bearbetar rumslig plats oberoende av medveten primär visuella cortex (V1)",
+    "correctAnswer": "Subkortikala visuella banor bearbetar rumslig plats oberoende av medveten primär visuella cortex",
     "explanation": "Skador på V1 släcker medveten visuell uppfattning, men gamla retinotektala banor kringgår V1 direkt till mitthjärnan, vilket möjliggör omedveten motorisk navigation."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "I John Archibald Wheelers experiment med fördröjt val, hur verkar det som att valet av hur man mäter en foton i nuet påverkar dess tidigare historia för miljarder år sedan?",
     "options": [
-      "Fotonen får ingen bestämd tidigare historia (våg- eller partikelbana) förrän den slutliga makroskopiska mätkonfigurationen väljs",
+      "Fotonen får ingen bestämd tidigare historia förrän den slutliga makroskopiska mätkonfigurationen väljs",
       "Fotonen färdas fysiskt bakåt i tiden",
       "Framtida detektorer sänder ut takyonvågor",
       "Linser lagrar fotoner i kristallkaviteter"
     ],
-    "correctAnswer": "Fotonen får ingen bestämd tidigare historia (våg- eller partikelbana) förrän den slutliga makroskopiska mätkonfigurationen väljs",
+    "correctAnswer": "Fotonen får ingen bestämd tidigare historia förrän den slutliga makroskopiska mätkonfigurationen väljs",
     "explanation": "Wheeler visade att fotoner från avlägsna kvasar som böjs av gravitationell linsning förblir i en superposition av banor tills astronomen väljer om de ska sätta in en strål_delare idag."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Varför är Hall-resistansen i den kvantiserade Hall-effekten kvantiserad med extrem matematisk precision till exakta platåer av h / (n * e^2)?",
     "options": [
-      "Topologiska invariant (Chern-tal) skyddar de chirala kantledningskanalerna mot alla föroreningar och geometriska imperfektioner",
+      "Topologiska invariant skyddar de chirala kantledningskanalerna mot alla föroreningar och geometriska imperfektioner",
       "Laboratorier kalibrerar instrument mot fasta konstanter",
       "Voltmätare avrundar automatiskt siffror",
       "Flytande kväve fryser koppardefekter"
     ],
-    "correctAnswer": "Topologiska invariant (Chern-tal) skyddar de chirala kantledningskanalerna mot alla föroreningar och geometriska imperfektioner",
+    "correctAnswer": "Topologiska invariant skyddar de chirala kantledningskanalerna mot alla föroreningar och geometriska imperfektioner",
     "explanation": "Thouless, Kohmoto, Nightingale och den Nijs (TKNN) visade att Hall-ledningsförmågan är direkt proportionell mot det första Chern-talet, ett topologiskt heltal som är immun mot kontinuerliga deformationer och oordning."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "I problemet med baryonasymmetri, varför består vårt universum nästan enbart av materia snarare än lika delar materia och antimateria?",
     "options": [
-      "Sakharov-villkor: CP-kränkning, baryontalbrott och avvikelse från termisk jämvikt gynnade ett litet överskott av materia (1 på en miljard)",
+      "Sakharov-villkor: CP-kränkning, baryontalbrott och avvikelse från termisk jämvikt gynnade ett litet överskott av materia",
       "Antimateria har negativ gravitationmassa och föll bort",
       "Antimateria avdunstade genom svarta hål",
       "Antimateria har aldrig existerat"
     ],
-    "correctAnswer": "Sakharov-villkor: CP-kränkning, baryontalbrott och avvikelse från termisk jämvikt gynnade ett litet överskott av materia (1 på en miljard)",
+    "correctAnswer": "Sakharov-villkor: CP-kränkning, baryontalbrott och avvikelse från termisk jämvikt gynnade ett litet överskott av materia",
     "explanation": "Under den tidiga baryogenesen, för varje 1 000 000 000 antimateriepartiklar som annihilerades med materia, bildades 1 000 000 001 materiepartiklar, vilket lämnade kvar den materierest som bildar våra galaxer."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Varför gör relativistisk strålning en astrofysisk jet som pekar direkt mot jorden upp till 1 000 gånger ljusare än den identiska jet som pekar bort?",
     "options": [
-      "Lorentz-transformationer fokuserar fotonutsläppet i en smal framåtriktad kon och blåförskjuter frekvensen (Dopplerförstärkning)",
+      "Lorentz-transformationer fokuserar fotonutsläppet i en smal framåtriktad kon och blåförskjuter frekvensen",
       "Den närmande jetten bränner ren väte",
       "Motjetten går in i mörka nebulosor",
       "Gravitation förstorar den närmande konen"
     ],
-    "correctAnswer": "Lorentz-transformationer fokuserar fotonutsläppet i en smal framåtriktad kon och blåförskjuter frekvensen (Dopplerförstärkning)",
+    "correctAnswer": "Lorentz-transformationer fokuserar fotonutsläppet i en smal framåtriktad kon och blåförskjuter frekvensen",
     "explanation": "På grund av relativistisk aberration och Dopplerförskjutning skalar den observerade flödestätheten som S_obs = S_0 * delta^(3 + alpha), vilket förstärker strålningen mot observatören samtidigt som den tillbakadragande jetten försvagas."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Hur kan ultrarent destillerat vatten förbli i flytande form vid -10°C eller -15°C utan att frysa (underkylning)?",
     "options": [
-      "Vatten kräver ett mikroskopiskt nukleationskorn (damm eller isnukleus) för att utlösa kristallgitterfasövergången.",
+      "Vatten kräver ett mikroskopiskt nukleationskorn för att utlösa kristallgitterfasövergången.",
       "Destillerat vatten saknar väteatomer.",
       "Extrem kyla förvandlar vatten till tungt vatten.",
       "Rent vatten har fryspunkt noll."
     ],
-    "correctAnswer": "Vatten kräver ett mikroskopiskt nukleationskorn (damm eller isnukleus) för att utlösa kristallgitterfasövergången.",
+    "correctAnswer": "Vatten kräver ett mikroskopiskt nukleationskorn för att utlösa kristallgitterfasövergången.",
     "explanation": "Frysning är en fasövergång av första ordningen som kräver en kritisk nukleationsradie för att övervinna ytenergibestraffningar. Utan föroreningar sker homogen nukleation endast under -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Hur genererar en termoelement en elektrisk spänning när två olika metalltrådar sammanfogas med deras kopplingar hållna vid olika temperaturer (Seebeck-effekten)?",
     "options": [
-      "Laddningsbärare (elektroner eller hål) diffunderar från den varma kopplingen mot den kalla kopplingen, vilket skapar en termoelektrisk potentialskillnad",
+      "Laddningsbärare diffunderar från den varma kopplingen mot den kalla kopplingen, vilket skapar en termoelektrisk potentialskillnad",
       "Värme smälter koppar till batterisyra",
       "Kall metall producerar statisk friktion",
       "Termisk expansion komprimerar elektroner"
     ],
-    "correctAnswer": "Laddningsbärare (elektroner eller hål) diffunderar från den varma kopplingen mot den kalla kopplingen, vilket skapar en termoelektrisk potentialskillnad",
+    "correctAnswer": "Laddningsbärare diffunderar från den varma kopplingen mot den kalla kopplingen, vilket skapar en termoelektrisk potentialskillnad",
     "explanation": "Thomas Johann Seebeck upptäckte att en temperaturgradient nabla T driver termisk bärarediffusion, vilket genererar ett elektriskt fält E = -S * nabla T, där S är materialets Seebeck-koefficient."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Varför avvisar en högtemperatur-superledare som placeras ovanpå en permanentmagnet den inte bara, utan förblir stabilt låst i luften i vilken orientering som helst (flödespinning)?",
     "options": [
-      "Magnetfältlinjer tränger igenom mikroskopiska defektkanaler (virvlar) i typ-II-superledare, vilket fixerar magnetflödets linjer på plats.",
+      "Magnetfältlinjer tränger igenom mikroskopiska defektkanaler i typ-II-superledare, vilket fixerar magnetflödets linjer på plats.",
       "Statisk elektrisk laddning limmar magneten.",
       "Kallt kväve skapar sugkoppar.",
       "Gravitationen upphävs av vakuum."
     ],
-    "correctAnswer": "Magnetfältlinjer tränger igenom mikroskopiska defektkanaler (virvlar) i typ-II-superledare, vilket fixerar magnetflödets linjer på plats.",
+    "correctAnswer": "Magnetfältlinjer tränger igenom mikroskopiska defektkanaler i typ-II-superledare, vilket fixerar magnetflödets linjer på plats.",
     "explanation": "I typ-II-superledare, mellan H_c1 och H_c2, tränger magnetflödet in som kvantiserade Abrikosov-virvlar. Materialföroreningar fixerar dessa virvelkärnor, vilket låser det rumsliga avståndet styvt."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Varför bildar en vattendroppe en nästan perfekt sfärisk pärla på ett lotusblad och rullar av och tar med sig alla smutspartiklar (Lotuseffekten)?",
     "options": [
-      "Mikroskopiska epidermala papiller täckta med hydrofobt vax fångar luftfickor under droppen (Cassie-Baxter-våtningstillståndet)",
+      "Mikroskopiska epidermala papiller täckta med hydrofobt vax fångar luftfickor under droppen",
       "Lotusblad utsöndrar flytande teflon",
       "Bladet vibrerar vid ultraljudsfrekvenser",
       "Vatten reagerar kemiskt med bladproteiner"
     ],
-    "correctAnswer": "Mikroskopiska epidermala papiller täckta med hydrofobt vax fångar luftfickor under droppen (Cassie-Baxter-våtningstillståndet)",
+    "correctAnswer": "Mikroskopiska epidermala papiller täckta med hydrofobt vax fångar luftfickor under droppen",
     "explanation": "Den hierarkiska mikro- och nanostrukturerade ytan fångar luftkuddar under vätskan (Cassie-Baxter-tillstånd). Kontaktvinklarna överstiger 160 grader, vilket tillåter rullande droppar att samla damm via ytytliga adhesion."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Varför kan en blomma som vilar på toppen av ett 2 millimeter tjockt skikt av kiselsyra Aerogel förbli helt obränd och fräsch medan en 1 000°C-låga brinner direkt under den?",
     "options": [
-      "Aerogels nanopormiga kiselskelett består av 99,8 procent luft, vilket fångar gas i porer mindre än luftmolekylernas genomsnittliga fria väg (Knudsen-effekten).",
+      "Aerogels nanopormiga kiselskelett består av 99,8 procent luft, vilket fångar gas i porer mindre än luftmolekylernas genomsnittliga fria väg.",
       "Aerogel reflekterar värme som en silver spegel.",
       "Gelen absorberar termiska fotoner via fotosyntes.",
       "Lågvärmen från gaslågan omvandlas till elektricitet."
     ],
-    "correctAnswer": "Aerogels nanopormiga kiselskelett består av 99,8 procent luft, vilket fångar gas i porer mindre än luftmolekylernas genomsnittliga fria väg (Knudsen-effekten).",
+    "correctAnswer": "Aerogels nanopormiga kiselskelett består av 99,8 procent luft, vilket fångar gas i porer mindre än luftmolekylernas genomsnittliga fria väg.",
     "explanation": "Med porstorlekar (~20 nm) mindre än luftmolekylernas genomsnittliga fria väg (~70 nm) kan gasmolekyler inte kollidera för att överföra kinetisk energi. Kombinerat med ett slingrande kiselnätverk är den termiska ledningsförmågan ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Hur kan artificiella optiska metamaterial böja ljus i helt 'fel' riktning, vilket möjliggör teoretiska osynlighetsmantlar?",
     "options": [
-      "De har samtidigt negativ elektrisk permittivitet (epsilon) och magnetisk permeabilitet (mu), vilket ger ett negativt brytningsindex.",
+      "De har samtidigt negativ elektrisk permittivitet och magnetisk permeabilitet, vilket ger ett negativt brytningsindex.",
       "De använder tusentals mikrospeglar som reflekterar laser.",
       "De absorberar ljus och sänder ut radiovågor.",
       "De värmer luften för att skapa luftspindlar."
     ],
-    "correctAnswer": "De har samtidigt negativ elektrisk permittivitet (epsilon) och magnetisk permeabilitet (mu), vilket ger ett negativt brytningsindex.",
+    "correctAnswer": "De har samtidigt negativ elektrisk permittivitet och magnetisk permeabilitet, vilket ger ett negativt brytningsindex.",
     "explanation": "Victor Veselago förutspådde att material med negativt index (NIMs) vänder Snells lag: ljuset böjs åt samma sida av normalen vid brytning. Sub-våglängds delade ringresonatorer styr vågfronter smidigt runt objekt."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Varför roterar polarisationsplanet när en stråle av linjärt polariserat ljus passerar genom glas placerat i ett starkt magnetfält (Faraday-effekten)?",
     "options": [
-      "Magnetfältet delar atomernas energinivåer (Zeeman-effekten), vilket gör att vänster- och högercirkulärt polariserat ljus färdas med olika fasförskjutningshastigheter.",
+      "Magnetfältet delar atomernas energinivåer, vilket gör att vänster- och högercirkulärt polariserat ljus färdas med olika fasförskjutningshastigheter.",
       "Magnetfältet böjer glaset fysiskt.",
       "Ljus blir elektriskt ledande.",
       "Fotoner kolliderar med magnetiska joner."
     ],
-    "correctAnswer": "Magnetfältet delar atomernas energinivåer (Zeeman-effekten), vilket gör att vänster- och högercirkulärt polariserat ljus färdas med olika fasförskjutningshastigheter.",
+    "correctAnswer": "Magnetfältet delar atomernas energinivåer, vilket gör att vänster- och högercirkulärt polariserat ljus färdas med olika fasförskjutningshastigheter.",
     "explanation": "Michael Faraday upptäckte magnetooptik: longitudinellt magnetfält B inducerar cirkulär dubbelbrytning. Rotationsvinkeln är theta = V * B * L, där V är Verdetkonstanten."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Varför når ett mikroskop med vanliga glaslinser en fundamental, oöverstiglig upplösningsgräns på ungefär 200 nanometer (Abbes diffraktionsgräns)?",
     "options": [
-      "Diffraktion: ljusvågor som passerar genom en begränsad öppning sprider sig och bildar Airy-skivor som suddas ut när de är närmare än lambda / (2 * NA)",
+      "Diffraktion: ljusvågor som passerar genom en begränsad öppning sprider sig och bildar Airy-skivor som suddas ut när de är närmare än lambda /",
       "Glaslinser smälter under mikroskoplampor",
       "Mikroskopglas vibrerar på grund av ljud i rummet",
       "Mänskliga näthinnor saknar tillräckligt med stavar"
     ],
-    "correctAnswer": "Diffraktion: ljusvågor som passerar genom en begränsad öppning sprider sig och bildar Airy-skivor som suddas ut när de är närmare än lambda / (2 * NA)",
+    "correctAnswer": "Diffraktion: ljusvågor som passerar genom en begränsad öppning sprider sig och bildar Airy-skivor som suddas ut när de är närmare än lambda /",
     "explanation": "Ernst Abbe bevisade att vågdiffraktion medför ett minimum upplösbart avstånd d = lambda / (2 * n * sin alfa). Strukturer som är mindre än halva våglängden av synligt ljus kan inte upplösas med fjärrfältsoptik."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Varför driften en atomklocka i GPS-satelliter med ungefär 38 mikrosekunder per dag i förhållande till klockor på jordens yta om den lämnas okorrigerad?",
     "options": [
-      "Speciell relativitet saktar ner satellitklockor med 7 mikrosekunder (hastighet), medan generell relativitet snabbar upp dem med 45 mikrosekunder (svagare gravitation)",
+      "Speciell relativitet saktar ner satellitklockor med 7 mikrosekunder, medan generell relativitet snabbar upp dem med 45 mikrosekunder",
       "Solvinden påverkar satellitkretsarna",
       "Satelliter får slut på elektriskt batteri",
       "Kosmiska strålar stör cesiumräkningen"
     ],
-    "correctAnswer": "Speciell relativitet saktar ner satellitklockor med 7 mikrosekunder (hastighet), medan generell relativitet snabbar upp dem med 45 mikrosekunder (svagare gravitation)",
+    "correctAnswer": "Speciell relativitet saktar ner satellitklockor med 7 mikrosekunder, medan generell relativitet snabbar upp dem med 45 mikrosekunder",
     "explanation": "Kinematisk tidsförlängning saktar den rörliga klockan: -7 mikrosekunder/dag. Gravitationell blåförskjutning snabbar upp klockan på hög höjd: +45 mikrosekunder/dag. Nettoavvikelsen är +38 mikrosekunder/dag, vilket orsakar 11 km dagliga navigationsfel om det ignoreras."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Hur kan 'självreparerande betong' autonomt täppa sina egna interna sprickor när regnvatten sipprar in i byggnadens fissurer?",
     "options": [
-      "Vilande bakteriella sporer (Bacillus pseudofirmus) konsumerar näringsämnen och syre för att fälla ut fast kalciumkarbonatbergart",
+      "Vilande bakteriella sporer konsumerar näringsämnen och syre för att fälla ut fast kalciumkarbonatbergart",
       "Betong innehåller mikroskopiskt hydrauliskt lim",
       "Stålarmering smälter för att svetsa sprickor",
       "Regnvatten får betongcement att expandera"
     ],
-    "correctAnswer": "Vilande bakteriella sporer (Bacillus pseudofirmus) konsumerar näringsämnen och syre för att fälla ut fast kalciumkarbonatbergart",
+    "correctAnswer": "Vilande bakteriella sporer konsumerar näringsämnen och syre för att fälla ut fast kalciumkarbonatbergart",
     "explanation": "Henk Jonkers blandade alkaliresistenta bakteriella sporer och kalciumlaktat i betongen. Inkommande vatten väcker bakterierna, vilket fäller ut kalksten (CaCO3) som täpper till fissurer upp till 0,8 mm breda."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Varför används Brewsters vinkel i högkraftsgaslågor för att uppnå 100 procent ljusöverföring genom rörfönster utan reflektionsförluster?",
     "options": [
-      "Ljus polariserat parallellt med infallslplanet (p-polariserat) har noll reflektion vid Brewsters vinkel och överförs 100 procent in i mediet",
+      "Ljus polariserat parallellt med infallslplanet har noll reflektion vid Brewsters vinkel och överförs 100 procent in i mediet",
       "Laserglaset är belagt med osynliga diamanter",
       "Vid Brewsters vinkel ökar ljusets hastighet till oändlighet",
       "Spegeln absorberar refrakterade strålar"
     ],
-    "correctAnswer": "Ljus polariserat parallellt med infallslplanet (p-polariserat) har noll reflektion vid Brewsters vinkel och överförs 100 procent in i mediet",
+    "correctAnswer": "Ljus polariserat parallellt med infallslplanet har noll reflektion vid Brewsters vinkel och överförs 100 procent in i mediet",
     "explanation": "Vid θ_B = arctan(n2/n1) är de reflekterade och refrakterade strålarna vinkelräta (90 grader). Elektriska dipoler som oscillerar i ytan kan inte stråla längs sin oscillationsaxel, vilket ger noll reflektion."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Varför bevisade Alan Turing att det är matematiskt omöjligt att skriva ett huvudprogram som kan avgöra om ett godtyckligt program kommer att sluta köras eller köra för evigt (Halting-problemet)?",
     "options": [
-      "Självrefererande motsägelse: att mata ett inverterat program in i sig självt skapar ett oundvikligt logiskt paradox (diagonalisation)",
+      "Självrefererande motsägelse: att mata ett inverterat program in i sig självt skapar ett oundvikligt logiskt paradox",
       "Datorns minneschip överhettas",
       "Kompilatorer kan inte läsa while-loopar",
       "Turingmaskiner saknar tillräcklig klockhastighet"
     ],
-    "correctAnswer": "Självrefererande motsägelse: att mata ett inverterat program in i sig självt skapar ett oundvikligt logiskt paradox (diagonalisation)",
+    "correctAnswer": "Självrefererande motsägelse: att mata ett inverterat program in i sig självt skapar ett oundvikligt logiskt paradox",
     "explanation": "Turing använde Cantors diagonalisation: anta att programmet H(P, i) avgör om ett program stannar. Konstruera programmet D som stannar om H säger att det loopar, och loopar om H säger att det stannar. Att köra D(D) ger en direkt motsägelse."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Inom teoretisk datavetenskap, vilken grundläggande fråga ställs av det miljonvärda Millennium Prize-problemet 'P versus NP'?",
     "options": [
-      "Om varje beräkningsproblem vars föreslagna lösning kan verifieras snabbt (i polynomisk tid) också kan lösas snabbt",
+      "Om varje beräkningsproblem vars föreslagna lösning kan verifieras snabbt också kan lösas snabbt",
       "Om datorer kan tänka som människor",
       "Om kvantdatorer kan bryta glas",
       "Om internethastigheter kan överstiga ljusets"
     ],
-    "correctAnswer": "Om varje beräkningsproblem vars föreslagna lösning kan verifieras snabbt (i polynomisk tid) också kan lösas snabbt",
+    "correctAnswer": "Om varje beräkningsproblem vars föreslagna lösning kan verifieras snabbt också kan lösas snabbt",
     "explanation": "P är klassen av problem som kan lösas i polynomisk tid; NP är klassen som kan verifieras i polynomisk tid. Om P = NP, är det beräkningsmässigt lika lätt att hitta en nål i en höstack som att känna igen nålen efter att den hittats."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "I Frank Jacksons tankeexperiment 'Marys rum', vilken filosofisk insikt uppstår när Mary—en neurovetenskapskvinna som känner till alla fysiska fakta om färger från ett svartvitt rum—stiger ut och ser en röd ros?",
     "options": [
-      "Hon får icke-fysisk erfarenhetsbaserad kunskap (qualia), vilket visar att fysikalism inte helt kan beskriva medveten upplevelse",
+      "Hon får icke-fysisk erfarenhetsbaserad kunskap, vilket visar att fysikalism inte helt kan beskriva medveten upplevelse",
       "Hon upptäcker att rosor är gjorda av vax",
       "Hennes synnerver blir blinda av solljuset",
       "Hon inser att rött är en akustisk illusion"
     ],
-    "correctAnswer": "Hon får icke-fysisk erfarenhetsbaserad kunskap (qualia), vilket visar att fysikalism inte helt kan beskriva medveten upplevelse",
+    "correctAnswer": "Hon får icke-fysisk erfarenhetsbaserad kunskap, vilket visar att fysikalism inte helt kan beskriva medveten upplevelse",
     "explanation": "Kunskapsargumentet hävdar att trots att hon känner till alla objektiva fysiska fakta (våglängder, nervimpulser), ger synen av rött Mary ny erfarenhetsbaserad kunskap om 'hur det är' att se rött (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Varför skakade Bertrand Russells berömda paradox om 'mängden av alla mängder som inte innehåller sig själva' grunderna för mängdteorin?",
     "options": [
-      "Om mängden tillhör sig själv, bryter den mot sin definition; om den inte tillhör sig själv, måste den tillhöra sig själv (R i R <=> R inte i R)",
+      "Om mängden tillhör sig själv, bryter den mot sin definition; om den inte tillhör sig själv, måste den tillhöra sig själv",
       "Mängder är för tunga för matematiken",
       "Cantors pennor gick sönder under beräkningen",
       "Noll är inte ett tillåtet matematiskt tal"
     ],
-    "correctAnswer": "Om mängden tillhör sig själv, bryter den mot sin definition; om den inte tillhör sig själv, måste den tillhöra sig själv (R i R <=> R inte i R)",
+    "correctAnswer": "Om mängden tillhör sig själv, bryter den mot sin definition; om den inte tillhör sig själv, måste den tillhöra sig själv",
     "explanation": "Naiv mängdteori tillät obegränsad comprehension {x : P(x)}. Russells paradox bevisade att naiv comprehension leder till dödliga motsägelser, vilket gjorde axiomatisk Zermelo-Fraenkel-mängdteori med typnivåer nödvändig."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Hur löste Rolf Landauer det till synes termodynamiska paradoxet med Maxwells demon (Landauers princip)?",
     "options": [
-      "Att radera eller återställa 1 bit fysisk information i datorns minne avger minst k_B * T * ln(2) värme till omgivningen",
+      "Att radera eller återställa 1 bit fysisk information i datorns minne avger minst k_B * T * ln värme till omgivningen",
       "Demonen dör av svält",
       "Fällor fryser på grund av luftmotstånd",
       "Molekyler bär magnetiska lösenord"
     ],
-    "correctAnswer": "Att radera eller återställa 1 bit fysisk information i datorns minne avger minst k_B * T * ln(2) värme till omgivningen",
+    "correctAnswer": "Att radera eller återställa 1 bit fysisk information i datorns minne avger minst k_B * T * ln värme till omgivningen",
     "explanation": "Information är fysisk. Även om demonen kan sortera molekyler utan arbete, ökar raderingen av dess interna minne av vilka molekyler som passerat miljöentropin, vilket perfekt bevarar den andra lagen."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Varför bevisar Fitchs paradox om vetbarhet logiskt att om alla sanningar potentiellt kunde vara kända, måste då varje enskild sanning redan vara känd just nu?",
     "options": [
-      "Att anta att en okänd sanning existerar (p och inte-Kp) leder till en logisk motsägelse när vetbarhetsoperatorn appliceras.",
+      "Att anta att en okänd sanning existerar leder till en logisk motsägelse när vetbarhetsoperatorn appliceras.",
       "Mänsklig kunskap lagras i kvantdatorer.",
       "Böcker innehåller alla universella fakta.",
       "Hjärnan kan inte bearbeta falska påståenden."
     ],
-    "correctAnswer": "Att anta att en okänd sanning existerar (p och inte-Kp) leder till en logisk motsägelse när vetbarhetsoperatorn appliceras.",
+    "correctAnswer": "Att anta att en okänd sanning existerar leder till en logisk motsägelse när vetbarhetsoperatorn appliceras.",
     "explanation": "Frederic Fitch bevisade att om 'för alla p: p -> Möjligt(Kp)', då ger införandet av den okända sanningen 'p och inte-Kp' den omöjliga slutsatsen att man skulle kunna veta både p och att man inte vet p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Varför tillåter Currys paradox en person att logiskt bevisa vilken slumpmässig absurditet som helst (såsom 'Månen är gjord av grön ost') med självreferens utan någon negation?",
     "options": [
-      "Ett självrefererande villkorligt påstående ('Om denna mening är sann, då är X sann') validerar sig självt genom naturlig deduktion",
+      "Ett självrefererande villkorligt påstående validerar sig självt genom naturlig deduktion",
       "Meningar om ost kringgår grammatiska regler",
       "Månen reflekterar gult ljus",
       "Falskheter omvandlas till sanningar på vintern"
     ],
-    "correctAnswer": "Ett självrefererande villkorligt påstående ('Om denna mening är sann, då är X sann') validerar sig självt genom naturlig deduktion",
+    "correctAnswer": "Ett självrefererande villkorligt påstående validerar sig självt genom naturlig deduktion",
     "explanation": "Haskell Curry visade att genom att definiera meningen C = 'C -> B' går det att härleda B via villkorligt bevis och modus ponens utan att någonsin använda logisk negation (~), vilket avslöjar paradoxer i naiv logik."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Enligt Peter Ward och Donald Brownlees 'Rare Earth Hypothesis', varför kan komplex flercellig djurliv vara extraordinärt sällsynt i Vintergatan?",
     "options": [
-      "Medan enkelt mikrobielt liv kan vara vanligt, kräver komplext liv en känslig kedja av astrofysiska och geologiska tillfälligheter (plattektonik, stor måne, Jupiters skydd)",
+      "Medan enkelt mikrobielt liv kan vara vanligt, kräver komplext liv en känslig kedja av astrofysiska och geologiska tillfälligheter",
       "Vår galax är för varm för DNA",
       "Främmande civilisationer koloniserade alla planeter",
       "Stjärnor avger giftigt antimateria"
     ],
-    "correctAnswer": "Medan enkelt mikrobielt liv kan vara vanligt, kräver komplext liv en känslig kedja av astrofysiska och geologiska tillfälligheter (plattektonik, stor måne, Jupiters skydd)",
+    "correctAnswer": "Medan enkelt mikrobielt liv kan vara vanligt, kräver komplext liv en känslig kedja av astrofysiska och geologiska tillfälligheter",
     "explanation": "Hypotesen hävdar att intelligent liv kräver en smal Galaktisk beboelig zon, en stabiliserande måne för axellutning, plattektonik för kolcykling och en gasjätte som Jupiter för att avleda kometkollisioner."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "På Nikolai Kardashevs skala över kosmiska civilisationer, vad skiljer en Typ II-civilisation från en Typ I-civilisation?",
     "options": [
-      "En Typ II-civilisation utnyttjar hela energin från sin värdstjärna (10^26 Watt), medan Typ I endast utnyttjar energin från sin hemplanet",
+      "En Typ II-civilisation utnyttjar hela energin från sin värdstjärna, medan Typ I endast utnyttjar energin från sin hemplanet",
       "Typ II-civilisationer lever under jord",
       "Typ II-civilisationer har två solar",
       "Typ II-civilisationer använder kol istället för olja"
     ],
-    "correctAnswer": "En Typ II-civilisation utnyttjar hela energin från sin värdstjärna (10^26 Watt), medan Typ I endast utnyttjar energin från sin hemplanet",
+    "correctAnswer": "En Typ II-civilisation utnyttjar hela energin från sin värdstjärna, medan Typ I endast utnyttjar energin från sin hemplanet",
     "explanation": "Kardashev klassificerade civilisationer efter energiförbrukning: Typ I använder all planetär energi (~10^16 W), Typ II fångar hela stjärnans ljusstyrka (~10^26 W via Dyson-sfärer), och Typ III fångar en hel galax (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Inom tidsresefysik, hur löser Novikovs självkonsekvensprincip Farfarparadoxen utan att skapa parallella tidslinjer?",
     "options": [
-      "Endast självkonsekventa histories med noll logiska motsägelser kan fysiskt förekomma på slutna tidsliknande kurvor (sannolikheten för motsägelse är strikt noll)",
+      "Endast självkonsekventa histories med noll logiska motsägelser kan fysiskt förekomma på slutna tidsliknande kurvor",
       "Tidsmaskiner får slut på chroniton-bränsle",
       "Farfarar blir skottsäkra i det förflutna",
       "Tidsresenärer tappar sina minnen"
     ],
-    "correctAnswer": "Endast självkonsekventa histories med noll logiska motsägelser kan fysiskt förekomma på slutna tidsliknande kurvor (sannolikheten för motsägelse är strikt noll)",
+    "correctAnswer": "Endast självkonsekventa histories med noll logiska motsägelser kan fysiskt förekomma på slutna tidsliknande kurvor",
     "explanation": "Igor Novikov föreslog att lokala fysikaliska lagar gäller globalt på slutna tidsliknande kurvor. Alla handlingar av en tidsresenär måste redan vara en integrerad, icke-motsägande del av det förflutna."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Varför kan en högenergisk gammastråle-foton helt försvinna och materialisera till ett elektron- och positronpar nära en atomkärna (Parproduktion)?",
     "options": [
-      "Einsteins massa-energi-ekvivalens (E = mc^2) tillåter fotonenergi som överstiger 1,022 MeV att omvandlas till partikelvilosmassa i ett Coulomb-fält",
+      "Einsteins massa-energi-ekvivalens tillåter fotonenergi som överstiger 1,022 MeV att omvandlas till partikelvilosmassa i ett Coulomb-fält",
       "Foton delas mekaniskt i halvor",
       "Atomkärnor fungerar som partikelstationer",
       "Gammstrålar innehåller fångade elektroner"
     ],
-    "correctAnswer": "Einsteins massa-energi-ekvivalens (E = mc^2) tillåter fotonenergi som överstiger 1,022 MeV att omvandlas till partikelvilosmassa i ett Coulomb-fält",
+    "correctAnswer": "Einsteins massa-energi-ekvivalens tillåter fotonenergi som överstiger 1,022 MeV att omvandlas till partikelvilosmassa i ett Coulomb-fält",
     "explanation": "Dirac-ekvationen dikterar att en foton med energi E >= 2 * m_e * c^2 (1,022 MeV) kan omvandlas till en elektron och en positron. En åskådaratomkärna absorberar återstötmomentet för att uppfylla bevarandelagarna."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "I teoretisk astrofysik, vad är en 'Kugelblitz'?",
     "options": [
-      "Ett svart hål som bildas helt och hållet från en extrem koncentration av fokuserad elektromagnetisk strålning (ljus) snarare än materia",
+      "Ett svart hål som bildas helt och hållet från en extrem koncentration av fokuserad elektromagnetisk strålning snarare än materia",
       "En blixt fryst i flytande helium",
       "Ett plasmavapen som används av örlogsfartyg",
       "En asteroid bestående av uran"
     ],
-    "correctAnswer": "Ett svart hål som bildas helt och hållet från en extrem koncentration av fokuserad elektromagnetisk strålning (ljus) snarare än materia",
+    "correctAnswer": "Ett svart hål som bildas helt och hållet från en extrem koncentration av fokuserad elektromagnetisk strålning snarare än materia",
     "explanation": "I den allmänna relativitetsteorin kröker energi rumtiden via stress-energiten-sorn T_munu. Genom att fokusera tillräcklig strålning i ett litet volymområde fångas ljus inom sin egen gravitationella Schwarzschild-radie, vilket bildar en Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Varför genererar en raketmotor betydligt mer total kinetisk energi när den avfyras vid periapsis (närmsta passage och högsta omloppshastighet) än vid apoapsis (Oberth-effekten)?",
     "options": [
-      "Den kinetiska energi som uppnås skalar med fordonets ögonblickliga hastighet: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+      "Den kinetiska energi som uppnås skalar med fordonets ögonblickliga hastighet: Delta KE = m * v * Delta v + 0,5 * m *^2",
       "Periapsis har inget atmosfäriskt luftmotstånd",
       "Planetärt gravitation fungerar som raketbränsle",
       "Raketmunstycken expanderar vid höga hastigheter"
     ],
-    "correctAnswer": "Den kinetiska energi som uppnås skalar med fordonets ögonblickliga hastighet: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+    "correctAnswer": "Den kinetiska energi som uppnås skalar med fordonets ögonblickliga hastighet: Delta KE = m * v * Delta v + 0,5 * m *^2",
     "explanation": "Hermann Oberth upptäckte att eftersom kinetisk energi är proportionell mot v^2, omvandlar tillämpning av Delta v vid högre hastighet v kemisk drivmedelspotential till fordonets kinetiska energi mycket effektivare."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Varför ger Deep Space-jonmotorer bara den milda dragkraften motsvarande vikten av ett papper, men ändå driver sonder till avlägsna planeter snabbare än kemiska raketer?",
     "options": [
-      "Jonmotorer uppnår extraordinär specifik impuls och utloppshastigheter (30 till 50 km/s), och fungerar kontinuerligt i åratal.",
+      "Jonmotorer uppnår extraordinär specifik impuls och utloppshastigheter, och fungerar kontinuerligt i åratal.",
       "Kemiska raketer är olagliga i djup rymd.",
       "Jonmotorer använder solpaneler för att reflektera solljus.",
       "Rymdvakuum löser upp xenongas."
     ],
-    "correctAnswer": "Jonmotorer uppnår extraordinär specifik impuls och utloppshastigheter (30 till 50 km/s), och fungerar kontinuerligt i åratal.",
+    "correctAnswer": "Jonmotorer uppnår extraordinär specifik impuls och utloppshastigheter, och fungerar kontinuerligt i åratal.",
     "explanation": "Även om dragkraften F = m_dot * v_e är liten på grund av låg massflödeshastighet m_dot, är utloppshastigheten v_e 10 gånger högre än vid kemisk förbränning. Om motorn brinner oavbrutet i 10 000 timmar samlas en enorm total Delta v."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Hur kan ett solsegel driva ett rymdfarkost genom interstellärt rum utan att bära en enda droppe bränsle ombord?",
     "options": [
-      "Reflekterande fotoner överför dubbla sin rörelsemängd (p = 2E/c) till det reflekterande seglet via elektromagnetiskt strålningstryck",
+      "Reflekterande fotoner överför dubbla sin rörelsemängd till det reflekterande seglet via elektromagnetiskt strålningstryck",
       "Solvinden blåser seglet som havsvind på duk",
       "Seglet genererar elektrostatisk blixt",
       "Solljus laddar solbatterier för att driva fläktar"
     ],
-    "correctAnswer": "Reflekterande fotoner överför dubbla sin rörelsemängd (p = 2E/c) till det reflekterande seglet via elektromagnetiskt strålningstryck",
+    "correctAnswer": "Reflekterande fotoner överför dubbla sin rörelsemängd till det reflekterande seglet via elektromagnetiskt strålningstryck",
     "explanation": "Fotoner bär rörelsemängd p = E/c. En perfekt reflekterande spegel studsar tillbaka fotoner och ger rörelsemängd Delta p = 2 * E / c. Kontinuerligt strålningstryck (~9 mikro-Newtons/m^2 nära jorden) accelererar rymdfarkosten kontinuerligt."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Hur gör den revolutionerande optogenetiken det möjligt för neuroforskare att slå på och av specifika minnen och beteenden med pulser av blå laserljus?",
     "options": [
-      "Ljus-känsliga mikrobiella opsinjonkanaler (Channelrhodopsin-2) införs genetiskt i specifika neuroner, vilket gör att de avfyrar vid blått ljus.",
+      "Ljus-känsliga mikrobiella opsinjonkanaler införs genetiskt i specifika neuroner, vilket gör att de avfyrar vid blått ljus.",
       "Ljus bränner bort dåliga minnen termiskt.",
       "Blå lasrar värmer neuroner för att utlösa neurotransmittorer.",
       "Fotoner ersätter blodceller i hjärnans vener."
     ],
-    "correctAnswer": "Ljus-känsliga mikrobiella opsinjonkanaler (Channelrhodopsin-2) införs genetiskt i specifika neuroner, vilket gör att de avfyrar vid blått ljus.",
+    "correctAnswer": "Ljus-känsliga mikrobiella opsinjonkanaler införs genetiskt i specifika neuroner, vilket gör att de avfyrar vid blått ljus.",
     "explanation": "Ed Boyden och Karl Deisseroth introducerade ChR2-gener via virala vektorer. Blått ljus (470 nm) öppnar opsinjonkanalen, vilket driver ett snabbt inflöde av Na+ som depolariserar målneuronen inom millisekunder."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Hur kan mikroskopiska Tardigrader (Vattendjur) överleva fullständig uttorkning, vakuum i yttre rymden och tusentals gånger mer strålning än människor (Kryptobios)?",
     "options": [
-      "De ersätter kroppsvatten med specialiserade inneboende oordnade skyddsproteiner (TDPs), vilket gör att de går in i ett vetrifierat suspenderat animationsläge.",
+      "De ersätter kroppsvatten med specialiserade inneboende oordnade skyddsproteiner, vilket gör att de går in i ett vetrifierat suspenderat animationsläge.",
       "De växer tunga titanpansarskal.",
       "De delar sig i duplicerade sporer.",
       "De absorberar kosmisk strålning som näring."
     ],
-    "correctAnswer": "De ersätter kroppsvatten med specialiserade inneboende oordnade skyddsproteiner (TDPs), vilket gör att de går in i ett vetrifierat suspenderat animationsläge.",
+    "correctAnswer": "De ersätter kroppsvatten med specialiserade inneboende oordnade skyddsproteiner, vilket gör att de går in i ett vetrifierat suspenderat animationsläge.",
     "explanation": "Tardigrader uttrycker tardigrade-ordnade proteiner (TDPs) och trehalos. Uttorkning vetrifierar deras cellulära inre till biologiskt glas, immobiliserar makromolekyler och stoppar metabolisk aktivitet (tun-läge) på obestämd tid."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Varför trivs jättelika rörmaskar som lever runt djuphavs-hydrotermala ventiler på 2 500 meters djup i total kolsvart mörker utan något solljus?",
     "options": [
-      "Symbiotiska kemotrofa bakterier oxiderar giftig vätesulfid från vulkaniska ventiler för att syntetisera organiska näringsämnen (Kemosyntes)",
+      "Symbiotiska kemotrofa bakterier oxiderar giftig vätesulfid från vulkaniska ventiler för att syntetisera organiska näringsämnen",
       "Rörmaskar lever endast på fallande döda valar",
       "Vulkaniska ventiler avger ultraviolett ljus för fotosyntes",
       "Maskar absorberar termisk magmaenergi genom gälar"
     ],
-    "correctAnswer": "Symbiotiska kemotrofa bakterier oxiderar giftig vätesulfid från vulkaniska ventiler för att syntetisera organiska näringsämnen (Kemosyntes)",
+    "correctAnswer": "Symbiotiska kemotrofa bakterier oxiderar giftig vätesulfid från vulkaniska ventiler för att syntetisera organiska näringsämnen",
     "explanation": "Riftia pachyptila saknar matsmältningssystem. De hyser miljarder endosymbionta bakterier i ett trophosom-organ som fixerar oorganiskt kol via sulfidoxidation: H2S + 2O2 -> SO4^2- + 2H+ + energi, och upprätthåller ekosystem oberoende av solenergi."
   },
   {

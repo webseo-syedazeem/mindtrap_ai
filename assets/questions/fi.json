@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Kuinka lepäävä punainen kenguru pysyy pystyssä takajaloillaan kaatumatta taaksepäin?",
     "options": [
-      "Käyttämällä lihaksikasta, raskasta häntäänsä vakaana kolmantena tukijalaksi (kolmijalkainen asento)",
+      "Käyttämällä lihaksikasta, raskasta häntäänsä vakaana kolmantena tukijalaksi",
       "Lukitsemalla polvinivelet tangoilla",
       "Kaivamalla kynsillä maahan",
       "Nojaamalla eukalyptuspuskiin"
     ],
-    "correctAnswer": "Käyttämällä lihaksikasta, raskasta häntäänsä vakaana kolmantena tukijalaksi (kolmijalkainen asento)",
+    "correctAnswer": "Käyttämällä lihaksikasta, raskasta häntäänsä vakaana kolmantena tukijalaksi",
     "explanation": "Paksu lihaksikas häntä kantaa merkittävän painovoiman kehon painon, muodostaen kolmiulotteisen kolmipisteisen tukipohjan."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Millaista ainutlaatuista anatomista muotoa dromedaari-kamelin punasolut omaavat kestääkseen vakavan kuivumisen?",
     "options": [
-      "Soikea (elliptinen) muoto, joka virtaa helposti paksun, viskoosin kuivuneen veren läpi",
+      "Soikea muoto, joka virtaa helposti paksun, viskoosin kuivuneen veren läpi",
       "Neliön muoto",
       "Tähden muoto",
       "Kehän muotoinen"
     ],
-    "correctAnswer": "Soikea (elliptinen) muoto, joka virtaa helposti paksun, viskoosin kuivuneen veren läpi",
+    "correctAnswer": "Soikea muoto, joka virtaa helposti paksun, viskoosin kuivuneen veren läpi",
     "explanation": "Elliptiset erytrosyytit suuntautuvat mikrovaskulaarisen verenvirtauksen mukaan ja vastustavat osmoottista turpoamista, kun kameli juo 30 gallonaa vettä."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Mihin enimmäisnopeuteen villi afrikkalainen strutsi voi päästä maalla juostessaan savannien ruohikkoalueilla?",
     "options": [
-      "Jopa 43 mailia tunnissa (70 km/h)",
+      "Jopa 43 mailia tunnissa",
       "Noin 15 mailia tunnissa",
       "Yli 90 mailia tunnissa",
       "Suurin piirtein 25 mailia tunnissa"
     ],
-    "correctAnswer": "Jopa 43 mailia tunnissa (70 km/h)",
+    "correctAnswer": "Jopa 43 mailia tunnissa",
     "explanation": "Joustava jänteen pomppu ja 15 jalan pituiset pitkät askeleet tekevät strutsista nopeimman kaksijalkaisen eläimen maapallolla."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Sinulla on 7 minuutin hiekkakello ja 4 minuutin hiekkakello. Kuinka mittaat tarkalleen 9 minuuttia herkun valmistukseen?",
     "options": [
-      "Aloita molemmat; kun 4 minuutin kello loppuu, käännä se; kun 7 minuutin kello loppuu (4 minuutin kellossa jäljellä 1 min), käännä 7 minuutin kello; kun 4 minuutin kello loppuu (8 min), käännä 7 minuutin kello saavuttaaksesi 9 min.",
+      "Aloita molemmat; kun 4 minuutin kello loppuu, käännä se; kun 7 minuutin kello loppuu, käännä 7 minuutin kello; kun 4 minuutin kello loppuu, käännä 7 minuutin kello saavuttaaksesi 9 min.",
       "Aja 7 minuutin kello kahdesti.",
       "Arvaa 7 minuutin kellon puoliväli.",
       "Aja 4 minuutin kello kahdesti."
     ],
-    "correctAnswer": "Aloita molemmat; kun 4 minuutin kello loppuu, käännä se; kun 7 minuutin kello loppuu (4 minuutin kellossa jäljellä 1 min), käännä 7 minuutin kello; kun 4 minuutin kello loppuu (8 min), käännä 7 minuutin kello saavuttaaksesi 9 min.",
+    "correctAnswer": "Aloita molemmat; kun 4 minuutin kello loppuu, käännä se; kun 7 minuutin kello loppuu, käännä 7 minuutin kello; kun 4 minuutin kello loppuu, käännä 7 minuutin kello saavuttaaksesi 9 min.",
     "explanation": "Vaihtelevien hiekan virtauksien väliaikojen avulla yksittäiset minuuttien jaksot eristetään, jotta kokonaisajaksi saadaan 9 minuuttia."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Neljä matkustajaa tarvitsee ylittää kapea köysisilta yöllä yhdellä taskulampulla, joka palaa 17 minuuttia. Nopeudet ovat 1, 2, 5 ja 10 minuuttia. Enintään kaksi voi ylittää yhdessä. Kuinka kaikki neljä pääsevät toiselle puolelle 17 minuutissa?",
     "options": [
-      "1 ja 2 ylittävät (2 min), 1 palaa (3 min), 5 ja 10 ylittävät (13 min), 2 palaa (15 min), 1 ja 2 ylittävät (17 min)",
+      "1 ja 2 ylittävät, 1 palaa, 5 ja 10 ylittävät, 2 palaa, 1 ja 2 ylittävät",
       "1 saattaa jokaisen henkilön yksitellen toiselle puolelle",
       "Nopein juoksee toisten mukana",
       "He ylittävät ilman taskulamppua"
     ],
-    "correctAnswer": "1 ja 2 ylittävät (2 min), 1 palaa (3 min), 5 ja 10 ylittävät (13 min), 2 palaa (15 min), 1 ja 2 ylittävät (17 min)",
+    "correctAnswer": "1 ja 2 ylittävät, 1 palaa, 5 ja 10 ylittävät, 2 palaa, 1 ja 2 ylittävät",
     "explanation": "Yhdistämällä kaksi hitainta matkustajaa (5 ja 10) vältetään nopeiden matkojen hukkaaminen taskulampun palauttamiseen."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "Koulun käytävässä, jossa on 100 suljettua lokeroa, kulkee 100 oppilasta. Oppilas 1 avaa kaikki. Oppilas 2 sulkee joka toisen. Oppilas 3 vaihtaa tilan joka kolmannesta, aina oppilas 100 saakka. Mitkä lokerot jäävät auki?",
     "options": [
-      "Vain täydet neliöt numeroituna lokerot (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Vain täydet neliöt numeroituna lokerot",
       "Kaikki alkuluvuilla numeroidut lokerot",
       "Kaikki parillisella numerolla varustetut lokerot",
       "Kaikki parittomalla numerolla varustetut lokerot"
     ],
-    "correctAnswer": "Vain täydet neliöt numeroituna lokerot (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Vain täydet neliöt numeroituna lokerot",
     "explanation": "Vain täydet neliöt ovat tekijöiltään parittomia; kaikki muut luvut muodostavat tekijäpareja, mikä johtaa siihen, että ne pysyvät suljettuina."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Television lavalla valitset Kolmesta ovesta Oven 1. Juontaja avaa Oven 3 paljastaen vuohen ja tarjoaa mahdollisuuden vaihtaa Oveen 2. Mikä antaa sinulle suurimman matemaattisen todennäköisyyden voittaa urheiluauto?",
     "options": [
-      "Vaihtaminen Oveen 2 (2/3 mahdollisuus voittaa)",
-      "Pysyminen Oven 1 valinnassa (1/3 mahdollisuus)",
+      "Vaihtaminen Oveen 2",
+      "Pysyminen Oven 1 valinnassa",
       "Se on tiukasti 50/50, ei eroa",
       "Kolikon heitto"
     ],
-    "correctAnswer": "Vaihtaminen Oveen 2 (2/3 mahdollisuus voittaa)",
+    "correctAnswer": "Vaihtaminen Oveen 2",
     "explanation": "Alkuperäisellä valinnallasi oli 1/3 mahdollisuus; avaamaton jäljelle jäävä ovi perii koko 2/3 todennäköisyyden muilta kahdelta ovelta."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Eräs todistaja väittää, että tiskatessaan keittiössä hän katsoi seinäpeiliin ja näki epäillyn puukottavan uhria viereisessä ruokailuaukossa. Tutkija kumoaa hänen väitteensä. Kuinka?",
     "options": [
-      "Heijastumisen laki (tulevan säteen kulma = heijastuneen säteen kulma) osoittaa, että ruokailuaukko on näkylinjan ulkopuolella",
+      "Heijastumisen laki osoittaa, että ruokailuaukko on näkylinjan ulkopuolella",
       "Peili oli likainen",
       "Peilit eivät voi heijastaa rikosta",
       "Keittiö oli pimeä"
     ],
-    "correctAnswer": "Heijastumisen laki (tulevan säteen kulma = heijastuneen säteen kulma) osoittaa, että ruokailuaukko on näkylinjan ulkopuolella",
+    "correctAnswer": "Heijastumisen laki osoittaa, että ruokailuaukko on näkylinjan ulkopuolella",
     "explanation": "Geometrinen optiikka määrää, että tulevan ja heijastuneen säteen kulmien on oltava linjassa tarkkailijan silmän kanssa, jotta kohdealue heijastuisi."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Oikeuslääkäri tutkii ampumahaavaa, jota ympäröivät tiheät, pyöreät ruudin pisteet ja palamattomat ruudinjyvät, jotka on tatuoitu dermikseen. Mitä tämä kertoo ampumaetäisyydestä?",
     "options": [
-      "- Ase laukaistiin lähietäisyydeltä (tyypillisesti yhdestä kolmesta jalkaan kohteesta)",
+      "- Ase laukaistiin lähietäisyydeltä",
       "- Laukaus tuli kaukaa tarkkuuskivääristä",
       "- Ase laukaistiin tyhjiössä",
       "- Luodissa ei ollut ruutia"
     ],
-    "correctAnswer": "- Ase laukaistiin lähietäisyydeltä (tyypillisesti yhdestä kolmesta jalkaan kohteesta)",
+    "correctAnswer": "- Ase laukaistiin lähietäisyydeltä",
     "explanation": "Palavat ruudinlastut ja höyrystynyt lyijy kulkevat vain muutaman jalan ennen kuin ne hajoavat ympäröivään ilmaan."
   },
   {
@@ -3878,12 +3878,12 @@
     "difficulty": "normal",
     "question": "Epäilty esittää kuitin, joka todistaa, että hän maksoi käteisellä tullikioskilla kahdensadan mailin päässä kello 20:00, väittäen, ettei hän olisi voinut tehdä kello 20:30 rikosta pääkaupungissa. Miten kamera osoittaa hänen valheensa?",
     "options": [
-      "Automaattinen rekisterikilpien tunnistus (ALPR) -kamera tallensi eri ajoneuvon; hän vain nappasi pudonneen hylätyn lipun",
+      "Automaattinen rekisterikilpien tunnistus -kamera tallensi eri ajoneuvon; hän vain nappasi pudonneen hylätyn lipun",
       "Tullikioskeilla ei ole kelloja",
       "Tullikioskit käyttävät auringon aikaa",
       "Hänen autonsa oli sähköauto"
     ],
-    "correctAnswer": "Automaattinen rekisterikilpien tunnistus (ALPR) -kamera tallensi eri ajoneuvon; hän vain nappasi pudonneen hylätyn lipun",
+    "correctAnswer": "Automaattinen rekisterikilpien tunnistus -kamera tallensi eri ajoneuvon; hän vain nappasi pudonneen hylätyn lipun",
     "explanation": "ALPR:n moottoritiellä olevat yläkamerat yhdistävät fyysiset aikaleimat korkearesoluutioisiin rekisterikilpikuvauksiin ja kuljettajan profiilikuvauksiin."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Miksi kirkas kolmiomainen lasiprismi hajottaa valkoisen auringonvalon säteen sateenkaaren väreihin?",
     "options": [
-      "Valon eri aallonpituudet taipuvat eri kulmissa kromaatisen dispersion vuoksi (sininen taipuu enemmän kuin punainen)",
+      "Valon eri aallonpituudet taipuvat eri kulmissa kromaatisen dispersion vuoksi",
       "Prisma sisältää sateenkaariväriä",
       "Valkoinen valo lämmittää lasia",
       "Prismat heijastavat valoa ympyröinä"
     ],
-    "correctAnswer": "Valon eri aallonpituudet taipuvat eri kulmissa kromaatisen dispersion vuoksi (sininen taipuu enemmän kuin punainen)",
+    "correctAnswer": "Valon eri aallonpituudet taipuvat eri kulmissa kromaatisen dispersion vuoksi",
     "explanation": "Lasin taitekerroin vaihtelee käänteisesti aallonpituuden kanssa; lyhyet siniset aallot hidastuvat ja taittuvat terävämmin kuin punaiset aallot."
   },
   {
@@ -4346,12 +4346,12 @@
     "difficulty": "normal",
     "question": "Miksi kansalliset sähköyhtiöt siirtävät sähköä vuorten yli 500 000 voltin jännitteellä sen sijaan, että käyttäisivät tavallista 220 volttia?",
     "options": [
-      "Korkeampi jännite vähentää siirtovirtaa suhteellisesti, minimoiden kaapeleissa syntyvän resistiivisen lämmön (I^2*R) hävikin",
+      "Korkeampi jännite vähentää siirtovirtaa suhteellisesti, minimoiden kaapeleissa syntyvän resistiivisen lämmön hävikin",
       "Korkea jännite kulkee nopeammin kuin valo",
       "500 kV tekee kaapeleista kevyempiä",
       "Korkea jännite hämmentää lintuja"
     ],
-    "correctAnswer": "Korkeampi jännite vähentää siirtovirtaa suhteellisesti, minimoiden kaapeleissa syntyvän resistiivisen lämmön (I^2*R) hävikin",
+    "correctAnswer": "Korkeampi jännite vähentää siirtovirtaa suhteellisesti, minimoiden kaapeleissa syntyvän resistiivisen lämmön hävikin",
     "explanation": "Tehohäviö linjoissa on virran neliö kertaa resistanssi (P_häviö = I^2 * R); jännitteen nostaminen vähentää virtaa samalla tekijällä."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Miksi kaupalliset meriliikenteen navigointialukset luottavat pyöriviin gyroskooppeihin perinteisten magneettisten kompassien sijaan?",
     "options": [
-      "Moottoroitu pyörivä gyroskooppi kohdistuu Maan maantieteelliseen pyörimisakseliin (tosi pohjoinen), eikä siihen vaikuta rungon magneettikentät",
+      "Moottoroitu pyörivä gyroskooppi kohdistuu Maan maantieteelliseen pyörimisakseliin, eikä siihen vaikuta rungon magneettikentät",
       "Gyroskoopit toimivat ilman virtaa",
       "Magneettiset kompassit jäätyvät suolavedessä",
       "Gyroskoopit kelluvat vedessä"
     ],
-    "correctAnswer": "Moottoroitu pyörivä gyroskooppi kohdistuu Maan maantieteelliseen pyörimisakseliin (tosi pohjoinen), eikä siihen vaikuta rungon magneettikentät",
+    "correctAnswer": "Moottoroitu pyörivä gyroskooppi kohdistuu Maan maantieteelliseen pyörimisakseliin, eikä siihen vaikuta rungon magneettikentät",
     "explanation": "Maan päivittäisen akselin pyörimisen aiheuttama presessio pakottaa heilurimaisen gyroskoopin pyörimisakselin vakautumaan tosien maantieteellisten meridiaanilinjausten mukaisesti."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Ennen kuin Mount Everestistä tehtiin virallinen mittaus Suuren trigonometrisen mittauksen toimesta vuonna 1856, mikä oli Maapallon korkein vuori?",
     "options": [
-      "Mount Everest (se oli silti fyysisesti korkein vuori, jopa ennen ihmisen löytämää)",
+      "Mount Everest",
       "Mount Kilimanjaro",
       "K2",
       "Mount Blanc"
     ],
-    "correctAnswer": "Mount Everest (se oli silti fyysisesti korkein vuori, jopa ennen ihmisen löytämää)",
+    "correctAnswer": "Mount Everest",
     "explanation": "Geologinen fyysinen korkeus on olemassa riippumatta ihmisen kartografisesta tunnustamisesta tai mittauksesta."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Maailmaa kiertävä epäilty väittää, että hän nukkui Lontoon asunnossaan kello 3:00 paikallista aikaa. Mikä havainto hänen mekaanisessa rannekellossaan paljastaa, että hän oli juuri saapunut Tokionista?",
     "options": [
-      "Hänen rannekellonsa oli asetettu tarkalleen yhdeksän tuntia eteenpäin, vastaten Tokion paikallista aurinkoaikaa (klo 12:00)",
+      "Hänen rannekellonsa oli asetettu tarkalleen yhdeksän tuntia eteenpäin, vastaten Tokion paikallista aurinkoaikaa",
       "Hänen kellonsa oli rikki",
       "Kello oli valmistettu Sveitsissä",
       "Ranneke oli märkä"
     ],
-    "correctAnswer": "Hänen rannekellonsa oli asetettu tarkalleen yhdeksän tuntia eteenpäin, vastaten Tokion paikallista aurinkoaikaa (klo 12:00)",
+    "correctAnswer": "Hänen rannekellonsa oli asetettu tarkalleen yhdeksän tuntia eteenpäin, vastaten Tokion paikallista aurinkoaikaa",
     "explanation": "Matkustajat säilyttävät usein lähtöaikavyöhykkeet analogisissa kelloissaan, paljastaen äskettäiset mannertenväliset lennot."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "Koulun käytävässä, jossa on 100 suljettua lokeroa, kulkee 100 oppilasta. Oppilas 1 avaa kaikki. Oppilas 2 sulkee joka toisen. Oppilas 3 vaihtaa tilan joka kolmannesta, aina oppilas 100 saakka. Mitkä lokerot jäävät auki?",
     "options": [
-      "Vain täydet neliöt numeroiduissa lokeroissa (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Vain täydet neliöt numeroiduissa lokeroissa",
       "Kaikki alkuluvuilla numeroidut lokerot",
       "Kaikki parillisella numerolla varustetut lokerot",
       "Kaikki parittomalla numerolla varustetut lokerot"
     ],
-    "correctAnswer": "Vain täydet neliöt numeroiduissa lokeroissa (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Vain täydet neliöt numeroiduissa lokeroissa",
     "explanation": "Vain täydet neliöt sisältävät parittoman määrän tekijöitä; kaikki muut numerot sisältävät tekijäpareja, mikä johtaa siihen, että lokerot sulkeutuvat."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "Peliohjelmassa valitset Oven 1 kolmesta. Juontaja avaa Oven 3, paljastaen vuohen, ja tarjoaa sinulle Ovea 2. Mikä antaa sinulle suurimman matemaattisen todennäköisyyden voittaa auto?",
     "options": [
-      "Vaihda Oveen 2 (2/3 voittomahdollisuus)",
-      "Pysy Oven 1 luona (2/3 voittomahdollisuus)",
+      "Vaihda Oveen 2",
+      "Pysy Oven 1 luona",
       "Se on tarkalleen 50/50, ei eroa",
       "Heitä kolikkoa"
     ],
-    "correctAnswer": "Vaihda Oveen 2 (2/3 voittomahdollisuus)",
+    "correctAnswer": "Vaihda Oveen 2",
     "explanation": "Alkuperäisellä valinnallasi oli 1/3 todennäköisyys; avaamattomaksi jäävä ovi perii koko 2/3 todennäköisyyden kahden muun oven osalta."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Yhden baseball-mailan ja pallon hinta on yhteensä 1,10 dollaria. Maila maksaa 1,00 dollaria enemmän kuin pallo. Kuinka paljon pallo maksaa?",
     "options": [
-      "0,05 $ (5 senttiä)",
-      "0,10 $ (10 senttiä)",
-      "0,01 $ (1 sentti)",
-      "0,50 $ (50 senttiä)"
+      "0,05 $",
+      "0,10 $",
+      "0,01 $",
+      "0,50 $"
     ],
-    "correctAnswer": "0,05 $ (5 senttiä)",
+    "correctAnswer": "0,05 $",
     "explanation": "Maila + Pallo = 1,10; Maila = Pallo + 1,00; joten 2*Pallo + 1,00 = 1,10, joten Pallo = 0,05 $ ja Maila = 1,05 $."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Lääkäri antaa sinulle kolme lääkepilleriä ja ohjeistaa ottamaan yhden pillerin joka 30 minuutti. Kuinka monta minuuttia pillerit riittävät?",
     "options": [
-      "60 minuuttia (1 tunti)",
+      "60 minuuttia",
       "90 minuuttia",
       "30 minuuttia",
       "120 minuuttia"
     ],
-    "correctAnswer": "60 minuuttia (1 tunti)",
+    "correctAnswer": "60 minuuttia",
     "explanation": "Nielet pillerin 1 minuutilla 0, pillerin 2 minuutilla 30 ja pillerin 3 minuutilla 60; kokonaiskulunut aika on 60 minuuttia."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Miten kaksi sisarusta voi jakaa kuorrutetun syntymäpäiväkakun oikeudenmukaisesti niin, että kumpikaan ei usko toisen saaneen isompaa siivua?",
     "options": [
-      "Yksi sisaruksista leikkaa kakun kahteen osaan, ja toinen sisaruksista valitsee oman osansa ensin ('minä leikkaan, sinä valitset')",
+      "Yksi sisaruksista leikkaa kakun kahteen osaan, ja toinen sisaruksista valitsee oman osansa ensin",
       "Punnitse jokainen pala postivaakassa",
       "Anna vanhemman leikata se silmät sidottuina",
       "Syökää koko kakku yhdessä"
     ],
-    "correctAnswer": "Yksi sisaruksista leikkaa kakun kahteen osaan, ja toinen sisaruksista valitsee oman osansa ensin ('minä leikkaan, sinä valitset')",
+    "correctAnswer": "Yksi sisaruksista leikkaa kakun kahteen osaan, ja toinen sisaruksista valitsee oman osansa ensin",
     "explanation": "Leikkaajan motivaatio on tehdä molemmista puoliskoista mahdollisimman identtiset, kun taas valitsija takaa itselleen mieluisimman palan."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Venäläisessä rulettipelissä, jossa on 6-luukkoinen revolveri, jossa on 2 vierekkäistä luotia, pelaaja 1 vetää liipaisinta tyhjässä luukussa. Pitäisikö pelaaja 2:n pyörittää rumpua vai vetää liipaisin suoraan?",
     "options": [
-      "Vedä liipaisin suoraan ilman pyöritystä (1/4 mahdollisuus laukaukseen verrattuna 2/6 = 1/3 jos pyöritetään)",
+      "Vedä liipaisin suoraan ilman pyöritystä",
       "Pyöritä rumpua sekoittaaksesi luukut",
       "Sillä ei ole matemaattista merkitystä",
       "Poista luodit"
     ],
-    "correctAnswer": "Vedä liipaisin suoraan ilman pyöritystä (1/4 mahdollisuus laukaukseen verrattuna 2/6 = 1/3 jos pyöritetään)",
+    "correctAnswer": "Vedä liipaisin suoraan ilman pyöritystä",
     "explanation": "Jäljellä on neljä tyhjää luukkua peräkkäin; neljästä tyhjästä luukusta seuraava luukku sisältää luodin vain yhdellä (25% vs 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Miksi puhdas oliiviöljy muuttuu sameaksi ja puolikiinteäksi, kun sitä säilytetään tavallisessa kotijääkaapissa?",
     "options": [
-      "Yksittäiset tyydyttymättömät rasvahapot, joilla on korkeampi sulamispiste, kiteytyvät jääkaapin lämpötilassa (noin 4°C)",
+      "Yksittäiset tyydyttymättömät rasvahapot, joilla on korkeampi sulamispiste, kiteytyvät jääkaapin lämpötilassa",
       "Öljyn vesi jäätyy huurteeksi",
       "Kylmä ilma hapettaa triglyseridejä",
       "Proteiinit hyytyvät bakteeritoiminnan seurauksena"
     ],
-    "correctAnswer": "Yksittäiset tyydyttymättömät rasvahapot, joilla on korkeampi sulamispiste, kiteytyvät jääkaapin lämpötilassa (noin 4°C)",
+    "correctAnswer": "Yksittäiset tyydyttymättömät rasvahapot, joilla on korkeampi sulamispiste, kiteytyvät jääkaapin lämpötilassa",
     "explanation": "Oleihappo ja triglyserolit jäätyvät lämpötiloissa 0°C–5°C, jolloin ne kovettuvat ilman, että öljy pilaantuu."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Miksi nykyaikaisissa henkilöautoissa on etutörmäysvyöhykkeet, jotka on suunniteltu murskautumaan helposti vakavan onnettomuuden aikana?",
     "options": [
-      "Törmäyksen vaikutusajan pidentäminen vähentää matkustajille siirtyvää huippuhidastumisvoimaa (F = dp/dt)",
+      "Törmäyksen vaikutusajan pidentäminen vähentää matkustajille siirtyvää huippuhidastumisvoimaa",
       "Tehdäkseen ajoneuvoista edullisempia valmistaa",
       "Estääkseen moottorin osien sinkoutumisen",
       "Imeyttääkseen bensatäyttöä turvallisesti"
     ],
-    "correctAnswer": "Törmäyksen vaikutusajan pidentäminen vähentää matkustajille siirtyvää huippuhidastumisvoimaa (F = dp/dt)",
+    "correctAnswer": "Törmäyksen vaikutusajan pidentäminen vähentää matkustajille siirtyvää huippuhidastumisvoimaa",
     "explanation": "Murskautumalla vaiheittain törmäysvyöhykkeet imevät kineettistä energiaa pidemmän ajan kuluessa, vähentäen kohtalokkaita hidastumishuippuja."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Miksi peili kääntää vasemman ja oikean meidän näkökulmastamme, mutta ei koskaan ylös ja alas?",
     "options": [
-      "Peili todella kääntää eteen-taakse (syvyysakseli), jonka aivomme havaitsevat vasemman ja oikean vaihtumisena",
+      "Peili todella kääntää eteen-taakse, jonka aivomme havaitsevat vasemman ja oikean vaihtumisena",
       "Painovoima kohdistaa fotonit pystysuoraan",
       "Ihmisen silmät ovat vaakasuorassa",
       "Peililasi on vaakasuorassa polarisoitunut"
     ],
-    "correctAnswer": "Peili todella kääntää eteen-taakse (syvyysakseli), jonka aivomme havaitsevat vasemman ja oikean vaihtumisena",
+    "correctAnswer": "Peili todella kääntää eteen-taakse, jonka aivomme havaitsevat vasemman ja oikean vaihtumisena",
     "explanation": "Heijastukset kääntävät z-akselin (kohtisuora peilin tasoon nähden). Me mielikuvituksessamme pyörähdämme 180 astetta kohdataksemme itsemme, mikä tuottaa näennäisen sivuttaiskäännöksen."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Miksi terävä keittiöveitsi leikkaa raakoja vihanneksia paljon vaivattomammin kuin tylsä veitsi?",
     "options": [
-      "Pieni reunapinta-ala kohdistaa alaspäin käytetyn voiman huomattavasti korkeammaksi leikkauspaineeksi (P = F/A)",
+      "Pieni reunapinta-ala kohdistaa alaspäin käytetyn voiman huomattavasti korkeammaksi leikkauspaineeksi",
       "Terävä teräs on tiheämpää",
       "Tylsät terät tuottavat kitkalämpöä",
       "Vihannekset houkuttelevat kemiallisesti teräviä reunoja"
     ],
-    "correctAnswer": "Pieni reunapinta-ala kohdistaa alaspäin käytetyn voiman huomattavasti korkeammaksi leikkauspaineeksi (P = F/A)",
+    "correctAnswer": "Pieni reunapinta-ala kohdistaa alaspäin käytetyn voiman huomattavasti korkeammaksi leikkauspaineeksi",
     "explanation": "Paine on kääntäen verrannollinen pinta-alaan. Mikroskooppinen partahöylän reuna luo tuhansia paunoja paineeksi neliötuumaa kohden."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Miksi kuivaa natriumkloridisuolaa ripotellaan jäisille jalkakäytäville, ja se saa kiinteän jään sulamaan pakkaslämpötiloissa?",
     "options": [
-      "Liuenneet suolionit alentavat veden jäätymispistettä alle nollan asteen (jäätymispisteen lasku)",
+      "Liuenneet suolionit alentavat veden jäätymispistettä alle nollan asteen",
       "Suola polttaa kemiallisesti jäätä eksotermisenä happona",
       "Suola imee auringonvaloa ja kuumenee 50 asteeseen",
       "Suolakiteet hion jäätä mekaanisesti"
     ],
-    "correctAnswer": "Liuenneet suolionit alentavat veden jäätymispistettä alle nollan asteen (jäätymispisteen lasku)",
+    "correctAnswer": "Liuenneet suolionit alentavat veden jäätymispistettä alle nollan asteen",
     "explanation": "Liuenneet ionit häiritsevät jään kiteytymisen termodynaamista tasapainoa, pakottaen veden pysymään nestemäisenä noin -21°C asti."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Miksi kuplia muodostuu veden kattilan pohjalle kauan ennen kuin vesi saavuttaa kiehumispisteensä, 100 celsiusastetta?",
     "options": [
-      "Liuenneet ilmakehän kaasut (typpi ja happi) saostuvat liuoksesta veden lämpötilan noustessa",
+      "Liuenneet ilmakehän kaasut saostuvat liuoksesta veden lämpötilan noustessa",
       "Vesimolekyylit hajoavat vetykaasuksi",
       "Metallipohja sulaa höyryksi",
       "Ilma pääsee ruostumattoman teräksen läpi"
     ],
-    "correctAnswer": "Liuenneet ilmakehän kaasut (typpi ja happi) saostuvat liuoksesta veden lämpötilan noustessa",
+    "correctAnswer": "Liuenneet ilmakehän kaasut saostuvat liuoksesta veden lämpötilan noustessa",
     "explanation": "Kaasujen liukoisuus laskee jyrkästi kuumennettaessa, jolloin aiemmin liuennut ilma muodostaa näkyviä kuplia 50–70 °C:ssa."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Miksi keittiöhanasta tasaisesti virtaava vesi kapenee ohuemmaksi virtaukseksi, kun se putoaa alaspäin?",
     "options": [
-      "Painovoiman kiihtyvyys lisää veden nopeutta, mikä vaatii pienemmän poikkipinta-alan tilavuusvirran säilyttämiseksi (A1*v1 = A2*v2)",
+      "Painovoiman kiihtyvyys lisää veden nopeutta, mikä vaatii pienemmän poikkipinta-alan tilavuusvirran säilyttämiseksi",
       "Ilmanpaine puristaa virran yhteen",
       "Pintajännitys vetää vettä sisäänpäin",
       "Haihtuminen pienentää tilavuutta"
     ],
-    "correctAnswer": "Painovoiman kiihtyvyys lisää veden nopeutta, mikä vaatii pienemmän poikkipinta-alan tilavuusvirran säilyttämiseksi (A1*v1 = A2*v2)",
+    "correctAnswer": "Painovoiman kiihtyvyys lisää veden nopeutta, mikä vaatii pienemmän poikkipinta-alan tilavuusvirran säilyttämiseksi",
     "explanation": "Joustamattomille nesteille tarkoitettu jatkuvuusyhtälö määrää, että kun nopeus kasvaa painovoiman vuoksi, poikkipinta-alan on pienennyttävä."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Miksi luistelija pyörii paljon nopeammin, kun hän vetää ojennetut kätensä tiukasti rintaansa kohti?",
     "options": [
-      "Kulmamomentin säilyminen määrää, että hitausmomentin pienentäminen lisää pyörimisnopeutta (L = I * omega)",
+      "Kulmamomentin säilyminen määrää, että hitausmomentin pienentäminen lisää pyörimisnopeutta",
       "Ilmanvastus vähenee hänen käsiään vasten",
       "Keskifugaalivoima työntää häntä ympäri",
       "Hänen lihaksensa tuottavat pyörivää vääntömomenttia"
     ],
-    "correctAnswer": "Kulmamomentin säilyminen määrää, että hitausmomentin pienentäminen lisää pyörimisnopeutta (L = I * omega)",
+    "correctAnswer": "Kulmamomentin säilyminen määrää, että hitausmomentin pienentäminen lisää pyörimisnopeutta",
     "explanation": "Kun ulkoinen vääntömomentti on nolla, kulmamäärä pysyy vakiona. Massan tuominen lähemmäs pyörimisakselia vähentää hitausmomenttia."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Miksi ääni kulkee suunnilleen neljä kertaa nopeammin kiinteissä teräksisissä kiskoissa kuin avoimessa ilmakehässä?",
     "options": [
-      "Teräksellä on huomattavasti suurempi elastisuusmoduuli (kokonaisjäykkyys), joka palauttaa siirtyneet atomit nopeasti huolimatta suuremmasta tiheydestä",
+      "Teräksellä on huomattavasti suurempi elastisuusmoduuli, joka palauttaa siirtyneet atomit nopeasti huolimatta suuremmasta tiheydestä",
       "Teräs johtaa sähköisiä akustisia aaltoja",
       "Ilmamolekyylit ovat liian raskaita värähdellä",
       "Ääni teräksessä kulkee valoaaltoina"
     ],
-    "correctAnswer": "Teräksellä on huomattavasti suurempi elastisuusmoduuli (kokonaisjäykkyys), joka palauttaa siirtyneet atomit nopeasti huolimatta suuremmasta tiheydestä",
+    "correctAnswer": "Teräksellä on huomattavasti suurempi elastisuusmoduuli, joka palauttaa siirtyneet atomit nopeasti huolimatta suuremmasta tiheydestä",
     "explanation": "Akustinen nopeus riippuu elastisen jäykkyyden ja tiheyden suhteesta: c = sqrt(E / rho). Teräksen valtava jäykkyys hallitsee."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Miksi sähköleivänpaahtimen lämmityslanka hehkuu kirkkaan punaisen-oranssina, kun virtajohto, joka on kytketty seinäpistorasiaan, pysyy viileänä?",
     "options": [
-      "Nichromilanka omaa huomattavasti suuremman sähköisen vastuksen kuin kupari, ja se tuottaa huomattavaa Joulen lämpöä (P = I^2 * R)",
+      "Nichromilanka omaa huomattavasti suuremman sähköisen vastuksen kuin kupari, ja se tuottaa huomattavaa Joulen lämpöä",
       "Virtajohdoissa on jäähdytysnestettä",
       "Seinäpistorasiat suodattavat lämmön pois",
       "Kuparijohdot hylkivät sähköenergiaa"
     ],
-    "correctAnswer": "Nichromilanka omaa huomattavasti suuremman sähköisen vastuksen kuin kupari, ja se tuottaa huomattavaa Joulen lämpöä (P = I^2 * R)",
+    "correctAnswer": "Nichromilanka omaa huomattavasti suuremman sähköisen vastuksen kuin kupari, ja se tuottaa huomattavaa Joulen lämpöä",
     "explanation": "Sähkövirta I on samanlainen koko sarjakytkennässä. Kuparin alhainen vastus tuottaa vähäistä lämpöä, kun taas nichromin korkea vastus saa sen hehkumaan."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Miksi sukeltaja vetää polviaan tiukasti rintaansa vasten suorittaessaan monikiertoisia voltteja korkealta lauteelta?",
     "options": [
-      "Kierrosradan säteen minimoiminen vähentää hitausmomenttia, mikä kiihdyttää pyörimisnopeutta merkittävästi (kulmamomentin säilyminen)",
+      "Kierrosradan säteen minimoiminen vähentää hitausmomenttia, mikä kiihdyttää pyörimisnopeutta merkittävästi",
       "Vastustaakseen kasvoihin kohdistuvaa tuulenpainetta",
       "Pysyäkseen lämpimänä korkeista pudotuksista",
       "Vähentääkseen veden iskua"
     ],
-    "correctAnswer": "Kierrosradan säteen minimoiminen vähentää hitausmomenttia, mikä kiihdyttää pyörimisnopeutta merkittävästi (kulmamomentin säilyminen)",
+    "correctAnswer": "Kierrosradan säteen minimoiminen vähentää hitausmomenttia, mikä kiihdyttää pyörimisnopeutta merkittävästi",
     "explanation": "Koska kulmamomentti säilyy vapaassa lennossa, pyörimisliikkeen hitauden vähentäminen lisää kulmanopeutta."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Miksi vesipisara kuumalla paistinpannulla sihisee ja liukuu metallin poikki ilman, että se kiehuu heti, jos pannu on äärimmäisen kuuma?",
     "options": [
-      "Ohuen eristävän höyrykalvon muodostuu pisaran alle, eristäen sen suorasta lämmönjohtumisesta (Leidenfrost-ilmiö)",
+      "Ohuen eristävän höyrykalvon muodostuu pisaran alle, eristäen sen suorasta lämmönjohtumisesta",
       "Vesi muuttuu kiinteäksi kuiva-jääkseksi",
       "Metalli laajenee ja hylkii vettä magneettisesti",
       "Äärimmäinen kuumuus jäädyttää veden pinnan"
     ],
-    "correctAnswer": "Ohuen eristävän höyrykalvon muodostuu pisaran alle, eristäen sen suorasta lämmönjohtumisesta (Leidenfrost-ilmiö)",
+    "correctAnswer": "Ohuen eristävän höyrykalvon muodostuu pisaran alle, eristäen sen suorasta lämmönjohtumisesta",
     "explanation": "Leidenfrost-pisteen yläpuolella alimmainen vesi höyrystyy nopeasti höyryksi, jonka lämmönjohtavuus on heikko, pitäen pisaran leijumassa."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Miksi sähkögeneraattori tuottaa sähköä, kun sen metallilankakelaa pyöräytetään magneettikentän sisällä?",
     "options": [
-      "Magneettivuo, joka muuttuu pyörivän kelan läpi, indusoi sähkömotorisen voiman (Faradayn laki sähkömagneettisesta induktiosta)",
+      "Magneettivuo, joka muuttuu pyörivän kelan läpi, indusoi sähkömotorisen voiman",
       "Magneetti kuumentaa lankaa, kunnes kipinöitä lentelee",
       "Kuparin ja raudan välinen kitka tuottaa sähköä",
       "Ilman ionisaatio syöttää virtapiirin"
     ],
-    "correctAnswer": "Magneettivuo, joka muuttuu pyörivän kelan läpi, indusoi sähkömotorisen voiman (Faradayn laki sähkömagneettisesta induktiosta)",
+    "correctAnswer": "Magneettivuo, joka muuttuu pyörivän kelan läpi, indusoi sähkömotorisen voiman",
     "explanation": "Faradayn laki määrää, että ajan mukaan vaihteleva magneettikenttä kohdistaa Lorentzin voimia liikkuviin elektroneihin, tuottaen sähköjännitteen."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Miksi tavallista käsipumppua käyttävä henkilö tuntee, että sen painaminen alas käy paljon vaikeammaksi, kun polkupyörän rengas täyttyy täysin?",
     "options": [
-      "Korkeampi sisäinen rengaspaine työntää vasten pumpun mäntälevyä suuremmalla vastaisella pneumaattisella voimalla (F = P * A)",
+      "Korkeampi sisäinen rengaspaine työntää vasten pumpun mäntälevyä suuremmalla vastaisella pneumaattisella voimalla",
       "Pumpun metalli laajenee lämmöstä",
       "Rengaan kumi imee pumpun öljyn",
       "Ilma muuttuu kiinteäksi kitkaksi"
     ],
-    "correctAnswer": "Korkeampi sisäinen rengaspaine työntää vasten pumpun mäntälevyä suuremmalla vastaisella pneumaattisella voimalla (F = P * A)",
+    "correctAnswer": "Korkeampi sisäinen rengaspaine työntää vasten pumpun mäntälevyä suuremmalla vastaisella pneumaattisella voimalla",
     "explanation": "Rengasventtiilin avaamiseksi pumpun sylinteripaineen on oltava suurempi kuin rengaspaine; korkea takaiskuvastus vaatii suuremman voiman työntämiseen."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Lautta lähtee satamasta Japanissa tiistaiaamuna ja purjehtii suoraan itään Tyynenmeren yli 24 tunnin ajan. Kun se saapuu määränpäähänsä, mikä viikonpäivä on paikallisen kalenterin mukaan?",
     "options": [
-      "Tiistaiaamu (tai maanantai)",
+      "Tiistaiaamu",
       "Keskiviikkoaamu",
       "Torstaisaamu",
       "Perjantaiaamu"
     ],
-    "correctAnswer": "Tiistaiaamu (tai maanantai)",
+    "correctAnswer": "Tiistaiaamu",
     "explanation": "Kansainvälisen päivämäärärajan ylittäminen itään vähentää koko kalenteripäivän (24 tuntia), mikä saa aluksen toistamaan saman kalenteripäivän."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Lippaassa on 3-numeroinen yhdistelmälukko, jokaisessa numerovalitsimessa numerot 0–9. Varas tietää, että oikeiden yhdistelmän numeroiden summa on 25 ja kaikki kolme numeroa ovat parittomia. Kuinka monta mahdollista yhdistelmää hänen täytyy kokeilla?",
     "options": [
-      "Vain 3 yhdistelmää (9-9-7, 9-7-9, 7-9-9)",
+      "Vain 3 yhdistelmää",
       "10 yhdistelmää",
       "27 yhdistelmää",
       "1 yhdistelmä"
     ],
-    "correctAnswer": "Vain 3 yhdistelmää (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Vain 3 yhdistelmää",
     "explanation": "Yksinumeroiset parittomat luvut ovat 1, 3, 5, 7, 9. Kolmen parittoman yksinumeroisen suurin summa on 9+9+9=27. Ainoa tapa, jolla kolmen parittoman yksinumeroisen summa on 25, on {9, 9, 7} kolmessa permutaatiossa."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Miksi sanan 'SININEN', joka on painettu kirkkaan punaisella musteella, lukeminen saa ihmiset epäröimään merkittävästi ennen musteen värin nimeämistä ääneen?",
     "options": [
-      "Aivot käsittelevät automaattista sananlukemista nopeammin kuin värin havaitsemista, mikä aiheuttaa kognitiivista häiriötä (Stroopin ilmiö)",
+      "Aivot käsittelevät automaattista sananlukemista nopeammin kuin värin havaitsemista, mikä aiheuttaa kognitiivista häiriötä",
       "Punainen ja sininen ovat toisiaan täydentäviä värejä",
       "Näköhermo kääntää punaisen valon",
       "Ihmisen puheen motoriset keskukset viivästyvät värien vuoksi"
     ],
-    "correctAnswer": "Aivot käsittelevät automaattista sananlukemista nopeammin kuin värin havaitsemista, mikä aiheuttaa kognitiivista häiriötä (Stroopin ilmiö)",
+    "correctAnswer": "Aivot käsittelevät automaattista sananlukemista nopeammin kuin värin havaitsemista, mikä aiheuttaa kognitiivista häiriötä",
     "explanation": "Automatisoitu semanttinen tekstinkäsittely häiritsee hitaampaa aistitehtävää, jossa tunnistetaan pigmentin sävy, hidastaen reaktioaikoja."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Etsivä löytää rikospaikalta rikkoutuneen rannekellon. Tuntiviisari on täysin irronnut, mutta minuuttiviisari osoittaa täsmälleen 48 minuuttia yli tasatunnin. Mikä oli puuttuvan tuntiviisarin tarkka sijainti?",
     "options": [
-      "Neljä viidesosaa matkaa kahden numeron välillä (täsmälleen 288 astetta tuntikierroksessa)",
+      "Neljä viidesosaa matkaa kahden numeron välillä",
       "Suoraan numeron 9 kohdalla",
       "Puolivälissä kahden numeron välillä",
       "Suoraan numeron 10 kohdalla"
     ],
-    "correctAnswer": "Neljä viidesosaa matkaa kahden numeron välillä (täsmälleen 288 astetta tuntikierroksessa)",
+    "correctAnswer": "Neljä viidesosaa matkaa kahden numeron välillä",
     "explanation": "48 minuuttia edustaa 48/60 = 4/5 (0,8) koko tunnista; tuntiviisari liikkuu suhteessa 4/5 kulmamatkasta seuraavaan tuntiin."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Vangille esitellään kaksi identtistä ruukkua ja 50 valkoista marmoria sekä 50 mustaa marmoria. Vanginvartija valitsee satunnaisesti yhden ruukun ja ottaa siitä satunnaisesti yhden marmorin. Jos se on valkoinen, vanki vapautetaan; jos musta, teloitetaan. Kuinka vangin tulisi jakaa marmorit maksimoidakseen selviytymismahdollisuutensa?",
     "options": [
-      "Laita 1 valkoinen marmori urnaan A, ja kaikki jäljellä olevat 99 marmoria (49 valkoista, 50 mustaa) urnaan B",
+      "Laita 1 valkoinen marmori urnaan A, ja kaikki jäljellä olevat 99 marmoria urnaan B",
       "Laita 25 valkoista ja 25 mustaa jokaiseen urnaaseen",
       "Laita kaikki 50 valkoista urnaan A ja kaikki 50 mustaa urnaan B",
       "Laita 50 mustaa Urniin A ja 50 valkoista Urniin B"
     ],
-    "correctAnswer": "Laita 1 valkoinen marmori urnaan A, ja kaikki jäljellä olevat 99 marmoria (49 valkoista, 50 mustaa) urnaan B",
+    "correctAnswer": "Laita 1 valkoinen marmori urnaan A, ja kaikki jäljellä olevat 99 marmoria urnaan B",
     "explanation": "Tämä antaa: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7 % selviytymisen todennäköisyys, verrattuna 50 %:iin tasajaossa."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Kolikkoa heitetään 9 kertaa ja se osuu aina kruunaan joka kerta. Mikä on tarkka matemaattinen todennäköisyys, että 10. heitto osuu kruunaan, olettaen että kolikko on rehellinen ja reilu?",
     "options": [
-      "Tarkalleen 50 prosenttia (1:2)",
+      "Tarkalleen 50 prosenttia",
       "Alle 1 prosenttia",
       "90 prosenttia",
       "75 prosenttia"
     ],
-    "correctAnswer": "Tarkalleen 50 prosenttia (1:2)",
+    "correctAnswer": "Tarkalleen 50 prosenttia",
     "explanation": "Uhkapelaajan harhaluulo saa ihmiset uskomaan, että klaava on 'erääntyvä'. Riippumattomilla satunnaisilla kokeilla ei ole muistia; jokainen heitto pysyy 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Salapoliisi haastattelee kolmea todistajaa pakenemis-onnettomuudesta. Todistaja A sanoo, että auto oli sininen; todistaja B sanoo, että se oli tummanharmaa; todistaja C sanoo, että se oli tummansininen. Kolarointi tapahtui klo 2:00 matalapaineisten natriumkeltavalojen alla. Mikä oli auton todellinen väri?",
     "options": [
-      "Sininen (natriumin yksivärinen keltainen valo saa puhtaan sinisen näyttämään erittäin tummalta tai hiilenharmaalta)",
+      "Sininen",
       "Kirkkaan keltainen",
       "Valkoinen",
       "Kirkkaan punainen"
     ],
-    "correctAnswer": "Sininen (natriumin yksivärinen keltainen valo saa puhtaan sinisen näyttämään erittäin tummalta tai hiilenharmaalta)",
+    "correctAnswer": "Sininen",
     "explanation": "Matalapaineiset natriumhöyrylamput lähettävät kapeaa yksiväristä valoa noin 589 nm; siniset pigmentit heijastavat vähäisesti keltaista valoa, mikä tekee niistä lähes mustia tai tummanharmaita."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Miksi sähkölinjoilla istuvat linnut lentävät pois yhtenäisesti sekunteja ennen kuin ihmiset maassa tuntevat maanjäristyksen tärinän?",
     "options": [
-      "Lintujen jalkojen somatosensoriset mekanoreseptorit (Herbstin kappaleet) havaitsevat nopeat korkean taajuuden primaariset P-aallot kauan ennen kuin tuhoisat S-aallot saapuvat",
+      "Lintujen jalkojen somatosensoriset mekanoreseptorit havaitsevat nopeat korkean taajuuden primaariset P-aallot kauan ennen kuin tuhoisat S-aallot saapuvat",
       "Linnut näkevät murtumista tulevaa sähkömagneettista säteilyä",
       "Linnut haistavat haljenneen maan vapauttaman otsonin",
       "Linnut kuulevat maan ytimestä peräisin olevaa infraääntä"
     ],
-    "correctAnswer": "Lintujen jalkojen somatosensoriset mekanoreseptorit (Herbstin kappaleet) havaitsevat nopeat korkean taajuuden primaariset P-aallot kauan ennen kuin tuhoisat S-aallot saapuvat",
+    "correctAnswer": "Lintujen jalkojen somatosensoriset mekanoreseptorit havaitsevat nopeat korkean taajuuden primaariset P-aallot kauan ennen kuin tuhoisat S-aallot saapuvat",
     "explanation": "Primaariset puristavat seismiset P-aallot liikkuvat lähes kaksi kertaa nopeammin kuin leikkaavat S-aallot, laukaisten valppaat käyttäytymisreaktiot herkillä eläinten aistimilla."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Kuljettajalle on annettu tehtäväksi toimittaa paketti autiomaan 4 päivässä. Yksi henkilö voi kantaa vain 3 päivän vesivarannot. Kuinka monta henkilöä tarvitaan vähintään, jotta paketti toimitetaan turvallisesti ja kaikki palaavat hengissä?",
     "options": [
-      "2 henkilöä (apuri kävelee 1 päivän, siirtää 1 päivän varat kuljettajalle, käyttää 1 päivän paluuseen)",
+      "2 henkilöä",
       "3 henkilöä",
       "1 henkilö",
       "4 henkilöä"
     ],
-    "correctAnswer": "2 henkilöä (apuri kävelee 1 päivän, siirtää 1 päivän varat kuljettajalle, käyttää 1 päivän paluuseen)",
+    "correctAnswer": "2 henkilöä",
     "explanation": "Päivä 1: Molemmat kuluttavat 1 päivän veden. Apuri siirtää 1 päivän varat kuljettajalle (kuljettajalla täysi 3 päivää). Apuri käyttää jäljellä olevan päivän takaisin kävelemiseen. Kuljettaja kulkee jäljellä 3 päivää."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Kemisti asettaa avaamattoman tölkin dieettikoolaa ja avaamattoman tölkin tavallista sokerista koolaa vesisankoon. Dieettikola kelluu, kun taas tavallinen kola uppoaa pohjaan. Miksi?",
     "options": [
-      "Tavallinen kola sisältää tiheää liuennutta korkean fruktoosipitoisuuden maissisiirappia (noin 39 grammaa sokeria), mikä kasvattaa tölkin kokotiheyttä veden yläpuolelle",
+      "Tavallinen kola sisältää tiheää liuennutta korkean fruktoosipitoisuuden maissisiirappia, mikä kasvattaa tölkin kokotiheyttä veden yläpuolelle",
       "Dieettikola sisältää heliumia",
       "Tavallisen kolan tölkit ovat valmistettu paksummasta alumiinista",
       "Dieettikolatölkeissä on vähemmän nestemäärää"
     ],
-    "correctAnswer": "Tavallinen kola sisältää tiheää liuennutta korkean fruktoosipitoisuuden maissisiirappia (noin 39 grammaa sokeria), mikä kasvattaa tölkin kokotiheyttä veden yläpuolelle",
+    "correctAnswer": "Tavallinen kola sisältää tiheää liuennutta korkean fruktoosipitoisuuden maissisiirappia, mikä kasvattaa tölkin kokotiheyttä veden yläpuolelle",
     "explanation": "Sokeri lisää noin 39 g tiheää massaa ilman, että tölkin tilavuus kasvaa, mikä tekee tavallisen kolan massatiheydestä yli 1,0 g/cm³."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Patikoija, joka on eksynyt metsään pilvisenä päivänä, määrittää pohjoisen tarkasti ilman kompassia tai näkyvää aurinkoa. Hän tarkistaa puiden rungolla olevan sammalen ja huomaa sen jakautuneen tasaisesti, mutta huomaa, että puun oksien kasvu on johdonmukaisesti paksumpaa toisella puolella. Mille puolelle?",
     "options": [
-      "Etelä (pohjoisella pallonpuoliskolla puut saavat suoraa auringonvaloa etelästä, mikä edistää rehevää lehvistön kasvua)",
+      "Etelä",
       "Pohjoinen",
       "Itä",
       "Länsi"
     ],
-    "correctAnswer": "Etelä (pohjoisella pallonpuoliskolla puut saavat suoraa auringonvaloa etelästä, mikä edistää rehevää lehvistön kasvua)",
+    "correctAnswer": "Etelä",
     "explanation": "Fotosynteettinen heliotropismi ohjaa oksia ja lehtitiheyttä kohti auringon kulkua, joka sijaitsee etelässä pohjoisen lauhkeiden leveysasteiden alueella."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Miksi tavallinen jääkaappimagneetti tarttuu tiukasti teräksiseen jääkaapin oveen, mutta liukuu hitaasti alaspäin, jos niiden väliin laitetaan yksittäinen paksu kartonki?",
     "options": [
-      "Magneettikentän voimakkuus laskee dramaattisesti etäisyyden kasvaessa (käänteisesti suunnilleen kolmannen tai neljännen potenssin verran etäisyydestä).",
+      "Magneettikentän voimakkuus laskee dramaattisesti etäisyyden kasvaessa.",
       "Kartonki demagnetoi magneetin.",
       "Kartonki luo sähkömagneettisen suojauksen.",
       "Painovoima kasvaa kartongilla."
     ],
-    "correctAnswer": "Magneettikentän voimakkuus laskee dramaattisesti etäisyyden kasvaessa (käänteisesti suunnilleen kolmannen tai neljännen potenssin verran etäisyydestä).",
+    "correctAnswer": "Magneettikentän voimakkuus laskee dramaattisesti etäisyyden kasvaessa.",
     "explanation": "Dipolimagneettinen vetovoima heikkenee nopeasti etäisyyden kasvaessa (F ~ 1/r^4); ilmaraon paksuuden lisääminen vähentää magneettista pitovoimaa huomattavasti."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Miksi akustinen kitara kuulostaa merkittävästi erilaiselta, kun sitä näppäillään lähellä siltaa verrattuna siihen, että näppäillään soittimen kaiutinaukon päällä?",
     "options": [
-      "Kovan sillan läheltä nykiminen kiihdyttää korkeataajuisia harmonisia tiloja (diskantti), kun taas keskeltä nykiminen kiihdyttää lämpimiä perustaajuuksia",
+      "Kovan sillan läheltä nykiminen kiihdyttää korkeataajuisia harmonisia tiloja, kun taas keskeltä nykiminen kiihdyttää lämpimiä perustaajuuksia",
       "Kielet ovat paksumpia lähellä satulaa",
       "Sormet lämmittävät kieliä sillalla",
       "Sillan nykiminen käyttää vain magneettista tallenninta"
     ],
-    "correctAnswer": "Kovan sillan läheltä nykiminen kiihdyttää korkeataajuisia harmonisia tiloja (diskantti), kun taas keskeltä nykiminen kiihdyttää lämpimiä perustaajuuksia",
+    "correctAnswer": "Kovan sillan läheltä nykiminen kiihdyttää korkeataajuisia harmonisia tiloja, kun taas keskeltä nykiminen kiihdyttää lämpimiä perustaajuuksia",
     "explanation": "Alkuperäisen jousen siirtymägeometria määrää Fourierin harmonikkojen kertoimet; rajojen läheisyys suosii lyhyitä aallonpituuksia (kirkkain, terävä sävy)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Miksi vanha heilurikello kulkee nopeammin ja näyttää enemmän aikaa, kun se viedään korkean vuoren huipulle?",
     "options": [
-      "Itse asiassa se käy hitaammin korkealla vuoren korkeudella, koska painovoiman kiihtyvyys g vähenee etäisyyden kasvaessa Maan keskipisteestä (T = 2*pi*sqrt(L/g))",
+      "Itse asiassa se käy hitaammin korkealla vuoren korkeudella, koska painovoiman kiihtyvyys g vähenee etäisyyden kasvaessa Maan keskipisteestä)",
       "Se käy nopeammin, koska ilma on ohuempaa",
       "Kylmä vuoristoilma kutistaa hammasrattaat",
       "Ilmanpaine vetää heiluria"
     ],
-    "correctAnswer": "Itse asiassa se käy hitaammin korkealla vuoren korkeudella, koska painovoiman kiihtyvyys g vähenee etäisyyden kasvaessa Maan keskipisteestä (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Itse asiassa se käy hitaammin korkealla vuoren korkeudella, koska painovoiman kiihtyvyys g vähenee etäisyyden kasvaessa Maan keskipisteestä)",
     "explanation": "Painovoiman vetovoima g heikkenee korkeuden myötä; koska jakso T on kääntäen verrannollinen sqrt(g):hen, jakso pitenee, hidastaen kellon kulkua."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Miksi valtameren tsunami kulkee syvän avoimen valtameren yli hämmästyttävällä matkanopeudella, joka on samanlainen kuin suihkulentokoneen (500 mph), käytännössä ilman näkyvää aallonkorkeutta?",
     "options": [
-      "Tsunamit ovat matalavesiaalloja suhteessa niiden valtavaan aallonpituuteen (satoja maileja), jossa aaltoliikkeen nopeus on sqrt(g * syvyys)",
+      "Tsunamit ovat matalavesiaalloja suhteessa niiden valtavaan aallonpituuteen, jossa aaltoliikkeen nopeus on sqrt",
       "Meren tuulet työntävät niitä yliääninopeuksilla",
       "Merenalainen tulivuorilämpö kiehauttaa vettä eteenpäin",
       "Maanjäristykset kallistavat merialuetta"
     ],
-    "correctAnswer": "Tsunamit ovat matalavesiaalloja suhteessa niiden valtavaan aallonpituuteen (satoja maileja), jossa aaltoliikkeen nopeus on sqrt(g * syvyys)",
+    "correctAnswer": "Tsunamit ovat matalavesiaalloja suhteessa niiden valtavaan aallonpituuteen, jossa aaltoliikkeen nopeus on sqrt",
     "explanation": "Koska aallonpituus ulottuu jopa 200 km, meren syvyys (4 km) on suhteellisesti matala. Aallon nopeus v = sqrt(9.8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Miksi tavallinen auton pakoputki tiputtaa nestemäisiä vesipisaroita viileänä aamuna heti kylmän moottorin käynnistämisen jälkeen?",
     "options": [
-      "Hiilivetybensiinin polttaminen tuottaa luonnollisesti vesihöyryä (H2O) ja hiilidioksidia, jotka tiivistyvät kylmiin metallisiin pakoputken seiniin",
+      "Hiilivetybensiinin polttaminen tuottaa luonnollisesti vesihöyryä ja hiilidioksidia, jotka tiivistyvät kylmiin metallisiin pakoputken seiniin",
       "Jäähdytin vuotaa pakoputkeen",
       "Bensiiniin on sekoitettu hanavettä",
       "Katalysaattori saa aikaan sateen"
     ],
-    "correctAnswer": "Hiilivetybensiinin polttaminen tuottaa luonnollisesti vesihöyryä (H2O) ja hiilidioksidia, jotka tiivistyvät kylmiin metallisiin pakoputken seiniin",
+    "correctAnswer": "Hiilivetybensiinin polttaminen tuottaa luonnollisesti vesihöyryä ja hiilidioksidia, jotka tiivistyvät kylmiin metallisiin pakoputken seiniin",
     "explanation": "Täydellinen palamisreaktio: C_n H_2n+2 + O2 -> CO2 + H2O. Kun pakoputki on kylmä, kuuma pakokaasujen kosteus tiivistyy nestepisaroiksi."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Miksi sukeltaja syvissä valtamerivesissä näkee kaiken kylpeneenä syvän sinisissä ja turkooseissa sävyissä, kun kirkkaan punainen on täysin poissa?",
     "options": [
-      "Vesimolekyylit absorboivat pitkän aallonpituuden valoa (punainen, oranssi, keltainen) ensimmäisten 10-15 metrin syvyydessä",
+      "Vesimolekyylit absorboivat pitkän aallonpituuden valoa ensimmäisten 10-15 metrin syvyydessä",
       "Vesilasit suodattavat pois punaisen valon",
       "Kalastot kuluttavat punaisen valon fotoneita",
       "Syvässä valtamerivedessä syntyy sinistä luminesenssia"
     ],
-    "correctAnswer": "Vesimolekyylit absorboivat pitkän aallonpituuden valoa (punainen, oranssi, keltainen) ensimmäisten 10-15 metrin syvyydessä",
+    "correctAnswer": "Vesimolekyylit absorboivat pitkän aallonpituuden valoa ensimmäisten 10-15 metrin syvyydessä",
     "explanation": "Nestemäisen veden erilainen sähkömagneettisen spektrin absorptio vaimentaa punaisia aallonpituuksia nopeasti; vain korkeaenerginen sininen valo tunkeutuu syvälle."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Miksi kuivajää (kiinteä hiilidioksidi) muuttuu suoraan höyryksi jättämättä mitään nestelammikkoa pöydälle?",
     "options": [
-      "Merenpinnan ilmanpaine (1 atm) on selvästi hiilidioksidin kolmipistepainetta (5,1 atm) alempi, mikä aiheuttaa suoran sublimoitumisen.",
+      "Merenpinnan ilmanpaine on selvästi hiilidioksidin kolmipistepainetta alempi, mikä aiheuttaa suoran sublimoitumisen.",
       "Kuivajää on tehty paineistetusta ilmasta.",
       "Neste haihtuu nanosekunnissa.",
       "Huoneen lämpö tuhoaa nestemäisen hiilen."
     ],
-    "correctAnswer": "Merenpinnan ilmanpaine (1 atm) on selvästi hiilidioksidin kolmipistepainetta (5,1 atm) alempi, mikä aiheuttaa suoran sublimoitumisen.",
+    "correctAnswer": "Merenpinnan ilmanpaine on selvästi hiilidioksidin kolmipistepainetta alempi, mikä aiheuttaa suoran sublimoitumisen.",
     "explanation": "Aineet voivat esiintyä nestevaiheessa vain kolmipistepaineensa yläpuolella. Normaali-ilmanpaineessa kiinteä CO2 sublimoituu suoraan kaasuksi -78,5 °C:ssa."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Miksi henkilö, joka käyttää tavallisia saksia, leikkaa helposti paksua kangasta saksien saranan lähellä, mutta kamppailee leikatessaan terien kärjissä?",
     "options": [
-      "Lyhyempi etäisyys saranasta tarjoaa suuremman mekaanisen edun ja korkeamman puristusvoiman (Momentti = Voima * Etäisyys)",
+      "Lyhyempi etäisyys saranasta tarjoaa suuremman mekaanisen edun ja korkeamman puristusvoiman",
       "Terät ovat terävämmät saranan lähellä",
       "Kärjissä on suurempi kitka",
       "Kangas venyy kärjissä"
     ],
-    "correctAnswer": "Lyhyempi etäisyys saranasta tarjoaa suuremman mekaanisen edun ja korkeamman puristusvoiman (Momentti = Voima * Etäisyys)",
+    "correctAnswer": "Lyhyempi etäisyys saranasta tarjoaa suuremman mekaanisen edun ja korkeamman puristusvoiman",
     "explanation": "Sakset toimivat luokan 1 vipuna. Kuorman varsi on lyhyin tukipisteen lähellä, mikä tuottaa maksimaalisen mekaanisen leikkausvoiman suhteen."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Miksi lentokoneen matkustamo tuntuu kuivalta ja saa matkustajien kurkun ja ihon kuivumaan nopeasti pitkän mannertenvälisen lennon aikana?",
     "options": [
-      "Matkalentokorkeudella (-50°C) ohjaamoon vedetty ulkoilma sisältää käytännössä nolla absoluuttista kosteutta, joka pysyy kuivana lämmitettäessä",
+      "Matkalentokorkeudella ohjaamoon vedetty ulkoilma sisältää käytännössä nolla absoluuttista kosteutta, joka pysyy kuivana lämmitettäessä",
       "Ilmastointi imee ihmisen kosteuden",
       "Lentopolttoaineen palaminen kuivattaa ilmaa",
       "Matkustamon ilmanpaine haihduttaa hien välittömästi"
     ],
-    "correctAnswer": "Matkalentokorkeudella (-50°C) ohjaamoon vedetty ulkoilma sisältää käytännössä nolla absoluuttista kosteutta, joka pysyy kuivana lämmitettäessä",
+    "correctAnswer": "Matkalentokorkeudella ohjaamoon vedetty ulkoilma sisältää käytännössä nolla absoluuttista kosteutta, joka pysyy kuivana lämmitettäessä",
     "explanation": "35 000 jalan korkeudessa ympäröivä ilma on jäätävän kylmää eikä kykene pidättämään kosteutta; sen lämmittäminen 22°C:een laskee suhteellisen matkustamon kosteusprosentin alle 10-15 %, kuivemmaksi kuin useimmat aavikot."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Pankkiluukun yhdistelmäkiekossa on 40 numeroa. Kuinka monta mahdollista yhdistelmää on tavallisessa kolmen numeron lukossa?",
     "options": [
-      "64 000 yhdistelmää (40 * 40 * 40)",
+      "64 000 yhdistelmää",
       "120 yhdistelmää",
       "400 yhdistelmää",
       "1 600 yhdistelmää"
     ],
-    "correctAnswer": "64 000 yhdistelmää (40 * 40 * 40)",
+    "correctAnswer": "64 000 yhdistelmää",
     "explanation": "Jokaisella kolmesta itsenäisestä paikasta on 40 mahdollisuutta: 40^3 = 64 000 erillistä yhdistelmää."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Sukellusveneen komentaja navigoi veden alla kolmen kuukauden ajan nousematta pintaan. Miten ydinvoimalla toimivat sukellusveneet tuottavat tuoretta hengitettävää happea miehistölle merivedestä?",
     "options": [
-      "Höyrystämättömän veden elektrolyysi pilkkoo H2O-molekyylit hengitettäväksi happikaasuksi ja vapautetuksi vedyksi (2 H2O -> 2 H2 + O2)",
+      "Höyrystämättömän veden elektrolyysi pilkkoo H2O-molekyylit hengitettäväksi happikaasuksi ja vapautetuksi vedyksi",
       "Ne kuljettavat vain paineilmasäiliöitä",
       "Kemiallinen levä imee CO2",
       "Ne suodattavat vedessä liuenneen hapen kaloista"
     ],
-    "correctAnswer": "Höyrystämättömän veden elektrolyysi pilkkoo H2O-molekyylit hengitettäväksi happikaasuksi ja vapautetuksi vedyksi (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Höyrystämättömän veden elektrolyysi pilkkoo H2O-molekyylit hengitettäväksi happikaasuksi ja vapautetuksi vedyksi",
     "explanation": "Ydinreaktorin sähkö syöttää elektrolyyttisiä kennoja, jotka hajottavat vesimolekyylejä ja tarjoavat rajattoman määrän puhdasta happea."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Miksi puhelinlinjoilla istuvat linnut sijoittuvat suunnilleen yhtä suuriin etäisyyksiin toisistaan?",
     "options": [
-      "Yksilöllinen visuaalinen henkilökohtainen tila (yksilöllinen etäisyys) tasapainottaa sosiaalisen parveilun vaiston ja nokkimisen välttämisen alueen",
+      "Yksilöllinen visuaalinen henkilökohtainen tila tasapainottaa sosiaalisen parveilun vaiston ja nokkimisen välttämisen alueen",
       "Sähköinen hylkiminen erottaa niiden höyhenet",
       "Johdot sisältävät yhtäsuuria magneettisia uria",
       "Johtimen fyysisen kuorman tasapainottamiseksi"
     ],
-    "correctAnswer": "Yksilöllinen visuaalinen henkilökohtainen tila (yksilöllinen etäisyys) tasapainottaa sosiaalisen parveilun vaiston ja nokkimisen välttämisen alueen",
+    "correctAnswer": "Yksilöllinen visuaalinen henkilökohtainen tila tasapainottaa sosiaalisen parveilun vaiston ja nokkimisen välttämisen alueen",
     "explanation": "Etnologinen yksilöetäisyys varmistaa, että jokainen lintu pysyy juuri nokkimisalueensa ulkopuolella säilyttäen samalla parven turvallisuuden."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Miksi luonnollisesti mutkittelevat joet kehittyvät luonnostaan silmukkamaisiksi mutkiksi (mekkereiksi) sen sijaan, että ne virtaisivat suorassa linjassa tasaisilla tasangoilla?",
     "options": [
-      "Vesi virtaa nopeimmin joen ulkokehällä, eroosioi ulkokehää ja kuljettaa sedimenttiä hitaammalle sisämutkalle (kierukka-flow)",
+      "Vesi virtaa nopeimmin joen ulkokehällä, eroosioi ulkokehää ja kuljettaa sedimenttiä hitaammalle sisämutkalle",
       "Puiden juuret ohjaavat joen kulkua",
       "Maanjäristykset taivuttavat joenuomia",
       "Kaloille rakennetut pesät estävät suorat virtaukset"
     ],
-    "correctAnswer": "Vesi virtaa nopeimmin joen ulkokehällä, eroosioi ulkokehää ja kuljettaa sedimenttiä hitaammalle sisämutkalle (kierukka-flow)",
+    "correctAnswer": "Vesi virtaa nopeimmin joen ulkokehällä, eroosioi ulkokehää ja kuljettaa sedimenttiä hitaammalle sisämutkalle",
     "explanation": "Toissijainen kierukka-flow aiheuttaa poikittaisen kuljetuksen: ulkokehällä esiintyy keskipakoiseroosiota (leikkauskansi), kun taas sisäkehällä kertyy point-barin lietettä."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Miksi lepakkot, jotka navigoivat täysin pimeässä, eivät koskaan törmää ohuisiin kalastuslankoihin, jotka on kiinnitetty huoneen poikki?",
     "options": [
-      "Ne lähettävät korkeataajuisia ultraäänisiä kliksejä (20–100 kHz) ja käsittelevät pieniä Doppler-heijastumisen viiveitä korkean resoluution 3D-akustisiksi kuviksi.",
+      "Ne lähettävät korkeataajuisia ultraäänisiä kliksejä ja käsittelevät pieniä Doppler-heijastumisen viiveitä korkean resoluution 3D-akustisiksi kuviksi.",
       "Lepakoilla on yö näkyvissä infrapunasilmät.",
       "Langat heijastavat magneettikenttiä.",
       "Lepakot tuntevat ilmavirtauksia turkissaan."
     ],
-    "correctAnswer": "Ne lähettävät korkeataajuisia ultraäänisiä kliksejä (20–100 kHz) ja käsittelevät pieniä Doppler-heijastumisen viiveitä korkean resoluution 3D-akustisiksi kuviksi.",
+    "correctAnswer": "Ne lähettävät korkeataajuisia ultraäänisiä kliksejä ja käsittelevät pieniä Doppler-heijastumisen viiveitä korkean resoluution 3D-akustisiksi kuviksi.",
     "explanation": "Kurkunpään kaikuluotauksen pulssien akustiset aallonpituudet ovat millimetrin mittakaavaisia, mikä mahdollistaa lepakoiden aivokuoren rekonstruoida hienoja esteitä."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Oikeuslääketieteellisessä ballistiikassa, kuinka tutkijat todistavat, että kaksi ammuttua luotia on ampunut täsmälleen sama kiväärin piippu?",
     "options": [
-      "Mikroskooppiset raot työkalujäljissä (harjat ja urat), jotka ovat painautuneet pehmeään luodin kuoreen, vastaavat yksilöllisiä mikroskooppisia ominaisuuksia",
+      "Mikroskooppiset raot työkalujäljissä, jotka ovat painautuneet pehmeään luodin kuoreen, vastaavat yksilöllisiä mikroskooppisia ominaisuuksia",
       "Luodit jakavat identtiset sarjanumerot",
       "Molemmat luodit painavat tarkalleen nolla grammaa",
       "Ruudin kemiallinen kaava on jokaiselle luodille ainutlaatuinen"
     ],
-    "correctAnswer": "Mikroskooppiset raot työkalujäljissä (harjat ja urat), jotka ovat painautuneet pehmeään luodin kuoreen, vastaavat yksilöllisiä mikroskooppisia ominaisuuksia",
+    "correctAnswer": "Mikroskooppiset raot työkalujäljissä, jotka ovat painautuneet pehmeään luodin kuoreen, vastaavat yksilöllisiä mikroskooppisia ominaisuuksia",
     "explanation": "Rifling-hoidot jättävät mikroskooppisia työkalujälkien epätäydellisyyksiä piipun teräkseen; nämä ainutlaatuiset naarmut kaivertavat vastaavat raot jokaisen luodin kuoreen."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Miksi luodin aiheuttama reikä ikkunalasissa tuottaa konsentrisia murtumarenkaita reiän ulostulopuolella ennemmin kuin sisäänmenopuolella?",
     "options": [
-      "Iskun aiheuttamat shokkiaallot taivuttavat haurasta lasia ulospäin jännityksessä takapinnalla, luoden laajemman kartiomaisten lohkeamien muodostuksen (Hertzin kartiomurtuma)",
+      "Iskun aiheuttamat shokkiaallot taivuttavat haurasta lasia ulospäin jännityksessä takapinnalla, luoden laajemman kartiomaisten lohkeamien muodostuksen",
       "Lasi liukenee luodin lämmöstä",
       "Ilmanpaine imee lasin sisään",
       "Luodit pyörivät vain myötäpäivään"
     ],
-    "correctAnswer": "Iskun aiheuttamat shokkiaallot taivuttavat haurasta lasia ulospäin jännityksessä takapinnalla, luoden laajemman kartiomaisten lohkeamien muodostuksen (Hertzin kartiomurtuma)",
+    "correctAnswer": "Iskun aiheuttamat shokkiaallot taivuttavat haurasta lasia ulospäin jännityksessä takapinnalla, luoden laajemman kartiomaisten lohkeamien muodostuksen",
     "explanation": "Lasi murtuu jännityksessä ennemmin kuin puristuksessa. Impactti taivuttaa takapinnan jännitykseen, mikä edistää kartiomaista murtumaa, joka säteilee ulospäin."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Miksi dieselmoottori toimii poikkeuksellisen polttoainetehokkaasti ilman sytytystulppia sen polttokammioissa?",
     "options": [
-      "Korkea puristussuhde (16:1–22:1) kuumentaa sylinterin ilmaa yli 550 °C:n, mikä saa ruiskutetun polttoaineen syttymään itsestään",
+      "Korkea puristussuhde kuumentaa sylinterin ilmaa yli 550 °C:n, mikä saa ruiskutetun polttoaineen syttymään itsestään",
       "Dieselpolttoaine sisältää radioaktiivisia hiukkasia",
       "Männät luovat jatkuvia sähköisiä kipinöitä",
       "Dieselmoottoreissa ei ole pakoventtiilejä"
     ],
-    "correctAnswer": "Korkea puristussuhde (16:1–22:1) kuumentaa sylinterin ilmaa yli 550 °C:n, mikä saa ruiskutetun polttoaineen syttymään itsestään",
+    "correctAnswer": "Korkea puristussuhde kuumentaa sylinterin ilmaa yli 550 °C:n, mikä saa ruiskutetun polttoaineen syttymään itsestään",
     "explanation": "Ilman adiabaattinen puristus nostaa lämpötilan dieselin itsesyttyvyysrajan yläpuolelle; suora polttoaineen ruiskutus käynnistää välittömän palamisen ilman sähköistä sytytystä."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Miksi valtameri-jäävuori kelluu siten, että noin 90 prosenttia sen massiivisesta osasta on vedenpinnan alapuolella piilossa?",
     "options": [
-      "Puhdas jäätikön jäätiheys (0,917 g/cm^3) on suunnilleen yhdeksän kymmenesosaa kylmän meriveden tiheydestä (1,025 g/cm^3)",
+      "Puhdas jäätikön jäätiheys on suunnilleen yhdeksän kymmenesosaa kylmän meriveden tiheydestä",
       "Jäävuoret magnetoituvat merenpohjaan",
       "Vesivirrat vetävät jäävuoria alas",
       "Pinta haihtuu kylmässä ilmassa"
     ],
-    "correctAnswer": "Puhdas jäätikön jäätiheys (0,917 g/cm^3) on suunnilleen yhdeksän kymmenesosaa kylmän meriveden tiheydestä (1,025 g/cm^3)",
+    "correctAnswer": "Puhdas jäätikön jäätiheys on suunnilleen yhdeksän kymmenesosaa kylmän meriveden tiheydestä",
     "explanation": "Arkhimedeen periaate: uppoavan tilavuuden osuus vastaa jään tiheyden ja meriveden tiheyden suhdetta (0,917 / 1,025 = ~89,5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Miksi lentokoneen matkustamohenkilökunta himmentää sisävaloja yöaikaisessa nousussa tai laskussa?",
     "options": [
-      "- Antaa matkustajien ja henkilökunnan silmien sopeutua pimeään (rodopsiini sauvasolun sopeutuminen) hätäevakuoinnin varalta pimeässä",
+      "- Antaa matkustajien ja henkilökunnan silmien sopeutua pimeään hätäevakuoinnin varalta pimeässä",
       "- Säästää lentokoneen akun virtaa",
       "- Auttaa matkustajia nukahtamaan",
       "- Estää maassa olevan tutkan havaitsemisen"
     ],
-    "correctAnswer": "- Antaa matkustajien ja henkilökunnan silmien sopeutua pimeään (rodopsiini sauvasolun sopeutuminen) hätäevakuoinnin varalta pimeässä",
+    "correctAnswer": "- Antaa matkustajien ja henkilökunnan silmien sopeutua pimeään hätäevakuoinnin varalta pimeässä",
     "explanation": "Pimeään sopeutuminen kestää 20–30 minuuttia; matkustamon valojen himmentäminen varmistaa välittömän yövision, jos valot pimentyisivät äkillisessä yöaikaisessa pakkolaskussa."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Kaukana sijaitsevassa kylässä parturi ajaa kaikki miehet, ja vain ne miehet, jotka eivät aja itseään. Kuka ajaa parturin?",
     "options": [
-      "Se on loogisesti mahdoton paradoksi (Russellin paradoksi)",
+      "Se on loogisesti mahdoton paradoksi",
       "Parturi ajaa itsensä",
       "Kaupungin pormestari ajaa hänet",
       "Hänen oppilaansa ajaa hänet"
     ],
-    "correctAnswer": "Se on loogisesti mahdoton paradoksi (Russellin paradoksi)",
+    "correctAnswer": "Se on loogisesti mahdoton paradoksi",
     "explanation": "Jos hän ajaa itsensä, hän rikkoo sääntöä ajamalla miestä, joka ajaa itseään. Jos hän ei aja, hänen täytyy ajaa itsensä. Premissi on itsessään ristiriitainen."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Hissin kaapeli katkeaa 40. kerroksessa. Voiko matkustaja selviytyä kohtalokkaasta iskusta hypäämällä ylöspäin juuri kun kaappi osuu maakerrokseen?",
     "options": [
-      "Ei, ihmisen hyppäysnopeus (2-3 m/s) kompensoi tuskin tuhoisaa alasmenon nopeutta (30+ m/s)",
+      "Ei, ihmisen hyppäysnopeus kompensoi tuskin tuhoisaa alasmenon nopeutta",
       "Kyllä, hyppääminen peruuttaa liikemäärän kokonaan",
       "Vain jos hissi on pehmustettu vaahdolla",
       "Kyllä, jos he hyppäävät vaakasuoraan"
     ],
-    "correctAnswer": "Ei, ihmisen hyppäysnopeus (2-3 m/s) kompensoi tuskin tuhoisaa alasmenon nopeutta (30+ m/s)",
+    "correctAnswer": "Ei, ihmisen hyppäysnopeus kompensoi tuskin tuhoisaa alasmenon nopeutta",
     "explanation": "Vapaa pudotus 40. kerroksesta kiihdyttää hissiä ja matkustajaa noin 35 m/s nopeuteen. Ylöspäin 3 m/s hyppääminen jättää tappavan nettovaikutusnopeuden 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Jos suuntaat taskulampun eteenpäin avaruusaluksen keulasta, joka liikkuu 99 prosenttia valonnopeudesta, millä nopeudella valonsäde etenee?",
     "options": [
-      "Valonnopeudella (c) kaikissa inertiaalikoordinaatistoissa",
+      "Valonnopeudella kaikissa inertiaalikoordinaatistoissa",
       "1,99 kertaa valonnopeudella",
       "0,99 kertaa valonnopeudella",
       "Kaksoisnopeudella ääneen nähden"
     ],
-    "correctAnswer": "Valonnopeudella (c) kaikissa inertiaalikoordinaatistoissa",
+    "correctAnswer": "Valonnopeudella kaikissa inertiaalikoordinaatistoissa",
     "explanation": "Einsteinin erityisen suhteellisuusteorian postulaatti: valon nopeus tyhjiössä c (300 000 km/s) on muuttumaton kaikissa inertiaalikoordinaatistoissa."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Miksi ydinreaktorin sydän hohtaa veden alla aavemaisella, muutenmaallisella sinisellä valolla (Tserenkovin säteily)?",
     "options": [
-      "Varautuneet beeta-hiukkaset kulkevat veden läpi nopeammin kuin valon vaihenopeus kyseisessä väliaineessa (c / 1,33)",
+      "Varautuneet beeta-hiukkaset kulkevat veden läpi nopeammin kuin valon vaihenopeus kyseisessä väliaineessa",
       "Uraani säteilee sinistä lasersädettä",
       "Vesi muuttuu radioaktiiviseksi ja hohtaa",
       "Lyijysuoja kipinöi veden alla"
     ],
-    "correctAnswer": "Varautuneet beeta-hiukkaset kulkevat veden läpi nopeammin kuin valon vaihenopeus kyseisessä väliaineessa (c / 1,33)",
+    "correctAnswer": "Varautuneet beeta-hiukkaset kulkevat veden läpi nopeammin kuin valon vaihenopeus kyseisessä väliaineessa",
     "explanation": "Vedessä valo kulkee nopeudella 0,75c (~225 000 km/s). Relativistiset elektronit, jotka ylittävät tämän paikallisen nopeuden, tuottavat optisen shokkiaallon, joka on analoginen äänimyrskyn kanssa."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Miksi Kansainvälisen avaruusaseman sisällä olevat astronautit kelluvat painottomuudessa, vaikka Maan gravitaatio heidän korkeudellaan (400 km) on noin 90 prosenttia pintagraaviosta?",
     "options": [
-      "Avaruusasema ja astronautit ovat jatkuvassa vapaa putouksessa kohti Maata, samalla kun ne liikkuvat sivusuunnassa kiertorata-nopeudella (17 500 mph)",
+      "Avaruusasema ja astronautit ovat jatkuvassa vapaa putouksessa kohti Maata, samalla kun ne liikkuvat sivusuunnassa kiertorata-nopeudella",
       "Maan gravitaatio loppuu 100 km kohdalla",
       "Rakettimoottorit työntävät jatkuvasti vastaan gravitaatiota",
       "Avaruusaseman suojukset estävät painovoiman"
     ],
-    "correctAnswer": "Avaruusasema ja astronautit ovat jatkuvassa vapaa putouksessa kohti Maata, samalla kun ne liikkuvat sivusuunnassa kiertorata-nopeudella (17 500 mph)",
+    "correctAnswer": "Avaruusasema ja astronautit ovat jatkuvassa vapaa putouksessa kohti Maata, samalla kun ne liikkuvat sivusuunnassa kiertorata-nopeudella",
     "explanation": "Keskihakuinen kiihtyvyys on yhtä suuri kuin paikallinen gravitaatiokiihtyvyys (v^2 / R = g). Avaruusalus putoaa jatkuvasti Maan ympäri, tuottaen näennäisen painottomuuden."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Kuinka pieni mantisrapu voi iskeä veden alla niin räjähtävällä nopeudella, että se murskaa raskaat akvaarion lasiseinät?",
     "options": [
-      "Sen maila kiihtyy nopeammin kuin kiväärin luoti (10 000 G:tä), tuottaen kavitaatiokuplia, joiden romahtaminen synnyttää valtavia akustisia iskuaaltoja ja 4 000 °C:n lämpötiloja",
+      "Sen maila kiihtyy nopeammin kuin kiväärin luoti, tuottaen kavitaatiokuplia, joiden romahtaminen synnyttää valtavia akustisia iskuaaltoja ja 4 000 °C:n lämpötiloja",
       "Sillä on sähköisiä musertavia elimiä kuin ankeriaalla",
       "Se ampuu paineistettuja myrkkyneuloja",
       "Se leikkaa lasia timanttihampailla"
     ],
-    "correctAnswer": "Sen maila kiihtyy nopeammin kuin kiväärin luoti (10 000 G:tä), tuottaen kavitaatiokuplia, joiden romahtaminen synnyttää valtavia akustisia iskuaaltoja ja 4 000 °C:n lämpötiloja",
+    "correctAnswer": "Sen maila kiihtyy nopeammin kuin kiväärin luoti, tuottaen kavitaatiokuplia, joiden romahtaminen synnyttää valtavia akustisia iskuaaltoja ja 4 000 °C:n lämpötiloja",
     "explanation": "Jousikuormitetut biologiset sormimaiset nuijat vapauttavat varastoitua elastista energiaa mikrosekunneissa; hydrodynaaminen kavitaatiotyhjiöpallon romahtaminen synnyttää toissijaisia tuhoisia törmäyssaikaisaaltoja."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Miksi lusikka, jonka kaareva puoli on asetettu juoksevan hanaveden suihkun alle, vetäytyy voimakkaasti veden mukana sen sijaan, että se työntyisi pois?",
     "options": [
-      "Neste tarttuu kuperaan pintaan, ja poikkeava virtaus luo matalapainealueen, joka vetää lusikan sisään (Coandă-ilmiö)",
+      "Neste tarttuu kuperaan pintaan, ja poikkeava virtaus luo matalapainealueen, joka vetää lusikan sisään",
       "Vesi magnetoi ruostumattoman teräksen",
       "Pintajännitys työntää lusikkaa",
       "Ilmanpaine työntää veden ulos"
     ],
-    "correctAnswer": "Neste tarttuu kuperaan pintaan, ja poikkeava virtaus luo matalapainealueen, joka vetää lusikan sisään (Coandă-ilmiö)",
+    "correctAnswer": "Neste tarttuu kuperaan pintaan, ja poikkeava virtaus luo matalapainealueen, joka vetää lusikan sisään",
     "explanation": "Coandă-ilmiö kuvaa nesteen tarttumista kaarevaan pintaan; Newtonin kolmannen lain mukaan, kun neste poikkeutetaan ulospäin, se kohdistaa lusikkaan yhtä suuren sisäänpäin suuntautuvan voiman."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Miksi baseball-pitcherin curveball kaartuu dramaattisesti sivuttain ilmassa, kun sitä heitetään korkealla spinillä tai sivuspinillä?",
     "options": [
-      "Ilma kulkee nopeammin sen puolen yli, joka pyörii lentosuunnan suuntaan, alentaa painetta ja luo sivuttaisen aerodynaamisen voiman (Magnuksen ilmiö)",
+      "Ilma kulkee nopeammin sen puolen yli, joka pyörii lentosuunnan suuntaan, alentaa painetta ja luo sivuttaisen aerodynaamisen voiman",
       "Pitcherin sormet rasvaavat palloa",
       "Tuulen virtaukset seuraavat saumaa",
       "Maan painovoima taivuttaa palloa sivuttain"
     ],
-    "correctAnswer": "Ilma kulkee nopeammin sen puolen yli, joka pyörii lentosuunnan suuntaan, alentaa painetta ja luo sivuttaisen aerodynaamisen voiman (Magnuksen ilmiö)",
+    "correctAnswer": "Ilma kulkee nopeammin sen puolen yli, joka pyörii lentosuunnan suuntaan, alentaa painetta ja luo sivuttaisen aerodynaamisen voiman",
     "explanation": "Magnuksen ilmiö: pyörivä pinta vetää ohutta ilmaraetta, kiihtyvää ilmavirtausta toisella puolella ja hidastaa toisella, luoden nettosivuttaisen painetasapainon epätasapainon."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Miksi maissitärkkelyksen ja veden seos (Oobleck) käyttäytyy juoksevana nesteenä, kun sitä sekoitetaan kevyesti, mutta kovettuu kiveksi nyrkkiä lyödessä?",
     "options": [
-      "Korkea leikkausjännite pakottaa tärkkelysgranulat mekaanisesti lukkiutumaan jäykäksi toisiinsa kietoutuneeksi kiderakenteeksi (leikkausvahvistuva dilatanttinen neste)",
+      "Korkea leikkausjännite pakottaa tärkkelysgranulat mekaanisesti lukkiutumaan jäykäksi toisiinsa kietoutuneeksi kiderakenteeksi",
       "Vesi haihtuu välittömästi paineen alla",
       "Kitka lämmittää tärkkelyksen liimaksi",
       "Ilmakuplat laajenevat iskusta"
     ],
-    "correctAnswer": "Korkea leikkausjännite pakottaa tärkkelysgranulat mekaanisesti lukkiutumaan jäykäksi toisiinsa kietoutuneeksi kiderakenteeksi (leikkausvahvistuva dilatanttinen neste)",
+    "correctAnswer": "Korkea leikkausjännite pakottaa tärkkelysgranulat mekaanisesti lukkiutumaan jäykäksi toisiinsa kietoutuneeksi kiderakenteeksi",
     "explanation": "Ei-Newtonilaisissa dilatanttisissa nesteissä korkeat muodonmuutonopeudet pakottavat voitelevaa vesikerrosta ulos suspendoituneiden mikropartikkelien välistä, mikä aiheuttaa fyysisen hiukkasten jumittumisen."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Miksi tavallinen joustava muovinen siivilöletku jatkaa nesteen siirtämistä korkean esteen yli jopa tyhjiöön tyhjennetyssä kammiossa?",
     "options": [
-      "Nesteen molekyylien väliset koheesiovoimat (nesteen vetolujuus) vetävät nestettä ylöspäin letkua pitkin kuin jatkuva liikkuva ketju",
+      "Nesteen molekyylien väliset koheesiovoimat vetävät nestettä ylöspäin letkua pitkin kuin jatkuva liikkuva ketju",
       "Ilmanpaine työntää nestettä ylöspäin",
       "Painovoima vetää säiliötä alas",
       "Ainoastaan kapillaarinen ilmiö saa siivilön liikkumaan"
     ],
-    "correctAnswer": "Nesteen molekyylien väliset koheesiovoimat (nesteen vetolujuus) vetävät nestettä ylöspäin letkua pitkin kuin jatkuva liikkuva ketju",
+    "correctAnswer": "Nesteen molekyylien väliset koheesiovoimat vetävät nestettä ylöspäin letkua pitkin kuin jatkuva liikkuva ketju",
     "explanation": "Vaikka ilmanpaine auttaa siivilöitä ilmassa, kokeet osoittavat, että siivilöt toimivat korkeassa tyhjiössä nesteen koheesion ja painovoiman epätasapainon avulla."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Miksi tiheän rikkiheksafluoridi (SF6) -kaasun hengittäminen saa ihmisen äänen kuulostamaan dramaattisen matalalta, baritonilta ja demoniselta?",
     "options": [
-      "Ääni kulkee paljon hitaammin raskaassa SF6-kaasussa (noin 150 m/s), siirtäen äänihuulten resonanssiformantit alaspäin syviin bassorekistereihin",
+      "Ääni kulkee paljon hitaammin raskaassa SF6-kaasussa, siirtäen äänihuulten resonanssiformantit alaspäin syviin bassorekistereihin",
       "SF6 halvaannuttaa äänihuulet avoimeen asentoon",
       "SF6 jäähdyttää kurkunpään jäätymiseen",
       "SF6 sisältää ääntä vaimentavia entsyymejä"
     ],
-    "correctAnswer": "Ääni kulkee paljon hitaammin raskaassa SF6-kaasussa (noin 150 m/s), siirtäen äänihuulten resonanssiformantit alaspäin syviin bassorekistereihin",
+    "correctAnswer": "Ääni kulkee paljon hitaammin raskaassa SF6-kaasussa, siirtäen äänihuulten resonanssiformantit alaspäin syviin bassorekistereihin",
     "explanation": "SF6 on viisi kertaa tiheämpää kuin ilma; alempi ääninopeus pienentää akustisia aallonpituuksia, mikä laskee resonoivien formanttien taajuuksia yli oktaavin verran."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Mikä ainutlaatuinen termodynaaminen tila sallii puhtaan veden esiintymisen samanaikaisesti fysikaalisessa tasapainossa kiinteänä jäätelönä, nestemäisenä vesinä ja vesihöyrynä samassa pullossa?",
     "options": [
-      "Veden kolmoispiste (0,01°C 611,65 Pa:n paineessa)",
+      "Veden kolmoispiste",
       "Veden kriittinen piste",
       "Absoluuttinen nollapiste",
       "Leidenfrostin kynnys"
     ],
-    "correctAnswer": "Veden kolmoispiste (0,01°C 611,65 Pa:n paineessa)",
+    "correctAnswer": "Veden kolmoispiste",
     "explanation": "Gibbsin faasisäännön mukaan kolmen vaiheen puhdas aine voi olla tasapainossa tarkasti nollalla vapausasteella: 273,16 K ja 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Miksi talvihuulipastillin tai kuivan sokerikiteen murskaaminen pihdeillä täydellisessä pimeydessä tuottaa voimakkaan sinivihreän valokiilto?",
     "options": [
-      "Epäsymmetristen kiteiden murtuminen erottaa sähkövarauksia, jotka ionisoivat ilman typpeä ja saavat aikaan fluoresenssin (triboluminesenssi)",
+      "Epäsymmetristen kiteiden murtuminen erottaa sähkövarauksia, jotka ionisoivat ilman typpeä ja saavat aikaan fluoresenssin",
       "Kitka sytyttää miniatyyriset sokeriräjähdykset",
       "Pihtien kautta syntyy kipinöintiä staattisen induktion takia",
       "Sokeri muuttuu radioaktiiviseksi fosforiksi"
     ],
-    "correctAnswer": "Epäsymmetristen kiteiden murtuminen erottaa sähkövarauksia, jotka ionisoivat ilman typpeä ja saavat aikaan fluoresenssin (triboluminesenssi)",
+    "correctAnswer": "Epäsymmetristen kiteiden murtuminen erottaa sähkövarauksia, jotka ionisoivat ilman typpeä ja saavat aikaan fluoresenssin",
     "explanation": "Triboluminesenssi tapahtuu, kun mekaaninen murtuma leikkaa epäsymmetrisiä kidekerroksia, tuottaen korkeita jännitteitä, jotka purkautuvat kuin mikro-salamat ja saavat typen emissioon."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Miksi Albert Einstein voitti vuoden 1921 fysiikan Nobelin palkinnon selittäessään fotoelektrisen ilmiön eikä kuuluisan suhteellisuusteoriansa vuoksi?",
     "options": [
-      "Hän näytti, että valo välittää energiaa erillisinä kvanttipaketteina (fotonit), mikä käynnisti modernin kvanttimekaniikan",
+      "Hän näytti, että valo välittää energiaa erillisinä kvanttipaketteina, mikä käynnisti modernin kvanttimekaniikan",
       "Nobel-komitea ajatteli, että suhteellisuusteoria oli optinen harha",
       "Fotoelektrinen ilmiö johti atomipommien kehittämiseen",
       "Suhteellisuusteoria oli jo voittanut aiemmin"
     ],
-    "correctAnswer": "Hän näytti, että valo välittää energiaa erillisinä kvanttipaketteina (fotonit), mikä käynnisti modernin kvanttimekaniikan",
+    "correctAnswer": "Hän näytti, että valo välittää energiaa erillisinä kvanttipaketteina, mikä käynnisti modernin kvanttimekaniikan",
     "explanation": "Einstein osoitti, että elektronin irtoaminen riippuu tulevan fotonin taajuudesta (E = hf), ei aallon intensiteetistä, mikä vahvisti aalto-hiukkanen kaksinaisuuden."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Miksi Werner Heisenbergin epätarkkuusperiaate määrää, että et koskaan voi samanaikaisesti tietää sekä subatomisen hiukkasen tarkkaa sijaintia että tarkkaa liikemäärää?",
     "options": [
-      "Sijainti ja liikemäärä ovat Fourier-muunnoskonjugaattimuuttujia, joita hallitsevat ei-kommutoivat kvanttioperaattorit (Delta x * Delta p >= h-palkki / 2)",
+      "Sijainti ja liikemäärä ovat Fourier-muunnoskonjugaattimuuttujia, joita hallitsevat ei-kommutoivat kvanttioperaattorit",
       "Mikroskooppeja ei ole vielä rakennettu tarpeeksi teräviksi",
       "Valon lämpö työntää hiukkasen pois",
       "Subatomiset hiukkaset tuhoavat mittausvälineet"
     ],
-    "correctAnswer": "Sijainti ja liikemäärä ovat Fourier-muunnoskonjugaattimuuttujia, joita hallitsevat ei-kommutoivat kvanttioperaattorit (Delta x * Delta p >= h-palkki / 2)",
+    "correctAnswer": "Sijainti ja liikemäärä ovat Fourier-muunnoskonjugaattimuuttujia, joita hallitsevat ei-kommutoivat kvanttioperaattorit",
     "explanation": "Epätarkkuusperiaate ei ole mittauslaitteiden rajoitus, vaan aineen sisäinen aaltoluonne: lokalisoitu aaltopaketti sisältää laajan aallonpituusspektrin."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Miksi yötaivas on tumma sen sijaan, että se loistaisi yhtä kirkkaasti kuin Auringon pinta, vaikka joka suuntaan on triljoonia tähtiä (Olbersin paradoksi)?",
     "options": [
-      "Universumilla on rajallinen ikä (13,8 miljardia vuotta) ja se laajenee, punasiirtäen valoa ja rajoittaen havaittavaa horisonttia",
+      "Universumilla on rajallinen ikä ja se laajenee, punasiirtäen valoa ja rajoittaen havaittavaa horisonttia",
       "Tähtiainesta sisältävä pöly estää 100 prosenttia tähtien valosta",
       "Tähdet loistavat vain päivänvalon aikana",
       "Pimeä aine imee kaiken kaukaisen valon"
     ],
-    "correctAnswer": "Universumilla on rajallinen ikä (13,8 miljardia vuotta) ja se laajenee, punasiirtäen valoa ja rajoittaen havaittavaa horisonttia",
+    "correctAnswer": "Universumilla on rajallinen ikä ja se laajenee, punasiirtäen valoa ja rajoittaen havaittavaa horisonttia",
     "explanation": "Jos universumi olisi staattinen, äärettömän vanha ja ääretön, jokainen näkökenttä päättyisi tähteen. Rajallinen ikä ja kosmologinen punasiirto ratkaisevat paradoksin."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Miksi aivan sama Kuun puoli aina osoittaa kohti Maata, jättäen kaukaisen puolen pysyvästi maapallon tarkkailijoiden näkymättömiin?",
     "options": [
-      "Gravitaatiovuorovesihanka hajotti pyörimisenergiaa, kunnes Kuun pyörimisjakso synkronoitui sen kiertojakson kanssa (vuorovesilukitus).",
+      "Gravitaatiovuorovesihanka hajotti pyörimisenergiaa, kunnes Kuun pyörimisjakso synkronoitui sen kiertojakson kanssa.",
       "Kaukaisen puolen paino on liian suuri kiertääkseen.",
       "Maan magneettinen napa lukitsee Kuun.",
       "Kuu ei pyöri akselinsa ympäri lainkaan."
     ],
-    "correctAnswer": "Gravitaatiovuorovesihanka hajotti pyörimisenergiaa, kunnes Kuun pyörimisjakso synkronoitui sen kiertojakson kanssa (vuorovesilukitus).",
+    "correctAnswer": "Gravitaatiovuorovesihanka hajotti pyörimisenergiaa, kunnes Kuun pyörimisjakso synkronoitui sen kiertojakson kanssa.",
     "explanation": "Maan vuorovesimäntä aiheutti gravitaatiovääntöä Kuuhun miljardien vuosien ajan, hidastaen sen pyörimistä, kunnes sen kiertojakso vastasi sen akselipyörimisjaksoa (1:1 resonanssi)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Miksi aerogeeli (jäädytetty savu) – joka koostuu yli 99 prosentista tyhjää ilmaa – pystyy suojaamaan ihmisen ihoa suorasta kaasupolttimen liekistä ilman, että se kuumenee?",
     "options": [
-      "Sen erittäin mutkikas piinanoportut verkosto estää lämmönjohtumista, samalla kun huokosten halkaisijat (20 nm) ovat pienempiä kuin ilman keskimääräinen vapaa matka (Knudsenin ilmiö).",
+      "Sen erittäin mutkikas piinanoportut verkosto estää lämmönjohtumista, samalla kun huokosten halkaisijat ovat pienempiä kuin ilman keskimääräinen vapaa matka.",
       "Aerogeeli on valmistettu kiinteästä jäästä.",
       "Kaasupoltin heijastuu aerogeelistä.",
       "Aerogeelin sisäinen ilma muuttuu nestemäiseksi heliumiksi."
     ],
-    "correctAnswer": "Sen erittäin mutkikas piinanoportut verkosto estää lämmönjohtumista, samalla kun huokosten halkaisijat (20 nm) ovat pienempiä kuin ilman keskimääräinen vapaa matka (Knudsenin ilmiö).",
+    "correctAnswer": "Sen erittäin mutkikas piinanoportut verkosto estää lämmönjohtumista, samalla kun huokosten halkaisijat ovat pienempiä kuin ilman keskimääräinen vapaa matka.",
     "explanation": "Knudsenin ilmiö: kaasumolekyylit 20 nm huokosissa törmäävät huokosten seiniin toistensa sijaan, tukahduttaen täysin kaasun johtumisen ja konvektiivisen lämmönsiirron."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Miksi kertakäyttösalakirjoitus (Vernamin salakirjoitus) on matemaattisesti todistettu olevan 100 prosenttisesti murtamaton jopa vastustajalle, jolla on rajattomasti laskentatehoa?",
     "options": [
-      "Kun käytetään täysin satunnaista avainta, joka on yhtä pitkä kuin salattava teksti ja käytetään vain kerran, salakirjoitus ei paljasta lainkaan Shannonin tietoa (täydellinen salaisuus)",
+      "Kun käytetään täysin satunnaista avainta, joka on yhtä pitkä kuin salattava teksti ja käytetään vain kerran, salakirjoitus ei paljasta lainkaan Shannonin tietoa",
       "Avaimen on kirjoitettu kvanttivärillä",
       "Koodi tuhoaa tietokoneita",
       "Se käyttää universumia suurempia alkulukuja"
     ],
-    "correctAnswer": "Kun käytetään täysin satunnaista avainta, joka on yhtä pitkä kuin salattava teksti ja käytetään vain kerran, salakirjoitus ei paljasta lainkaan Shannonin tietoa (täydellinen salaisuus)",
+    "correctAnswer": "Kun käytetään täysin satunnaista avainta, joka on yhtä pitkä kuin salattava teksti ja käytetään vain kerran, salakirjoitus ei paljasta lainkaan Shannonin tietoa",
     "explanation": "Claude Shannon todisti informaatioteoreettisen salaisuuden: H(M | C) = H(M). Koska kaikki yhtä pitkät selvätekstit ovat yhtä todennäköisiä, raa'an voiman murtaminen tuottaa kaikki mahdolliset tekstit."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "Todennäköisyysteoriassa, miksi huoneessa tarvitaan vain 23 henkilöä, jotta todennäköisyys sille, että kaksi henkilöä jakaa täsmälleen saman syntymäpäivän, olisi yli 50 prosenttia (Syntymäpäiväparadoksi)?",
     "options": [
-      "Vertailet ihmisiä pareittain (253 erilaista paria) sen sijaan, että vertaisit yksilöitä yksittäiseen päivämäärään.",
+      "Vertailet ihmisiä pareittain sen sijaan, että vertaisit yksilöitä yksittäiseen päivämäärään.",
       "Karkausvuosissa on 366 päivää.",
       "Useimmat ihmiset syntyvät kesällä.",
       "Ihmiset unohtavat oikean syntymäpäivänsä."
     ],
-    "correctAnswer": "Vertailet ihmisiä pareittain (253 erilaista paria) sen sijaan, että vertaisit yksilöitä yksittäiseen päivämäärään.",
+    "correctAnswer": "Vertailet ihmisiä pareittain sen sijaan, että vertaisit yksilöitä yksittäiseen päivämäärään.",
     "explanation": "23 henkilöllä erilaisten pariyhdistelmien määrä on 23*22/2 = 253. Todennäköisyys, että ei tule yhtään osumaa, laskee alle 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Kaunotar-ongelmassa Kaunotar nukutetaan ja hänet herätetään maanantaina (ja myös tiistaina, jos kolikko näyttää klaavaa, hänen muistinsa pyyhitään). Herättyään, kuinka suuri on hänen subjektiivinen uskonsa siihen, että kolikko näytti kruunaa?",
     "options": [
-      "'Puolittajat' väittävät, että aiempi todennäköisyys pysyy 1/2, kun taas 'kolmasosittajat' väittävät, että hän on yhdessä kolmesta yhtä todennäköisestä heräämisen tapahtumasta (1/3)",
+      "'Puolittajat' väittävät, että aiempi todennäköisyys pysyy 1/2, kun taas 'kolmasosittajat' väittävät, että hän on yhdessä kolmesta yhtä todennäköisestä heräämisen tapahtumasta",
       "Hän laskee tarkalleen 3/4",
       "Hänen uskottavuutensa laskee nollaan",
       "Kolikonheitto on kielletty"
     ],
-    "correctAnswer": "'Puolittajat' väittävät, että aiempi todennäköisyys pysyy 1/2, kun taas 'kolmasosittajat' väittävät, että hän on yhdessä kolmesta yhtä todennäköisestä heräämisen tapahtumasta (1/3)",
+    "correctAnswer": "'Puolittajat' väittävät, että aiempi todennäköisyys pysyy 1/2, kun taas 'kolmasosittajat' väittävät, että hän on yhdessä kolmesta yhtä todennäköisestä heräämisen tapahtumasta",
     "explanation": "Kolmanneksen mukaan on olemassa kolme erottamatonta heräämisen skenaariota (ma/yritys, ma/klaava, ti/klaava), jolloin kruunut ovat 1/3. Puolikkaat puolestaan väittävät, ettei uutta merkittävää todistusaineistoa ole saatu."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Odottamattoman hirtettymisen paradoksissa tuomari tuomitsee vangin hirteen arkipäivänä keskipäivällä, mutta lupaa, että päivä tulee olemaan täysin yllätys. Miksi taaksepäin johtopäätösten tekeminen ei pelasta vankia?",
     "options": [
-      "Yllätys on epistemologinen tila; vangin looginen päättely siitä, että se ei voi tapahtua, tekee perjantaista (tai mistä tahansa päivästä) aito yllätys",
+      "Yllätys on epistemologinen tila; vangin looginen päättely siitä, että se ei voi tapahtua, tekee perjantaista aito yllätys",
       "Tuomari peruuttaa teloituksen",
       "Vankilassa on vain 3 päivää",
       "Vangit eivät pysty ajattelemaan selkeästi"
     ],
-    "correctAnswer": "Yllätys on epistemologinen tila; vangin looginen päättely siitä, että se ei voi tapahtua, tekee perjantaista (tai mistä tahansa päivästä) aito yllätys",
+    "correctAnswer": "Yllätys on epistemologinen tila; vangin looginen päättely siitä, että se ei voi tapahtua, tekee perjantaista aito yllätys",
     "explanation": "Vanki päätteli, että se ei voisi tapahtua perjantaina, sitten torstaina ja niin edelleen, päätyen siihen, että se oli mahdotonta. Kun hänet hirtettiin keskiviikkona, hän oli täysin yllättynyt, mikä vahvisti tuomarin määräyksen."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Wasonin valintatehtävässä, miksi yli 80 prosenttia ihmisistä epäonnistuu testaamaan sääntöä 'Jos kortissa on vokaali toisella puolella, sen toisella puolella on parillinen numero' korteilla [A, K, 4, 7]?",
     "options": [
-      "Vahvistusharha: ihmiset kääntävät kortin '4' vahvistaakseen sääntöä sen sijaan, että kääntäisivät '7' yrittääkseen kumota sen (modus tollens)",
+      "Vahvistusharha: ihmiset kääntävät kortin '4' vahvistaakseen sääntöä sen sijaan, että kääntäisivät '7' yrittääkseen kumota sen",
       "Ihmiset sekoittavat kirjaimia ja numeroita",
       "Korteissa on tyhjät kääntöpuolet",
       "Parilliset numerot tuovat onnea"
     ],
-    "correctAnswer": "Vahvistusharha: ihmiset kääntävät kortin '4' vahvistaakseen sääntöä sen sijaan, että kääntäisivät '7' yrittääkseen kumota sen (modus tollens)",
+    "correctAnswer": "Vahvistusharha: ihmiset kääntävät kortin '4' vahvistaakseen sääntöä sen sijaan, että kääntäisivät '7' yrittääkseen kumota sen",
     "explanation": "Sääntö on P -> Q. Testatakseen sitä on tarkistettava P (kortti 'A') ja ei-Q (kortti '7'). Kortin '4' (Q) kääntäminen tarkoittaa seuraamuksen vahvistamista, eikä voi kumota sääntöä."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Miksi kortikaalisesta sokeudesta (blindsight) kärsivät potilaat voivat tarkasti osoittaa liikkuvia valoja huoneessa samalla kun he vannovat näkevänsä täydellistä pimeyttä?",
     "options": [
-      "Subkortikaaliset visuaaliset reitit (superior colliculus) käsittelevät spatiaalista sijaintia riippumatta tietoisesta primaarista näköaivokuoresta (V1)",
+      "Subkortikaaliset visuaaliset reitit käsittelevät spatiaalista sijaintia riippumatta tietoisesta primaarista näköaivokuoresta",
       "Valo kulkee otsan ihon läpi",
       "Potilaat kuulevat fotonien huminan",
       "Muisti luo valot uudelleen"
     ],
-    "correctAnswer": "Subkortikaaliset visuaaliset reitit (superior colliculus) käsittelevät spatiaalista sijaintia riippumatta tietoisesta primaarista näköaivokuoresta (V1)",
+    "correctAnswer": "Subkortikaaliset visuaaliset reitit käsittelevät spatiaalista sijaintia riippumatta tietoisesta primaarista näköaivokuoresta",
     "explanation": "Vauriot V1:ssä sammuttavat tietoisen visuaalisen havaintokyvyn, mutta muinaiset retinotektiset radat ohittavat V1:n suoraan keskiaivoihin, mahdollistaen tietoisen tutkimisen ohittavan liikeohjauksen."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "John Archibald Wheelerin viivästetyn valinnan kokeessa, kuinka valinta siitä, miten fotoni mitataan nykyhetkessä, näyttää vaikuttavan sen menneisyyteen miljardeja vuosia sitten?",
     "options": [
-      "Fotonilla ei ole selvää menneisyyttä (aaltopolku tai hiukkaspolku) ennen kuin lopullinen makroskooppinen mittausasetelma on valittu",
+      "Fotonilla ei ole selvää menneisyyttä ennen kuin lopullinen makroskooppinen mittausasetelma on valittu",
       "Fotoni matkustaa fyysisesti taaksepäin ajassa",
       "Tulevaisuuden ilmaisimet lähettävät takyoniaaltoja",
       "Linssit säilyttävät fotoneja kidekammioissa"
     ],
-    "correctAnswer": "Fotonilla ei ole selvää menneisyyttä (aaltopolku tai hiukkaspolku) ennen kuin lopullinen makroskooppinen mittausasetelma on valittu",
+    "correctAnswer": "Fotonilla ei ole selvää menneisyyttä ennen kuin lopullinen makroskooppinen mittausasetelma on valittu",
     "explanation": "Wheeler osoitti, että kaukaisista kvasaareista peräisin olevat fotonit, joita gravitaatiolinssi taittaa, pysyvät polkujen superpositiossa, kunnes tähtitieteilijä päättää, asetetaanko säteensärkijä tänään."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Miksi Hallin resistanssi kvantti-Hall-ilmiössä on kvantittunut äärimmäisen matemaattisen tarkasti täsmällisiksi tasangoiksi h / (n * e^2)?",
     "options": [
-      "Topologiset invariantit (Chernin luvut) suojaavat kiralisen reunajohtokanavat kaikilta epäpuhtauksilta ja geometrisilta virheiltä",
+      "Topologiset invariantit suojaavat kiralisen reunajohtokanavat kaikilta epäpuhtauksilta ja geometrisilta virheiltä",
       "Laboratoriot kalibroivat mittalaitteita kiinteisiin vakioihin",
       "Volttimittarit pyöristävät luvut automaattisesti",
       "Nestetyppi jäädyttää kupariviat"
     ],
-    "correctAnswer": "Topologiset invariantit (Chernin luvut) suojaavat kiralisen reunajohtokanavat kaikilta epäpuhtauksilta ja geometrisilta virheiltä",
+    "correctAnswer": "Topologiset invariantit suojaavat kiralisen reunajohtokanavat kaikilta epäpuhtauksilta ja geometrisilta virheiltä",
     "explanation": "Thouluss, Kohmoto, Nightingale ja den Nijs (TKNN) osoittivat, että Hallin johtavuus on suoraan verrannollinen ensimmäiseen Chernin lukuun, topologiseen kokonaislukuun, joka on immuuni jatkuville muodoille ja epäjärjestykselle."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Baryonien epätasapainon ongelmassa, miksi universumimme koostuu lähes kokonaan aineesta eikä tasapuolisesti aineesta ja antimateriasta?",
     "options": [
-      "Sakharovin ehdot: CP-rikkomus, baryoniluvun rikkominen ja poikkeaminen lämpötasapainosta suosivat pientä aineen ylitystä (1 miljardista 1)",
+      "Sakharovin ehdot: CP-rikkomus, baryoniluvun rikkominen ja poikkeaminen lämpötasapainosta suosivat pientä aineen ylitystä",
       "Antimaterialla on negatiivinen gravitaatiomassa ja se putosi pois",
       "Antimateria haihtui mustien aukkojen kautta",
       "Antimateriaa ei koskaan ollut"
     ],
-    "correctAnswer": "Sakharovin ehdot: CP-rikkomus, baryoniluvun rikkominen ja poikkeaminen lämpötasapainosta suosivat pientä aineen ylitystä (1 miljardista 1)",
+    "correctAnswer": "Sakharovin ehdot: CP-rikkomus, baryoniluvun rikkominen ja poikkeaminen lämpötasapainosta suosivat pientä aineen ylitystä",
     "explanation": "Varhaisen baryogeneesin aikana jokaisesta 1 000 000 000 annihiloituneesta antimateriapartikkelista muodostui 1 000 000 001 ainepartikkelia, jättäen jäljelle sen aineen, josta galaksimme muodostuvat."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Miksi relativistinen suuntautuminen saa maata kohti osoittavan astrofysikaalisen suihkun näyttämään jopa 1 000 kertaa kirkkaammalta kuin identtisen suihkun, joka osoittaa poispäin?",
     "options": [
-      "Lorentzin muunnokset keskittyvät fotonien säteilyn tiukkaan eteenpäin suuntautuvaan kartioon ja sinisiirtävät taajuutta (Dopplerin vahvistus)",
+      "Lorentzin muunnokset keskittyvät fotonien säteilyn tiukkaan eteenpäin suuntautuvaan kartioon ja sinisiirtävät taajuutta",
       "Lähestyvä suihku palaa puhtaaseen vetyyn",
       "Vasta-suihku kulkee tummien sumujen läpi",
       "Painovoima suurentaa lähestyvää kartiota"
     ],
-    "correctAnswer": "Lorentzin muunnokset keskittyvät fotonien säteilyn tiukkaan eteenpäin suuntautuvaan kartioon ja sinisiirtävät taajuutta (Dopplerin vahvistus)",
+    "correctAnswer": "Lorentzin muunnokset keskittyvät fotonien säteilyn tiukkaan eteenpäin suuntautuvaan kartioon ja sinisiirtävät taajuutta",
     "explanation": "Relativistisen aberration ja Doppler-siirron vuoksi havaittu virran tiheys skaalautuu muodossa S_obs = S_0 * delta^(3 + alpha), vahvistaen säteilyä kohti havaitsijaa samalla kun himmentäen poispäin suuntautuvaa suihkua."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Kuinka ultra-puhdas tislattu vesi voi pysyä nestemäisessä muodossa -10°C tai -15°C lämpötilassa jäätymisestä huolimatta (Alijäähtyminen)?",
     "options": [
-      "Vesi tarvitsee mikroskooppisen nukleoinnin siemenen (pöly tai jääydin) kristalliverkon faasisiirtymän käynnistämiseksi.",
+      "Vesi tarvitsee mikroskooppisen nukleoinnin siemenen kristalliverkon faasisiirtymän käynnistämiseksi.",
       "Tislatussa vedessä ei ole vetyatomeja.",
       "Äärimmäinen kylmyys muuttaa veden raskaaksi vedeksi.",
       "Puhdas vesi on nollan lämpötilan jäätymispisteessä."
     ],
-    "correctAnswer": "Vesi tarvitsee mikroskooppisen nukleoinnin siemenen (pöly tai jääydin) kristalliverkon faasisiirtymän käynnistämiseksi.",
+    "correctAnswer": "Vesi tarvitsee mikroskooppisen nukleoinnin siemenen kristalliverkon faasisiirtymän käynnistämiseksi.",
     "explanation": "Jäätyminen on ensimmäisen asteen faasisiirtymä, joka vaatii kriittisen nukleoitumissäteen pinnan energiarangaistusten voittamiseen. Ilman epäpuhtauksia homogeeninen nukleoituminen tapahtuu vain alle -48°C lämpötiloissa."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Miten termopari tuottaa sähkölatauksen, kun kaksi erilaista metallilankaa liitetään yhteen ja niiden liitokset pidetään eri lämpötiloissa (Seebeckin ilmiö)?",
     "options": [
-      "Varauksen kantajat (elektronit tai aukot) diffusoituvat kuumasta liitoksesta kohti kylmää liitosta, luoden termoelektrisen potentiaalieron",
+      "Varauksen kantajat diffusoituvat kuumasta liitoksesta kohti kylmää liitosta, luoden termoelektrisen potentiaalieron",
       "Lämpö sulaa kuparin paristoeksyiseksi hapoksi",
       "Kylmä metalli tuottaa staattista kitkaa",
       "Lämpölaajeneminen puristaa elektroneja"
     ],
-    "correctAnswer": "Varauksen kantajat (elektronit tai aukot) diffusoituvat kuumasta liitoksesta kohti kylmää liitosta, luoden termoelektrisen potentiaalieron",
+    "correctAnswer": "Varauksen kantajat diffusoituvat kuumasta liitoksesta kohti kylmää liitosta, luoden termoelektrisen potentiaalieron",
     "explanation": "Thomas Johann Seebeck havaitsi, että lämpötilagradientti nabla T ajaa lämpövaraajien diffuusiota, luoden sähkökentän E = -S * nabla T, missä S on materiaalin Seebeck-kerroin."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Miksi korkealämpötilainen suprajohtaja, joka asetetaan pysyvän magneetin yläpuolelle, ei yksinkertaisesti poista sitä, vaan pysyy vakaasti lukittuna ilmassa missä tahansa asennossa (Virtapinnoitus)?",
     "options": [
-      "Magnettikenttälinjat tunkeutuvat mikroskooppisten virhekanavien (pyörteiden) läpi Tyypin-II suprajohtajissa, lukiten magneettisen virtaukset paikalleen.",
+      "Magnettikenttälinjat tunkeutuvat mikroskooppisten virhekanavien läpi Tyypin-II suprajohtajissa, lukiten magneettisen virtaukset paikalleen.",
       "Staattinen sähkövaraus liimaa magneetin.",
       "Kylmä typpi luo imuottimia.",
       "Painovoima kumotaan tyhjössä."
     ],
-    "correctAnswer": "Magnettikenttälinjat tunkeutuvat mikroskooppisten virhekanavien (pyörteiden) läpi Tyypin-II suprajohtajissa, lukiten magneettisen virtaukset paikalleen.",
+    "correctAnswer": "Magnettikenttälinjat tunkeutuvat mikroskooppisten virhekanavien läpi Tyypin-II suprajohtajissa, lukiten magneettisen virtaukset paikalleen.",
     "explanation": "Tyypin-II suprajohtajissa H_c1:n ja H_c2:n välillä magneettinen virtaus tunkeutuu kvantittuneina Abrikosov-pyörteinä. Materiaalin epäpuhtaudet lukitsevat nämä pyörteiden ytimet, lukiten tilallisen etäisyyden jäykästi."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Miksi vesipisara muodostaa lähes täydellisen pallomaisen helmen lootuksen lehdelle ja pyörii pois kantaen mukanaan kaikki likapartikkelit (Lootuksen ilmiö)?",
     "options": [
-      "Mikroskooppiset orvaskeden nystyt, jotka on päällystetty hydrofobisella vahalla, vangitsevat ilman taskuja pisaran alle (Cassie-Baxterin kostumistila)",
+      "Mikroskooppiset orvaskeden nystyt, jotka on päällystetty hydrofobisella vahalla, vangitsevat ilman taskuja pisaran alle",
       "Lootuksen lehdet erittävät nestemäistä Teflonia",
       "Lehti värisee ultraäänitaajuuksilla",
       "Vesi reagoi kemiallisesti lehden proteiinien kanssa"
     ],
-    "correctAnswer": "Mikroskooppiset orvaskeden nystyt, jotka on päällystetty hydrofobisella vahalla, vangitsevat ilman taskuja pisaran alle (Cassie-Baxterin kostumistila)",
+    "correctAnswer": "Mikroskooppiset orvaskeden nystyt, jotka on päällystetty hydrofobisella vahalla, vangitsevat ilman taskuja pisaran alle",
     "explanation": "Hierarkkinen mikro- ja nanoteksturoitu pinta vangitsee ilmatyynyt nesteen alle (Cassie-Baxterin tila). Kosketuskulmat ylittävät 160 astetta, mikä sallii vierivien pisaroiden kerätä pölyä pinnan tarttumisen kautta."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Miksi kukka, joka lepää 2 millimetrin paksuisen piiaerogelin päällä, voi pysyä täysin palamattomana ja tuoreena, vaikka sen alapuolella palaa suoraan 1 000 °C:n kaasuliekki?",
     "options": [
-      "Aerogelin nanoporinen pii-rakenne koostuu 99,8 prosenttisesti ilmasta, ja kaasut jäävät kiinni huokosiin, jotka ovat pienempiä kuin ilmamolekyylien keskimääräinen vapaa matka (Knudsenin ilmiö).",
+      "Aerogelin nanoporinen pii-rakenne koostuu 99,8 prosenttisesti ilmasta, ja kaasut jäävät kiinni huokosiin, jotka ovat pienempiä kuin ilmamolekyylien keskimääräinen vapaa matka.",
       "Aerogeeli heijastaa lämpöä kuin hopeinen peili.",
       "Geeli absorboi lämpöfotoneja fotosynteesin avulla.",
       "Kaasuliekin lämpö muunnetaan sähköksi."
     ],
-    "correctAnswer": "Aerogelin nanoporinen pii-rakenne koostuu 99,8 prosenttisesti ilmasta, ja kaasut jäävät kiinni huokosiin, jotka ovat pienempiä kuin ilmamolekyylien keskimääräinen vapaa matka (Knudsenin ilmiö).",
+    "correctAnswer": "Aerogelin nanoporinen pii-rakenne koostuu 99,8 prosenttisesti ilmasta, ja kaasut jäävät kiinni huokosiin, jotka ovat pienempiä kuin ilmamolekyylien keskimääräinen vapaa matka.",
     "explanation": "Huokoskoot (~20 nm) ovat pienempiä kuin ilmamolekyylien keskimääräinen vapaa matka (~70 nm), joten kaasut eivät voi törmätä toisiinsa siirtääkseen kineettistä energiaa. Yhdistettynä mutkikkaaseen pii-verkkoon, lämmönjohtavuus on ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Kuinka keinotekoiset optiset metamateriaalit voivat taivuttaa valoa täysin 'väärään' suuntaan mahdollistaen teoreettiset näkymättömyysviitat?",
     "options": [
-      "Niillä on samanaikaisesti negatiivinen sähköinen permittiivisyys (epsilon) ja magneettinen permeabiliteetti (mu), mikä tuottaa negatiivisen taitekerroinindeksin",
+      "Niillä on samanaikaisesti negatiivinen sähköinen permittiivisyys ja magneettinen permeabiliteetti, mikä tuottaa negatiivisen taitekerroinindeksin",
       "Ne käyttävät tuhansia mikrospeilejä heijastamaan lasereita",
       "Ne absorboivat valoa ja uudelleenlähettävät radioaaltoja",
       "He kuumentavat ilmaa luodakseen aavemaisia näkyjä"
     ],
-    "correctAnswer": "Niillä on samanaikaisesti negatiivinen sähköinen permittiivisyys (epsilon) ja magneettinen permeabiliteetti (mu), mikä tuottaa negatiivisen taitekerroinindeksin",
+    "correctAnswer": "Niillä on samanaikaisesti negatiivinen sähköinen permittiivisyys ja magneettinen permeabiliteetti, mikä tuottaa negatiivisen taitekerroinindeksin",
     "explanation": "Victor Veselago ennusti, että negatiivisen taitekertoimen materiaalit (NIM) kääntävät Snellin lain: valo taipuu taittuessaan normaalin saman puolen suuntaan. Alipituiset split-ring-resonaattorit ohjaavat aaltorintamia sujuvasti esineiden ympäri."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Miksi lineaarisesti polarisoidun valonsäteen kuljettaminen lasin läpi, joka on sijoitettu vahvaan magneettikenttään, kiertää polarisaatiotasoa (Faradayn ilmiö)?",
     "options": [
-      "Magneettikenttä jakaa atomien energiatilat (Zeeman-ilmiö), mikä saa vasemmalle ja oikealle pyörivästi polarisoituneen valon etenemään eri vaihenopeuksilla",
+      "Magneettikenttä jakaa atomien energiatilat, mikä saa vasemmalle ja oikealle pyörivästi polarisoituneen valon etenemään eri vaihenopeuksilla",
       "Magneettikenttä fyysisesti taivuttaa lasia",
       "Valosta tulee sähköisesti johtavaa",
       "Fotoneja törmää magneettisiin ioneihin"
     ],
-    "correctAnswer": "Magneettikenttä jakaa atomien energiatilat (Zeeman-ilmiö), mikä saa vasemmalle ja oikealle pyörivästi polarisoituneen valon etenemään eri vaihenopeuksilla",
+    "correctAnswer": "Magneettikenttä jakaa atomien energiatilat, mikä saa vasemmalle ja oikealle pyörivästi polarisoituneen valon etenemään eri vaihenopeuksilla",
     "explanation": "Michael Faraday havaitsi magneto-optiikan: pitkittäinen magneettikenttä B aiheuttaa pyörivän topokaistaeron. Kiertokulma on theta = V * B * L, missä V on Verdetin vakio."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Miksi mikroskooppi, jossa on tavalliset lasioptiikat, saavuttaa perustavanlaatuisen, ylitsepääsemättömän tarkkuusrajan, joka on noin 200 nanometriä (Abben diffraktioraja)?",
     "options": [
-      "Diffraktio: valoaallot levittäytyvät kulkiessaan läpi rajallisen aukon, muodostavat Airy-levyjä, jotka sumenevat yhteen, kun ne ovat lähempänä kuin lambda / (2 * NA)",
+      "Diffraktio: valoaallot levittäytyvät kulkiessaan läpi rajallisen aukon, muodostavat Airy-levyjä, jotka sumenevat yhteen, kun ne ovat lähempänä kuin lambda /",
       "Lasilinssit sulavat mikroskoopin lampuissa",
       "Mikroskooppilasit värisevät huoneen äänestä",
       "Ihmisen verkkokalvoilta puuttuu riittävästi sauvasoluja"
     ],
-    "correctAnswer": "Diffraktio: valoaallot levittäytyvät kulkiessaan läpi rajallisen aukon, muodostavat Airy-levyjä, jotka sumenevat yhteen, kun ne ovat lähempänä kuin lambda / (2 * NA)",
+    "correctAnswer": "Diffraktio: valoaallot levittäytyvät kulkiessaan läpi rajallisen aukon, muodostavat Airy-levyjä, jotka sumenevat yhteen, kun ne ovat lähempänä kuin lambda /",
     "explanation": "Ernst Abbe todisti, että aallon diffraktio asettaa vähimmäisratkaisukyvyn d = lambda / (2 * n * sin alpha). Ominaisuuksia, jotka ovat pienempiä kuin näkyvän valon puoli-aallonpituus, ei voida erottaa kaukokenttäoptiikoilla."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Miksi GPS-satelliittien atomikello liukuu noin 38 mikrosekuntia päivässä suhteessa Maan pinnan kelloihin, jos sitä ei korjata?",
     "options": [
-      "Erityinen suhteellisuusteoria hidastaa satelliittikelloja 7 mikrosekunnilla (nopeus), kun taas yleinen suhteellisuusteoria nopeuttaa niitä 45 mikrosekunnilla (heikompi gravitaatio)",
+      "Erityinen suhteellisuusteoria hidastaa satelliittikelloja 7 mikrosekunnilla, kun taas yleinen suhteellisuusteoria nopeuttaa niitä 45 mikrosekunnilla",
       "Aurinkotuuli työntää satelliittien piirejä",
       "Satelliitit loppuvat sähköakku",
       "Kosmiset säteet sekoittavat cesium-laskentaa"
     ],
-    "correctAnswer": "Erityinen suhteellisuusteoria hidastaa satelliittikelloja 7 mikrosekunnilla (nopeus), kun taas yleinen suhteellisuusteoria nopeuttaa niitä 45 mikrosekunnilla (heikompi gravitaatio)",
+    "correctAnswer": "Erityinen suhteellisuusteoria hidastaa satelliittikelloja 7 mikrosekunnilla, kun taas yleinen suhteellisuusteoria nopeuttaa niitä 45 mikrosekunnilla",
     "explanation": "Kineettinen aikadilataatio hidastaa liikkuvaa kelloa: -7 mikrosekuntia/päivä. Gravitaatioblueshift nopeuttaa korkealla sijaitsevaa kelloa: +45 mikrosekuntia/päivä. Kokonaisliike on +38 mikrosekuntia/päivä, mikä aiheuttaa 11 km päivittäiset navigointivirheet, jos se jätetään huomioimatta."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Kuinka 'itseparantuva betoni' voi itsenäisesti tiivistää omat sisäiset halkeamansa, kun sadevesi tunkeutuu rakennuksen rakoihin?",
     "options": [
-      "Lepäävät bakteerisiittiöt (Bacillus pseudofirmus) kuluttavat ravinteita ja happea samentaakseen kiinteää kalsiumkarbonaattikiveä",
+      "Lepäävät bakteerisiittiöt kuluttavat ravinteita ja happea samentaakseen kiinteää kalsiumkarbonaattikiveä",
       "Betoni sisältää mikroskooppista hydraulista liimaa",
       "Teräsvahvistus sulaa hitsauskriiseihin",
       "Sadevesi laajentaa betonisementtiä"
     ],
-    "correctAnswer": "Lepäävät bakteerisiittiöt (Bacillus pseudofirmus) kuluttavat ravinteita ja happea samentaakseen kiinteää kalsiumkarbonaattikiveä",
+    "correctAnswer": "Lepäävät bakteerisiittiöt kuluttavat ravinteita ja happea samentaakseen kiinteää kalsiumkarbonaattikiveä",
     "explanation": "Henk Jonkers sekoitti betonin joukkoon alkalinkestäviä bakteerien itiöitä ja kalsiumlaktaattia. Sisään tunkeutuva vesi herättää bakteerit, jolloin saostuu kalkkikiveä (CaCO3), joka tiivistää jopa 0,8 mm leveitä halkeamia."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Miksi Brewsterin kulmaa käytetään suuritehoisissa kaasulasereissa saavuttamaan 100 prosentin valonsiirto putken ikkunoiden läpi ilman heijastustappioita?",
     "options": [
-      "Pinta-alan tasoon paralleelisti polarisoituneella valolla (p-polarisoitu) ei ole heijastusta Brewsterin kulmassa, ja se siirtyy 100 prosenttisesti väliaineeseen",
+      "Pinta-alan tasoon paralleelisti polarisoituneella valolla ei ole heijastusta Brewsterin kulmassa, ja se siirtyy 100 prosenttisesti väliaineeseen",
       "Laserasia on päällystetty näkymättömillä timanteilla",
       "Brewsterin kulmassa valo nopeutuu äärettömäksi",
       "Peilit absorboivat taittuneet säteet"
     ],
-    "correctAnswer": "Pinta-alan tasoon paralleelisti polarisoituneella valolla (p-polarisoitu) ei ole heijastusta Brewsterin kulmassa, ja se siirtyy 100 prosenttisesti väliaineeseen",
+    "correctAnswer": "Pinta-alan tasoon paralleelisti polarisoituneella valolla ei ole heijastusta Brewsterin kulmassa, ja se siirtyy 100 prosenttisesti väliaineeseen",
     "explanation": "Kun theta_B = arctan(n2/n1), heijastunut ja taittunut säde ovat kohtisuorassa (90 astetta). Pinnan sähköiset dipolit, jotka värähtelevät, eivät voi säteillä värähtelyakselinsa suuntaisesti, jolloin heijastusta ei synny."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Miksi Alan Turing todisti, että on matemaattisesti mahdotonta kirjoittaa master-tietokoneohjelmaa, joka voisi päätellä, päättyykö mikä tahansa mielivaltainen ohjelma suorituksensa, vai pyöriikö se ikuisesti (pysähtymisongelma)?",
     "options": [
-      "Itseen viittaava ristiriita: käännetyn ohjelman syöttäminen itseensä luo väistämättömän loogisen paradoksin (diagonaalisointi)",
+      "Itseen viittaava ristiriita: käännetyn ohjelman syöttäminen itseensä luo väistämättömän loogisen paradoksin",
       "Tietokoneen muistipiirit ylikuumenemavat",
       "Kääntäjät eivät voi lukea while-silmukoita",
       "Turingin koneilla ei ole riittävää kellotaajuutta"
     ],
-    "correctAnswer": "Itseen viittaava ristiriita: käännetyn ohjelman syöttäminen itseensä luo väistämättömän loogisen paradoksin (diagonaalisointi)",
+    "correctAnswer": "Itseen viittaava ristiriita: käännetyn ohjelman syöttäminen itseensä luo väistämättömän loogisen paradoksin",
     "explanation": "Turing käytti Cantorin diagonaalisointia: oletetaan, että ohjelma H(P, i) päättää pysähtymisen. Luo ohjelma D, joka pysähtyy jos H sanoo sen silmukoivan, ja pyörii silmukoida jos H sanoo sen pysähtyvän. Kun D(D) ajetaan, saadaan suora ristiriita."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Teoreettisessa tietojenkäsittelytieteessä mikä peruskysymys esitetään miljoonan dollarin Millennium Prize -ongelmassa 'P versus NP'?",
     "options": [
-      "Voiko jokainen laskennallinen ongelma, jonka ehdotetun ratkaisun voi tarkistaa nopeasti (polynomiaikaisesti), myös ratkaista nopeasti",
+      "Voiko jokainen laskennallinen ongelma, jonka ehdotetun ratkaisun voi tarkistaa nopeasti, myös ratkaista nopeasti",
       "Voiko tietokone ajatella kuten ihminen",
       "Voivatko kvanttitietokoneet rikkoa lasia",
       "Voivatko internetin nopeudet ylittää valonnopeuden"
     ],
-    "correctAnswer": "Voiko jokainen laskennallinen ongelma, jonka ehdotetun ratkaisun voi tarkistaa nopeasti (polynomiaikaisesti), myös ratkaista nopeasti",
+    "correctAnswer": "Voiko jokainen laskennallinen ongelma, jonka ehdotetun ratkaisun voi tarkistaa nopeasti, myös ratkaista nopeasti",
     "explanation": "P on polynomiaikaisesti ratkaistavien ongelmien luokka; NP on polynomiaikaisesti tarkistettavien ongelmien luokka. Jos P = NP, neulan löytämisestä heinäsuovasta tulee laskennallisesti yhtä helppoa kuin tunnistaa neula sen löydettyä."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Frank Jacksonin \"Maryn huone\" -ajatustek experimentissä, mikä filosofinen oivallus tapahtuu, kun Mary—neurologi, joka tietää kaikki väriä koskevat fyysiset faktat mustavalkoisesta huoneesta—astuu ulos ja näkee punaisen ruusun?",
     "options": [
-      "Hän saa ei-fyysistä kokemuksellista tietoa (qualia), mikä osoittaa, että fyysismi ei voi täysin kuvata tietoista kokemusta",
+      "Hän saa ei-fyysistä kokemuksellista tietoa, mikä osoittaa, että fyysismi ei voi täysin kuvata tietoista kokemusta",
       "Hän huomaa, että ruusut on tehty vahasta",
       "Hänen näköhermonsa sokeutuvat auringonvalosta",
       "Hän tajuaa, että punainen on akustinen illuusio"
     ],
-    "correctAnswer": "Hän saa ei-fyysistä kokemuksellista tietoa (qualia), mikä osoittaa, että fyysismi ei voi täysin kuvata tietoista kokemusta",
+    "correctAnswer": "Hän saa ei-fyysistä kokemuksellista tietoa, mikä osoittaa, että fyysismi ei voi täysin kuvata tietoista kokemusta",
     "explanation": "Tietoteesi (Knowledge Argument) väittää, että vaikka Mary tietäisi kaikki objektiiviset fyysiset faktat (aallonpituudet, hermosolujen laukaisu), punaisen näkeminen antaa Marylle uuden kokemuksellisen tiedon siitä, \"millainen\" punaisen näkeminen on (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Miksi Bertrand Russellin kuuluisa paradoksi 'kaikista niistä joukoista, jotka eivät sisällä itseään' järkytti joukko-opin perustuksia?",
     "options": [
-      "Jos joukko kuuluu itseensä, se rikkoo määritelmäänsä; jos se ei kuulu itseensä, sen täytyy kuulua itseensä (R ∈ R <=> R ∉ R)",
+      "Jos joukko kuuluu itseensä, se rikkoo määritelmäänsä; jos se ei kuulu itseensä, sen täytyy kuulua itseensä",
       "Joukot ovat liian raskaita matematiikalle",
       "Cantorin kynät menivät rikki laskutoimituksen aikana",
       "Nolla ei ole sallittu matemaattinen luku"
     ],
-    "correctAnswer": "Jos joukko kuuluu itseensä, se rikkoo määritelmäänsä; jos se ei kuulu itseensä, sen täytyy kuulua itseensä (R ∈ R <=> R ∉ R)",
+    "correctAnswer": "Jos joukko kuuluu itseensä, se rikkoo määritelmäänsä; jos se ei kuulu itseensä, sen täytyy kuulua itseensä",
     "explanation": "Naivissa joukko-opissa sallittiin rajoittamaton käsitteellistäminen {x : P(x)}. Russelin paradoksi osoitti, että naivista käsitteellistämisestä seuraa tuhoisia ristiriitoja, minkä vuoksi tarvittiin aksiomaattinen Zermelo-Fraenkelin joukko-oppi tyyppihierarkioineen."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Miten Rolf Landauer ratkaisi Maxwelin demonin näennäisen termodynaamisen paradoksin (Landauren periaate)?",
     "options": [
-      "Yhden bitti fysikaalisen tiedon poistaminen tai nollaaminen tietokoneen muistissa vapauttaa vähintään k_B * T * ln(2) lämpöä ympäristöön",
+      "Yhden bitti fysikaalisen tiedon poistaminen tai nollaaminen tietokoneen muistissa vapauttaa vähintään k_B * T * ln lämpöä ympäristöön",
       "Demo kuolee nälkään",
       "Ansaluukut jäätyvät ilman kitkasta",
       "Molekyylit kantavat magneettisia salasanoja"
     ],
-    "correctAnswer": "Yhden bitti fysikaalisen tiedon poistaminen tai nollaaminen tietokoneen muistissa vapauttaa vähintään k_B * T * ln(2) lämpöä ympäristöön",
+    "correctAnswer": "Yhden bitti fysikaalisen tiedon poistaminen tai nollaaminen tietokoneen muistissa vapauttaa vähintään k_B * T * ln lämpöä ympäristöön",
     "explanation": "Informaatio on fyysistä. Vaikka Demoni voi lajitella molekyylejä ilman työtä, sen sisäisen muistin tyhjentäminen siitä, mitkä molekyylit menivät, lisää ympäristön entropiaa, säilyttäen täydellisesti toisen pääsäännön."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Miksi Fitchin tiedettävyyden paradoksi loogisesti todistaa, että jos kaikki totuudet olisivat mahdollisesti tiedettävissä, niin jokainen totuus pitäisi jo nyt olla jo tiedossa?",
     "options": [
-      "Oletettaessa, että olemassa on tuntematon totuus (p ja ei-Kp), johtaa loogiseen ristiriitaan, kun tiedettävyyden operaattoria sovelletaan",
+      "Oletettaessa, että olemassa on tuntematon totuus, johtaa loogiseen ristiriitaan, kun tiedettävyyden operaattoria sovelletaan",
       "Ihmisen tieto varastoidaan kvanttitietokoneisiin",
       "Kirjat sisältävät kaikki universaalit tosiasiat",
       "Aivot eivät pysty käsittelemään väärää tietoa"
     ],
-    "correctAnswer": "Oletettaessa, että olemassa on tuntematon totuus (p ja ei-Kp), johtaa loogiseen ristiriitaan, kun tiedettävyyden operaattoria sovelletaan",
+    "correctAnswer": "Oletettaessa, että olemassa on tuntematon totuus, johtaa loogiseen ristiriitaan, kun tiedettävyyden operaattoria sovelletaan",
     "explanation": "Frederic Fitch todisti, että jos 'kaikille p pätee: p -> Poss(Kp)', niin tuntemattoman totuuden 'p ja ei-Kp' lisääminen johtaa mahdottomaan johtopäätökseen, että voisi tietää sekä p:n että sen, ettei tiedä p:tä."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Miksi Curryn paradoksi sallii henkilön loogisesti todistaa minkä tahansa mielivaltaisen absurdiuden (kuten 'Kuu on tehty vihreästä juustosta') itseviittauksella ilman kieltämisen käyttöä?",
     "options": [
-      "Itseviitteellinen ehdollinen lause ('Jos tämä lause on tosi, niin X on tosi') validoi itsensä luonnollisen deduktion kautta",
+      "Itseviitteellinen ehdollinen lause validoi itsensä luonnollisen deduktion kautta",
       "Lauseet juustosta ohittavat kieliopin säännöt",
       "Kuu heijastaa keltaista valoa",
       "Valheet muuttuvat tosiksi talvella"
     ],
-    "correctAnswer": "Itseviitteellinen ehdollinen lause ('Jos tämä lause on tosi, niin X on tosi') validoi itsensä luonnollisen deduktion kautta",
+    "correctAnswer": "Itseviitteellinen ehdollinen lause validoi itsensä luonnollisen deduktion kautta",
     "explanation": "Haskell Curry osoitti, että määrittelemällä lause C = 'C -> B' voidaan johtaa B ehdollisen todistuksen ja modus ponensin avulla ilman koskaan käyttämättä loogista kieltämistä (~), paljastaen paradokseja naiivissa logiikassa."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Peter Wardin ja Donald Brownleen 'Harvinaisen Maan hypoteesin' mukaan miksi monimutkainen monisoluinen eläin elämä saattaa olla äärimmäisen harvinaista Linnunradalla?",
     "options": [
-      "Vaikka yksinkertainen mikrobielämä saattaa olla yleistä, monimutkainen elämä vaatii herkkää ketjua astrophysikaalisia ja geologisia sattumia (litosfäärilaatat, suuri Kuu, Jupiterin suoja).",
+      "Vaikka yksinkertainen mikrobielämä saattaa olla yleistä, monimutkainen elämä vaatii herkkää ketjua astrophysikaalisia ja geologisia sattumia.",
       "Galaksimme on liian kuuma DNA:lle.",
       "Vieraat sivilisaatiot ovat kolonisoineet kaikki planeetat.",
       "Tähdet säteilevät myrkyllistä antimateriaa."
     ],
-    "correctAnswer": "Vaikka yksinkertainen mikrobielämä saattaa olla yleistä, monimutkainen elämä vaatii herkkää ketjua astrophysikaalisia ja geologisia sattumia (litosfäärilaatat, suuri Kuu, Jupiterin suoja).",
+    "correctAnswer": "Vaikka yksinkertainen mikrobielämä saattaa olla yleistä, monimutkainen elämä vaatii herkkää ketjua astrophysikaalisia ja geologisia sattumia.",
     "explanation": "Hypoteesi väittää, että älykäs elämä vaatii kapean galaktisen elinkelpoisen vyöhykkeen, stabiloivan Kuun akselin kallistuksen vuoksi, litosfäärilaattatektoniikkaa hiilen kierron vuoksi ja kaasujättiläisen kuten Jupiterin, joka ohjaa komeettavaikutuksia."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Nikolai Kardashevin kosmisten sivilisaatioiden asteikolla, mikä erottaa Tyyppi II sivilisaation Tyyppi I sivilisaatiosta?",
     "options": [
-      "Tyyppi II sivilisaatio hyödyntää isäntä­tähden koko energiantuotannon (10^26 wattia), kun taas Tyyppi I hyödyntää vain kotiplaneettansa energian",
+      "Tyyppi II sivilisaatio hyödyntää isäntä­tähden koko energiantuotannon, kun taas Tyyppi I hyödyntää vain kotiplaneettansa energian",
       "Tyyppi II sivilisaatiot asuvat maan alla",
       "Tyyppi II sivilisaatioilla on kaksi aurinkoa",
       "Tyyppi II sivilisaatiot käyttävät hiiltä öljyn sijaan"
     ],
-    "correctAnswer": "Tyyppi II sivilisaatio hyödyntää isäntä­tähden koko energiantuotannon (10^26 wattia), kun taas Tyyppi I hyödyntää vain kotiplaneettansa energian",
+    "correctAnswer": "Tyyppi II sivilisaatio hyödyntää isäntä­tähden koko energiantuotannon, kun taas Tyyppi I hyödyntää vain kotiplaneettansa energian",
     "explanation": "Kardashev luokitteli sivilisaatiot heidän energiankulutuksensa mukaan: Tyyppi I käyttää kaiken planeetan energian (~10^16 W), Tyyppi II vangitsee tähtensä kokonaisvalon (~10^26 W Dysonin pallojen avulla) ja Tyyppi III vangitsee kokonaisen galaksin (~10^37 W)."
   },
   {
@@ -12224,12 +12224,12 @@
     "difficulty": "tricky",
     "question": "Miksi fyysikko Gerard O'Neill ehdotti kahden massiivisen vastakkaiseen suuntaan pyörivän sylinterimäisen asutuskohteen parittamista avaruuskoloniasuunnitelmassaan (O'Neillin sylinterit)?",
     "options": [
-      "Vastakkainen pyöriminen peruu kokonaiskulmamomentin, estäen avaruusasumuksen villin esisentropian (precession) ja antaen sen pysyä pysyvästi auringon suuntaamana.",
+      "Vastakkainen pyöriminen peruu kokonaiskulmamomentin, estäen avaruusasumuksen villin esisentropian ja antaen sen pysyä pysyvästi auringon suuntaamana.",
       "Yksi sylinteri sisältää vettä, kun taas toinen sisältää ilmaa.",
       "Sylinterit törmäävät toisiinsa tuottaen lämpöä.",
       "Vastakkainen pyöriminen kaksinkertaistaa valon nopeuden."
     ],
-    "correctAnswer": "Vastakkainen pyöriminen peruu kokonaiskulmamomentin, estäen avaruusasumuksen villin esisentropian (precession) ja antaen sen pysyä pysyvästi auringon suuntaamana.",
+    "correctAnswer": "Vastakkainen pyöriminen peruu kokonaiskulmamomentin, estäen avaruusasumuksen villin esisentropian ja antaen sen pysyä pysyvästi auringon suuntaamana.",
     "explanation": "Yksi pyörivä sylinteri toimii jättimäisenä gyroskooppina; kiertoliike aiheuttaisi gyroskooppisen esisentropian, menettäen aurinko-orientoitumisen. Vastakkaisiin suuntiin pyörivät identtiset sylinterit tuottavat nollan kokonaiskulmamomenttivektorin."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Aikamatkafysiikassa, kuinka Novikovin itseyhtenäisyysperiaate ratkaisee isoisäparadoksin luomatta rinnakkaisia aikajanaksia?",
     "options": [
-      "Vain itseyhtenäiset historiat, joissa ei ole loogisia ristiriitoja, voivat fyysisesti tapahtua suljetuilla aika-ajan kaarilla (ristiriidan todennäköisyys on ehdottomasti nolla)",
+      "Vain itseyhtenäiset historiat, joissa ei ole loogisia ristiriitoja, voivat fyysisesti tapahtua suljetuilla aika-ajan kaarilla",
       "Aikakoneiden chroniton-polttoaine loppuu",
       "Isoisistä tulee luodinenkestäviä menneisyydessä",
       "Aikamatkaajat menettävät muistinsa"
     ],
-    "correctAnswer": "Vain itseyhtenäiset historiat, joissa ei ole loogisia ristiriitoja, voivat fyysisesti tapahtua suljetuilla aika-ajan kaarilla (ristiriidan todennäköisyys on ehdottomasti nolla)",
+    "correctAnswer": "Vain itseyhtenäiset historiat, joissa ei ole loogisia ristiriitoja, voivat fyysisesti tapahtua suljetuilla aika-ajan kaarilla",
     "explanation": "Igor Novikov ehdotti, että paikalliset fysiikan lait pätevät maailmanlaajuisesti suljetuilla aika-ajan kaarilla. Minkä tahansa aikamatkaajan toiminnan tulee jo olla integroitu, ristiriidaton osa menneisyydestä."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Miksi korkeaenergiaisen gammasäde-fotonin voi täysin hävitä ja materialisoitua elektroniksi ja positroniksi atomin ytimen läheisyydessä (parituotanto)?",
     "options": [
-      "Einsteinin massa-energia-ekvivalenssi (E = mc^2) sallii fotonin energian, joka ylittää 1,022 MeV, muuttua hiukkasen lepomassaksi Coulombin kentässä.",
+      "Einsteinin massa-energia-ekvivalenssi sallii fotonin energian, joka ylittää 1,022 MeV, muuttua hiukkasen lepomassaksi Coulombin kentässä.",
       "Fotoneja voidaan mekaanisesti jakaa kahtia.",
       "Atomiytimet toimivat hiukkastehtaina.",
       "Gammasäteet sisältävät vangittuja elektroneja."
     ],
-    "correctAnswer": "Einsteinin massa-energia-ekvivalenssi (E = mc^2) sallii fotonin energian, joka ylittää 1,022 MeV, muuttua hiukkasen lepomassaksi Coulombin kentässä.",
+    "correctAnswer": "Einsteinin massa-energia-ekvivalenssi sallii fotonin energian, joka ylittää 1,022 MeV, muuttua hiukkasen lepomassaksi Coulombin kentässä.",
     "explanation": "Diracin yhtälö määrää, että fotoni, jonka energia E >= 2 * m_e * c^2 (1,022 MeV), voi muuttua elektroniksi ja positroniksi. Tarkkailijaydin absorboi takaisinkimmomäärän lainsäädäntöjen säilyttämiseksi."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Teoreettisessa astrofysiikassa, mitä 'Kugelblitz' tarkoittaa?",
     "options": [
-      "Musta aukko, joka muodostuu kokonaan äärimmäisestä keskittyneestä sähkömagneettisesta säteilystä (valosta) eikä aineesta",
+      "Musta aukko, joka muodostuu kokonaan äärimmäisestä keskittyneestä sähkömagneettisesta säteilystä eikä aineesta",
       "Vesihiileen jäädytetty salama",
       "Meri-alusten käyttämä plasma-ase",
       "Uraanista koostuva asteroid"
     ],
-    "correctAnswer": "Musta aukko, joka muodostuu kokonaan äärimmäisestä keskittyneestä sähkömagneettisesta säteilystä (valosta) eikä aineesta",
+    "correctAnswer": "Musta aukko, joka muodostuu kokonaan äärimmäisestä keskittyneestä sähkömagneettisesta säteilystä eikä aineesta",
     "explanation": "Yleisessä suhteellisuusteoriassa energia kaareuttaa aika-avaruutta stressienergiatensorin T_munu kautta. Riittävän säteilyn keskittäminen pieneen tilavuuteen vangitsee valon oman gravitaatiollisen Schwarzschild-säteensä sisälle, muodostaen Kugelblitzin."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Miksi rakettimoottorin palaminen tuottaa merkittävästi enemmän kokonaisliike-energiaa, kun se laukaistaan periapsiksessa (lähin kohta ja suurin kiertonopeus) kuin apoapsiksessa (Oberth-ilmiö)?",
     "options": [
-      "Saadun liike-energian määrä skaalautuu ajoneuvon hetkellisen nopeuden mukaan: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+      "Saadun liike-energian määrä skaalautuu ajoneuvon hetkellisen nopeuden mukaan: Delta KE = m * v * Delta v + 0,5 * m *^2",
       "Periapsiksessa ilmanvastusta ei ole",
       "Planeetan painovoima toimii rakettipolttoaineena",
       "Rakettisuuttimet laajenevat suurilla nopeuksilla"
     ],
-    "correctAnswer": "Saadun liike-energian määrä skaalautuu ajoneuvon hetkellisen nopeuden mukaan: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+    "correctAnswer": "Saadun liike-energian määrä skaalautuu ajoneuvon hetkellisen nopeuden mukaan: Delta KE = m * v * Delta v + 0,5 * m *^2",
     "explanation": "Hermann Oberth havaitsi, että koska liike-energia on verrannollinen v^2, Delta v:n soveltaminen suuremmalla nopeudella v muuntaa kemiallisen polttoaineen potentiaalin ajoneuvon liike-energiaksi huomattavasti tehokkaammin."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Miksi syvän avaruuden ionimoottorit tuottavat vain lempeän työntövoiman, joka vastaa paperiarkin painoa, mutta vievät silti luotaimia kaukaisille planeetoille nopeammin kuin kemialliset raketit?",
     "options": [
-      "Ionimoottorit saavuttavat poikkeuksellisen suuren ominaisimpulssin ja pakokaasunopeuden (30–50 km/s), toimien jatkuvasti vuosien ajan.",
+      "Ionimoottorit saavuttavat poikkeuksellisen suuren ominaisimpulssin ja pakokaasunopeuden, toimien jatkuvasti vuosien ajan.",
       "Kemialliset raketit ovat laittomia syvässä avaruudessa.",
       "Ionimoottorit käyttävät aurinkopaneeleja heijastamaan auringonvaloa.",
       "Avaruuden tyhjiö liuottaa xenon-kaasun."
     ],
-    "correctAnswer": "Ionimoottorit saavuttavat poikkeuksellisen suuren ominaisimpulssin ja pakokaasunopeuden (30–50 km/s), toimien jatkuvasti vuosien ajan.",
+    "correctAnswer": "Ionimoottorit saavuttavat poikkeuksellisen suuren ominaisimpulssin ja pakokaasunopeuden, toimien jatkuvasti vuosien ajan.",
     "explanation": "Vaikka työntövoima F = m_dot * v_e on pieni matalan massavirran m_dot vuoksi, pakokaasun nopeus v_e on 10 kertaa suurempi kuin kemiallisessa palamisessa. Jos moottoria käytetään keskeytyksettä 10 000 tuntia, kertyy valtava kokonais-Delta v."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Kuinka aurinkopurje voi työntää avaruusalusta tähtienvälisessä avaruudessa ilman, että se kantaa laivalla yhtään pisaraa polttoainetta?",
     "options": [
-      "Heijastavat fotonit siirtävät kaksinkertaisen määrän liikemäärästään (p = 2E/c) heijastavaan purjeeseen sähkömagneettisen säteilypaineen välityksellä",
+      "Heijastavat fotonit siirtävät kaksinkertaisen määrän liikemäärästään heijastavaan purjeeseen sähkömagneettisen säteilypaineen välityksellä",
       "Aurinkotuuli puhaltaa purjetta kuin merituuli kankaaseen",
       "Purje tuottaa sähköstaattisia salamaniskuja",
       "Auringonvalo lataa aurinkoparistoja tuulettimien pyörittämiseksi"
     ],
-    "correctAnswer": "Heijastavat fotonit siirtävät kaksinkertaisen määrän liikemäärästään (p = 2E/c) heijastavaan purjeeseen sähkömagneettisen säteilypaineen välityksellä",
+    "correctAnswer": "Heijastavat fotonit siirtävät kaksinkertaisen määrän liikemäärästään heijastavaan purjeeseen sähkömagneettisen säteilypaineen välityksellä",
     "explanation": "Fotonit kantavat liikemäärän p = E/c. Täydellisesti heijastava peili heijastaa fotoneja, antaen liikemäärän muutoksen Delta p = 2 * E / c. Jatkuva säteilypaine (~9 mikro-Newtonia/m^2 lähellä Maata) kiihdyttää avaruusalusta jatkuvasti."
   },
   {
@@ -12718,12 +12718,12 @@
     "difficulty": "tricky",
     "question": "Miten Event Horizon Telescope kuvasi historiallisen ensimmäisen suoranaisen kuvan galaksin M87 supermassiivisesta mustasta aukosta vuonna 2019?",
     "options": [
-      "Yhdistämällä synkronoidut radioteleskoopit ympäri maailmaa käyttäen erittäin pitkän perusviivan interferometriaa (Very Long Baseline Interferometry), jolloin saatiin aikaan Maata vastaavan kokoinen virtuaalinen kaukoputki",
+      "Yhdistämällä synkronoidut radioteleskoopit ympäri maailmaa käyttäen erittäin pitkän perusviivan interferometriaa, jolloin saatiin aikaan Maata vastaavan kokoinen virtuaalinen kaukoputki",
       "Lähettämällä robottiprobi M87:n tapahtumahorisonttiin",
       "Käyttämällä jättimäistä avaruuslaserin heijastinta",
       "Mittaamalla röntgensäteitä astronauttien visiireistä"
     ],
-    "correctAnswer": "Yhdistämällä synkronoidut radioteleskoopit ympäri maailmaa käyttäen erittäin pitkän perusviivan interferometriaa (Very Long Baseline Interferometry), jolloin saatiin aikaan Maata vastaavan kokoinen virtuaalinen kaukoputki",
+    "correctAnswer": "Yhdistämällä synkronoidut radioteleskoopit ympäri maailmaa käyttäen erittäin pitkän perusviivan interferometriaa, jolloin saatiin aikaan Maata vastaavan kokoinen virtuaalinen kaukoputki",
     "explanation": "Kulmaresoluutio theta ~ lambda / D. Synkronoimalla radioobservatoriot Havaijilla, Chilessä, Euroopassa ja Etelänavalla atomikellojen avulla, EHT loi aukon D, joka vastaa Maan halkaisijaa, ja resolvoi 20 mikrokaarisekuntia."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Kuinka vallankumouksellinen optogenetiikka mahdollistaa neurotieteilijöiden kytkeä tietyt muistot ja käyttäytymismallit päälle ja pois sinisen lasersäteen pulssien avulla?",
     "options": [
-      "Valoherkät mikrobiopsiini-ionikanavat (Channelrhodopsin-2) siirretään geneettisesti tiettyihin neuroneihin, aiheuttaen niiden aktivoitumisen sinisen valon osuessa niihin",
+      "Valoherkät mikrobiopsiini-ionikanavat siirretään geneettisesti tiettyihin neuroneihin, aiheuttaen niiden aktivoitumisen sinisen valon osuessa niihin",
       "Valo polttaa huonoja muistoja lämpövaikutuksella",
       "Siniset laserit lämmittävät neuroneja vapauttaen välittäjäaineita",
       "Fotoneja korvaa verisoluja aivojen laskimoissa"
     ],
-    "correctAnswer": "Valoherkät mikrobiopsiini-ionikanavat (Channelrhodopsin-2) siirretään geneettisesti tiettyihin neuroneihin, aiheuttaen niiden aktivoitumisen sinisen valon osuessa niihin",
+    "correctAnswer": "Valoherkät mikrobiopsiini-ionikanavat siirretään geneettisesti tiettyihin neuroneihin, aiheuttaen niiden aktivoitumisen sinisen valon osuessa niihin",
     "explanation": "Ed Boyden ja Karl Deisseroth ottivat käyttöön ChR2-geenejä virusvektoreiden avulla. Sininen valo (470 nm) ohjaa opsiini-ionikanavaa, mikä saa aikaan nopean Na+-ionien sisäänvirtauksen, joka depolarisoi kohdennetun neuronin millisekunneissa."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Kuinka mikroskooppiset karhukaiset (vesikarhut) voivat selviytyä täydellisestä kuivumisesta, avaruuden tyhjiöstä ja tuhansia kertoja suuremmasta säteilystä kuin ihmiset (kryptobioosi)?",
     "options": [
-      "Ne korvaavat kehonsa veden erityisillä sisäisesti järjestymättömillä suojalasiproteiineilla (TDP:t), siirtyen vitrified-pysäytettyyn animaatioon.",
+      "Ne korvaavat kehonsa veden erityisillä sisäisesti järjestymättömillä suojalasiproteiineilla, siirtyen vitrified-pysäytettyyn animaatioon.",
       "Ne kasvattavat raskaita titaanisia panssarihilsejä.",
       "Ne jakautuvat kahdeksi itsepintaiseksi itiöksi.",
       "Ne absorboivat kosmista säteilyä ravinnoksi."
     ],
-    "correctAnswer": "Ne korvaavat kehonsa veden erityisillä sisäisesti järjestymättömillä suojalasiproteiineilla (TDP:t), siirtyen vitrified-pysäytettyyn animaatioon.",
+    "correctAnswer": "Ne korvaavat kehonsa veden erityisillä sisäisesti järjestymättömillä suojalasiproteiineilla, siirtyen vitrified-pysäytettyyn animaatioon.",
     "explanation": "Karhukaiset ilmentävät karhukaisille ominaisia järjestymättömiä proteiineja (TDP:t) ja trehaloosia. Kuivaaminen vitrifioi niiden solunsisäisen sisällön biologiseksi lasiksi, joka liikuttelee makromolekyylejä ja pysäyttää aineenvaihdunnan toimintaa (tun-tila) määrittelemättömäksi ajaksi."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Miksi jättimäiset putkimadot, jotka elävät syvänmeren hydrotermisillä venttiileillä 2 500 metrin syvyydessä, menestyvät täysin pimeässä ilman auringonvaloa?",
     "options": [
-      "Symbioottiset kemotrofiset bakteerit hapettavat myrkyllistä vetyä rikkipitoisista tulivuoriventtiileistä orgaanisten ravinteiden synteesin varten (kemosynteesi).",
+      "Symbioottiset kemotrofiset bakteerit hapettavat myrkyllistä vetyä rikkipitoisista tulivuoriventtiileistä orgaanisten ravinteiden synteesin varten.",
       "Putkimadot ruokitsevat yksinomaan putoavista kuolleista valaista.",
       "Tulivuoriventtiilit lähettävät ultraviolettivaloa fotosynteesiä varten.",
       "Madot imevät lämpöistä magman energiaa kidustensa kautta."
     ],
-    "correctAnswer": "Symbioottiset kemotrofiset bakteerit hapettavat myrkyllistä vetyä rikkipitoisista tulivuoriventtiileistä orgaanisten ravinteiden synteesin varten (kemosynteesi).",
+    "correctAnswer": "Symbioottiset kemotrofiset bakteerit hapettavat myrkyllistä vetyä rikkipitoisista tulivuoriventtiileistä orgaanisten ravinteiden synteesin varten.",
     "explanation": "Riftia pachyptilalla ei ole ruoansulatusjärjestelmää. Ne isännöivät miljardeja endosymbiontteja bakteereja trophosome-elimessä, jotka sitovat epäorgaanista hiiltä rikkiyhdisteiden hapettamisen avulla: H2S + 2O2 -> SO4^2- + 2H+ + energiaa, ylläpitäen ekosysteemejä itsenäisesti auringon energiasta."
   },
   {

@@ -498,12 +498,12 @@
     "difficulty": "easy",
     "question": "Loại rau nào trong ẩm thực có trái tim mà không bao giờ đập?",
     "options": [
-      "Artichoke (bông Atisô)",
+      "Artichoke",
       "Hạt gạo",
-      "Cucumber (dưa chuột)",
-      "Radish (củ cải)"
+      "Cucumber",
+      "Radish"
     ],
-    "correctAnswer": "Artichoke (bông Atisô)",
+    "correctAnswer": "Artichoke",
     "explanation": "Trung tâm có thể ăn mềm mại của bông Atisô được gọi là trái tim của nó."
   },
   {
@@ -875,12 +875,12 @@
     "difficulty": "easy",
     "question": "Loài khí quyển nào mà thực vật xanh trên cạn tiêu thụ trong quá trình quang hợp ban ngày để tổng hợp đường?",
     "options": [
-      "Carbon dioxide (CO2)",
-      "Oxygen (O2)",
-      "Nitrogen (N2)",
-      "Methane (CH4)"
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Methane"
     ],
-    "correctAnswer": "Carbon dioxide (CO2)",
+    "correctAnswer": "Carbon dioxide",
     "explanation": "Lục lạp hấp thụ photon để kết hợp carbon dioxide và nước thành glucose."
   },
   {
@@ -2708,12 +2708,12 @@
     "difficulty": "easy",
     "question": "Tại sao một con hươu cao cổ ở thảo nguyên uống nước với đầu cúi xuống bể nước không bị ngất do xuất huyết não?",
     "options": [
-      "Các van tĩnh mạch cảnh và lưới mao mạch kỳ diệu (rete mirabile) đệm áp lực động mạch",
+      "Các van tĩnh mạch cảnh và lưới mao mạch kỳ diệu đệm áp lực động mạch",
       "Tim ngừng đập khi uống nước",
       "Máu chảy xuống cổ",
       "Đầu nhẹ hơn"
     ],
-    "correctAnswer": "Các van tĩnh mạch cảnh và lưới mao mạch kỳ diệu (rete mirabile) đệm áp lực động mạch",
+    "correctAnswer": "Các van tĩnh mạch cảnh và lưới mao mạch kỳ diệu đệm áp lực động mạch",
     "explanation": "Một mạng lưới mao mạch đàn hồi (rete mirabile) giãn ra để hấp thụ áp suất thủy tĩnh, trong khi các van tĩnh mạch ngăn máu ứ lại."
   },
   {
@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Làm thế nào để một con kangaroo đỏ đang nghỉ đứng thẳng trên hai chân sau mà không bị ngã ra sau?",
     "options": [
-      "Sử dụng đuôi nặng và cơ bắp của nó như chân thứ ba ổn định (tư thế chân ba)",
+      "Sử dụng đuôi nặng và cơ bắp của nó như chân thứ ba ổn định",
       "Khóa các khớp gối bằng chốt",
       "Đào móng vào đất",
       "Tựa vào bụi cây bạch đàn"
     ],
-    "correctAnswer": "Sử dụng đuôi nặng và cơ bắp của nó như chân thứ ba ổn định (tư thế chân ba)",
+    "correctAnswer": "Sử dụng đuôi nặng và cơ bắp của nó như chân thứ ba ổn định",
     "explanation": "Đuôi dày và cơ bắp chịu phần lớn trọng lượng cơ thể theo trọng lực, tạo thành một nền tảng hỗ trợ ba điểm."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Hình dạng giải phẫu độc đáo nào của hồng cầu lạc đà một bướu giúp chịu đựng sự mất nước nghiêm trọng?",
     "options": [
-      "Hình bầu dục (hình elip) giúp hồng cầu dễ dàng lưu thông qua máu đặc và nhớt do mất nước",
+      "Hình bầu dục giúp hồng cầu dễ dàng lưu thông qua máu đặc và nhớt do mất nước",
       "Hình vuông",
       "Hình sao",
       "Hình vòng rỗng"
     ],
-    "correctAnswer": "Hình bầu dục (hình elip) giúp hồng cầu dễ dàng lưu thông qua máu đặc và nhớt do mất nước",
+    "correctAnswer": "Hình bầu dục giúp hồng cầu dễ dàng lưu thông qua máu đặc và nhớt do mất nước",
     "explanation": "Hồng cầu elip định hướng theo dòng máu vi mạch, chống sưng do áp suất thẩm thấu khi lạc đà uống 30 gallon nước."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Vận tốc chạy bền tối đa trên mặt đất mà đà điểu Châu Phi hoang dã có thể đạt được trên các đồng cỏ savanna là bao nhiêu?",
     "options": [
-      "Lên tới 43 dặm một giờ (70 km/h)",
+      "Lên tới 43 dặm một giờ",
       "Khoảng 15 dặm một giờ",
       "Hơn 90 dặm một giờ",
       "Xấp xỉ 25 dặm một giờ"
     ],
-    "correctAnswer": "Lên tới 43 dặm một giờ (70 km/h)",
+    "correctAnswer": "Lên tới 43 dặm một giờ",
     "explanation": "Đàn hồi gân cơ và sải chân dài 15 feet khiến đà điểu trở thành loài động vật hai chân nhanh nhất trên Trái Đất."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Bạn có một đồng hồ cát 7 phút và một đồng hồ cát 4 phút. Làm thế nào để đếm đúng 9 phút để nấu một món đặc sản?",
     "options": [
-      "Bắt đầu cả hai; khi 4 phút kết thúc, lật ngược nó; khi 7 phút kết thúc (còn 1 phút trong 4 phút), lật ngược 7 phút; khi 4 phút kết thúc (8 phút), lật ngược 7 phút để đạt 9 phút.",
+      "Bắt đầu cả hai; khi 4 phút kết thúc, lật ngược nó; khi 7 phút kết thúc, lật ngược 7 phút; khi 4 phút kết thúc, lật ngược 7 phút để đạt 9 phút.",
       "Chạy đồng hồ 7 phút hai lần.",
       "Đoán khoảng giữa của 7 phút.",
       "Chạy đồng hồ 4 phút hai lần."
     ],
-    "correctAnswer": "Bắt đầu cả hai; khi 4 phút kết thúc, lật ngược nó; khi 7 phút kết thúc (còn 1 phút trong 4 phút), lật ngược 7 phút; khi 4 phút kết thúc (8 phút), lật ngược 7 phút để đạt 9 phút.",
+    "correctAnswer": "Bắt đầu cả hai; khi 4 phút kết thúc, lật ngược nó; khi 7 phút kết thúc, lật ngược 7 phút; khi 4 phút kết thúc, lật ngược 7 phút để đạt 9 phút.",
     "explanation": "Khoảng thời gian chảy cát xen kẽ giúp tách các phút đơn lẻ để tổng cộng được 9 phút."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Bốn người đi du lịch cần băng qua một cây cầu dây hẹp vào ban đêm với 1 ngọn đuốc cháy được 17 phút. Tốc độ của họ lần lượt là 1, 2, 5 và 10 phút. Tối đa 2 người có thể đi cùng nhau. Làm thế nào để cả bốn người băng qua trong 17 phút?",
     "options": [
-      "1 và 2 đi qua (2 phút), 1 quay lại (3 phút), 5 và 10 đi qua (13 phút), 2 quay lại (15 phút), 1 và 2 đi qua (17 phút)",
+      "1 và 2 đi qua, 1 quay lại, 5 và 10 đi qua, 2 quay lại, 1 và 2 đi qua",
       "1 hộ tống từng người băng qua một",
       "Người nhanh nhất chạy qua mang theo những người khác",
       "Họ đi qua mà không có ngọn đuốc"
     ],
-    "correctAnswer": "1 và 2 đi qua (2 phút), 1 quay lại (3 phút), 5 và 10 đi qua (13 phút), 2 quay lại (15 phút), 1 và 2 đi qua (17 phút)",
+    "correctAnswer": "1 và 2 đi qua, 1 quay lại, 5 và 10 đi qua, 2 quay lại, 1 và 2 đi qua",
     "explanation": "Ghép hai người đi chậm nhất (5 và 10) cùng nhau tránh lãng phí các chuyến đi nhanh để đưa đuốc trở lại."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "Trong một hành lang trường học có 100 tủ khóa đóng, 100 học sinh đi qua. Học sinh 1 mở tất cả. Học sinh 2 đóng mỗi tủ thứ 2. Học sinh 3 chuyển trạng thái mỗi tủ thứ 3, cho đến học sinh 100. Những tủ khóa nào vẫn mở?",
     "options": [
-      "Chỉ những tủ khóa có số là bình phương hoàn hảo (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Chỉ những tủ khóa có số là bình phương hoàn hảo",
       "Tất cả các tủ khóa có số nguyên tố",
       "Tất cả các tủ khóa số chẵn",
       "Tất cả các tủ khóa số lẻ"
     ],
-    "correctAnswer": "Chỉ những tủ khóa có số là bình phương hoàn hảo (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Chỉ những tủ khóa có số là bình phương hoàn hảo",
     "explanation": "Chỉ những bình phương hoàn hảo có số lượng ước lẻ; tất cả các số khác có cặp ước dẫn đến đóng."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Trên một sân khấu truyền hình, bạn chọn Cửa 1 trong số 3 cửa. Người dẫn chương trình mở Cửa 3, tiết lộ một con dê, và đề nghị bạn đổi sang Cửa 2. Cách nào mang lại xác suất toán học cao nhất để thắng xe thể thao?",
     "options": [
-      "Đổi sang Cửa 2 (cơ hội thắng 2/3)",
-      "Ở lại với Cửa 1 (2/3 cơ hội)",
+      "Đổi sang Cửa 2",
+      "Ở lại với Cửa 1",
       "Hoàn toàn 50/50, không khác gì",
       "Sử dụng đồng xu"
     ],
-    "correctAnswer": "Đổi sang Cửa 2 (cơ hội thắng 2/3)",
+    "correctAnswer": "Đổi sang Cửa 2",
     "explanation": "Lựa chọn ban đầu của bạn có 1/3 cơ hội; cửa còn lại chưa mở thừa hưởng toàn bộ xác suất 2/3 của hai cửa còn lại."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Một nhân chứng cho rằng trong khi rửa bát trong bếp, cô ấy nhìn vào một tấm gương trên tường và thấy nghi phạm đâm nạn nhân trong khu vực ăn uống liền kề. Điều tra viên bác bỏ lời khai của cô ấy. Làm thế nào?",
     "options": [
-      "Luật phản xạ (góc tới bằng góc phản xạ) chứng minh khu vực ăn uống nằm ngoài tầm nhìn",
+      "Luật phản xạ chứng minh khu vực ăn uống nằm ngoài tầm nhìn",
       "Gương bị bẩn",
       "Gương không thể phản chiếu tội ác",
       "Nhà bếp tối"
     ],
-    "correctAnswer": "Luật phản xạ (góc tới bằng góc phản xạ) chứng minh khu vực ăn uống nằm ngoài tầm nhìn",
+    "correctAnswer": "Luật phản xạ chứng minh khu vực ăn uống nằm ngoài tầm nhìn",
     "explanation": "Quang học hình học chỉ ra rằng các góc tới và góc phản xạ phải thẳng hàng với mắt người quan sát để phản chiếu khu vực mục tiêu."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Một bác sĩ pháp y khám xét một vết thương do đạn bắn vào được bao quanh bởi các vệt đen tròn từ thuốc súng và các hạt thuốc súng chưa cháy in trên lớp hạ bì. Điều này chứng tỏ gì về khoảng cách bắn?",
     "options": [
-      "Khẩu súng được bắn ở cự ly gần (thường trong vòng một đến ba feet so với mục tiêu)",
+      "Khẩu súng được bắn ở cự ly gần",
       "Viên đạn bắn từ một khẩu súng bắn tỉa ở xa",
       "Khẩu súng được bắn trong môi trường chân không",
       "Viên đạn không có thuốc súng"
     ],
-    "correctAnswer": "Khẩu súng được bắn ở cự ly gần (thường trong vòng một đến ba feet so với mục tiêu)",
+    "correctAnswer": "Khẩu súng được bắn ở cự ly gần",
     "explanation": "Các mảnh thuốc súng cháy và chì bay hơi chỉ di chuyển vài feet trước khi tan trong không khí xung quanh."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Tại sao một lăng kính thủy tinh hình tam giác trong suốt lại tách một chùm ánh sáng mặt trời trắng thành một quang phổ các màu cầu vồng?",
     "options": [
-      "Các bước sóng ánh sáng khác nhau bị bẻ cong ở các góc khác nhau do tán sắc màu (màu xanh bẻ cong nhiều hơn màu đỏ)",
+      "Các bước sóng ánh sáng khác nhau bị bẻ cong ở các góc khác nhau do tán sắc màu",
       "Lăng kính chứa thuốc nhuộm cầu vồng",
       "Ánh sáng trắng làm nóng thủy tinh",
       "Các lăng kính phản chiếu ánh sáng theo hình tròn"
     ],
-    "correctAnswer": "Các bước sóng ánh sáng khác nhau bị bẻ cong ở các góc khác nhau do tán sắc màu (màu xanh bẻ cong nhiều hơn màu đỏ)",
+    "correctAnswer": "Các bước sóng ánh sáng khác nhau bị bẻ cong ở các góc khác nhau do tán sắc màu",
     "explanation": "Chiết suất của thủy tinh thay đổi nghịch với bước sóng; các sóng ngắn màu xanh chậm lại và khúc xạ mạnh hơn các sóng đỏ."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Tại sao các tàu hàng hải thương mại lại sử dụng con quay hồi chuyển quay thay vì la bàn từ truyền thống?",
     "options": [
-      "Một con quay hồi chuyển quay có động cơ căn chỉnh theo trục quay địa lý của Trái Đất (bắc thực), không bị ảnh hưởng bởi từ trường của thân tàu",
+      "Một con quay hồi chuyển quay có động cơ căn chỉnh theo trục quay địa lý của Trái Đất, không bị ảnh hưởng bởi từ trường của thân tàu",
       "Con quay hồi chuyển hoạt động mà không cần điện",
       "La bàn từ bị đóng băng trong nước biển",
       "Con quay hồi chuyển nổi trên nước"
     ],
-    "correctAnswer": "Một con quay hồi chuyển quay có động cơ căn chỉnh theo trục quay địa lý của Trái Đất (bắc thực), không bị ảnh hưởng bởi từ trường của thân tàu",
+    "correctAnswer": "Một con quay hồi chuyển quay có động cơ căn chỉnh theo trục quay địa lý của Trái Đất, không bị ảnh hưởng bởi từ trường của thân tàu",
     "explanation": "Sự tiến động gây ra bởi sự quay trục hàng ngày của Trái Đất buộc trục quay của con quay lắc lư phải ổn định theo các đường kinh tuyến địa lý thực."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Trước khi núi Everest được khảo sát và đo lường chính thức bởi Khảo sát Tam giác học Vĩ đại vào năm 1856, ngọn núi cao nhất trên Trái Đất là gì?",
     "options": [
-      "Núi Everest (nó vẫn là ngọn núi cao nhất về mặt vật lý, ngay cả trước khi con người phát hiện)",
+      "Núi Everest",
       "Núi Kilimanjaro",
       "K2",
       "Núi Blanc"
     ],
-    "correctAnswer": "Núi Everest (nó vẫn là ngọn núi cao nhất về mặt vật lý, ngay cả trước khi con người phát hiện)",
+    "correctAnswer": "Núi Everest",
     "explanation": "Độ cao vật lý địa chất tồn tại độc lập với việc công nhận hay đo đạc bản đồ của con người."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Một nghi phạm đi khắp thế giới cho biết anh ta đang ngủ trong căn hộ ở London lúc 3:00 sáng giờ địa phương. Phát hiện gì trên đồng hồ cơ của anh ta cho thấy anh ta vừa bay từ Tokyo đến?",
     "options": [
-      "Đồng hồ của anh ta được chỉnh chính xác sớm hơn chín giờ, khớp với giờ mặt trời địa phương ở Tokyo (12:00 trưa)",
+      "Đồng hồ của anh ta được chỉnh chính xác sớm hơn chín giờ, khớp với giờ mặt trời địa phương ở Tokyo",
       "Đồng hồ bị hỏng",
       "Đồng hồ được sản xuất tại Thụy Sĩ",
       "Dây đeo bị ướt"
     ],
-    "correctAnswer": "Đồng hồ của anh ta được chỉnh chính xác sớm hơn chín giờ, khớp với giờ mặt trời địa phương ở Tokyo (12:00 trưa)",
+    "correctAnswer": "Đồng hồ của anh ta được chỉnh chính xác sớm hơn chín giờ, khớp với giờ mặt trời địa phương ở Tokyo",
     "explanation": "Người đi du lịch thường giữ múi giờ xuất phát trên đồng hồ analog, tố cáo các chuyến bay liên lục địa gần đây."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "Trong một hội trường trường học có 100 tủ khóa đóng, 100 học sinh đi qua. Học sinh 1 mở tất cả. Học sinh 2 đóng mỗi tủ thứ 2. Học sinh 3 chuyển trạng thái mỗi tủ thứ 3, cho đến học sinh 100. Những tủ khóa nào vẫn mở?",
     "options": [
-      "Chỉ những tủ khóa có số là bình phương hoàn hảo (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Chỉ những tủ khóa có số là bình phương hoàn hảo",
       "Tất cả các tủ khóa có số nguyên tố",
       "Tất cả các tủ khóa số chẵn",
       "Tất cả các tủ khóa số lẻ"
     ],
-    "correctAnswer": "Chỉ những tủ khóa có số là bình phương hoàn hảo (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Chỉ những tủ khóa có số là bình phương hoàn hảo",
     "explanation": "Chỉ những bình phương hoàn hảo có số lượng ước lẻ; tất cả các số khác có cặp ước dẫn đến đóng."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "Trên một chương trình trò chơi, bạn chọn Cửa 1 trong số 3 cửa. Người dẫn chương trình mở Cửa 3, tiết lộ một con dê, và đề nghị bạn chọn Cửa 2. Điều gì mang lại cho bạn xác suất toán học cao nhất để thắng xe hơi?",
     "options": [
-      "Chuyển sang Cửa 2 (xác suất thắng 2/3)",
-      "Ở lại với Cửa 1 (xác suất 2/3)",
+      "Chuyển sang Cửa 2",
+      "Ở lại với Cửa 1",
       "Nó hoàn toàn là 50/50, không khác gì",
       "Đầu xu"
     ],
-    "correctAnswer": "Chuyển sang Cửa 2 (xác suất thắng 2/3)",
+    "correctAnswer": "Chuyển sang Cửa 2",
     "explanation": "Lựa chọn ban đầu của bạn có xác suất 1/3; cánh cửa còn lại chưa mở thừa nhận toàn bộ xác suất 2/3 của hai cánh cửa kia."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Một cây gậy bóng chày và một quả bóng có tổng giá là 1,10 USD. Cây gậy đắt hơn quả bóng 1,00 USD. Vậy quả bóng giá bao nhiêu?",
     "options": [
-      "0,05 USD (5 cent)",
-      "0,10 USD (10 cent)",
-      "0,01 USD (1 cent)",
-      "0,50 USD (50 cent)"
+      "0,05 USD",
+      "0,10 USD",
+      "0,01 USD",
+      "0,50 USD"
     ],
-    "correctAnswer": "0,05 USD (5 cent)",
+    "correctAnswer": "0,05 USD",
     "explanation": "Gậy + Bóng = 1,10; Gậy = Bóng + 1,00; do đó 2*Bóng + 1,00 = 1,10, nên Bóng = 0,05 USD và Gậy = 1,05 USD."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Một bác sĩ đưa cho bạn ba viên thuốc và hướng dẫn bạn uống một viên mỗi 30 phút. Bao nhiêu phút thì các viên thuốc sẽ hết?",
     "options": [
-      "60 phút (1 giờ)",
+      "60 phút",
       "90 phút",
       "30 phút",
       "120 phút"
     ],
-    "correctAnswer": "60 phút (1 giờ)",
+    "correctAnswer": "60 phút",
     "explanation": "Bạn nuốt viên thuốc 1 vào phút thứ 0, viên thuốc 2 vào phút thứ 30, và viên thuốc 3 vào phút thứ 60; tổng thời gian đã trôi qua là 60 phút."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Làm thế nào hai anh chị em có thể chia một chiếc bánh sinh nhật phủ kem một cách công bằng để không ai nghĩ rằng người kia nhận được miếng lớn hơn?",
     "options": [
-      "Một người trong hai anh chị em cắt bánh thành hai phần, và người kia chọn phần của mình trước ('Tớ cắt, cậu chọn')",
+      "Một người trong hai anh chị em cắt bánh thành hai phần, và người kia chọn phần của mình trước",
       "Cân từng phần trên cân bưu điện",
       "Nhờ một phụ huynh cắt bánh khi bịt mắt",
       "Ăn hết chiếc bánh cùng nhau"
     ],
-    "correctAnswer": "Một người trong hai anh chị em cắt bánh thành hai phần, và người kia chọn phần của mình trước ('Tớ cắt, cậu chọn')",
+    "correctAnswer": "Một người trong hai anh chị em cắt bánh thành hai phần, và người kia chọn phần của mình trước",
     "explanation": "Người cắt sẽ có động lực để làm cho hai nửa giống nhau nhất có thể, trong khi người chọn đảm bảo họ lấy được miếng mình thích."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Trong trò chơi súng lục Nga với một khẩu súng lục 6 khoang được nạp 2 viên đạn liền kề, người chơi 1 bóp cò vào một khoang trống. Người chơi 2 nên xoay trống hay bóp cò trực tiếp?",
     "options": [
-      "Bóp cò trực tiếp mà không xoay (1/4 khả năng trúng đạn so với 2/6 = 1/3 nếu xoay)",
+      "Bóp cò trực tiếp mà không xoay",
       "Xoay trống để trộn các khoang",
       "Không có sự khác biệt về mặt toán học",
       "Loại bỏ các viên đạn"
     ],
-    "correctAnswer": "Bóp cò trực tiếp mà không xoay (1/4 khả năng trúng đạn so với 2/6 = 1/3 nếu xoay)",
+    "correctAnswer": "Bóp cò trực tiếp mà không xoay",
     "explanation": "Bốn khoang trống còn lại theo trình tự; trong 4 khoang tiếp theo sau một khoang trống, chỉ 1 khoang dẫn đến đạn (25% so với 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Tại sao dầu ô liu tinh khiết lại trở nên mờ và bán rắn khi được bảo quản trong tủ lạnh gia đình tiêu chuẩn?",
     "options": [
-      "Các axit béo không bão hòa đơn có điểm nóng chảy cao hơn tinh thể hóa ở nhiệt độ tủ lạnh (khoảng 4°C)",
+      "Các axit béo không bão hòa đơn có điểm nóng chảy cao hơn tinh thể hóa ở nhiệt độ tủ lạnh",
       "Nước trong dầu đóng băng thành băng",
       "Không khí lạnh làm oxy hóa triglyceride",
       "Protein kết tủa do hoạt động của vi khuẩn"
     ],
-    "correctAnswer": "Các axit béo không bão hòa đơn có điểm nóng chảy cao hơn tinh thể hóa ở nhiệt độ tủ lạnh (khoảng 4°C)",
+    "correctAnswer": "Các axit béo không bão hòa đơn có điểm nóng chảy cao hơn tinh thể hóa ở nhiệt độ tủ lạnh",
     "explanation": "Axit oleic và triacylglycerol có điểm đóng băng từ 0°C đến 5°C, khiến chúng đông lại mà không làm hỏng dầu."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Tại sao các ô tô chở khách hiện đại lại có các vùng hấp thụ va chạm phía trước được thiết kế để dễ dàng biến dạng trong một vụ tai nạn nghiêm trọng?",
     "options": [
-      "Việc kéo dài thời gian tác động của va chạm giúp giảm lực giảm tốc cực đại truyền tới hành khách (F = dp/dt)",
+      "Việc kéo dài thời gian tác động của va chạm giúp giảm lực giảm tốc cực đại truyền tới hành khách",
       "Để làm cho xe rẻ hơn khi sản xuất",
       "Để ngăn các bộ phận động cơ bay ra",
       "Để hấp thụ tràn xăng một cách an toàn"
     ],
-    "correctAnswer": "Việc kéo dài thời gian tác động của va chạm giúp giảm lực giảm tốc cực đại truyền tới hành khách (F = dp/dt)",
+    "correctAnswer": "Việc kéo dài thời gian tác động của va chạm giúp giảm lực giảm tốc cực đại truyền tới hành khách",
     "explanation": "Bằng cách biến dạng dần, các vùng hấp thụ va chạm hấp thụ năng lượng động học trong thời gian dài hơn, giảm các cú giảm tốc gây tử vong."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Tại sao gương lại lật trái và phải theo quan điểm của chúng ta, nhưng không bao giờ lật trên và dưới?",
     "options": [
-      "Thực ra, gương lật trước-sau (theo trục sâu), mà não chúng ta nhận thức là sự đổi chỗ trái-phải.",
+      "Thực ra, gương lật trước-sau, mà não chúng ta nhận thức là sự đổi chỗ trái-phải.",
       "Trọng lực sắp xếp các photon theo chiều dọc.",
       "Mắt người cách nhau theo chiều ngang.",
       "Kính gương có tính phân cực ngang."
     ],
-    "correctAnswer": "Thực ra, gương lật trước-sau (theo trục sâu), mà não chúng ta nhận thức là sự đổi chỗ trái-phải.",
+    "correctAnswer": "Thực ra, gương lật trước-sau, mà não chúng ta nhận thức là sự đổi chỗ trái-phải.",
     "explanation": "Ảnh phản chiếu đảo trục z (vuông góc với mặt phẳng gương). Chúng ta tưởng tượng tinh thần xoay 180 độ để nhìn vào bản thân, tạo ra cảm giác lật theo chiều ngang."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Tại sao một con dao nhà bếp sắc bén lại cắt rau sống dễ dàng hơn nhiều so với một con dao cùn?",
     "options": [
-      "Một diện tích cạnh cực nhỏ tập trung lực đè xuống thành áp lực cắt cao hơn nhiều (P = F/A)",
+      "Một diện tích cạnh cực nhỏ tập trung lực đè xuống thành áp lực cắt cao hơn nhiều",
       "Thép sắc có mật độ cao hơn",
       "Lưỡi dao cùn tạo ra nhiệt ma sát",
       "Rau củ hóa học thu hút các cạnh sắc"
     ],
-    "correctAnswer": "Một diện tích cạnh cực nhỏ tập trung lực đè xuống thành áp lực cắt cao hơn nhiều (P = F/A)",
+    "correctAnswer": "Một diện tích cạnh cực nhỏ tập trung lực đè xuống thành áp lực cắt cao hơn nhiều",
     "explanation": "Áp lực tỉ lệ nghịch với diện tích. Một cạnh dao cạo siêu nhỏ tạo ra hàng nghìn pound áp lực trên mỗi inch vuông."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Tại sao rắc muối natri chloride khô lên vỉa hè băng giá lại khiến băng rắn tan chảy ở nhiệt độ dưới không độ?",
     "options": [
-      "Các ion muối hòa tan làm hạ điểm đóng băng của nước xuống dưới 0 độ C (hạ điểm đóng băng)",
+      "Các ion muối hòa tan làm hạ điểm đóng băng của nước xuống dưới 0 độ C",
       "Muối hóa học đốt cháy băng bằng phản ứng axit tỏa nhiệt",
       "Muối hấp thụ ánh sáng mặt trời và nhiệt độ lên đến 50 độ",
       "Tinh thể muối nghiền nát băng về mặt cơ học"
     ],
-    "correctAnswer": "Các ion muối hòa tan làm hạ điểm đóng băng của nước xuống dưới 0 độ C (hạ điểm đóng băng)",
+    "correctAnswer": "Các ion muối hòa tan làm hạ điểm đóng băng của nước xuống dưới 0 độ C",
     "explanation": "Các ion tan làm gián đoạn cân bằng nhiệt động học của việc hình thành tinh thể băng, buộc nước duy trì ở trạng thái lỏng xuống khoảng -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Tại sao bong bóng hình thành ở đáy nồi nước từ rất lâu trước khi nước đạt điểm sôi 100 độ C?",
     "options": [
-      "Các khí hòa tan trong không khí (nitơ và oxy) kết tủa ra khỏi dung dịch khi nhiệt độ nước tăng lên",
+      "Các khí hòa tan trong không khí kết tủa ra khỏi dung dịch khi nhiệt độ nước tăng lên",
       "Các phân tử nước tách ra thành khí hydro",
       "Đáy kim loại đang tan chảy thành hơi",
       "Không khí rò rỉ qua thép không gỉ"
     ],
-    "correctAnswer": "Các khí hòa tan trong không khí (nitơ và oxy) kết tủa ra khỏi dung dịch khi nhiệt độ nước tăng lên",
+    "correctAnswer": "Các khí hòa tan trong không khí kết tủa ra khỏi dung dịch khi nhiệt độ nước tăng lên",
     "explanation": "Độ hòa tan của khí giảm mạnh khi nhiệt độ tăng, khiến không khí đã hòa tan trước đó tạo thành các bong bóng có thể nhìn thấy ở 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Tại sao nước chảy mượt mà ra từ vòi bếp lại hẹp thành dòng mỏng hơn khi rơi xuống?",
     "options": [
-      "Gia tốc trọng trường làm tăng vận tốc của nước, đòi hỏi diện tích mặt cắt ngang nhỏ hơn để bảo toàn lưu lượng thể tích (A1*v1 = A2*v2)",
+      "Gia tốc trọng trường làm tăng vận tốc của nước, đòi hỏi diện tích mặt cắt ngang nhỏ hơn để bảo toàn lưu lượng thể tích",
       "Áp suất không khí ép dòng nước lại",
       "Sức căng bề mặt kéo nước vào bên trong",
       "Sự bay hơi làm giảm thể tích"
     ],
-    "correctAnswer": "Gia tốc trọng trường làm tăng vận tốc của nước, đòi hỏi diện tích mặt cắt ngang nhỏ hơn để bảo toàn lưu lượng thể tích (A1*v1 = A2*v2)",
+    "correctAnswer": "Gia tốc trọng trường làm tăng vận tốc của nước, đòi hỏi diện tích mặt cắt ngang nhỏ hơn để bảo toàn lưu lượng thể tích",
     "explanation": "Phương trình liên tục cho chất lỏng không nén được một cách xác định rằng khi tốc độ tăng lên do trọng lực, diện tích mặt cắt ngang phải giảm."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Tại sao một vận động viên trượt băng lại quay nhanh hơn khi cô ấy kéo chặt hai cánh tay dang ra về phía ngực?",
     "options": [
-      "Định luật bảo toàn động lượng góc quy định rằng giảm mô men quán tính sẽ làm tăng tốc độ góc quay (L = I * omega)",
+      "Định luật bảo toàn động lượng góc quy định rằng giảm mô men quán tính sẽ làm tăng tốc độ góc quay",
       "Ma sát với không khí giảm đối với cánh tay của cô ấy",
       "Lực ly tâm đẩy cô ấy quay",
       "Cơ bắp của cô ấy tạo ra mô men xoắn quay"
     ],
-    "correctAnswer": "Định luật bảo toàn động lượng góc quy định rằng giảm mô men quán tính sẽ làm tăng tốc độ góc quay (L = I * omega)",
+    "correctAnswer": "Định luật bảo toàn động lượng góc quy định rằng giảm mô men quán tính sẽ làm tăng tốc độ góc quay",
     "explanation": "Khi không có mô men xoắn bên ngoài, động lượng góc vẫn không đổi. Đưa khối lượng lại gần trục quay sẽ giảm mô men quán tính."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Tại sao âm thanh truyền qua các thanh thép rắn nhanh gấp khoảng bốn lần so với không khí mở?",
     "options": [
-      "Thép có mô đun đàn hồi (độ cứng khối lượng) cao hơn nhiều, giúp các nguyên tử bị dịch chuyển trở lại nhanh chóng mặc dù mật độ lớn hơn",
+      "Thép có mô đun đàn hồi cao hơn nhiều, giúp các nguyên tử bị dịch chuyển trở lại nhanh chóng mặc dù mật độ lớn hơn",
       "Thép dẫn sóng âm điện",
       "Các phân tử không khí quá nặng để rung",
       "Âm thanh trong thép truyền như sóng ánh sáng"
     ],
-    "correctAnswer": "Thép có mô đun đàn hồi (độ cứng khối lượng) cao hơn nhiều, giúp các nguyên tử bị dịch chuyển trở lại nhanh chóng mặc dù mật độ lớn hơn",
+    "correctAnswer": "Thép có mô đun đàn hồi cao hơn nhiều, giúp các nguyên tử bị dịch chuyển trở lại nhanh chóng mặc dù mật độ lớn hơn",
     "explanation": "Vận tốc âm thanh phụ thuộc vào tỷ lệ giữa độ cứng đàn hồi và mật độ: c = sqrt(E / rho). Độ cứng khổng lồ của thép chiếm ưu thế."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Tại sao dây đốt của máy nướng bánh điện phát sáng đỏ cam trong khi dây điện cắm vào ổ điện vẫn mát?",
     "options": [
-      "Dây Nichrome có điện trở điện cao hơn nhiều so với dây đồng, tỏa ra nhiệt Joule đáng kể (P = I^2 * R)",
+      "Dây Nichrome có điện trở điện cao hơn nhiều so với dây đồng, tỏa ra nhiệt Joule đáng kể",
       "Dây điện có chứa chất làm mát",
       "Ổ điện lọc nhiệt ra ngoài",
       "Dây đồng đẩy lùi năng lượng điện"
     ],
-    "correctAnswer": "Dây Nichrome có điện trở điện cao hơn nhiều so với dây đồng, tỏa ra nhiệt Joule đáng kể (P = I^2 * R)",
+    "correctAnswer": "Dây Nichrome có điện trở điện cao hơn nhiều so với dây đồng, tỏa ra nhiệt Joule đáng kể",
     "explanation": "Dòng điện I là giống nhau trong toàn mạch nối tiếp. Điện trở thấp của đồng tạo ra ít nhiệt, trong khi điện trở cao của Nichrome làm nó phát sáng."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Tại sao một vận động viên lặn lại co gối sát ngực khi thực hiện nhào lộn nhiều vòng từ ván cao?",
     "options": [
-      "Giảm bán kính quán tính giúp giảm mômen quán tính, tăng tốc độ quay một cách đáng kể (Bảo toàn momen động lượng).",
+      "Giảm bán kính quán tính giúp giảm mômen quán tính, tăng tốc độ quay một cách đáng kể.",
       "Để chống lại áp lực gió tác động vào mặt.",
       "Để giữ ấm cơ thể trong những cú rơi cao.",
       "Để giảm tác động khi chạm nước."
     ],
-    "correctAnswer": "Giảm bán kính quán tính giúp giảm mômen quán tính, tăng tốc độ quay một cách đáng kể (Bảo toàn momen động lượng).",
+    "correctAnswer": "Giảm bán kính quán tính giúp giảm mômen quán tính, tăng tốc độ quay một cách đáng kể.",
     "explanation": "Bởi vì momen động lượng được bảo toàn khi ở trạng thái bay tự do, giảm quán tính quay sẽ làm tăng tốc độ góc."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Tại sao một giọt nước trên chảo nóng lại bùng lên và trượt trên mặt kim loại mà không bay hơi ngay lập tức nếu chảo cực kỳ nóng?",
     "options": [
-      "Một lớp hơi mỏng cách nhiệt hình thành dưới giọt nước, cách nhiệt giọt nước khỏi sự dẫn nhiệt trực tiếp (hiệu ứng Leidenfrost)",
+      "Một lớp hơi mỏng cách nhiệt hình thành dưới giọt nước, cách nhiệt giọt nước khỏi sự dẫn nhiệt trực tiếp",
       "Nước chuyển thành băng khô rắn",
       "Kim loại giãn nở và đẩy nước theo từ tính",
       "Nhiệt độ cực cao làm đông bề mặt nước"
     ],
-    "correctAnswer": "Một lớp hơi mỏng cách nhiệt hình thành dưới giọt nước, cách nhiệt giọt nước khỏi sự dẫn nhiệt trực tiếp (hiệu ứng Leidenfrost)",
+    "correctAnswer": "Một lớp hơi mỏng cách nhiệt hình thành dưới giọt nước, cách nhiệt giọt nước khỏi sự dẫn nhiệt trực tiếp",
     "explanation": "Trên một điểm Leidenfrost, nước đáy lập tức hóa hơi thành hơi với độ dẫn nhiệt kém, giữ cho giọt nước lơ lửng."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Tại sao một máy phát điện lại tạo ra điện khi cuộn dây kim loại của nó quay trong một từ trường?",
     "options": [
-      "Thay đổi thông lượng từ qua cuộn dây quay sẽ cảm ứng ra một suất điện động (Định luật cảm ứng điện từ của Faraday)",
+      "Thay đổi thông lượng từ qua cuộn dây quay sẽ cảm ứng ra một suất điện động",
       "Nam châm làm nóng dây cho đến khi bắn tia lửa",
       "Ma sát giữa đồng và sắt tạo ra điện",
       "Sự ion hóa không khí cung cấp năng lượng cho mạch"
     ],
-    "correctAnswer": "Thay đổi thông lượng từ qua cuộn dây quay sẽ cảm ứng ra một suất điện động (Định luật cảm ứng điện từ của Faraday)",
+    "correctAnswer": "Thay đổi thông lượng từ qua cuộn dây quay sẽ cảm ứng ra một suất điện động",
     "explanation": "Định luật Faraday quy định rằng từ trường thay đổi theo thời gian tác dụng lực Lorentz lên các electron di động, tạo ra điện áp."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Tại sao một người sử dụng bơm tay thông thường cảm thấy việc bơm trở nên khó khăn hơn khi lốp xe đạp được bơm căng hoàn toàn?",
     "options": [
-      "Áp suất bên trong lốp cao hơn đẩy ngược lại mặt pittông của bơm với lực khí nén chống lại lớn hơn (F = P * A)",
+      "Áp suất bên trong lốp cao hơn đẩy ngược lại mặt pittông của bơm với lực khí nén chống lại lớn hơn",
       "Kim loại của bơm giãn nở do nhiệt",
       "Cao su của lốp hấp thụ dầu bơm",
       "Không khí trở thành ma sát rắn"
     ],
-    "correctAnswer": "Áp suất bên trong lốp cao hơn đẩy ngược lại mặt pittông của bơm với lực khí nén chống lại lớn hơn (F = P * A)",
+    "correctAnswer": "Áp suất bên trong lốp cao hơn đẩy ngược lại mặt pittông của bơm với lực khí nén chống lại lớn hơn",
     "explanation": "Để mở van lốp, áp suất trong xi lanh bơm phải vượt quá áp suất lốp; đẩy ngược lại áp suất lớn yêu cầu lực lớn hơn."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Một con tàu rời cảng ở Nhật Bản vào sáng thứ Ba và đi thẳng về phía đông qua Thái Bình Dương trong 24 giờ. Khi nó đến nơi, ngày trong tuần theo lịch địa phương là ngày nào?",
     "options": [
-      "Sáng thứ Ba (hoặc thứ Hai)",
+      "Sáng thứ Ba",
       "Sáng thứ Tư",
       "Sáng thứ Năm",
       "Sáng thứ Sáu"
     ],
-    "correctAnswer": "Sáng thứ Ba (hoặc thứ Hai)",
+    "correctAnswer": "Sáng thứ Ba",
     "explanation": "Vượt qua Đường đổi ngày quốc tế về phía đông sẽ trừ đi một ngày lịch đầy đủ (24 giờ), khiến con tàu lặp lại cùng một ngày trong lịch."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Một két sắt có ổ khóa kết hợp 3 số, mỗi số được đánh số từ 0 đến 9. Một tên trộm biết rằng tổng ba chữ số của bộ số đúng là 25 và cả ba chữ số đều là số lẻ. Anh ta phải thử bao nhiêu tổ hợp có thể?",
     "options": [
-      "Chỉ 3 tổ hợp (9-9-7, 9-7-9, 7-9-9)",
+      "Chỉ 3 tổ hợp",
       "10 tổ hợp",
       "27 tổ hợp",
       "1 tổ hợp"
     ],
-    "correctAnswer": "Chỉ 3 tổ hợp (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Chỉ 3 tổ hợp",
     "explanation": "Các số lẻ có một chữ số là 1, 3, 5, 7, 9. Tổng tối đa của ba số lẻ có một chữ số là 9+9+9=27. Cách duy nhất để ba số lẻ có một chữ số cộng lại được 25 là {9, 9, 7} với ba hoán vị."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Tại sao khi đọc từ 'BLUE' được in bằng mực đỏ sáng khiến các đối tượng con người do dự đáng kể trước khi đọc tên màu mực ra âm thanh?",
     "options": [
-      "Bộ não xử lý việc đọc từ tự động nhanh hơn việc nhận thức màu sắc, tạo ra sự can thiệp nhận thức (Hiệu ứng Stroop)",
+      "Bộ não xử lý việc đọc từ tự động nhanh hơn việc nhận thức màu sắc, tạo ra sự can thiệp nhận thức",
       "Màu đỏ và xanh là các màu bổ sung",
       "Dây thần kinh thị giác làm đảo ngược ánh sáng đỏ",
       "Các trung tâm vận động giọng nói của con người bị trì hoãn bởi màu sắc"
     ],
-    "correctAnswer": "Bộ não xử lý việc đọc từ tự động nhanh hơn việc nhận thức màu sắc, tạo ra sự can thiệp nhận thức (Hiệu ứng Stroop)",
+    "correctAnswer": "Bộ não xử lý việc đọc từ tự động nhanh hơn việc nhận thức màu sắc, tạo ra sự can thiệp nhận thức",
     "explanation": "Xử lý ngữ nghĩa văn bản tự động can thiệp vào nhiệm vụ cảm giác chậm hơn là xác định sắc tố màu, làm chậm thời gian phản ứng."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Một thám tử phát hiện một chiếc đồng hồ đeo tay bị hỏng tại hiện trường vụ án. Kim giờ đã bị vỡ hoàn toàn, nhưng kim phút chỉ chính xác vào 48 phút sau giờ. Vị trí chính xác của kim giờ bị mất là gì?",
     "options": [
-      "Bốn phần năm đường giữa hai số (chính xác 288 độ trên vòng giờ)",
+      "Bốn phần năm đường giữa hai số",
       "Trên số 9 một cách trực tiếp",
       "Nửa đường giữa hai số",
       "Trên số 10 một cách trực tiếp"
     ],
-    "correctAnswer": "Bốn phần năm đường giữa hai số (chính xác 288 độ trên vòng giờ)",
+    "correctAnswer": "Bốn phần năm đường giữa hai số",
     "explanation": "48 phút tương đương 48/60 = 4/5 (0,8) của một giờ đầy đủ; kim giờ di chuyển theo tỷ lệ 4/5 khoảng cách góc đến giờ tiếp theo."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Một tù nhân được đưa trước hai bình giống hệt nhau và 50 viên bi trắng cùng 50 viên bi đen. Người hành hình sẽ chọn ngẫu nhiên một bình, rồi ngẫu nhiên rút một viên bi. Nếu là trắng, tù nhân được tha; nếu là đen, bị xử tử. Tù nhân nên phân bố các viên bi như thế nào để tối đa hóa cơ hội sống sót?",
     "options": [
-      "Cho 1 viên bi trắng vào Bình A, và tất cả 99 viên còn lại (49 trắng, 50 đen) vào Bình B",
+      "Cho 1 viên bi trắng vào Bình A, và tất cả 99 viên còn lại vào Bình B",
       "Cho 25 viên trắng và 25 viên đen vào mỗi bình",
       "Cho tất cả 50 viên trắng vào Bình A và tất cả 50 viên đen vào Bình B",
       "Cho 50 viên đen vào Bình A và 50 viên trắng vào Bình B"
     ],
-    "correctAnswer": "Cho 1 viên bi trắng vào Bình A, và tất cả 99 viên còn lại (49 trắng, 50 đen) vào Bình B",
+    "correctAnswer": "Cho 1 viên bi trắng vào Bình A, và tất cả 99 viên còn lại vào Bình B",
     "explanation": "Điều này cho: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% xác suất sống sót, so với 50% khi chia đều."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Một đồng xu được tung 9 lần và đều ra mặt sấp trong cả 9 lần. Xác suất toán học chính xác để lần tung thứ 10 ra mặt sấp là bao nhiêu, giả sử đồng xu trung thực và công bằng?",
     "options": [
-      "Chính xác 50 phần trăm (1 trên 2)",
+      "Chính xác 50 phần trăm",
       "Ít hơn 1 phần trăm",
       "90 phần trăm",
       "75 phần trăm"
     ],
-    "correctAnswer": "Chính xác 50 phần trăm (1 trên 2)",
+    "correctAnswer": "Chính xác 50 phần trăm",
     "explanation": "Ngụy biện của người chơi cờ bạc khiến mọi người tin rằng mặt ngửa 'sắp đến'. Các thử nghiệm ngẫu nhiên độc lập không có trí nhớ; mỗi lần tung vẫn là 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Một thám tử phỏng vấn ba nhân chứng về một vụ tai nạn bỏ chạy. Nhân chứng A nói rằng xe màu xanh lam; Nhân chứng B nói rằng xe màu xám đậm; Nhân chứng C nói rằng xe màu xanh đậm. Vụ va chạm xảy ra vào lúc 2:00 sáng dưới ánh đèn đường natri áp suất thấp màu vàng. Màu thật sự của xe là gì?",
     "options": [
-      "Xanh lam (ánh sáng vàng đơn sắc của natri khiến màu xanh tinh khiết trông rất tối hoặc xám than)",
+      "Xanh lam",
       "Vàng sáng",
       "Trắng",
       "Đỏ sáng"
     ],
-    "correctAnswer": "Xanh lam (ánh sáng vàng đơn sắc của natri khiến màu xanh tinh khiết trông rất tối hoặc xám than)",
+    "correctAnswer": "Xanh lam",
     "explanation": "Đèn hơi natri áp suất thấp phát ra ánh sáng đơn sắc hẹp khoảng 589 nm; các sắc tố xanh phản chiếu không có ánh sáng vàng, trông gần như đen hoặc xám đậm."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Tại sao chim ngồi trên đường dây điện lại bay đi đồng loạt vài giây trước khi rung chấn động đất được con người cảm nhận trên mặt đất?",
     "options": [
-      "Các cơ quan cơ cảm giác ở chân chim (thể Herbst) phát hiện sóng P chính tần số cao nhanh trước khi sóng S phá hủy đến",
+      "Các cơ quan cơ cảm giác ở chân chim phát hiện sóng P chính tần số cao nhanh trước khi sóng S phá hủy đến",
       "Chim nhìn thấy bức xạ điện từ từ các đứt gãy",
       "Chim ngửi thấy ozone được giải phóng từ đất nứt",
       "Chim nghe thấy hạ âm từ lõi Trái Đất"
     ],
-    "correctAnswer": "Các cơ quan cơ cảm giác ở chân chim (thể Herbst) phát hiện sóng P chính tần số cao nhanh trước khi sóng S phá hủy đến",
+    "correctAnswer": "Các cơ quan cơ cảm giác ở chân chim phát hiện sóng P chính tần số cao nhanh trước khi sóng S phá hủy đến",
     "explanation": "Sóng địa chấn nén chính P-travel gần gấp đôi tốc độ sóng cắt S, kích hoạt các hành vi cảnh báo ở các cơ quan cảm nhạy của động vật."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Một người đưa thư được giao nhiệm vụ vận chuyển một gói hàng qua sa mạc trong 4 ngày. Một người chỉ có thể mang theo đủ lương nước cho 3 ngày. Cần tối thiểu bao nhiêu người để giao gói hàng an toàn và tất cả đều trở về sống sót?",
     "options": [
-      "2 người (trợ giúp đi 1 ngày, chuyển 1 phần lương nước cho người đưa thư, giữ 1 phần để quay lại)",
+      "2 người",
       "3 người",
       "1 người",
       "4 người"
     ],
-    "correctAnswer": "2 người (trợ giúp đi 1 ngày, chuyển 1 phần lương nước cho người đưa thư, giữ 1 phần để quay lại)",
+    "correctAnswer": "2 người",
     "explanation": "Ngày 1: Cả hai sử dụng 1 ngày nước. Trợ giúp chuyển 1 phần lương nước cho người đưa thư (người đưa thư đầy đủ 3 phần). Người trợ giúp dùng phần còn lại 1 để quay về. Người đưa thư đi qua quãng đường còn lại trong 3 ngày."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Một nhà hóa học đặt một lon cola diet chưa mở và một lon cola có đường thường chưa mở vào một xô nước. Cola diet nổi lên, trong khi cola thường chìm xuống đáy. Tại sao?",
     "options": [
-      "Cola thường chứa siro ngô giàu fructose hòa tan, đặc (khoảng 39 gram đường), làm tăng mật độ tổng thể của lon lên cao hơn nước",
+      "Cola thường chứa siro ngô giàu fructose hòa tan, đặc, làm tăng mật độ tổng thể của lon lên cao hơn nước",
       "Cola diet chứa khí heli",
       "Lon cola thường sử dụng nhôm dày hơn",
       "Lon diet chứa ít thể tích chất lỏng hơn"
     ],
-    "correctAnswer": "Cola thường chứa siro ngô giàu fructose hòa tan, đặc (khoảng 39 gram đường), làm tăng mật độ tổng thể của lon lên cao hơn nước",
+    "correctAnswer": "Cola thường chứa siro ngô giàu fructose hòa tan, đặc, làm tăng mật độ tổng thể của lon lên cao hơn nước",
     "explanation": "Đường thêm vào khoảng 39g khối lượng đặc mà không làm tăng thể tích lon, làm cho mật độ khối của cola thường lớn hơn 1,0 g/cm³."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Một người leo núi bị lạc trong rừng vào một ngày âm u xác định hướng bắc một cách chính xác mà không cần la bàn hay mặt trời nhìn thấy. Anh ta kiểm tra rêu trên thân cây và thấy nó phân bố đều, nhưng nhận thấy sự phát triển cành cây luôn dày hơn ở một bên. Bên nào?",
     "options": [
-      "Nam (ở Bắc bán cầu, cây nhận được nhiều ánh sáng trực tiếp từ phía nam, thúc đẩy sự phát triển tán lá mạnh mẽ)",
+      "Nam",
       "Bắc",
       "Đông",
       "Tây"
     ],
-    "correctAnswer": "Nam (ở Bắc bán cầu, cây nhận được nhiều ánh sáng trực tiếp từ phía nam, thúc đẩy sự phát triển tán lá mạnh mẽ)",
+    "correctAnswer": "Nam",
     "explanation": "Quang hóa hướng ánh sáng thúc đẩy các cành và mật độ lá hướng về quỹ đạo mặt trời, nằm về phía nam ở các vĩ độ ôn hoà phía bắc."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Tại sao một nam châm tủ lạnh bình thường bám chặt vào cửa tủ lạnh bằng thép, nhưng trượt xuống từ từ nếu đặt một tờ bìa cứng nặng giữa chúng?",
     "options": [
-      "Cường độ trường từ giảm mạnh theo khoảng cách (nghịch đảo gần như theo lũy thừa ba hoặc bốn của khoảng cách)",
+      "Cường độ trường từ giảm mạnh theo khoảng cách",
       "Bìa cứng làm mất từ tính của nam châm",
       "Bìa cứng tạo ra lá chắn điện từ",
       "Trọng lực tăng trên bìa cứng"
     ],
-    "correctAnswer": "Cường độ trường từ giảm mạnh theo khoảng cách (nghịch đảo gần như theo lũy thừa ba hoặc bốn của khoảng cách)",
+    "correctAnswer": "Cường độ trường từ giảm mạnh theo khoảng cách",
     "explanation": "Lực hút từ của nam châm lưỡng cực giảm nhanh theo khoảng cách (F ~ 1/r^4); tăng độ dày của khoảng không khí làm giảm đáng kể lực giữ từ."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Tại sao một cây đàn guitar acoustic lại phát ra âm thanh khác biệt rõ rệt khi gảy gần ngựa đàn so với gảy trên lỗ âm thanh?",
     "options": [
-      "Gảy gần ngựa đàn cứng kích thích các chế độ hài tần số cao (âm bổng), trong khi gảy ở trung tâm kích thích các tần số cơ bản ấm áp.",
+      "Gảy gần ngựa đàn cứng kích thích các chế độ hài tần số cao, trong khi gảy ở trung tâm kích thích các tần số cơ bản ấm áp.",
       "Các dây dày hơn gần ngựa đàn.",
       "Ngón tay làm ấm dây tại ngựa đàn.",
       "Gảy ở ngựa đàn chỉ sử dụng pickup từ tính."
     ],
-    "correctAnswer": "Gảy gần ngựa đàn cứng kích thích các chế độ hài tần số cao (âm bổng), trong khi gảy ở trung tâm kích thích các tần số cơ bản ấm áp.",
+    "correctAnswer": "Gảy gần ngựa đàn cứng kích thích các chế độ hài tần số cao, trong khi gảy ở trung tâm kích thích các tần số cơ bản ấm áp.",
     "explanation": "Hình học dịch chuyển ban đầu của dây xác định các hệ số hài Fourier; khoảng cách đến biên giới ưu tiên các bước sóng ngắn (âm sắc sáng, chát)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Tại sao một chiếc đồng hồ quả lắc cổ lại chạy nhanh và nước thời gian khi được mang lên đỉnh núi cao?",
     "options": [
-      "Thực ra, nó chạy chậm hơn ở độ cao núi cao vì gia tốc trọng trường g giảm theo khoảng cách từ tâm Trái Đất (T = 2*pi*sqrt(L/g))",
+      "Thực ra, nó chạy chậm hơn ở độ cao núi cao vì gia tốc trọng trường g giảm theo khoảng cách từ tâm Trái Đất)",
       "Nó chạy nhanh vì không khí loãng hơn",
       "Không khí lạnh ở núi làm các bánh răng co lại",
       "Áp suất khí quyển kéo quả lắc"
     ],
-    "correctAnswer": "Thực ra, nó chạy chậm hơn ở độ cao núi cao vì gia tốc trọng trường g giảm theo khoảng cách từ tâm Trái Đất (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Thực ra, nó chạy chậm hơn ở độ cao núi cao vì gia tốc trọng trường g giảm theo khoảng cách từ tâm Trái Đất)",
     "explanation": "Lực hấp dẫn g yếu đi theo độ cao; vì chu kỳ T tỉ lệ nghịch với sqrt(g), nên chu kỳ kéo dài, làm đồng hồ chạy chậm lại."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Tại sao sóng thần đại dương lại di chuyển qua biển sâu mở rộng với tốc độ kinh ngạc như máy bay phản lực (500 mph) mà hầu như không có chiều cao sóng nhìn thấy?",
     "options": [
-      "Sóng thần là sóng nông so với bước sóng khổng lồ của chúng (hàng trăm dặm), nơi vận tốc sóng bằng sqrt(g * độ sâu)",
+      "Sóng thần là sóng nông so với bước sóng khổng lồ của chúng, nơi vận tốc sóng bằng sqrt",
       "Gió biển đẩy chúng với tốc độ siêu thanh",
       "Nhiệt từ núi lửa dưới nước làm nước sôi về phía trước",
       "Động đất nghiêng các lòng biển"
     ],
-    "correctAnswer": "Sóng thần là sóng nông so với bước sóng khổng lồ của chúng (hàng trăm dặm), nơi vận tốc sóng bằng sqrt(g * độ sâu)",
+    "correctAnswer": "Sóng thần là sóng nông so với bước sóng khổng lồ của chúng, nơi vận tốc sóng bằng sqrt",
     "explanation": "Bởi vì bước sóng trải dài tới 200 km, độ sâu đại dương (4 km) chỉ là nông phần nhỏ. Vận tốc sóng v = sqrt(9.8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Tại sao ống xả của một ô tô thông thường lại nhỏ giọt nước vào buổi sáng lạnh ngay sau khi khởi động động cơ lạnh?",
     "options": [
-      "Việc đốt cháy nhiên liệu hydrocarbon tự nhiên tạo ra hơi nước (H2O) và khí carbon dioxide, vốn ngưng tụ trên các thành ống xả kim loại lạnh.",
+      "Việc đốt cháy nhiên liệu hydrocarbon tự nhiên tạo ra hơi nước và khí carbon dioxide, vốn ngưng tụ trên các thành ống xả kim loại lạnh.",
       "Két nước bị rò rỉ vào ống xả.",
       "Xăng bị trộn với nước máy.",
-      "Bộ xúc tác (catalytic converter) tạo mưa."
+      "Bộ xúc tác tạo mưa."
     ],
-    "correctAnswer": "Việc đốt cháy nhiên liệu hydrocarbon tự nhiên tạo ra hơi nước (H2O) và khí carbon dioxide, vốn ngưng tụ trên các thành ống xả kim loại lạnh.",
+    "correctAnswer": "Việc đốt cháy nhiên liệu hydrocarbon tự nhiên tạo ra hơi nước và khí carbon dioxide, vốn ngưng tụ trên các thành ống xả kim loại lạnh.",
     "explanation": "Phản ứng cháy hoàn toàn: C_n H_2n+2 + O2 -> CO2 + H2O. Khi ống xả còn lạnh, hơi ẩm nóng trong ống xả ngưng tụ thành giọt nước."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Tại sao một thợ lặn trong vùng nước đại dương sâu nhìn mọi thứ đều nhuốm màu xanh lam và xanh ngọc, trong khi màu đỏ rực hoàn toàn biến mất?",
     "options": [
-      "Các phân tử nước hấp thụ các bước sóng dài của ánh sáng (đỏ, cam, vàng) trong 10-15 mét đầu tiên của độ sâu",
+      "Các phân tử nước hấp thụ các bước sóng dài của ánh sáng trong 10-15 mét đầu tiên của độ sâu",
       "Kính bơi dưới nước lọc ánh sáng đỏ",
       "Cá tiêu thụ các photon ánh sáng đỏ",
       "Nước biển sâu tạo ra sự phát quang màu xanh"
     ],
-    "correctAnswer": "Các phân tử nước hấp thụ các bước sóng dài của ánh sáng (đỏ, cam, vàng) trong 10-15 mét đầu tiên của độ sâu",
+    "correctAnswer": "Các phân tử nước hấp thụ các bước sóng dài của ánh sáng trong 10-15 mét đầu tiên của độ sâu",
     "explanation": "Sự hấp thụ khác nhau của phổ điện từ bởi nước lỏng làm suy giảm nhanh các bước sóng đỏ; chỉ ánh sáng xanh năng lượng cao mới xuyên sâu được."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Tại sao băng khô (carbon dioxide rắn) chuyển trực tiếp thành hơi mà không để lại vũng lỏng trên bàn?",
     "options": [
-      "Áp suất khí quyển ở mực nước biển (1 atm) thấp hơn nhiều so với áp suất điểm ba của carbon dioxide (5,1 atm), gây ra sự thăng hoa trực tiếp.",
+      "Áp suất khí quyển ở mực nước biển thấp hơn nhiều so với áp suất điểm ba của carbon dioxide, gây ra sự thăng hoa trực tiếp.",
       "Băng khô được làm từ không khí nén.",
       "Chất lỏng bay hơi trong vài nanô giây.",
       "Nhiệt độ phòng phá hủy carbon lỏng."
     ],
-    "correctAnswer": "Áp suất khí quyển ở mực nước biển (1 atm) thấp hơn nhiều so với áp suất điểm ba của carbon dioxide (5,1 atm), gây ra sự thăng hoa trực tiếp.",
+    "correctAnswer": "Áp suất khí quyển ở mực nước biển thấp hơn nhiều so với áp suất điểm ba của carbon dioxide, gây ra sự thăng hoa trực tiếp.",
     "explanation": "Các chất chỉ có thể tồn tại ở pha lỏng khi áp suất vượt quá áp suất điểm ba của chúng. Ở áp suất tiêu chuẩn, CO2 rắn thăng hoa trực tiếp thành khí ở -78,5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Tại sao một người dùng một chiếc kéo thông thường lại cắt vải dày dễ dàng gần điểm quay của bản lề, nhưng lại gặp khó khăn khi cắt ở đầu mũi kéo?",
     "options": [
-      "Khoảng cách ngắn hơn từ điểm quay cung cấp lợi thế cơ học lớn hơn và lực cắt kẹp cao hơn (Momen = Lực * Khoảng cách)",
+      "Khoảng cách ngắn hơn từ điểm quay cung cấp lợi thế cơ học lớn hơn và lực cắt kẹp cao hơn",
       "Lưỡi kéo sắc hơn gần bản lề",
       "Đầu mũi kéo ma sát cao hơn",
       "Vải co giãn tại đầu mũi kéo"
     ],
-    "correctAnswer": "Khoảng cách ngắn hơn từ điểm quay cung cấp lợi thế cơ học lớn hơn và lực cắt kẹp cao hơn (Momen = Lực * Khoảng cách)",
+    "correctAnswer": "Khoảng cách ngắn hơn từ điểm quay cung cấp lợi thế cơ học lớn hơn và lực cắt kẹp cao hơn",
     "explanation": "Kéo hoạt động như một đòn bẩy loại 1. Cánh tay tải ngắn nhất gần điểm tựa, tạo ra tỷ lệ lực cắt cơ học tối đa."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Tại sao khoang máy bay cảm thấy khô và khiến cổ họng và da của hành khách mất nước nhanh chóng trong một chuyến bay liên lục địa dài?",
     "options": [
-      "Không khí bên ngoài được hút vào khoang ở độ cao hành trình (-50°C) chứa hầu như không có độ ẩm tuyệt đối, và vẫn khô ráo khi được làm nóng.",
+      "Không khí bên ngoài được hút vào khoang ở độ cao hành trình chứa hầu như không có độ ẩm tuyệt đối, và vẫn khô ráo khi được làm nóng.",
       "Hệ thống điều hòa không khí hút ẩm từ con người.",
       "Việc đốt nhiên liệu phản lực làm không khí khô hơn.",
       "Áp suất không khí trong khoang làm mồ hôi bay hơi ngay lập tức."
     ],
-    "correctAnswer": "Không khí bên ngoài được hút vào khoang ở độ cao hành trình (-50°C) chứa hầu như không có độ ẩm tuyệt đối, và vẫn khô ráo khi được làm nóng.",
+    "correctAnswer": "Không khí bên ngoài được hút vào khoang ở độ cao hành trình chứa hầu như không có độ ẩm tuyệt đối, và vẫn khô ráo khi được làm nóng.",
     "explanation": "Ở độ cao 35.000 feet, không khí xung quanh rất lạnh và không thể giữ được độ ẩm; khi làm nóng đến 22°C, độ ẩm tương đối trong khoang giảm xuống dưới 10-15%, khô hơn hầu hết các sa mạc."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Một ổ khóa kết hợp trong ngân hàng có 40 số. Có bao nhiêu tổ hợp có thể có cho một ổ khóa 3 số tiêu chuẩn?",
     "options": [
-      "64.000 tổ hợp (40 * 40 * 40)",
+      "64.000 tổ hợp",
       "120 tổ hợp",
       "400 tổ hợp",
       "1.600 tổ hợp"
     ],
-    "correctAnswer": "64.000 tổ hợp (40 * 40 * 40)",
+    "correctAnswer": "64.000 tổ hợp",
     "explanation": "Mỗi trong 3 vị trí độc lập có 40 khả năng: 40^3 = 64.000 kết hợp rời rạc."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Một chỉ huy tàu ngầm điều khiển tàu dưới biển trong ba tháng mà không nổi lên mặt nước. Tàu ngầm hạt nhân tạo ra oxy tươi để thở cho thủy thủ từ nước biển như thế nào?",
     "options": [
-      "Điện phân nước đã được khử muối tách các phân tử H2O thành khí oxy để thở và khí hydro thải ra (2 H2O -> 2 H2 + O2)",
+      "Điện phân nước đã được khử muối tách các phân tử H2O thành khí oxy để thở và khí hydro thải ra",
       "Họ chỉ mang theo các bình khí nén",
       "Tảo hóa học hấp thụ CO2",
       "Họ lọc oxy hòa tan trong cá"
     ],
-    "correctAnswer": "Điện phân nước đã được khử muối tách các phân tử H2O thành khí oxy để thở và khí hydro thải ra (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Điện phân nước đã được khử muối tách các phân tử H2O thành khí oxy để thở và khí hydro thải ra",
     "explanation": "Điện của lò phản ứng hạt nhân cung cấp năng lượng cho các tế bào điện phân, phá vỡ các phân tử nước để cung cấp nguồn oxy tinh khiết không giới hạn."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Tại sao những con chim đậu trên dây điện thoại lại giữ khoảng cách với nhau gần như bằng nhau?",
     "options": [
-      "Không gian cá nhân trực quan của từng cá thể (khoảng cách cá thể) cân bằng bản năng bầy đàn xã hội với khoảng cách lãnh thổ tránh mổ",
+      "Không gian cá nhân trực quan của từng cá thể cân bằng bản năng bầy đàn xã hội với khoảng cách lãnh thổ tránh mổ",
       "Sự đẩy điện tách các sợi lông của chúng",
       "Dây có các rãnh từ tính bằng nhau",
       "Để cân bằng tải vật lý của dây"
     ],
-    "correctAnswer": "Không gian cá nhân trực quan của từng cá thể (khoảng cách cá thể) cân bằng bản năng bầy đàn xã hội với khoảng cách lãnh thổ tránh mổ",
+    "correctAnswer": "Không gian cá nhân trực quan của từng cá thể cân bằng bản năng bầy đàn xã hội với khoảng cách lãnh thổ tránh mổ",
     "explanation": "Khoảng cách cá thể theo sinh học giúp mỗi con chim đứng vừa ngoài tầm mổ của bạn bên cạnh trong khi vẫn giữ an toàn cho bầy"
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Tại sao các con sông uốn khúc tự nhiên lại phát triển những vòng lượn (meander) thay vì chảy thẳng trên các vùng đồng bằng phẳng?",
     "options": [
-      "Nước chảy nhanh nhất quanh khúc ngoặt ngoài của sông, bào mòn bờ ngoài trong khi lắng đọng trầm tích ở khúc ngoặt chậm bên trong (dòng xoắn ốc)",
+      "Nước chảy nhanh nhất quanh khúc ngoặt ngoài của sông, bào mòn bờ ngoài trong khi lắng đọng trầm tích ở khúc ngoặt chậm bên trong",
       "Rễ cây làm lệch hướng dòng chảy của sông",
       "Động đất làm cong lòng sông",
       "Tổ cá chặn dòng chảy thẳng"
     ],
-    "correctAnswer": "Nước chảy nhanh nhất quanh khúc ngoặt ngoài của sông, bào mòn bờ ngoài trong khi lắng đọng trầm tích ở khúc ngoặt chậm bên trong (dòng xoắn ốc)",
+    "correctAnswer": "Nước chảy nhanh nhất quanh khúc ngoặt ngoài của sông, bào mòn bờ ngoài trong khi lắng đọng trầm tích ở khúc ngoặt chậm bên trong",
     "explanation": "Dòng xoắn ốc thứ cấp gây vận chuyển ngang qua kênh: bờ ngoài chịu sự xói mòn ly tâm (cut bank), trong khi bờ trong tích tụ phù sa hình chấm (point-bar)."
   },
   {
@@ -8038,12 +8038,12 @@
     "difficulty": "normal",
     "question": "Tại sao cá mập trắng đại dương phải bơi liên tục về phía trước mà không bao giờ dừng lại, ngay cả khi nghỉ ngơi?",
     "options": [
-      "Chúng phụ thuộc vào thông khí cưỡng bức (obligate ram ventilation) để đẩy nước giàu oxy qua mang, vì không có cơ chế bơm bằng cơ bắp",
+      "Chúng phụ thuộc vào thông khí cưỡng bức để đẩy nước giàu oxy qua mang, vì không có cơ chế bơm bằng cơ bắp",
       "Nếu chúng dừng lại, chúng sẽ nổi lên không gian",
       "Máu của chúng sẽ đóng băng khi bất động",
       "Cá mập không có vây đuôi"
     ],
-    "correctAnswer": "Chúng phụ thuộc vào thông khí cưỡng bức (obligate ram ventilation) để đẩy nước giàu oxy qua mang, vì không có cơ chế bơm bằng cơ bắp",
+    "correctAnswer": "Chúng phụ thuộc vào thông khí cưỡng bức để đẩy nước giàu oxy qua mang, vì không có cơ chế bơm bằng cơ bắp",
     "explanation": "Các loài cá mập xương sụn thông khí bằng cơ chế ram không thể bơm nước qua cơ miệng; dừng chuyển động về phía trước sẽ làm ngưng dòng nước qua các phiến mang, gây ngạt thở."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Tại sao dơi khi định hướng trong bóng tối hoàn toàn không bao giờ va vào những sợi dây câu mảnh treo ngang qua một căn phòng?",
     "options": [
-      "Chúng phát ra các tiếng bấm siêu âm tần số cao (20-100 kHz) và xử lý các độ trễ hồi âm Doppler nhỏ thành hình ảnh âm thanh 3D có độ phân giải cao",
+      "Chúng phát ra các tiếng bấm siêu âm tần số cao và xử lý các độ trễ hồi âm Doppler nhỏ thành hình ảnh âm thanh 3D có độ phân giải cao",
       "Dơi có mắt hồng ngoại nhìn ban đêm",
       "Dây dẫn phản chiếu các trường từ",
       "Dơi cảm nhận luồng khí với bộ lông của chúng"
     ],
-    "correctAnswer": "Chúng phát ra các tiếng bấm siêu âm tần số cao (20-100 kHz) và xử lý các độ trễ hồi âm Doppler nhỏ thành hình ảnh âm thanh 3D có độ phân giải cao",
+    "correctAnswer": "Chúng phát ra các tiếng bấm siêu âm tần số cao và xử lý các độ trễ hồi âm Doppler nhỏ thành hình ảnh âm thanh 3D có độ phân giải cao",
     "explanation": "Các xung định vị bằng thanh quản có bước sóng âm thanh kích thước milimét, cho phép vỏ não thính giác của dơi tái tạo các chướng ngại vật tinh vi."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Trong pháp y hình sự về đạn dược, các nhà điều tra chứng minh như thế nào rằng hai viên đạn bắn ra từ cùng một nòng súng chính xác?",
     "options": [
-      "Các dấu vết công cụ vi mô (các đường và rãnh) in trên vỏ đạn mềm khớp với các đặc điểm vi mô cá nhân độc nhất",
+      "Các dấu vết công cụ vi mô in trên vỏ đạn mềm khớp với các đặc điểm vi mô cá nhân độc nhất",
       "Đạn có cùng số sê-ri",
       "Cả hai viên đạn nặng chính xác bằng không gam",
       "Công thức hóa học của thuốc súng là duy nhất cho từng viên đạn"
     ],
-    "correctAnswer": "Các dấu vết công cụ vi mô (các đường và rãnh) in trên vỏ đạn mềm khớp với các đặc điểm vi mô cá nhân độc nhất",
+    "correctAnswer": "Các dấu vết công cụ vi mô in trên vỏ đạn mềm khớp với các đặc điểm vi mô cá nhân độc nhất",
     "explanation": "Các dụng cụ gia công rãnh để lại các khuyết tật dấu vết công cụ vi mô trong thép nòng súng; những vết xước độc nhất này in các vạch khắc khớp lên mọi vỏ đạn."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Tại sao lỗ đạn xuyên qua tấm kính lại tạo ra các vòng nứt đồng tâm xung quanh lỗ ở phía ra thay vì phía vào?",
     "options": [
-      "Sóng xung kích khi va chạm làm uốn cong mặt kính giòn ra phía ngoài dưới tác dụng kéo trên bề mặt phía sau, tạo ra sự vỡ hình nón rộng hơn (vỡ hình nón Hertzian).",
+      "Sóng xung kích khi va chạm làm uốn cong mặt kính giòn ra phía ngoài dưới tác dụng kéo trên bề mặt phía sau, tạo ra sự vỡ hình nón rộng hơn.",
       "Kính tan chảy do nhiệt từ viên đạn.",
       "Áp suất không khí hút kính vào bên trong.",
       "Viên đạn chỉ quay theo chiều kim đồng hồ."
     ],
-    "correctAnswer": "Sóng xung kích khi va chạm làm uốn cong mặt kính giòn ra phía ngoài dưới tác dụng kéo trên bề mặt phía sau, tạo ra sự vỡ hình nón rộng hơn (vỡ hình nón Hertzian).",
+    "correctAnswer": "Sóng xung kích khi va chạm làm uốn cong mặt kính giòn ra phía ngoài dưới tác dụng kéo trên bề mặt phía sau, tạo ra sự vỡ hình nón rộng hơn.",
     "explanation": "Kính bị gãy dưới tác dụng kéo thay vì nén. Va chạm làm mặt sau uốn cong dưới tác dụng kéo, lan truyền vết nứt hình nón ra ngoài."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Tại sao động cơ diesel hoạt động với hiệu suất nhiên liệu đặc biệt mà không cần bugi trong buồng đốt của nó?",
     "options": [
-      "Tỷ số nén cao (16:1 đến 22:1) làm không khí trong xi-lanh nóng vượt quá 550°C, khiến nhiên liệu phun vào tự động bốc cháy",
+      "Tỷ số nén cao làm không khí trong xi-lanh nóng vượt quá 550°C, khiến nhiên liệu phun vào tự động bốc cháy",
       "Nhiên liệu diesel chứa các hạt phóng xạ",
       "Pít-tông tạo ra tia lửa điện liên tục",
       "Động cơ diesel không có van xả"
     ],
-    "correctAnswer": "Tỷ số nén cao (16:1 đến 22:1) làm không khí trong xi-lanh nóng vượt quá 550°C, khiến nhiên liệu phun vào tự động bốc cháy",
+    "correctAnswer": "Tỷ số nén cao làm không khí trong xi-lanh nóng vượt quá 550°C, khiến nhiên liệu phun vào tự động bốc cháy",
     "explanation": "Nén adiabatic của không khí làm nhiệt độ tăng trên ngưỡng tự cháy của diesel; phun nhiên liệu trực tiếp khởi tạo sự đốt cháy ngay lập tức mà không cần điểm cháy điện."
   },
   {
@@ -8287,7 +8287,7 @@
     "options": [
       "- Phần củ tạo ra một sóng tiên tiến giao thoa phá hủy với sóng mũi tự nhiên của tàu, giảm tổng lực cản thủy động học lên đến 15 phần trăm",
       "- Để va chạm an toàn với băng trôi",
-      "- Để chứa các camera một sóng (sonar) phía trước",
+      "- Để chứa các camera một sóng phía trước",
       "- Để lưu trữ các xích neo nặng"
     ],
     "correctAnswer": "- Phần củ tạo ra một sóng tiên tiến giao thoa phá hủy với sóng mũi tự nhiên của tàu, giảm tổng lực cản thủy động học lên đến 15 phần trăm",
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Tại sao một tảng băng trôi trên đại dương lại nổi với khoảng 90 phần trăm khối lượng khổng lồ của nó bị chìm ẩn dưới mực nước?",
     "options": [
-      "Mật độ băng tuyết nguyên chất (0,917 g/cm^3) khoảng chín phần mười mật độ của nước biển lạnh (1,025 g/cm^3)",
+      "Mật độ băng tuyết nguyên chất khoảng chín phần mười mật độ của nước biển lạnh",
       "Các tảng băng trôi bị nhiễm từ tính xuống đáy đại dương",
       "Dòng chảy dưới nước kéo băng trôi xuống",
       "Đỉnh bay hơi trong không khí lạnh"
     ],
-    "correctAnswer": "Mật độ băng tuyết nguyên chất (0,917 g/cm^3) khoảng chín phần mười mật độ của nước biển lạnh (1,025 g/cm^3)",
+    "correctAnswer": "Mật độ băng tuyết nguyên chất khoảng chín phần mười mật độ của nước biển lạnh",
     "explanation": "Nguyên lý Archimedes: tỷ lệ thể tích bị ngập bằng tỷ số mật độ của băng so với mật độ nước biển (0,917 / 1,025 = ~89,5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Tại sao phi hành đoàn trên máy bay lại giảm ánh sáng bên trong cabin trong suốt cất cánh hoặc hạ cánh ban đêm?",
     "options": [
-      "- Để mắt của hành khách và phi hành đoàn thích nghi với bóng tối (thích nghi thanh thể rhodopsin) trong trường hợp phải sơ tán khẩn cấp trong bóng tối",
+      "- Để mắt của hành khách và phi hành đoàn thích nghi với bóng tối trong trường hợp phải sơ tán khẩn cấp trong bóng tối",
       "- Để tiết kiệm năng lượng pin của máy bay",
       "- Để giúp hành khách dễ ngủ hơn",
       "- Để tránh bị radar mặt đất phát hiện"
     ],
-    "correctAnswer": "- Để mắt của hành khách và phi hành đoàn thích nghi với bóng tối (thích nghi thanh thể rhodopsin) trong trường hợp phải sơ tán khẩn cấp trong bóng tối",
+    "correctAnswer": "- Để mắt của hành khách và phi hành đoàn thích nghi với bóng tối trong trường hợp phải sơ tán khẩn cấp trong bóng tối",
     "explanation": "Thích nghi với bóng tối mất khoảng 20-30 phút; làm mờ đèn cabin đảm bảo tầm nhìn ban đêm ngay lập tức nếu đèn tắt trong trường hợp hạ cánh khẩn cấp đêm hôm."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Ở một ngôi làng hẻo lánh, người thợ cắt tóc cạo râu tất cả đàn ông, và chỉ những người đàn ông không tự cạo râu. Ai cạo râu cho người thợ cắt tóc?",
     "options": [
-      "Đó là một nghịch lý về mặt logic không thể giải thích (Nghịch lý của Russell)",
+      "Đó là một nghịch lý về mặt logic không thể giải thích",
       "Người thợ cắt tóc cạo râu cho chính mình",
       "Thị trưởng của thị trấn cạo râu cho anh ta",
       "Người học việc của anh ta cạo râu cho anh ta"
     ],
-    "correctAnswer": "Đó là một nghịch lý về mặt logic không thể giải thích (Nghịch lý của Russell)",
+    "correctAnswer": "Đó là một nghịch lý về mặt logic không thể giải thích",
     "explanation": "Nếu anh ta tự cạo râu cho mình, anh ta sẽ vi phạm quy tắc khi cạo râu cho một người đàn ông tự cạo râu. Nếu anh ta không cạo, anh ta phải tự cạo râu cho mình. Giả thuyết là mâu thuẫn với chính nó."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Một sợi cáp thang máy bị đứt ở tầng 40. Liệu hành khách có thể sống sót sau cú va chạm cuối cùng bằng cách nhảy lên ngay khi cabin chạm tầng trệt không?",
     "options": [
-      "Không, tốc độ nhảy của con người (2-3 m/s) hầu như không bù đắp được tốc độ va chạm thảm họa xuống dưới (trên 30 m/s)",
+      "Không, tốc độ nhảy của con người hầu như không bù đắp được tốc độ va chạm thảm họa xuống dưới",
       "Có, nhảy sẽ hoàn toàn hủy bỏ động lượng",
       "Chỉ khi thang máy được lót bằng bọt biển",
       "Có, nếu họ nhảy theo phương ngang"
     ],
-    "correctAnswer": "Không, tốc độ nhảy của con người (2-3 m/s) hầu như không bù đắp được tốc độ va chạm thảm họa xuống dưới (trên 30 m/s)",
+    "correctAnswer": "Không, tốc độ nhảy của con người hầu như không bù đắp được tốc độ va chạm thảm họa xuống dưới",
     "explanation": "Rơi tự do từ tầng 40 làm cabin và hành khách tăng tốc lên ~35 m/s. Một cú nhảy lên với tốc độ 3 m/s vẫn để lại tốc độ va chạm cuối cùng chết người là 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Nếu bạn chiếu một chiếc đèn pin về phía trước từ cản trước của một con tàu vũ trụ đang di chuyển với tốc độ 99 phần trăm tốc độ ánh sáng, chùm sáng sẽ di chuyển với tốc độ nào?",
     "options": [
-      "Với tốc độ ánh sáng (c) trong tất cả các khung tham chiếu quán tính",
+      "Với tốc độ ánh sáng trong tất cả các khung tham chiếu quán tính",
       "Với 1,99 lần tốc độ ánh sáng",
       "Với 0,99 lần tốc độ ánh sáng",
       "Gấp đôi tốc độ âm thanh"
     ],
-    "correctAnswer": "Với tốc độ ánh sáng (c) trong tất cả các khung tham chiếu quán tính",
+    "correctAnswer": "Với tốc độ ánh sáng trong tất cả các khung tham chiếu quán tính",
     "explanation": "Giả thuyết của Thuyết Tương đối Hẹp của Einstein: Tốc độ ánh sáng trong chân không c (300.000 km/s) là bất biến trong tất cả các khung tham chiếu quán tính."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Tại sao lõi lò phản ứng hạt nhân phát sáng với ánh sáng xanh kỳ lạ, phi thường dưới nước (bức xạ Cherenkov)?",
     "options": [
-      "Các hạt beta mang điện đi qua nước nhanh hơn vận tốc pha của ánh sáng trong môi trường đó (c / 1,33)",
+      "Các hạt beta mang điện đi qua nước nhanh hơn vận tốc pha của ánh sáng trong môi trường đó",
       "Uranium phát ra ánh sáng laser màu xanh",
       "Nước trở nên phóng xạ và phát sáng",
       "Lớp chắn bằng chì phát tia lửa dưới nước"
     ],
-    "correctAnswer": "Các hạt beta mang điện đi qua nước nhanh hơn vận tốc pha của ánh sáng trong môi trường đó (c / 1,33)",
+    "correctAnswer": "Các hạt beta mang điện đi qua nước nhanh hơn vận tốc pha của ánh sáng trong môi trường đó",
     "explanation": "Trong nước, ánh sáng truyền với tốc độ 0,75c (~225.000 km/s). Các electron tương đối tính vượt quá tốc độ cục bộ này tạo ra một sóng xung kích quang học tương tự như tiếng nổ siêu thanh."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Tại sao các phi hành gia bên trong Trạm Vũ trụ Quốc tế lại nổi trong trạng thái không trọng lượng, mặc dù lực hấp dẫn của Trái Đất ở độ cao của họ (400 km) vẫn khoảng 90% so với lực hấp dẫn bề mặt?",
     "options": [
-      "Trạm vũ trụ và các phi hành gia đang rơi tự do liên tục về phía Trái Đất trong khi di chuyển ngang với tốc độ quỹ đạo (17.500 mph)",
+      "Trạm vũ trụ và các phi hành gia đang rơi tự do liên tục về phía Trái Đất trong khi di chuyển ngang với tốc độ quỹ đạo",
       "Lực hấp dẫn của Trái Đất kết thúc ở độ cao 100 km",
       "Các bộ đẩy của tên lửa liên tục chống lại lực hấp dẫn",
       "Các tấm chắn của trạm vũ trụ ngăn cản lực hấp dẫn"
     ],
-    "correctAnswer": "Trạm vũ trụ và các phi hành gia đang rơi tự do liên tục về phía Trái Đất trong khi di chuyển ngang với tốc độ quỹ đạo (17.500 mph)",
+    "correctAnswer": "Trạm vũ trụ và các phi hành gia đang rơi tự do liên tục về phía Trái Đất trong khi di chuyển ngang với tốc độ quỹ đạo",
     "explanation": "Gia tốc hướng tâm bằng với gia tốc hấp dẫn tại địa phương (v^2 / R = g). Tàu vũ trụ rơi xung quanh Trái Đất liên tục, tạo ra trạng thái trọng lượng bằng không tưởng tượng."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Làm thế nào mà tôm mantis tí hon có thể tấn công với tốc độ nổ dưới nước đủ để phá vỡ những bức tường kính bể cá nặng?",
     "options": [
-      "Cây dùi của nó tăng tốc nhanh hơn viên đạn súng trường (10.000 G), tạo ra các bọt khí va chạm mà khi sụp đổ tạo ra những sóng xung kích âm thanh khổng lồ và nhiệt độ 4.000°C",
+      "Cây dùi của nó tăng tốc nhanh hơn viên đạn súng trường, tạo ra các bọt khí va chạm mà khi sụp đổ tạo ra những sóng xung kích âm thanh khổng lồ và nhiệt độ 4.000°C",
       "Nó có các cơ quan làm điện như con lươn",
       "Nó bắn các mũi kim độc có áp lực",
       "Nó cắt kính bằng răng kim cương"
     ],
-    "correctAnswer": "Cây dùi của nó tăng tốc nhanh hơn viên đạn súng trường (10.000 G), tạo ra các bọt khí va chạm mà khi sụp đổ tạo ra những sóng xung kích âm thanh khổng lồ và nhiệt độ 4.000°C",
+    "correctAnswer": "Cây dùi của nó tăng tốc nhanh hơn viên đạn súng trường, tạo ra các bọt khí va chạm mà khi sụp đổ tạo ra những sóng xung kích âm thanh khổng lồ và nhiệt độ 4.000°C",
     "explanation": "Các cây dùi sinh học có lò xo giải phóng năng lượng đàn hồi lưu trữ trong vài phần triệu giây; sự sụp đổ của bọt chân không do thủy động lực học tạo ra các sóng xung kích phá hủy thứ cấp."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một chiếc thìa có mặt cong được đặt dưới dòng nước chảy mượt lại bị hút mạnh vào dòng nước thay vì bị đẩy ra ngoài?",
     "options": [
-      "Chất lỏng bám vào bề mặt lồi, và dòng chảy bị lệch tạo ra vùng áp suất thấp kéo thìa vào (hiệu ứng Coandă)",
+      "Chất lỏng bám vào bề mặt lồi, và dòng chảy bị lệch tạo ra vùng áp suất thấp kéo thìa vào",
       "Nước làm nhiễm từ thép không gỉ",
       "Sức căng bề mặt đẩy thìa",
       "Áp suất không khí đẩy nước ra ngoài"
     ],
-    "correctAnswer": "Chất lỏng bám vào bề mặt lồi, và dòng chảy bị lệch tạo ra vùng áp suất thấp kéo thìa vào (hiệu ứng Coandă)",
+    "correctAnswer": "Chất lỏng bám vào bề mặt lồi, và dòng chảy bị lệch tạo ra vùng áp suất thấp kéo thìa vào",
     "explanation": "Hiệu ứng Coandă mô tả sự bám dính của chất lỏng vào bề mặt cong; theo Định luật thứ ba của Newton, việc làm lệch chất lỏng ra ngoài sẽ tạo ra lực hướng vào bằng lực hướng ra tác dụng lên thìa."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Tại sao cú ném curveball của cầu thủ bóng chày lại quay nghiêng mạnh sang một bên khi bay trong không trung khi được ném với tốc độ xoay cao hoặc xoay ngang?",
     "options": [
-      "Không khí di chuyển nhanh hơn trên mặt bên quay theo hướng bay, làm giảm áp suất và tạo lực khí động học ngang (hiệu ứng Magnus)",
+      "Không khí di chuyển nhanh hơn trên mặt bên quay theo hướng bay, làm giảm áp suất và tạo lực khí động học ngang",
       "Ngón tay của cầu thủ bôi trơn quả bóng",
       "Dòng gió theo đường may của bóng",
       "Trọng lực của Trái Đất uốn cong quả bóng sang một bên"
     ],
-    "correctAnswer": "Không khí di chuyển nhanh hơn trên mặt bên quay theo hướng bay, làm giảm áp suất và tạo lực khí động học ngang (hiệu ứng Magnus)",
+    "correctAnswer": "Không khí di chuyển nhanh hơn trên mặt bên quay theo hướng bay, làm giảm áp suất và tạo lực khí động học ngang",
     "explanation": "Hiệu ứng Magnus: bề mặt quay kéo theo một lớp ranh giới không khí mỏng, làm tăng tốc độ dòng khí ở một bên và giảm tốc độ ở bên kia, tạo ra sự chênh lệch áp suất ngang."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một hỗn hợp bột bắp và nước (Oobleck) lại có hành vi như chất lỏng sệt khi khuấy nhẹ, nhưng biến thành bề mặt rắn chắc khi đấm bằng nắm tay?",
     "options": [
-      "Ứng suất cắt cao buộc các hạt tinh bột kẹt lại cơ học vào một mạng tinh thể cứng liên kết với nhau (chất lỏng dày lên khi cắt một cách loãng)",
+      "Ứng suất cắt cao buộc các hạt tinh bột kẹt lại cơ học vào một mạng tinh thể cứng liên kết với nhau",
       "Nước bay hơi ngay lập tức dưới áp lực",
       "Ma sát làm nóng tinh bột thành keo",
       "Các bọt khí nở ra khi va chạm"
     ],
-    "correctAnswer": "Ứng suất cắt cao buộc các hạt tinh bột kẹt lại cơ học vào một mạng tinh thể cứng liên kết với nhau (chất lỏng dày lên khi cắt một cách loãng)",
+    "correctAnswer": "Ứng suất cắt cao buộc các hạt tinh bột kẹt lại cơ học vào một mạng tinh thể cứng liên kết với nhau",
     "explanation": "Trong các chất lỏng phi-Newton dày lên, tốc độ biến dạng cao buộc lớp nước bôi trơn thoát ra khỏi giữa các hạt vi mô đang treo, gây ra sự kẹt hạt vật lý."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một ống dẫn nhựa mềm thông thường vẫn tiếp tục chuyển chất lỏng qua một rào cản cao ngay cả bên trong buồng chân không được hút chân không?",
     "options": [
-      "Các liên kết giữa các phân tử của chất lỏng (độ bền kéo của chất lỏng) kéo chất lỏng đi lên theo ống như một chuỗi chuyển động liên tục",
+      "Các liên kết giữa các phân tử của chất lỏng kéo chất lỏng đi lên theo ống như một chuỗi chuyển động liên tục",
       "Áp suất khí quyển đẩy chất lỏng lên",
       "Trọng lực kéo bình chứa xuống",
       "Chỉ hành động mao dẫn điều khiển ống dẫn"
     ],
-    "correctAnswer": "Các liên kết giữa các phân tử của chất lỏng (độ bền kéo của chất lỏng) kéo chất lỏng đi lên theo ống như một chuỗi chuyển động liên tục",
+    "correctAnswer": "Các liên kết giữa các phân tử của chất lỏng kéo chất lỏng đi lên theo ống như một chuỗi chuyển động liên tục",
     "explanation": "Trong khi áp suất khí quyển hỗ trợ các ống dẫn trong không khí, các thí nghiệm chứng minh rằng ống dẫn vẫn hoạt động trong chân không cao nhờ sự kết dính của chất lỏng và sự mất cân bằng trọng lực."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Tại sao hít phải khí sulfur hexafluoride (SF6) đặc lại làm giọng nói của một người nghe cực kỳ trầm, baritone và quái dị?",
     "options": [
-      "Âm thanh truyền đi chậm hơn nhiều trong khí SF6 nặng (khoảng 150 m/s), làm dịch chuyển các dạng cộng hưởng của đường dẫn giọng xuống các trường âm trầm sâu",
+      "Âm thanh truyền đi chậm hơn nhiều trong khí SF6 nặng, làm dịch chuyển các dạng cộng hưởng của đường dẫn giọng xuống các trường âm trầm sâu",
       "SF6 làm tê liệt dây thanh một cách mở",
       "SF6 làm lạnh thanh quản đến mức đông lạnh",
       "SF6 chứa các enzyme hấp thụ âm thanh"
     ],
-    "correctAnswer": "Âm thanh truyền đi chậm hơn nhiều trong khí SF6 nặng (khoảng 150 m/s), làm dịch chuyển các dạng cộng hưởng của đường dẫn giọng xuống các trường âm trầm sâu",
+    "correctAnswer": "Âm thanh truyền đi chậm hơn nhiều trong khí SF6 nặng, làm dịch chuyển các dạng cộng hưởng của đường dẫn giọng xuống các trường âm trầm sâu",
     "explanation": "SF6 đặc hơn không khí gấp năm lần; vận tốc âm thanh thấp hơn nén các bước sóng âm học, làm giảm tần số cộng hưởng của các formant xuống hơn một quãng tám."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Trạng thái nhiệt động học độc đáo nào cho phép nước tinh khiết tồn tại đồng thời ở trạng thái cân bằng vật lý dưới dạng băng rắn, nước lỏng và hơi nước trong cùng một bình?",
     "options": [
-      "Điểm ba của nước (0,01°C tại 611,65 Pa)",
+      "Điểm ba của nước",
       "Điểm tới hạn của nước",
       "Nhiệt độ không tuyệt đối",
       "Ngưỡng Leidenfrost"
     ],
-    "correctAnswer": "Điểm ba của nước (0,01°C tại 611,65 Pa)",
+    "correctAnswer": "Điểm ba của nước",
     "explanation": "Theo quy tắc pha của Gibbs, ba pha của một chất tinh khiết có thể cùng tồn tại ở trạng thái cân bằng với đúng số bậc tự do bằng không: 273,16 K và 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Tại sao nghiền một viên kẹo Lifesaver hương wintergreen hoặc tinh thể đường khô bằng kìm trong bóng tối lại tạo ra một tia sáng xanh lục rõ rệt?",
     "options": [
-      "Việc làm vỡ các tinh thể không đối xứng tách các điện tích điện, ion hóa nitơ trong không khí, kích thích huỳnh quang (hiện tượng phát quang do ma sát)",
+      "Việc làm vỡ các tinh thể không đối xứng tách các điện tích điện, ion hóa nitơ trong không khí, kích thích huỳnh quang",
       "Ma sát làm bùng nổ các vụ nổ đường tí hon",
       "Kìm phát tia từ cảm ứng tĩnh điện",
       "Đường biến thành phốt pho phóng xạ"
     ],
-    "correctAnswer": "Việc làm vỡ các tinh thể không đối xứng tách các điện tích điện, ion hóa nitơ trong không khí, kích thích huỳnh quang (hiện tượng phát quang do ma sát)",
+    "correctAnswer": "Việc làm vỡ các tinh thể không đối xứng tách các điện tích điện, ion hóa nitơ trong không khí, kích thích huỳnh quang",
     "explanation": "Hiện tượng phát quang do ma sát xảy ra khi vỡ cơ học cắt các mặt phẳng tinh thể không đối xứng, tạo ra điện áp cao xả ra như sét vi mô, kích thích phát xạ nitơ."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Tại sao Albert Einstein đoạt Giải Nobel Vật lý năm 1921 vì việc giải thích Hiệu ứng Quang điện mà không phải vì Lý thuyết Tương đối nổi tiếng của ông?",
     "options": [
-      "Ông đã chứng minh rằng ánh sáng truyền năng lượng theo từng gói lượng tử rời rạc (photon), mở đường cho cơ học lượng tử hiện đại",
+      "Ông đã chứng minh rằng ánh sáng truyền năng lượng theo từng gói lượng tử rời rạc, mở đường cho cơ học lượng tử hiện đại",
       "Ủy ban Nobel cho rằng Lý thuyết Tương đối chỉ là ảo giác quang học",
       "Hiệu ứng Quang điện tạo ra một loại bom nguyên tử",
       "Lý thuyết Tương đối đã đoạt giải trước đó"
     ],
-    "correctAnswer": "Ông đã chứng minh rằng ánh sáng truyền năng lượng theo từng gói lượng tử rời rạc (photon), mở đường cho cơ học lượng tử hiện đại",
+    "correctAnswer": "Ông đã chứng minh rằng ánh sáng truyền năng lượng theo từng gói lượng tử rời rạc, mở đường cho cơ học lượng tử hiện đại",
     "explanation": "Einstein đã chứng minh rằng sự phát xạ electron phụ thuộc vào tần số photon tới (E = hf), không phải cường độ sóng, thiết lập tính chất sóng-hạt."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Tại sao Nguyên lý Bất định của Werner Heisenberg lại quy định rằng bạn không bao giờ có thể đồng thời biết chính xác cả vị trí và động lượng của một hạt hạ nguyên tử?",
     "options": [
-      "Vị trí và động lượng là các biến liên hợp thông qua biến đổi Fourier, được điều khiển bởi các toán tử lượng tử không giao hoán (Delta x * Delta p >= h-bar / 2)",
+      "Vị trí và động lượng là các biến liên hợp thông qua biến đổi Fourier, được điều khiển bởi các toán tử lượng tử không giao hoán",
       "Kính hiển vi chưa được chế tạo một cách sắc nét đủ",
       "Ánh sáng và nhiệt sẽ đẩy hạt đi",
       "Các hạt hạ nguyên tử phá hủy công cụ đo"
     ],
-    "correctAnswer": "Vị trí và động lượng là các biến liên hợp thông qua biến đổi Fourier, được điều khiển bởi các toán tử lượng tử không giao hoán (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Vị trí và động lượng là các biến liên hợp thông qua biến đổi Fourier, được điều khiển bởi các toán tử lượng tử không giao hoán",
     "explanation": "Nguyên lý bất định không phải là một hạn chế của các thiết bị đo, mà là một đặc tính sóng nội tại của vật chất: một bó sóng định vị chứa một phổ sóng rộng."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Tại sao bầu trời đêm lại tối thay vì sáng rực rỡ như bề mặt của Mặt Trời, mặc dù có hàng nghìn tỷ ngôi sao ở mọi hướng (Nghịch lý Olbers)?",
     "options": [
-      "Vũ trụ có tuổi hữu hạn (13,8 tỷ năm) và đang giãn nở, làm dịch chuyển về phía đỏ ánh sáng và hạn chế chân trời quan sát được",
+      "Vũ trụ có tuổi hữu hạn và đang giãn nở, làm dịch chuyển về phía đỏ ánh sáng và hạn chế chân trời quan sát được",
       "Bụi giữa các sao chặn 100% ánh sáng từ các ngôi sao",
       "Các ngôi sao chỉ tỏa sáng vào ban ngày",
       "Vật chất tối hấp thụ mọi ánh sáng xa"
     ],
-    "correctAnswer": "Vũ trụ có tuổi hữu hạn (13,8 tỷ năm) và đang giãn nở, làm dịch chuyển về phía đỏ ánh sáng và hạn chế chân trời quan sát được",
+    "correctAnswer": "Vũ trụ có tuổi hữu hạn và đang giãn nở, làm dịch chuyển về phía đỏ ánh sáng và hạn chế chân trời quan sát được",
     "explanation": "Nếu vũ trụ là tĩnh, vô cùng già và vô hạn, mỗi đường nhìn sẽ kết thúc tại một ngôi sao. Tuổi hữu hạn và dịch chuyển đỏ vũ trụ giải quyết được nghịch lý này."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Tại sao cùng một mặt của Mặt Trăng luôn quay về phía Trái Đất, khiến mặt còn lại luôn bị che khuất đối với những người quan sát từ Trái Đất?",
     "options": [
-      "Ma sát thủy triều do lực hấp dẫn đã phân tán năng lượng quay cho đến khi chu kỳ quay của Mặt Trăng đồng bộ với chu kỳ quỹ đạo của nó (khóa thủy triều)",
+      "Ma sát thủy triều do lực hấp dẫn đã phân tán năng lượng quay cho đến khi chu kỳ quay của Mặt Trăng đồng bộ với chu kỳ quỹ đạo của nó",
       "Mặt xa quá nặng để quay",
       "Cực từ của Trái Đất kìm Mặt Trăng",
       "Mặt Trăng hoàn toàn không quay quanh trục của nó"
     ],
-    "correctAnswer": "Ma sát thủy triều do lực hấp dẫn đã phân tán năng lượng quay cho đến khi chu kỳ quay của Mặt Trăng đồng bộ với chu kỳ quỹ đạo của nó (khóa thủy triều)",
+    "correctAnswer": "Ma sát thủy triều do lực hấp dẫn đã phân tán năng lượng quay cho đến khi chu kỳ quay của Mặt Trăng đồng bộ với chu kỳ quỹ đạo của nó",
     "explanation": "Các gợn thủy triều của Trái Đất đã tạo ra mô men xoắn hấp dẫn lên Mặt Trăng trong hàng tỷ năm, làm chậm sự quay của nó cho đến khi chu kỳ quỹ đạo bằng với chu kỳ quay quanh trục (cộng hưởng 1:1)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Tại sao Aerogel (khói đông lạnh)—gồm hơn 99 phần trăm không khí trống—có khả năng bảo vệ da người khỏi ngọn lửa trực tiếp của mỏ hàn mà không bị nóng?",
     "options": [
-      "Mạng lưới nanopore silica cực kì ngoằn ngoèo của nó kìm hãm sự dẫn nhiệt, trong khi đường kính lỗ một (20 nm) nhỏ hơn bước trung bình của không khí (hiệu ứng Knudsen).",
+      "Mạng lưới nanopore silica cực kì ngoằn ngoèo của nó kìm hãm sự dẫn nhiệt, trong khi đường kính lỗ một nhỏ hơn bước trung bình của không khí.",
       "Aerogel được làm từ băng rắn.",
       "Ngọn lửa mỏ hàn phản xạ từ aerogel.",
       "Không khí bên trong aerogel biến thành helium lỏng."
     ],
-    "correctAnswer": "Mạng lưới nanopore silica cực kì ngoằn ngoèo của nó kìm hãm sự dẫn nhiệt, trong khi đường kính lỗ một (20 nm) nhỏ hơn bước trung bình của không khí (hiệu ứng Knudsen).",
+    "correctAnswer": "Mạng lưới nanopore silica cực kì ngoằn ngoèo của nó kìm hãm sự dẫn nhiệt, trong khi đường kính lỗ một nhỏ hơn bước trung bình của không khí.",
     "explanation": "Hiệu ứng Knudsen: các phân tử khí trong các lỗ 20 nm va chạm với thành lỗ thay vì với nhau, hoàn toàn ngăn chặn sự truyền nhiệt bằng dẫn nhiệt và đối lưu của khí."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Tại sao One-Time Pad (mã Vernam) được chứng minh về mặt toán học là hoàn toàn không thể phá giải ngay cả đối với kẻ thù có sức mạnh tính toán vô hạn?",
     "options": [
-      "Khi sử dụng khóa thực sự ngẫu nhiên dài bằng plaintext chỉ một lần, ciphertext không tiết lộ bất kỳ thông tin Shannon nào (bí mật hoàn hảo)",
+      "Khi sử dụng khóa thực sự ngẫu nhiên dài bằng plaintext chỉ một lần, ciphertext không tiết lộ bất kỳ thông tin Shannon nào",
       "Khóa được viết bằng mực lượng tử",
       "Mã phá hủy máy tính",
       "Nó sử dụng các số nguyên tố lớn hơn vũ trụ"
     ],
-    "correctAnswer": "Khi sử dụng khóa thực sự ngẫu nhiên dài bằng plaintext chỉ một lần, ciphertext không tiết lộ bất kỳ thông tin Shannon nào (bí mật hoàn hảo)",
+    "correctAnswer": "Khi sử dụng khóa thực sự ngẫu nhiên dài bằng plaintext chỉ một lần, ciphertext không tiết lộ bất kỳ thông tin Shannon nào",
     "explanation": "Claude Shannon đã chứng minh tính bí mật theo lý thuyết thông tin: H(M | C) = H(M). Bởi vì bất kỳ plaintext nào có cùng độ dài đều có khả năng xảy ra như nhau, việc tấn công brute-force sẽ cho ra tất cả các văn bản có thể."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "Trong lý thuyết xác suất, tại sao bạn chỉ cần 23 người trong một căn phòng để có xác suất hơn 50% rằng hai người có cùng ngày sinh chính xác (Nghịch lý Ngày sinh)?",
     "options": [
-      "Bạn so sánh các cặp người (253 cặp riêng biệt) thay vì so sánh từng cá nhân với một ngày xác định",
+      "Bạn so sánh các cặp người thay vì so sánh từng cá nhân với một ngày xác định",
       "Năm nhuận có 366 ngày",
       "Hầu hết mọi người sinh vào mùa hè",
       "Mọi người quên ngày sinh thật của họ"
     ],
-    "correctAnswer": "Bạn so sánh các cặp người (253 cặp riêng biệt) thay vì so sánh từng cá nhân với một ngày xác định",
+    "correctAnswer": "Bạn so sánh các cặp người thay vì so sánh từng cá nhân với một ngày xác định",
     "explanation": "Với 23 người, số lượng kết hợp cặp riêng biệt là 23*22/2 = 253. Xác suất bù của việc không có cặp nào trùng nhau giảm xuống dưới 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Trong Vấn đề Công chúa Ngủ, Công chúa Ngủ được đưa đi ngủ và được đánh thức vào thứ Hai (và cũng vào thứ Ba nếu đồng xu rơi vào Mặt Số Đuôi, với ký ức của cô bị xóa sạch). Khi thức dậy, niềm tin chủ quan của cô về việc đồng xu rơi vào Mặt Số Đầu là bao nhiêu?",
     "options": [
-      "Những người theo 'Halfers' cho rằng xác suất tiên nghiệm vẫn là 1/2, trong khi những người theo 'Thirders' cho rằng cô đang ở trong 1 trong 3 sự kiện thức dậy có khả năng bằng nhau (1/3).",
+      "Những người theo 'Halfers' cho rằng xác suất tiên nghiệm vẫn là 1/2, trong khi những người theo 'Thirders' cho rằng cô đang ở trong 1 trong 3 sự kiện thức dậy có khả năng bằng nhau.",
       "Cô tính đúng là 3/4",
       "Niềm tin của cô giảm xuống bằng không",
       "Cấm tung đồng xu"
     ],
-    "correctAnswer": "Những người theo 'Halfers' cho rằng xác suất tiên nghiệm vẫn là 1/2, trong khi những người theo 'Thirders' cho rằng cô đang ở trong 1 trong 3 sự kiện thức dậy có khả năng bằng nhau (1/3).",
+    "correctAnswer": "Những người theo 'Halfers' cho rằng xác suất tiên nghiệm vẫn là 1/2, trong khi những người theo 'Thirders' cho rằng cô đang ở trong 1 trong 3 sự kiện thức dậy có khả năng bằng nhau.",
     "explanation": "Những người theo 'Thirders' chỉ ra rằng có ba kịch bản thức dậy không thể phân biệt (Thứ Hai/Đầu, Thứ Hai/Đuôi, Thứ Ba/Đuôi), làm cho Mặt Số Đầu là 1/3. Những người theo 'Halfers' lập luận rằng không có bằng chứng mới nào được thu thập."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Trong nghịch lý Treo cổ Bất ngờ, một thẩm phán tuyên án một tù nhân bị treo cổ vào một ngày trong tuần vào buổi trưa, nhưng hứa rằng ngày đó sẽ là một bất ngờ hoàn toàn. Tại sao việc suy diễn ngược lại không cứu được tù nhân?",
     "options": [
-      "Một bất ngờ là một trạng thái nhận thức; việc tù nhân suy luận logic rằng điều đó không thể xảy ra khiến thứ Sáu (hoặc bất kỳ ngày nào) trở thành một bất ngờ thực sự",
+      "Một bất ngờ là một trạng thái nhận thức; việc tù nhân suy luận logic rằng điều đó không thể xảy ra khiến thứ Sáu trở thành một bất ngờ thực sự",
       "Thẩm phán hủy bỏ thi hành án",
       "Nhà tù chỉ có 3 ngày",
       "Tù nhân không thể suy nghĩ rõ ràng"
     ],
-    "correctAnswer": "Một bất ngờ là một trạng thái nhận thức; việc tù nhân suy luận logic rằng điều đó không thể xảy ra khiến thứ Sáu (hoặc bất kỳ ngày nào) trở thành một bất ngờ thực sự",
+    "correctAnswer": "Một bất ngờ là một trạng thái nhận thức; việc tù nhân suy luận logic rằng điều đó không thể xảy ra khiến thứ Sáu trở thành một bất ngờ thực sự",
     "explanation": "Tù nhân suy luận rằng nó không thể xảy ra vào thứ Sáu, rồi thứ Năm, và cứ tiếp tục như vậy, kết luận rằng đó là điều không thể. Khi bị treo cổ vào thứ Tư, anh hoàn toàn bất ngờ, điều này xác nhận mệnh lệnh của thẩm phán."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Trong Nhiệm vụ Lựa chọn của Wason, tại sao hơn 80% người thất bại trong việc kiểm tra quy tắc 'Nếu một thẻ hiển thị nguyên âm ở một mặt, mặt kia phải hiển thị một số chẵn' với các thẻ [A, K, 4, 7]?",
     "options": [
-      "Thiên kiến xác nhận: mọi người lật thẻ '4' để xác nhận quy tắc thay vì lật '7' để cố gắng bác bỏ nó (modus tollens)",
+      "Thiên kiến xác nhận: mọi người lật thẻ '4' để xác nhận quy tắc thay vì lật '7' để cố gắng bác bỏ nó",
       "Mọi người nhầm lẫn giữa chữ cái và số",
       "Mặt sau của thẻ trống",
       "Số chẵn là may mắn"
     ],
-    "correctAnswer": "Thiên kiến xác nhận: mọi người lật thẻ '4' để xác nhận quy tắc thay vì lật '7' để cố gắng bác bỏ nó (modus tollens)",
+    "correctAnswer": "Thiên kiến xác nhận: mọi người lật thẻ '4' để xác nhận quy tắc thay vì lật '7' để cố gắng bác bỏ nó",
     "explanation": "Quy tắc là P -> Q. Để kiểm tra nó, người ta phải kiểm tra P (thẻ 'A') và not-Q (thẻ '7'). Lật '4' (Q) là xác nhận hậu đề và không thể bác bỏ quy tắc."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Tại sao bệnh nhân bị Mù Vỏ Não (Blindsight) lại có thể chỉ chính xác vào những ánh sáng di chuyển khắp căn phòng trong khi khẳng định rằng họ nhìn thấy bóng tối tuyệt đối?",
     "options": [
-      "Các đường dẫn thị giác dưới vỏ não (colliculus trên) xử lý vị trí không gian độc lập với vỏ não thị giác chính có ý thức (V1)",
+      "Các đường dẫn thị giác dưới vỏ não xử lý vị trí không gian độc lập với vỏ não thị giác chính có ý thức",
       "Ánh sáng đi qua da trán",
       "Bệnh nhân nghe thấy photon phát ra âm thanh",
       "Bộ nhớ tái hiện lại ánh sáng"
     ],
-    "correctAnswer": "Các đường dẫn thị giác dưới vỏ não (colliculus trên) xử lý vị trí không gian độc lập với vỏ não thị giác chính có ý thức (V1)",
+    "correctAnswer": "Các đường dẫn thị giác dưới vỏ não xử lý vị trí không gian độc lập với vỏ não thị giác chính có ý thức",
     "explanation": "Tổn thương V1 làm mất nhận thức thị giác có ý thức, nhưng các đường dẫn võng mạc - trung não cổ xưa vượt qua V1 trực tiếp đến thân não giữa, cho phép điều hướng vận động vô thức."
   },
   {
@@ -10131,12 +10131,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một bệnh nhân mắc Hội chứng Tay Người Lạ lại thấy tay trái của họ đang cài nút áo trong khi tay phải lại tháo nút mặc dù ý thức của họ không muốn?",
     "options": [
-      "Tổn thương thể vách não (corpus callosum) hoặc vỏ não trán giữa tách biệt các ý định vận động giữa hai bán cầu, tạo ra hành vi chi tự chủ theo mục tiêu",
+      "Tổn thương thể vách não hoặc vỏ não trán giữa tách biệt các ý định vận động giữa hai bán cầu, tạo ra hành vi chi tự chủ theo mục tiêu",
       "Các dây thần kinh trong cánh tay phát triển bộ não độc lập",
       "Các cục máu đông kích thích co cơ",
       "Các cung phản xạ đi vòng qua tủy sống"
     ],
-    "correctAnswer": "Tổn thương thể vách não (corpus callosum) hoặc vỏ não trán giữa tách biệt các ý định vận động giữa hai bán cầu, tạo ra hành vi chi tự chủ theo mục tiêu",
+    "correctAnswer": "Tổn thương thể vách não hoặc vỏ não trán giữa tách biệt các ý định vận động giữa hai bán cầu, tạo ra hành vi chi tự chủ theo mục tiêu",
     "explanation": "Sự tách rời giữa các vùng vận động phụ ở trán và ức chế đối bên cho phép một bán cầu thực hiện các thói quen vận động đã học mà không nhận thức được của bán cầu kia."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "Trong Thí nghiệm Lựa chọn Trì hoãn của John Archibald Wheeler, việc lựa chọn cách đo một photon hiện tại dường như ảnh hưởng đến lịch sử quá khứ của nó hàng tỷ năm trước như thế nào?",
     "options": [
-      "Photon không có lịch sử quá khứ xác định (đường đi sóng hoặc hạt) cho đến khi cấu hình đo lường vĩ mô cuối cùng được lựa chọn",
+      "Photon không có lịch sử quá khứ xác định cho đến khi cấu hình đo lường vĩ mô cuối cùng được lựa chọn",
       "Photon di chuyển ngược dòng thời gian về mặt vật lý",
       "Các bộ dò trong tương lai phát ra sóng tachyon",
       "Thấu kính lưu trữ photon trong các buồng tinh thể"
     ],
-    "correctAnswer": "Photon không có lịch sử quá khứ xác định (đường đi sóng hoặc hạt) cho đến khi cấu hình đo lường vĩ mô cuối cùng được lựa chọn",
+    "correctAnswer": "Photon không có lịch sử quá khứ xác định cho đến khi cấu hình đo lường vĩ mô cuối cùng được lựa chọn",
     "explanation": "Wheeler đã chỉ ra rằng các photon từ các quasar xa bị uốn cong bởi thấu kính hấp dẫn vẫn ở trạng thái chồng chất của các đường đi cho đến khi nhà thiên văn chọn có chèn bộ tách chùm tia hay không hôm nay."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Tại sao điện trở Hall trong Hiệu ứng Hall Lượng tử lại được lượng tử hóa với độ chính xác toán học cực cao thành các bậc thang chính xác của h / (n * e^2)?",
     "options": [
-      "Các bất biến topo (số Chern) bảo vệ các kênh dẫn biên phân kỳ chống lại tất cả tạp chất và các khuyết tật hình học",
+      "Các bất biến topo bảo vệ các kênh dẫn biên phân kỳ chống lại tất cả tạp chất và các khuyết tật hình học",
       "Các phòng thí nghiệm hiệu chuẩn một cách cố định các dụng cụ theo các hằng số cố định",
       "Các vôn kế tự động làm tròn các con số",
       "Nitơ lỏng làm đông các khuyết tật đồng"
     ],
-    "correctAnswer": "Các bất biến topo (số Chern) bảo vệ các kênh dẫn biên phân kỳ chống lại tất cả tạp chất và các khuyết tật hình học",
+    "correctAnswer": "Các bất biến topo bảo vệ các kênh dẫn biên phân kỳ chống lại tất cả tạp chất và các khuyết tật hình học",
     "explanation": "Thouless, Kohmoto, Nightingale, và den Nijs (TKNN) đã chỉ ra rằng độ dẫn Hall tỷ lệ trực tiếp với số Chern đầu tiên, một số nguyên topo miễn nhiễm với các biến dạng liên tục và sự rối loạn."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Trong Vấn đề Bất đối xứng Baryon, tại sao vũ trụ của chúng ta gần như hoàn toàn được tạo thành từ vật chất thay vì bằng phần vật chất và phản vật chất ngang nhau?",
     "options": [
-      "Điều kiện Sakharov: Vi phạm CP, vi phạm số baryon và sự rời khỏi cân bằng nhiệt thuận lợi cho một sự thặng dư nhỏ của vật chất (1 trên một tỉ)",
+      "Điều kiện Sakharov: Vi phạm CP, vi phạm số baryon và sự rời khỏi cân bằng nhiệt thuận lợi cho một sự thặng dư nhỏ của vật chất",
       "Phản vật chất có khối lượng hấp dẫn âm và đã rơi ra ngoài",
       "Phản vật chất bốc hơi thông qua các hố đen",
       "Phản vật chất không bao giờ tồn tại"
     ],
-    "correctAnswer": "Điều kiện Sakharov: Vi phạm CP, vi phạm số baryon và sự rời khỏi cân bằng nhiệt thuận lợi cho một sự thặng dư nhỏ của vật chất (1 trên một tỉ)",
+    "correctAnswer": "Điều kiện Sakharov: Vi phạm CP, vi phạm số baryon và sự rời khỏi cân bằng nhiệt thuận lợi cho một sự thặng dư nhỏ của vật chất",
     "explanation": "Trong giai đoạn sinh baryon sớm, đối với mỗi 1.000.000.000 hạt phản vật chất bị hủy với vật chất, đã tạo ra 1.000.000.001 hạt vật chất, để lại phần vật chất dư thừa mà tạo thành các thiên hà của chúng ta."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Tại sao hiện tượng chùm tia tương đối làm cho một tia thiên văn học hướng trực tiếp về Trái Đất trông sáng hơn gấp đến 1.000 lần so với tia giống hệt hướng ra xa?",
     "options": [
-      "Các phép biến đổi Lorentz tập trung phát xạ photon vào một chóp hẹp quay về phía trước và làm dịch chuyển tần số về phía xanh (tăng cường Doppler)",
+      "Các phép biến đổi Lorentz tập trung phát xạ photon vào một chóp hẹp quay về phía trước và làm dịch chuyển tần số về phía xanh",
       "Tia đang tiến lại đốt cháy hydro sạch",
       "Tia ngược đi vào các tinh vân tối",
       "Lực hấp dẫn phóng đại chóp tia đang tiến về phía trước"
     ],
-    "correctAnswer": "Các phép biến đổi Lorentz tập trung phát xạ photon vào một chóp hẹp quay về phía trước và làm dịch chuyển tần số về phía xanh (tăng cường Doppler)",
+    "correctAnswer": "Các phép biến đổi Lorentz tập trung phát xạ photon vào một chóp hẹp quay về phía trước và làm dịch chuyển tần số về phía xanh",
     "explanation": "Do sự sai lệch tương đối và dịch chuyển Doppler, mật độ thông lượng quan sát được tỷ lệ với S_obs = S_0 * delta^(3 + alpha), tăng cường bức xạ hướng về phía người quan sát trong khi làm mờ tia đang lùi."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Làm thế nào nước cất siêu tinh khiết có thể giữ ở dạng lỏng ở -10°C hoặc -15°C mà không đóng băng (Siêu làm lạnh)?",
     "options": [
-      "Nước cần một hạt mầm vi mô (bụi hoặc nhân băng) để kích hoạt chuyển pha tinh thể.",
+      "Nước cần một hạt mầm vi mô để kích hoạt chuyển pha tinh thể.",
       "Nước cất không có nguyên tử hydro.",
       "Nhiệt độ cực thấp biến nước thành nước nặng.",
       "Nước tinh khiết có điểm đóng băng bằng không."
     ],
-    "correctAnswer": "Nước cần một hạt mầm vi mô (bụi hoặc nhân băng) để kích hoạt chuyển pha tinh thể.",
+    "correctAnswer": "Nước cần một hạt mầm vi mô để kích hoạt chuyển pha tinh thể.",
     "explanation": "Đông đặc là một chuyển pha bậc nhất đòi hỏi bán kính nhân mầm tới hạn để vượt qua năng lượng bề mặt. Nếu không có tạp chất, quá trình nhân mầm đồng nhất chỉ xảy ra dưới -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Một cặp nhiệt điện tạo ra điện áp khi hai dây kim loại khác nhau được nối với nhau và mối nối của chúng được giữ ở nhiệt độ khác nhau như thế nào (Hiệu ứng Seebeck)?",
     "options": [
-      "Các hạt mang điện (electron hoặc lỗ trống) khuếch tán từ mối nối nóng về mối nối lạnh, tạo ra hiệu điện thế nhiệt điện.",
+      "Các hạt mang điện khuếch tán từ mối nối nóng về mối nối lạnh, tạo ra hiệu điện thế nhiệt điện.",
       "Nhiệt làm đồng tan thành axit pin.",
       "Kim loại lạnh tạo ra ma sát tĩnh.",
       "Sự giãn nở nhiệt nén electron."
     ],
-    "correctAnswer": "Các hạt mang điện (electron hoặc lỗ trống) khuếch tán từ mối nối nóng về mối nối lạnh, tạo ra hiệu điện thế nhiệt điện.",
+    "correctAnswer": "Các hạt mang điện khuếch tán từ mối nối nóng về mối nối lạnh, tạo ra hiệu điện thế nhiệt điện.",
     "explanation": "Thomas Johann Seebeck phát hiện rằng một gradient nhiệt nabla T thúc đẩy sự khuếch tán của các hạt nhiệt, tạo ra một trường điện E = -S * nabla T, trong đó S là hệ số Seebeck của vật liệu."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một siêu dẫn nhiệt độ cao đặt trên nam châm vĩnh cửu không chỉ đẩy nó ra mà còn đứng yên ổn định trong không trung ở bất kỳ hướng nào (Ghim Dòng Từ)?",
     "options": [
-      "Các đường sức từ thấm qua các kênh khuyết tật vi mô (vòi trường) trong siêu dẫn Loại-II, ghim các đường từ một cách cố định.",
+      "Các đường sức từ thấm qua các kênh khuyết tật vi mô trong siêu dẫn Loại-II, ghim các đường từ một cách cố định.",
       "Điện tích tĩnh dính nam châm lại.",
       "Nitơ lạnh tạo ra các cốc hút.",
       "Trọng lực bị triệt tiêu bởi chân không."
     ],
-    "correctAnswer": "Các đường sức từ thấm qua các kênh khuyết tật vi mô (vòi trường) trong siêu dẫn Loại-II, ghim các đường từ một cách cố định.",
+    "correctAnswer": "Các đường sức từ thấm qua các kênh khuyết tật vi mô trong siêu dẫn Loại-II, ghim các đường từ một cách cố định.",
     "explanation": "Trong siêu dẫn Loại-II giữa H_c1 và H_c2, từ thông thấm qua dưới dạng các vortex Abrikosov lượng tử hóa. Tạp chất vật liệu ghim các lõi vortex này, cố định khoảng cách không gian một cách chắc chắn."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một giọt nước lại hình thành một viên ngọc gần như tròn hoàn hảo trên lá sen và lăn đi mang theo tất cả các hạt bẩn (Hiệu ứng Sen)?",
     "options": [
-      "Các nhú biểu bì vi mô được phủ lớp sáp kỵ nước giữ các túi khí bên dưới giọt nước (trạng thái ẩm ướt Cassie-Baxter)",
+      "Các nhú biểu bì vi mô được phủ lớp sáp kỵ nước giữ các túi khí bên dưới giọt nước",
       "Lá sen tiết ra chất lỏng Teflon",
       "Lá rung ở tần số siêu âm",
       "Nước phản ứng hóa học với protein trên lá"
     ],
-    "correctAnswer": "Các nhú biểu bì vi mô được phủ lớp sáp kỵ nước giữ các túi khí bên dưới giọt nước (trạng thái ẩm ướt Cassie-Baxter)",
+    "correctAnswer": "Các nhú biểu bì vi mô được phủ lớp sáp kỵ nước giữ các túi khí bên dưới giọt nước",
     "explanation": "Bề mặt có cấu trúc vi mô và nano phân cấp giữ các lớp đệm không khí bên dưới chất lỏng (trạng thái Cassie-Baxter). Góc tiếp xúc vượt quá 160 độ, cho phép các giọt nước lăn đi thu thập bụi nhờ lực bám trên bề mặt."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một bông hoa nằm trên một tấm silica Aerogel dày 2 mm có thể vẫn hoàn toàn không cháy và tươi trong khi dưới đó là ngọn đèn nhiệt 1.000°C?",
     "options": [
-      "Khung silica nano xốp của Aerogel bao gồm 99,8% không khí, kìm giữ khí trong các lỗ nhỏ hơn so với bước tự do trung bình của các phân tử không khí (Hiệu ứng Knudsen)",
+      "Khung silica nano xốp của Aerogel bao gồm 99,8% không khí, kìm giữ khí trong các lỗ nhỏ hơn so với bước tự do trung bình của các phân tử không khí",
       "Aerogel phản xạ nhiệt giống như một chiếc gương bạc",
       "Gel hấp thụ photon nhiệt nhờ quang hợp",
       "Nhiệt từ đèn hàn được chuyển thành điện năng"
     ],
-    "correctAnswer": "Khung silica nano xốp của Aerogel bao gồm 99,8% không khí, kìm giữ khí trong các lỗ nhỏ hơn so với bước tự do trung bình của các phân tử không khí (Hiệu ứng Knudsen)",
+    "correctAnswer": "Khung silica nano xốp của Aerogel bao gồm 99,8% không khí, kìm giữ khí trong các lỗ nhỏ hơn so với bước tự do trung bình của các phân tử không khí",
     "explanation": "Với kích thước lỗ (~20 nm) nhỏ hơn bước tự do trung bình của các phân tử không khí (~70 nm), các phân tử khí không thể va chạm để truyền năng lượng động học. Kết hợp với mạng lưới silica quanh co, độ dẫn nhiệt là ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Làm thế nào vật liệu siêu nhân tạo quang học có thể bẻ cong ánh sáng theo hướng hoàn toàn 'sai', cho phép tạo ra áo choàng tàng hình lý thuyết?",
     "options": [
-      "Chúng đồng thời sở hữu điện môi âm (epsilon) và khả năng từ thấm âm (mu), tạo ra chỉ số khúc xạ âm",
+      "Chúng đồng thời sở hữu điện môi âm và khả năng từ thấm âm, tạo ra chỉ số khúc xạ âm",
       "Chúng sử dụng hàng nghìn gương vi mô phản xạ tia laser",
       "Chúng hấp thụ ánh sáng và phát lại sóng vô tuyến",
       "Chúng làm nóng không khí để tạo ảo ảnh"
     ],
-    "correctAnswer": "Chúng đồng thời sở hữu điện môi âm (epsilon) và khả năng từ thấm âm (mu), tạo ra chỉ số khúc xạ âm",
+    "correctAnswer": "Chúng đồng thời sở hữu điện môi âm và khả năng từ thấm âm, tạo ra chỉ số khúc xạ âm",
     "explanation": "Victor Veselago đã dự đoán rằng các vật liệu có chỉ số âm (NIMs) đảo ngược định luật Snell: ánh sáng bẻ về cùng phía với pháp tuyến khi khúc xạ. Các bộ cộng hưởng vòng chia nhỏ hơn bước sóng dẫn sóng đi xung quanh vật thể một cách mượt mà."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Tại sao khi chiếu một chùm ánh sáng có phân cực tuyến tính qua kính đặt trong từ trường mạnh lại làm quay mặt phẳng phân cực (hiệu ứng Faraday)?",
     "options": [
-      "Từ trường làm tách các mức năng lượng nguyên tử (hiệu ứng Zeeman), khiến ánh sáng phân cực tròn trái và phải đi với các tốc độ pha khác nhau",
+      "Từ trường làm tách các mức năng lượng nguyên tử, khiến ánh sáng phân cực tròn trái và phải đi với các tốc độ pha khác nhau",
       "Từ trường làm cong vật lý kính",
       "Ánh sáng trở nên dẫn điện một cách điện",
       "Các photon va chạm với các ion từ"
     ],
-    "correctAnswer": "Từ trường làm tách các mức năng lượng nguyên tử (hiệu ứng Zeeman), khiến ánh sáng phân cực tròn trái và phải đi với các tốc độ pha khác nhau",
+    "correctAnswer": "Từ trường làm tách các mức năng lượng nguyên tử, khiến ánh sáng phân cực tròn trái và phải đi với các tốc độ pha khác nhau",
     "explanation": "Michael Faraday đã phát hiện quang học từ: từ trường dọc B gây ra sự sai khác phân cực tròn. Góc quay là theta = V * B * L, trong đó V là hằng số Verdet."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một kính hiển vi với thấu kính thủy tinh thông thường lại đạt đến giới hạn độ phân giải cơ bản, không thể vượt qua khoảng 200 nanomet (Giới hạn Nhiễu xạ Abbe)?",
     "options": [
-      "Nhiễu xạ: các sóng ánh sáng đi qua một khe hẹp sẽ tỏa ra, tạo thành các đĩa Airy một cách mờ nhòe khi chúng gần nhau hơn lambda / (2 * NA)",
+      "Nhiễu xạ: các sóng ánh sáng đi qua một khe hẹp sẽ tỏa ra, tạo thành các đĩa Airy một cách mờ nhòe khi chúng gần nhau hơn lambda /",
       "Thấu kính thủy tinh bị nóng chảy dưới ánh sáng của đèn kính hiển vi",
       "Các lam kính bị rung từ âm thanh trong phòng",
       "Võng mạc của con người thiếu các tế bào que đủ"
     ],
-    "correctAnswer": "Nhiễu xạ: các sóng ánh sáng đi qua một khe hẹp sẽ tỏa ra, tạo thành các đĩa Airy một cách mờ nhòe khi chúng gần nhau hơn lambda / (2 * NA)",
+    "correctAnswer": "Nhiễu xạ: các sóng ánh sáng đi qua một khe hẹp sẽ tỏa ra, tạo thành các đĩa Airy một cách mờ nhòe khi chúng gần nhau hơn lambda /",
     "explanation": "Ernst Abbe đã chứng minh rằng nhiễu xạ sóng áp đặt một khoảng cách tối thiểu có thể phân giải d = lambda / (2 * n * sin alpha). Các chi tiết nhỏ hơn một nửa bước sóng ánh sáng nhìn thấy không thể được phân giải bằng quang học trường xa."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một đồng hồ nguyên tử trên vệ tinh GPS trôi đi khoảng 38 micro giây mỗi ngày so với đồng hồ trên bề mặt Trái Đất nếu không được hiệu chỉnh?",
     "options": [
-      "Thuyết Tương đối Đặc làm chậm đồng hồ vệ tinh khoảng 7 micro giây (vì tốc độ), trong khi Thuyết Tương đối Rộng làm cho đồng hồ nhanh hơn khoảng 45 micro giây (do trọng lực yếu hơn)",
+      "Thuyết Tương đối Đặc làm chậm đồng hồ vệ tinh khoảng 7 micro giây, trong khi Thuyết Tương đối Rộng làm cho đồng hồ nhanh hơn khoảng 45 micro giây",
       "Gió mặt trời đẩy các mạch của vệ tinh",
       "Vệ tinh hết pin điện",
       "Tia vũ trụ làm lệch số đếm cesium"
     ],
-    "correctAnswer": "Thuyết Tương đối Đặc làm chậm đồng hồ vệ tinh khoảng 7 micro giây (vì tốc độ), trong khi Thuyết Tương đối Rộng làm cho đồng hồ nhanh hơn khoảng 45 micro giây (do trọng lực yếu hơn)",
+    "correctAnswer": "Thuyết Tương đối Đặc làm chậm đồng hồ vệ tinh khoảng 7 micro giây, trong khi Thuyết Tương đối Rộng làm cho đồng hồ nhanh hơn khoảng 45 micro giây",
     "explanation": "Giãn nở thời gian động học làm chậm đồng hồ chuyển động: -7 micro giây/ngày. Dịch bước sóng hấp dẫn làm đồng hồ trên độ cao lớn nhanh hơn: +45 micro giây/ngày. Sự trôi đi ròng là +38 micro giây/ngày, gây ra sai số điều hướng 11 km mỗi ngày nếu bị bỏ qua."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Làm thế nào mà 'bê tông tự phục hồi' có thể tự động bịt kín những vết nứt bên trong khi nước mưa thấm vào các khe nứt của công trình?",
     "options": [
-      "Các bào tử vi khuẩn ngủ đông (Bacillus pseudofirmus) tiêu thụ chất dinh dưỡng và oxy để kết tủa đá vôi canxi cacbonat rắn",
+      "Các bào tử vi khuẩn ngủ đông tiêu thụ chất dinh dưỡng và oxy để kết tủa đá vôi canxi cacbonat rắn",
       "Bê tông chứa chất keo thủy lực vi mô",
       "Thép cốt thép tan chảy để hàn các vết nứt",
       "Nước mưa làm mở rộng xi măng bê tông"
     ],
-    "correctAnswer": "Các bào tử vi khuẩn ngủ đông (Bacillus pseudofirmus) tiêu thụ chất dinh dưỡng và oxy để kết tủa đá vôi canxi cacbonat rắn",
+    "correctAnswer": "Các bào tử vi khuẩn ngủ đông tiêu thụ chất dinh dưỡng và oxy để kết tủa đá vôi canxi cacbonat rắn",
     "explanation": "Henk Jonkers đã trộn các bào tử vi khuẩn kháng kiềm và canxi lactat vào bê tông. Nước thấm vào đánh thức vi khuẩn, kết tủa đá vôi (CaCO3) để bịt kín các khe nứt rộng tới 0,8 mm."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Tại sao Góc Brewster được sử dụng trong laser khí công suất cao để đạt 100 phần trăm truyền ánh sáng qua cửa sổ ống mà không bị mất phản xạ?",
     "options": [
-      "Ánh sáng phân cực song song với mặt phẳng tới (phân cực p) có phản xạ bằng không tại góc Brewster, truyền 100 phần trăm vào môi trường",
+      "Ánh sáng phân cực song song với mặt phẳng tới có phản xạ bằng không tại góc Brewster, truyền 100 phần trăm vào môi trường",
       "Kính laser được phủ bằng kim cương vô hình",
       "Tại góc Brewster, ánh sáng tăng tốc lên vô hạn",
       "Gương hấp thụ tia khúc xạ"
     ],
-    "correctAnswer": "Ánh sáng phân cực song song với mặt phẳng tới (phân cực p) có phản xạ bằng không tại góc Brewster, truyền 100 phần trăm vào môi trường",
+    "correctAnswer": "Ánh sáng phân cực song song với mặt phẳng tới có phản xạ bằng không tại góc Brewster, truyền 100 phần trăm vào môi trường",
     "explanation": "Tại θ_B = arctan(n2/n1), tia phản xạ và tia khúc xạ vuông góc (90 độ). Các lưỡng cực điện dao động trên bề mặt không thể phát xạ dọc theo trục dao động của chúng, dẫn đến phản xạ bằng không."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Tại sao Alan Turing chứng minh rằng về mặt toán học không thể viết một chương trình máy tính tổng quát có thể xác định liệu bất kỳ chương trình tùy ý nào sẽ kết thúc hay chạy mãi mãi (Vấn đề Dừng lại)?",
     "options": [
-      "Mâu thuẫn tự tham chiếu: đưa một chương trình đảo ngược vào chính nó tạo ra một nghịch lý logic không thể tránh khỏi (phương pháp chéo)",
+      "Mâu thuẫn tự tham chiếu: đưa một chương trình đảo ngược vào chính nó tạo ra một nghịch lý logic không thể tránh khỏi",
       "Chip bộ nhớ máy tính bị quá nhiệt",
       "Trình biên dịch không thể đọc vòng lặp while",
       "Máy Turing thiếu tốc độ xung nhịp đủ nhanh"
     ],
-    "correctAnswer": "Mâu thuẫn tự tham chiếu: đưa một chương trình đảo ngược vào chính nó tạo ra một nghịch lý logic không thể tránh khỏi (phương pháp chéo)",
+    "correctAnswer": "Mâu thuẫn tự tham chiếu: đưa một chương trình đảo ngược vào chính nó tạo ra một nghịch lý logic không thể tránh khỏi",
     "explanation": "Turing đã sử dụng phương pháp chéo của Cantor: giả sử chương trình H(P, i) quyết định việc dừng lại. Xây dựng chương trình D dừng lại nếu H nói nó lặp, và lặp nếu H nói nó dừng. Khi chạy D(D) sẽ tạo ra một mâu thuẫn trực tiếp."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Trong khoa học máy tính lý thuyết, câu hỏi cốt lõi được đặt ra bởi vấn đề giải thưởng Millennium trị giá một triệu đô la 'P so với NP' là gì?",
     "options": [
-      "Liệu mọi vấn đề tính toán mà giải pháp được đề xuất có thể được xác minh nhanh chóng (trong thời gian đa thức) cũng có thể được giải quyết nhanh chóng hay không",
+      "Liệu mọi vấn đề tính toán mà giải pháp được đề xuất có thể được xác minh nhanh chóng cũng có thể được giải quyết nhanh chóng hay không",
       "Liệu máy tính có thể suy nghĩ như con người hay không",
       "Liệu máy tính lượng tử có thể phá vỡ kính hay không",
       "Liệu tốc độ internet có thể vượt ánh sáng hay không"
     ],
-    "correctAnswer": "Liệu mọi vấn đề tính toán mà giải pháp được đề xuất có thể được xác minh nhanh chóng (trong thời gian đa thức) cũng có thể được giải quyết nhanh chóng hay không",
+    "correctAnswer": "Liệu mọi vấn đề tính toán mà giải pháp được đề xuất có thể được xác minh nhanh chóng cũng có thể được giải quyết nhanh chóng hay không",
     "explanation": "P là tập hợp các vấn đề có thể giải quyết trong thời gian đa thức; NP là tập hợp các vấn đề có thể xác minh trong thời gian đa thức. Nếu P = NP, thì việc tìm một cây kim trong đống rơm về mặt tính toán dễ như nhận ra cây kim khi nó được tìm thấy."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Trong thí nghiệm tư tưởng 'Căn phòng của Mary' của Frank Jackson, nhận thức triết học nào xảy ra khi Mary—một nhà thần kinh học biết tất cả các sự thật vật lý về màu sắc từ một căn phòng đen trắng—bước ra ngoài và nhìn thấy một bông hồng đỏ?",
     "options": [
-      "Cô ấy có được kiến thức trải nghiệm phi vật lý (qualia), chứng tỏ rằng chủ nghĩa vật lý không thể mô tả hoàn toàn trải nghiệm có ý thức",
+      "Cô ấy có được kiến thức trải nghiệm phi vật lý, chứng tỏ rằng chủ nghĩa vật lý không thể mô tả hoàn toàn trải nghiệm có ý thức",
       "Cô ấy phát hiện ra hoa hồng được làm bằng sáp",
       "Dây thần kinh thị giác của cô bị mù do ánh sáng mặt trời",
       "Cô nhận ra màu đỏ là một ảo giác âm học"
     ],
-    "correctAnswer": "Cô ấy có được kiến thức trải nghiệm phi vật lý (qualia), chứng tỏ rằng chủ nghĩa vật lý không thể mô tả hoàn toàn trải nghiệm có ý thức",
+    "correctAnswer": "Cô ấy có được kiến thức trải nghiệm phi vật lý, chứng tỏ rằng chủ nghĩa vật lý không thể mô tả hoàn toàn trải nghiệm có ý thức",
     "explanation": "Lập luận Kiến thức cho rằng mặc dù biết tất cả các sự thật vật lý khách quan (bước sóng, hoạt động của dây thần kinh), việc nhìn thấy màu đỏ mang đến cho Mary kiến thức trải nghiệm mới về 'cảm giác khi nhìn thấy' màu đỏ (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Tại sao nghịch lý nổi tiếng của Bertrand Russell về 'tập hợp tất cả các tập hợp không chứa chính nó' lại làm rung chuyển nền tảng của lý thuyết tập hợp?",
     "options": [
-      "Nếu tập hợp thuộc về chính nó, nó vi phạm định nghĩa của mình; nếu nó không thuộc về chính nó, thì nó phải thuộc về chính nó (R ∈ R ⇔ R ∉ R)",
+      "Nếu tập hợp thuộc về chính nó, nó vi phạm định nghĩa của mình; nếu nó không thuộc về chính nó, thì nó phải thuộc về chính nó",
       "Các tập hợp quá nặng đối với toán học",
       "Bút chì của Cantor gãy trong khi tính toán",
       "Số không không phải là một số toán học hợp lệ"
     ],
-    "correctAnswer": "Nếu tập hợp thuộc về chính nó, nó vi phạm định nghĩa của mình; nếu nó không thuộc về chính nó, thì nó phải thuộc về chính nó (R ∈ R ⇔ R ∉ R)",
+    "correctAnswer": "Nếu tập hợp thuộc về chính nó, nó vi phạm định nghĩa của mình; nếu nó không thuộc về chính nó, thì nó phải thuộc về chính nó",
     "explanation": "Lý thuyết tập hợp tự nhiên cho phép diễn dịch không giới hạn {x : P(x)}. Nghịch lý của Russell đã chứng minh rằng diễn dịch tự nhiên dẫn đến mâu thuẫn nghiêm trọng, buộc phải dùng lý thuyết tập hợp Zermelo-Fraenkel có trật tự loại."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Rolf Landauer đã giải quyết nghịch lý nhiệt động lực học rõ ràng của Con Quỷ Maxwell như thế nào (Nguyên lý của Landauer)?",
     "options": [
-      "Xóa hoặc đặt lại 1 bit thông tin vật lý trong bộ nhớ máy tính sẽ tỏa ra tối thiểu k_B * T * ln(2) nhiệt lượng vào môi trường",
+      "Xóa hoặc đặt lại 1 bit thông tin vật lý trong bộ nhớ máy tính sẽ tỏa ra tối thiểu k_B * T * ln nhiệt lượng vào môi trường",
       "Con Quỷ chết vì đói",
       "Cửa bẫy bị đóng băng do ma sát không khí",
       "Các phân tử mang mật khẩu từ tính"
     ],
-    "correctAnswer": "Xóa hoặc đặt lại 1 bit thông tin vật lý trong bộ nhớ máy tính sẽ tỏa ra tối thiểu k_B * T * ln(2) nhiệt lượng vào môi trường",
+    "correctAnswer": "Xóa hoặc đặt lại 1 bit thông tin vật lý trong bộ nhớ máy tính sẽ tỏa ra tối thiểu k_B * T * ln nhiệt lượng vào môi trường",
     "explanation": "Thông tin là vật lý. Trong khi Con Quỷ có thể phân loại các phân tử mà không cần công, việc xóa bộ nhớ bên trong của nó về các phân tử nào đã đi qua làm tăng entropy của môi trường, hoàn toàn bảo toàn Định luật thứ hai."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Tại sao Nghịch lý về Khả năng Biết của Fitch lại chứng minh một cách logic rằng nếu tất cả các chân lý đều có thể biết được, thì mọi chân lý phải đã được biết ngay bây giờ?",
     "options": [
-      "Giả sử tồn tại một chân lý chưa biết (p và không-Kp) dẫn đến mâu thuẫn logic khi áp dụng toán tử khả năng biết",
+      "Giả sử tồn tại một chân lý chưa biết dẫn đến mâu thuẫn logic khi áp dụng toán tử khả năng biết",
       "Kiến thức con người được lưu trữ trong máy tính lượng tử",
       "Sách chứa tất cả các sự thật vũ trụ",
       "Bộ não không thể xử lý các phát biểu sai"
     ],
-    "correctAnswer": "Giả sử tồn tại một chân lý chưa biết (p và không-Kp) dẫn đến mâu thuẫn logic khi áp dụng toán tử khả năng biết",
+    "correctAnswer": "Giả sử tồn tại một chân lý chưa biết dẫn đến mâu thuẫn logic khi áp dụng toán tử khả năng biết",
     "explanation": "Frederic Fitch đã chứng minh rằng nếu 'với mọi p: p -> Poss(Kp)', thì việc chèn chân lý chưa biết 'p và không-Kp' dẫn đến kết luận không thể rằng người ta vừa có thể biết p vừa biết rằng mình không biết p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Tại sao nghịch lý Curry cho phép một người chứng minh hợp lý bất kỳ sự phi lý nào (như 'Mặt Trăng được làm bằng pho mát xanh') bằng cách tham chiếu chính nó mà không cần phủ định?",
     "options": [
-      "Một mệnh đề điều kiện tham chiếu chính nó ('Nếu câu này đúng, thì X đúng') tự xác nhận bằng suy diễn tự nhiên.",
+      "Một mệnh đề điều kiện tham chiếu chính nó tự xác nhận bằng suy diễn tự nhiên.",
       "Các câu nói về pho mát bỏ qua các quy tắc ngữ pháp.",
       "Mặt Trăng phản chiếu ánh sáng vàng.",
       "Những điều sai trở thành sự thật vào mùa đông."
     ],
-    "correctAnswer": "Một mệnh đề điều kiện tham chiếu chính nó ('Nếu câu này đúng, thì X đúng') tự xác nhận bằng suy diễn tự nhiên.",
+    "correctAnswer": "Một mệnh đề điều kiện tham chiếu chính nó tự xác nhận bằng suy diễn tự nhiên.",
     "explanation": "Haskell Curry đã chỉ ra rằng việc định nghĩa câu C = 'C -> B' cho phép suy ra B thông qua chứng minh điều kiện và modus ponens mà không bao giờ sử dụng phủ định logic (~), điều này tiết lộ các nghịch lý trong logic nguyên thủy."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Theo Lý thuyết \"Trái Đất Hiếm\" của Peter Ward và Donald Brownlee, tại sao sự sống động vật đa bào phức tạp có thể cực kỳ hiếm trong thiên hà Milky Way?",
     "options": [
-      "Trong khi sự sống vi sinh đơn giản có thể phổ biến, sự sống phức tạp đòi hỏi một chuỗi các trùng hợp tinh tế về thiên văn và địa chất (thạch quyển, Mặt Trăng lớn, hành tinh bảo vệ như Sao Mộc).",
+      "Trong khi sự sống vi sinh đơn giản có thể phổ biến, sự sống phức tạp đòi hỏi một chuỗi các trùng hợp tinh tế về thiên văn và địa chất.",
       "Thiên hà của chúng ta quá nóng đối với DNA.",
       "Các nền văn minh ngoài hành tinh đã chiếm tất cả các hành tinh.",
       "Các ngôi sao phát ra phản vật chất độc hại."
     ],
-    "correctAnswer": "Trong khi sự sống vi sinh đơn giản có thể phổ biến, sự sống phức tạp đòi hỏi một chuỗi các trùng hợp tinh tế về thiên văn và địa chất (thạch quyển, Mặt Trăng lớn, hành tinh bảo vệ như Sao Mộc).",
+    "correctAnswer": "Trong khi sự sống vi sinh đơn giản có thể phổ biến, sự sống phức tạp đòi hỏi một chuỗi các trùng hợp tinh tế về thiên văn và địa chất.",
     "explanation": "Lý thuyết cho rằng sự sống thông minh cần một Vùng Sinh Thái Dải Ngân Hà hẹp, một Mặt Trăng ổn định cho trục nghiêng, thạch quyển cho chu trình cacbon, và một hành tinh khí lớn như Sao Mộc để đẩy lùi những va chạm sao chổi."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Trên thang đo Nikolai Kardashev về các nền văn minh vũ trụ, điều gì phân biệt một nền văn minh Loại II với nền văn minh Loại I?",
     "options": [
-      "Một nền văn minh Loại II khai thác toàn bộ năng lượng của ngôi sao chủ của nó (10^26 Watts), trong khi Loại I chỉ khai thác năng lượng của hành tinh chủ nhà của nó",
+      "Một nền văn minh Loại II khai thác toàn bộ năng lượng của ngôi sao chủ của nó, trong khi Loại I chỉ khai thác năng lượng của hành tinh chủ nhà của nó",
       "Các nền văn minh Loại II sống dưới lòng đất",
       "Các nền văn minh Loại II có hai mặt trời",
       "Các nền văn minh Loại II sử dụng than thay vì dầu mỏ"
     ],
-    "correctAnswer": "Một nền văn minh Loại II khai thác toàn bộ năng lượng của ngôi sao chủ của nó (10^26 Watts), trong khi Loại I chỉ khai thác năng lượng của hành tinh chủ nhà của nó",
+    "correctAnswer": "Một nền văn minh Loại II khai thác toàn bộ năng lượng của ngôi sao chủ của nó, trong khi Loại I chỉ khai thác năng lượng của hành tinh chủ nhà của nó",
     "explanation": "Kardashev phân loại các nền văn minh theo mức tiêu thụ năng lượng: Loại I sử dụng tất cả năng lượng của hành tinh (~10^16 W), Loại II nắm bắt tổng độ sáng của ngôi sao (~10^26 W thông qua các khối Dyson), và Loại III nắm bắt cả một thiên hà (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Trong vật lý du hành thời gian, Nguyên lý Tự nhất quán của Novikov giải quyết Nghịch lý Ông nội như thế nào mà không tạo ra các dòng thời gian song song?",
     "options": [
-      "Chỉ những lịch sử tự nhất quán với độ mâu thuẫn logic bằng không mới có thể xảy ra về mặt vật lý trên các đường cong thời gian khép kín (xác suất mâu thuẫn là tuyệt đối bằng không)",
+      "Chỉ những lịch sử tự nhất quán với độ mâu thuẫn logic bằng không mới có thể xảy ra về mặt vật lý trên các đường cong thời gian khép kín",
       "Máy thời gian hết nhiên liệu chroniton",
       "Ông nội trở nên chống đạn trong quá khứ",
       "Những du hành gia thời gian mất trí nhớ"
     ],
-    "correctAnswer": "Chỉ những lịch sử tự nhất quán với độ mâu thuẫn logic bằng không mới có thể xảy ra về mặt vật lý trên các đường cong thời gian khép kín (xác suất mâu thuẫn là tuyệt đối bằng không)",
+    "correctAnswer": "Chỉ những lịch sử tự nhất quán với độ mâu thuẫn logic bằng không mới có thể xảy ra về mặt vật lý trên các đường cong thời gian khép kín",
     "explanation": "Igor Novikov đề xuất rằng các định luật vật lý cục bộ áp dụng một cách toàn cục trên các đường cong thời gian khép kín. Mọi hành động của một du hành gia thời gian phải đã là một phần tích hợp, không mâu thuẫn của lịch sử quá khứ."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một photon gamma năng lượng cao có thể hoàn toàn biến mất và biến thành một cặp electron và positron gần một hạt nhân nguyên tử (Sản sinh cặp)?",
     "options": [
-      "Sự tương đương khối lượng-năng lượng của Einstein (E = mc^2) cho phép năng lượng photon vượt quá 1,022 MeV chuyển đổi thành khối lượng nghỉ của hạt trong trường Coulomb",
+      "Sự tương đương khối lượng-năng lượng của Einstein cho phép năng lượng photon vượt quá 1,022 MeV chuyển đổi thành khối lượng nghỉ của hạt trong trường Coulomb",
       "Photon tách ra thành hai nửa về mặt cơ học",
       "Hạt nhân nguyên tử hoạt động như các nhà máy tạo hạt",
       "Tia gamma chứa các electron bị giữ"
     ],
-    "correctAnswer": "Sự tương đương khối lượng-năng lượng của Einstein (E = mc^2) cho phép năng lượng photon vượt quá 1,022 MeV chuyển đổi thành khối lượng nghỉ của hạt trong trường Coulomb",
+    "correctAnswer": "Sự tương đương khối lượng-năng lượng của Einstein cho phép năng lượng photon vượt quá 1,022 MeV chuyển đổi thành khối lượng nghỉ của hạt trong trường Coulomb",
     "explanation": "Phương trình Dirac quy định rằng một photon với năng lượng E >= 2 * m_e * c^2 (1,022 MeV) có thể biến thành một electron và một positron. Một hạt nhân quan sát hấp thụ xung lượng bật lại để thỏa mãn các định luật bảo toàn."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Trong vật lý thiên văn lý thuyết, 'Kugelblitz' là gì?",
     "options": [
-      "Một lỗ đen hình thành hoàn toàn từ một lượng cực lớn bức xạ điện từ (ánh sáng) tập trung thay vì từ vật chất",
+      "Một lỗ đen hình thành hoàn toàn từ một lượng cực lớn bức xạ điện từ tập trung thay vì từ vật chất",
       "Một tia sét đóng băng trong helium lỏng",
       "Một vũ khí plasma được sử dụng bởi các tàu hải quân",
       "Một tiểu hành tinh được tạo thành từ uranium"
     ],
-    "correctAnswer": "Một lỗ đen hình thành hoàn toàn từ một lượng cực lớn bức xạ điện từ (ánh sáng) tập trung thay vì từ vật chất",
+    "correctAnswer": "Một lỗ đen hình thành hoàn toàn từ một lượng cực lớn bức xạ điện từ tập trung thay vì từ vật chất",
     "explanation": "Trong Thuyết Tương đối rộng, năng lượng uốn cong không-thời gian thông qua tensor căng-năng lượng T_munu. Tập trung đủ bức xạ vào một thể tích nhỏ sẽ giữ ánh sáng trong bán kính Schwarzschild hấp dẫn của chính nó, hình thành một Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Tại sao khi động cơ tên lửa đốt cháy lại tạo ra năng lượng động học tổng thể đáng kể hơn khi bắn tại điểm cận nhật (periapsis - điểm gần nhất và tốc độ quỹ đạo cao nhất) so với điểm viễn nhật (apoapsis) (Hiệu ứng Oberth)?",
     "options": [
-      "Năng lượng động học thu được tỉ lệ với vận tốc tức thời của phương tiện: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+      "Năng lượng động học thu được tỉ lệ với vận tốc tức thời của phương tiện: Delta KE = m * v * Delta v + 0.5 * m *^2",
       "Điểm cận nhật không có lực cản từ khí quyển",
       "Trọng lực hành tinh hoạt động như nhiên liệu của tên lửa",
       "Miệng phun tên lửa nở ra ở tốc độ cao"
     ],
-    "correctAnswer": "Năng lượng động học thu được tỉ lệ với vận tốc tức thời của phương tiện: Delta KE = m * v * Delta v + 0.5 * m * (Delta v)^2",
+    "correctAnswer": "Năng lượng động học thu được tỉ lệ với vận tốc tức thời của phương tiện: Delta KE = m * v * Delta v + 0.5 * m *^2",
     "explanation": "Hermann Oberth phát hiện rằng vì năng lượng động học tỉ lệ với v^2, việc áp dụng Delta v ở tốc độ cao hơn v biến tiềm năng năng lượng hóa học của nhiên liệu thành năng lượng động học của phương tiện hiệu quả hơn nhiều."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Tại sao các động cơ ion trong Không gian sâu lại chỉ tạo ra lực đẩy nhẹ tương đương với trọng lượng của một tờ giấy, nhưng vẫn đẩy các tàu thăm dò đến các hành tinh xa hơn nhanh hơn các tên lửa hóa học?",
     "options": [
-      "Các động cơ ion đạt được xung lượng riêng và vận tốc khí thải phi thường (30 đến 50 km/s), hoạt động liên tục trong nhiều năm.",
+      "Các động cơ ion đạt được xung lượng riêng và vận tốc khí thải phi thường, hoạt động liên tục trong nhiều năm.",
       "Tên lửa hóa học bị cấm trong không gian sâu.",
       "Động cơ ion sử dụng các tấm pin mặt trời để phản xạ ánh sáng mặt trời.",
       "Chân không vũ trụ hòa tan khí xenon."
     ],
-    "correctAnswer": "Các động cơ ion đạt được xung lượng riêng và vận tốc khí thải phi thường (30 đến 50 km/s), hoạt động liên tục trong nhiều năm.",
+    "correctAnswer": "Các động cơ ion đạt được xung lượng riêng và vận tốc khí thải phi thường, hoạt động liên tục trong nhiều năm.",
     "explanation": "Mặc dù lực đẩy F = m_dot * v_e rất nhỏ do tốc độ dòng khối lượng m_dot thấp, nhưng vận tốc khí thải v_e cao gấp 10 lần so với phản ứng cháy hóa học. Việc phóng liên tục trong 10.000 giờ tích lũy Delta v tổng cộng khổng lồ."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Làm thế nào một Cánh buồm Mặt Trời có thể đẩy một tàu vũ trụ vượt qua không gian giữa các sao mà không mang theo một giọt nhiên liệu nào trên tàu?",
     "options": [
-      "Các photon phản xạ truyền gấp đôi động lượng của chúng (p = 2E/c) cho cánh buồm phản chiếu thông qua áp suất bức xạ điện từ",
+      "Các photon phản xạ truyền gấp đôi động lượng của chúng cho cánh buồm phản chiếu thông qua áp suất bức xạ điện từ",
       "Gió mặt trời thổi cánh buồm như gió biển trên vải bạt",
       "Cánh buồm tạo ra các tia sét tĩnh điện",
       "Ánh sáng mặt trời sạc các pin mặt trời để chạy quạt"
     ],
-    "correctAnswer": "Các photon phản xạ truyền gấp đôi động lượng của chúng (p = 2E/c) cho cánh buồm phản chiếu thông qua áp suất bức xạ điện từ",
+    "correctAnswer": "Các photon phản xạ truyền gấp đôi động lượng của chúng cho cánh buồm phản chiếu thông qua áp suất bức xạ điện từ",
     "explanation": "Photon mang động lượng p = E/c. Một gương phản chiếu hoàn hảo làm photon nảy lại, truyền động lượng Delta p = 2 * E / c. Áp suất bức xạ liên tục (~9 micro-Newton/m^2 gần Trái Đất) làm tăng tốc tàu vũ trụ liên tục."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Làm thế nào công nghệ Optogenetics cách mạng lại cho phép các nhà thần kinh học bật và tắt các ký ức và hành vi cụ thể bằng các xung ánh sáng laser xanh?",
     "options": [
-      "Các kênh ion nhạy cảm ánh sáng từ vi sinh vật (Channelrhodopsin-2) được chèn vào các nơ-ron cụ thể bằng phương pháp di truyền, khiến chúng hoạt động khi được chiếu sáng bằng ánh sáng xanh",
+      "Các kênh ion nhạy cảm ánh sáng từ vi sinh vật được chèn vào các nơ-ron cụ thể bằng phương pháp di truyền, khiến chúng hoạt động khi được chiếu sáng bằng ánh sáng xanh",
       "Ánh sáng đốt cháy các ký ức xấu bằng nhiệt",
       "Laser xanh làm nóng nơ-ron để kích thích các chất dẫn truyền thần kinh",
       "Photon thay thế các tế bào máu trong tĩnh mạch não"
     ],
-    "correctAnswer": "Các kênh ion nhạy cảm ánh sáng từ vi sinh vật (Channelrhodopsin-2) được chèn vào các nơ-ron cụ thể bằng phương pháp di truyền, khiến chúng hoạt động khi được chiếu sáng bằng ánh sáng xanh",
+    "correctAnswer": "Các kênh ion nhạy cảm ánh sáng từ vi sinh vật được chèn vào các nơ-ron cụ thể bằng phương pháp di truyền, khiến chúng hoạt động khi được chiếu sáng bằng ánh sáng xanh",
     "explanation": "Ed Boyden và Karl Deisseroth đã giới thiệu gen ChR2 qua các vector virus. Ánh sáng xanh (470 nm) mở kênh ion opsin, tạo dòng Na+ đi vào nhanh chóng làm khử cực nơ-ron mục tiêu trong vài mili giây."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Làm thế nào các Tardigrade siêu nhỏ (Gấu nước) có thể sống sót sau khi bị khô hoàn toàn, trong chân không của không gian và chịu được lượng bức xạ gấp hàng nghìn lần so với con người (Cryptobiosis)?",
     "options": [
-      "Chúng thay thế nước trong cơ thể bằng các protein thủy tinh bảo vệ đặc biệt bị mất cấu trúc một cách tự nhiên (TDPs), đưa cơ thể vào trạng thái ngủ đông thủy tinh hóa.",
+      "Chúng thay thế nước trong cơ thể bằng các protein thủy tinh bảo vệ đặc biệt bị mất cấu trúc một cách tự nhiên, đưa cơ thể vào trạng thái ngủ đông thủy tinh hóa.",
       "Chúng phát triển các lớp vảy giáp titan nặng.",
       "Chúng phân tách thành các bào tử nhân bản.",
       "Chúng hấp thụ bức xạ vũ trụ làm thức ăn."
     ],
-    "correctAnswer": "Chúng thay thế nước trong cơ thể bằng các protein thủy tinh bảo vệ đặc biệt bị mất cấu trúc một cách tự nhiên (TDPs), đưa cơ thể vào trạng thái ngủ đông thủy tinh hóa.",
+    "correctAnswer": "Chúng thay thế nước trong cơ thể bằng các protein thủy tinh bảo vệ đặc biệt bị mất cấu trúc một cách tự nhiên, đưa cơ thể vào trạng thái ngủ đông thủy tinh hóa.",
     "explanation": "Tardigrade biểu hiện protein mất cấu trúc tardigrade (TDPs) và trehalose. Quá trình mất nước làm thủy tinh hóa bên trong tế bào của chúng thành thủy tinh sinh học, giữ cố định các đại phân tử và ngừng hoạt động trao đổi chất (trạng thái tun) vô thời hạn."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Tại sao giun ống khổng lồ sống xung quanh các mạch thủy nhiệt sâu dưới biển ở độ sâu 2.500 mét lại phát triển mạnh trong bóng tối hoàn toàn mà không cần ánh sáng mặt trời?",
     "options": [
-      "Vi khuẩn hóa năng cộng sinh oxy hóa khí hydro sunfua độc hại từ các mạch núi lửa để tổng hợp dinh dưỡng hữu cơ (Hóa tổng hợp)",
+      "Vi khuẩn hóa năng cộng sinh oxy hóa khí hydro sunfua độc hại từ các mạch núi lửa để tổng hợp dinh dưỡng hữu cơ",
       "Giun ống chỉ ăn xác cá voi rơi xuống",
       "Các mạch núi lửa phát ra ánh sáng tử ngoại để quang hợp",
       "Giun hấp thụ năng lượng magma nhiệt qua mang"
     ],
-    "correctAnswer": "Vi khuẩn hóa năng cộng sinh oxy hóa khí hydro sunfua độc hại từ các mạch núi lửa để tổng hợp dinh dưỡng hữu cơ (Hóa tổng hợp)",
+    "correctAnswer": "Vi khuẩn hóa năng cộng sinh oxy hóa khí hydro sunfua độc hại từ các mạch núi lửa để tổng hợp dinh dưỡng hữu cơ",
     "explanation": "Riftia pachyptila không có hệ tiêu hóa. Chúng chứa hàng tỷ vi khuẩn cộng sinh nội bào trong cơ quan trophosome cố định cacbon vô cơ thông qua quá trình oxy hóa sunfua: H2S + 2O2 -> SO4^2- + 2H+ + năng lượng, duy trì hệ sinh thái độc lập với năng lượng mặt trời."
   },
   {
@@ -12848,12 +12848,12 @@
     "difficulty": "tricky",
     "question": "Tại sao một hành khách trên thuyền lại bị say sóng nghiêm trọng ngay cả khi nằm hoàn toàn bất động trên giường trong cabin thoải mái?",
     "options": [
-      "Lý thuyết xung đột cảm giác: các cơ quan cân bằng thuộc tai trong (vestibular) báo hiệu chuyển động lăn liên tục trong khi mắt nhìn thấy một căn phòng cabin tĩnh.",
+      "Lý thuyết xung đột cảm giác: các cơ quan cân bằng thuộc tai trong báo hiệu chuyển động lăn liên tục trong khi mắt nhìn thấy một căn phòng cabin tĩnh.",
       "Không khí trong cabin chứa carbon monoxide.",
       "Sóng biển phát ra các tần số hạ âm.",
       "Nước biển bay hơi làm axit dạ dày bốc hơi."
     ],
-    "correctAnswer": "Lý thuyết xung đột cảm giác: các cơ quan cân bằng thuộc tai trong (vestibular) báo hiệu chuyển động lăn liên tục trong khi mắt nhìn thấy một căn phòng cabin tĩnh.",
+    "correctAnswer": "Lý thuyết xung đột cảm giác: các cơ quan cân bằng thuộc tai trong báo hiệu chuyển động lăn liên tục trong khi mắt nhìn thấy một căn phòng cabin tĩnh.",
     "explanation": "Say tàu xảy ra khi các ống bán khuyên của tai trong phát hiện gia tốc, nhưng tín hiệu thị giác từ các bức tường cabin cố định ghi nhận không có chuyển động. Não bộ diễn giải sự mâu thuẫn đa giác quan này như ảo giác chất độc thần kinh, kích hoạt phản xạ nôn."
   },
   {
@@ -12887,12 +12887,12 @@
     "difficulty": "tricky",
     "question": "Tại sao việc ngửi một mùi hương hoặc mùi thức ăn đặc trưng thời thơ ấu lại tức thì gợi lên những ký ức sống động, tràn đầy cảm xúc (Hiệu ứng Proust)?",
     "options": [
-      "Bóng mùi (olfactory bulb) có các kết nối giải phẫu trực tiếp, không qua trung gian với amygdala và hippocampus, bỏ qua đồi một cách nhận thức",
+      "Bóng mùi có các kết nối giải phẫu trực tiếp, không qua trung gian với amygdala và hippocampus, bỏ qua đồi một cách nhận thức",
       "Các hạt mùi hòa tan trong dịch não tủy",
       "Lông mũi chứa các chip ký ức di truyền",
       "Hóa chất trong nước hoa hoạt động như độc tố thần kinh"
     ],
-    "correctAnswer": "Bóng mùi (olfactory bulb) có các kết nối giải phẫu trực tiếp, không qua trung gian với amygdala và hippocampus, bỏ qua đồi một cách nhận thức",
+    "correctAnswer": "Bóng mùi có các kết nối giải phẫu trực tiếp, không qua trung gian với amygdala và hippocampus, bỏ qua đồi một cách nhận thức",
     "explanation": "Khác với tất cả các giác quan khác (thị giác, xúc giác, thính giác) đi qua trung tâm chuyển tiếp đồi thị, tín hiệu khứu giác được chiếu trực tiếp tới hệ limbic (amygdala cho cảm xúc, hippocampus cho ký ức), gợi lên sự hoài niệm ngay lập tức."
   },
   {
@@ -12939,12 +12939,12 @@
     "difficulty": "tricky",
     "question": "Tại sao con người khi nhìn vào màn hình truyền hình ồn ào hoặc các đám mây lại dễ dàng nhìn thấy khuôn mặt con người rõ ràng, nhưng hiếm khi nhìn thấy các vật cơ khí ngẫu nhiên như máy nướng bánh mì (Pareidolia)?",
     "options": [
-      "Sự sống còn theo tiến hóa đã lập trình khu vực nhận diện khuôn mặt Fusiform (FFA) để ưu tiên mạnh mẽ các tín hiệu dương tính giả khi phát hiện khuôn mặt hơn là bỏ sót tín hiệu thật.",
+      "Sự sống còn theo tiến hóa đã lập trình khu vực nhận diện khuôn mặt Fusiform để ưu tiên mạnh mẽ các tín hiệu dương tính giả khi phát hiện khuôn mặt hơn là bỏ sót tín hiệu thật.",
       "Các đám mây chứa protein độ ẩm của khuôn mặt.",
       "Các pixel trên truyền hình được lập trình với khuôn mặt con người.",
       "Màng lưới của con người có hình dạng giống khuôn mặt."
     ],
-    "correctAnswer": "Sự sống còn theo tiến hóa đã lập trình khu vực nhận diện khuôn mặt Fusiform (FFA) để ưu tiên mạnh mẽ các tín hiệu dương tính giả khi phát hiện khuôn mặt hơn là bỏ sót tín hiệu thật.",
+    "correctAnswer": "Sự sống còn theo tiến hóa đã lập trình khu vực nhận diện khuôn mặt Fusiform để ưu tiên mạnh mẽ các tín hiệu dương tính giả khi phát hiện khuôn mặt hơn là bỏ sót tín hiệu thật.",
     "explanation": "Nhận thức khuôn mặt dựa vào kiến trúc thần kinh chuyên biệt (FFA). Lý thuyết quản lý lỗi cho rằng việc nhầm một đám mây với kẻ săn mồi/con người đang đến gần không có chi phí tiến hóa, trong khi bỏ lỡ một khuôn mặt thật có thể gây tử vong."
   },
   {

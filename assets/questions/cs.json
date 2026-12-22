@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Jak se odpočívající červený klokan udržuje vzpřímeně na zadních nohách, aniž by se přepadl dozadu?",
     "options": [
-      "Používá svůj svalnatý, těžký ocas jako stabilní třetí podpěrnou nohu (stoj na trojnožce)",
+      "Používá svůj svalnatý, těžký ocas jako stabilní třetí podpěrnou nohu",
       "Zamyká kolenní klouby pomocí čepů",
       "Zarývá drápy do země",
       "Opírá se o keře eukalyptu"
     ],
-    "correctAnswer": "Používá svůj svalnatý, těžký ocas jako stabilní třetí podpěrnou nohu (stoj na trojnožce)",
+    "correctAnswer": "Používá svůj svalnatý, těžký ocas jako stabilní třetí podpěrnou nohu",
     "explanation": "Tlustý svalnatý ocas nesoucí značnou část tělesné hmotnosti vytváří trojbodovou základnu podpory."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Jaký jedinečný anatomický tvar mají červené krvinky jednohrbého velblouda, aby vydržely těžkou dehydrataci?",
     "options": [
-      "Oválný (eliptický) tvar, který se snadno pohybuje hustou, viskózní dehydratovanou krví",
+      "Oválný tvar, který se snadno pohybuje hustou, viskózní dehydratovanou krví",
       "Čtvercový tvar",
       "Hvězdicový tvar",
       "Tvar dutého kruhu"
     ],
-    "correctAnswer": "Oválný (eliptický) tvar, který se snadno pohybuje hustou, viskózní dehydratovanou krví",
+    "correctAnswer": "Oválný tvar, který se snadno pohybuje hustou, viskózní dehydratovanou krví",
     "explanation": "Eliptické erytrocyty se orientují podle mikrovascularního průtoku krve a odolávají osmotickému otoku, když velbloud vypije 30 galonů vody."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Jakou maximální udržitelnou rychlost na souši může divoký africký pštros dosáhnout při sprintu přes savanní trávy?",
     "options": [
-      "Až 43 mil za hodinu (70 km/h)",
+      "Až 43 mil za hodinu",
       "Přibližně 15 mil za hodinu",
       "Přes 90 mil za hodinu",
       "Cca 25 mil za hodinu"
     ],
-    "correctAnswer": "Až 43 mil za hodinu (70 km/h)",
+    "correctAnswer": "Až 43 mil za hodinu",
     "explanation": "Elastické napětí šlach a dlouhé délky kroků 15 stop dělají z pštrosa nejrychlejší dvounohé zvíře na Zemi."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Máte 7minutové přesýpací hodiny a 4minutové přesýpací hodiny. Jak přesně odměřit 9 minut na vaření delikatesy?",
     "options": [
-      "Spusťte oba; když skončí 4minutové, otočte ho; když skončí 7minutové (zůstává 1 minuta ve 4minutovém), otočte 7minutové; když skončí 4minutové (8 minut), otočte 7minutové, abyste dosáhli 9 minut.",
+      "Spusťte oba; když skončí 4minutové, otočte ho; když skončí 7minutové, otočte 7minutové; když skončí 4minutové, otočte 7minutové, abyste dosáhli 9 minut.",
       "Běží 7 minut dvakrát.",
       "Tipněte si polovinu 7 minut.",
       "Běží 4 minuty dvakrát."
     ],
-    "correctAnswer": "Spusťte oba; když skončí 4minutové, otočte ho; když skončí 7minutové (zůstává 1 minuta ve 4minutovém), otočte 7minutové; když skončí 4minutové (8 minut), otočte 7minutové, abyste dosáhli 9 minut.",
+    "correctAnswer": "Spusťte oba; když skončí 4minutové, otočte ho; když skončí 7minutové, otočte 7minutové; když skončí 4minutové, otočte 7minutové, abyste dosáhli 9 minut.",
     "explanation": "Staggerování intervalů toku písku izoluje jednominutové přírůstky, čímž se dosáhne celkem 9 minut."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Čtyři cestovatelé potřebují přejít úzký lanový most v noci s 1 pochodní, která hoří 17 minut. Rychlosti jsou 1, 2, 5 a 10 minut. Najednou mohou přejít maximálně 2 osoby. Jak mohou všichni čtyři přejít za 17 minut?",
     "options": [
-      "1 a 2 přejdou (2 min), 1 se vrátí (3 min), 5 a 10 přejdou (13 min), 2 se vrátí (15 min), 1 a 2 přejdou (17 min)",
+      "1 a 2 přejdou, 1 se vrátí, 5 a 10 přejdou, 2 se vrátí, 1 a 2 přejdou",
       "1 doprovází každou osobu jednotlivě",
       "Nejrychlejší běží napříč nesouc ostatní",
       "Přejdou bez pochodně"
     ],
-    "correctAnswer": "1 a 2 přejdou (2 min), 1 se vrátí (3 min), 5 a 10 přejdou (13 min), 2 se vrátí (15 min), 1 a 2 přejdou (17 min)",
+    "correctAnswer": "1 a 2 přejdou, 1 se vrátí, 5 a 10 přejdou, 2 se vrátí, 1 a 2 přejdou",
     "explanation": "Spárování dvou nejpomalejších cestovatelů (5 a 10) společně zabraňuje plýtvání rychlými cestami při vracení pochodně."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "V školní chodbě je 100 zavřených skříněk a prochází jimi 100 studentů. Student 1 otevře všechny. Student 2 zavře každou 2. skříňku. Student 3 přepne (otevře/zavře) každou 3. skříňku, a tak až ke studentovi 100. Které skříňky zůstanou otevřené?",
     "options": [
-      "Pouze skříňky s čísly dokonalých čtverců (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Pouze skříňky s čísly dokonalých čtverců",
       "Všechny skříňky s prvočísly",
       "Všechny sudé skříňky",
       "Všechny liché skříňky"
     ],
-    "correctAnswer": "Pouze skříňky s čísly dokonalých čtverců (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Pouze skříňky s čísly dokonalých čtverců",
     "explanation": "Pouze dokonalé čtverce mají lichý počet dělitelů; všechny ostatní čísla mají párové dělitele, což vede k tomu, že jsou zavřené."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Na televizní scéně si vyberete Dveře 1 z 3. Moderátor otevře Dveře 3, za nimiž je koza, a nabídne vám možnost přejít k Dveřím 2. Co vám dává nejvyšší matematickou pravděpodobnost výhry sportovního auta?",
     "options": [
-      "Přechod k Dveřím 2 (šance na výhru 2/3)",
-      "Zůstat u Dveří 1 (šance na výhru 2/3)",
+      "Přechod k Dveřím 2",
+      "Zůstat u Dveří 1",
       "Je to striktně 50/50, žádný rozdíl",
       "Hod mincí"
     ],
-    "correctAnswer": "Přechod k Dveřím 2 (šance na výhru 2/3)",
+    "correctAnswer": "Přechod k Dveřím 2",
     "explanation": "Váš počáteční výběr měl šanci 1/3; neotevřené zbývající dveře přebírají celou 2/3 pravděpodobnost z ostatních dvou dveří."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Světek tvrdí, že při mytí nádobí v kuchyni se podívala do nástěnného zrcadla a sledovala, jak podezřelý bodá oběť v přilehlé jídelní niky. Vyšetřovatel její výpověď vyvrací. Jak?",
     "options": [
-      "Zákon odrazu (úhel dopadu se rovná úhlu odrazu) dokazuje, že nika leží mimo zorné pole",
+      "Zákon odrazu dokazuje, že nika leží mimo zorné pole",
       "Zrcadlo bylo špinavé",
       "Zrcadla nemohou odrážet zločin",
       "Kuchyně byla tmavá"
     ],
-    "correctAnswer": "Zákon odrazu (úhel dopadu se rovná úhlu odrazu) dokazuje, že nika leží mimo zorné pole",
+    "correctAnswer": "Zákon odrazu dokazuje, že nika leží mimo zorné pole",
     "explanation": "Geometrická optika určuje, že úhly dopadu a odrazu musí být v linii s okem pozorovatele, aby odrážely cílovou oblast."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Soudní koroner prozkoumává vstřelné zranění obklopené hustým kruhovým stipplingem od střelného prachu a nepálenými zrny prachu vtlačenými do dermis. Co to naznačuje o vzdálenosti výstřelu?",
     "options": [
-      "Zbraň byla vystřelena z blízké vzdálenosti (obvykle jeden až tři stopy od cíle)",
+      "Zbraň byla vystřelena z blízké vzdálenosti",
       "Výstřel přišel z dálky od odstřelovací pušky",
       "Zbraň byla vystřelena ve vakuu",
       "Střela neměla prach"
     ],
-    "correctAnswer": "Zbraň byla vystřelena z blízké vzdálenosti (obvykle jeden až tři stopy od cíle)",
+    "correctAnswer": "Zbraň byla vystřelena z blízké vzdálenosti",
     "explanation": "Hořící vločky střelného prachu a odpařená olova se pohybují jen několik stop, než se rozpustí v okolním vzduchu."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Proč čistý trojúhelníkový skleněný hranol rozděluje paprsek bílého slunečního světla na spektrum duhových barev?",
     "options": [
-      "Různé vlnové délky světla se lámou pod různými úhly kvůli chromatické disperzi (modrá se láme více než červená)",
+      "Různé vlnové délky světla se lámou pod různými úhly kvůli chromatické disperzi",
       "Hranol obsahuje duhové barvivo",
       "Bílé světlo ohřívá sklo",
       "Hranoly odrážejí světlo do kruhů"
     ],
-    "correctAnswer": "Různé vlnové délky světla se lámou pod různými úhly kvůli chromatické disperzi (modrá se láme více než červená)",
+    "correctAnswer": "Různé vlnové délky světla se lámou pod různými úhly kvůli chromatické disperzi",
     "explanation": "Index lomu skla se mění nepřímo úměrně s vlnovou délkou; krátké modré vlny zpomalují a lámou se ostřeji než červené vlny."
   },
   {
@@ -4346,12 +4346,12 @@
     "difficulty": "normal",
     "question": "Proč národní energetické společnosti přenášejí elektřinu přes hory při napětí 500 000 voltů místo standardních 220 voltů?",
     "options": [
-      "Vyšší napětí úměrně snižuje proud při přenosu, čímž minimalizuje ztrátu energie v kabelech ve formě tepla (I^2*R).",
+      "Vyšší napětí úměrně snižuje proud při přenosu, čímž minimalizuje ztrátu energie v kabelech ve formě tepla.",
       "Vysoké napětí cestuje rychleji než světlo.",
       "500 kV činí kabely lehčí.",
       "Vysoké napětí odpuzuje ptáky."
     ],
-    "correctAnswer": "Vyšší napětí úměrně snižuje proud při přenosu, čímž minimalizuje ztrátu energie v kabelech ve formě tepla (I^2*R).",
+    "correctAnswer": "Vyšší napětí úměrně snižuje proud při přenosu, čímž minimalizuje ztrátu energie v kabelech ve formě tepla.",
     "explanation": "Ztráta energie v vedeních se rovná proudu na druhou krát odpor (P_ztráta = I^2 * R); zvýšení napětí sníží proud ve stejném poměru."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Proč se komerční lodě pro námořní navigaci spoléhají na rotující gyrokompasy místo tradičních magnetických kompasů?",
     "options": [
-      "Motorový rotující gyroskop se zarovnává s geografickou osou otáčení Země (pravý sever), není ovlivněn magnetickými poli trupu",
+      "Motorový rotující gyroskop se zarovnává s geografickou osou otáčení Země, není ovlivněn magnetickými poli trupu",
       "Gyrokompasy fungují bez elektrické energie",
       "Magnetické kompasy zamrzají v slané vodě",
       "Gyrokompasy plavou na vodě"
     ],
-    "correctAnswer": "Motorový rotující gyroskop se zarovnává s geografickou osou otáčení Země (pravý sever), není ovlivněn magnetickými poli trupu",
+    "correctAnswer": "Motorový rotující gyroskop se zarovnává s geografickou osou otáčení Země, není ovlivněn magnetickými poli trupu",
     "explanation": "Precesní pohyb způsobený denní osovou rotací Země nutí osy točícího se kyvadlového gyroskopu stabilizovat se podél skutečných geografických poledníkových linií."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Předtím, než byl Mount Everest oficiálně zaměřen a změřen Velkým trigonometrickým průzkumem v roce 1856, která byla nejvyšší horou na Zemi?",
     "options": [
-      "Mount Everest (stále to byla fyzicky nejvyšší hora, i před lidským objevením)",
+      "Mount Everest",
       "Mount Kilimandžáro",
       "K2",
       "Mont Blanc"
     ],
-    "correctAnswer": "Mount Everest (stále to byla fyzicky nejvyšší hora, i před lidským objevením)",
+    "correctAnswer": "Mount Everest",
     "explanation": "Geologická fyzická výška existuje nezávisle na lidském kartografickém uznání nebo měření."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Podezřelý cestující po celém světě tvrdí, že byl ve 3:00 ráno místního času v Londýně ve svém bytě. Jaký nález na jeho mechanických náramkových hodinkách prozrazuje, že právě přicestoval z Tokia?",
     "options": [
-      "Jeho hodinky byly nastaveny přesně o devět hodin dopředu, což odpovídá tokijskému místnímu slunečnímu času (12:00)",
+      "Jeho hodinky byly nastaveny přesně o devět hodin dopředu, což odpovídá tokijskému místnímu slunečnímu času",
       "Jeho hodinky byly rozbité",
       "Hodinky byly vyrobeny ve Švýcarsku",
       "Řemínek byl mokrý"
     ],
-    "correctAnswer": "Jeho hodinky byly nastaveny přesně o devět hodin dopředu, což odpovídá tokijskému místnímu slunečnímu času (12:00)",
+    "correctAnswer": "Jeho hodinky byly nastaveny přesně o devět hodin dopředu, což odpovídá tokijskému místnímu slunečnímu času",
     "explanation": "Cestovatelé často zachovávají časová pásma odjezdu na analogových hodinkách, což prozradí nedávné mezikontinentální lety."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "V školní hale se 100 zavřenými skříňkami projde 100 studentů. Student 1 otevře všechny. Student 2 zavře každou 2. skříňku. Student 3 přepne stav každé 3. skříňky, a tak dále až po studenta 100. Které skříňky zůstanou otevřené?",
     "options": [
-      "Pouze skříňky s čísly, která jsou dokonalými čtverci (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Pouze skříňky s čísly, která jsou dokonalými čtverci",
       "Všechny skříňky s prvočísly",
       "Všechny sudé skříňky",
       "Všechny liché skříňky"
     ],
-    "correctAnswer": "Pouze skříňky s čísly, která jsou dokonalými čtverci (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Pouze skříňky s čísly, která jsou dokonalými čtverci",
     "explanation": "Pouze dokonalé čtverce mají lichý počet dělitelů; všechny ostatní čísla mají páry dělitelů, což způsobuje, že zůstanou zavřené."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "V soutěžní hře si vyberete Dveře 1 ze 3. Moderátor otevře Dveře 3, za kterými je koza, a nabídne vám Dveře 2. Co vám dává nejvyšší matematickou pravděpodobnost výhry auta?",
     "options": [
-      "Přesunout se na Dveře 2 (šance na výhru 2/3)",
-      "Zůstat u Dveří 1 (šance 2/3)",
+      "Přesunout se na Dveře 2",
+      "Zůstat u Dveří 1",
       "Je to striktně 50/50, žádný rozdíl",
       "Hodit mincí"
     ],
-    "correctAnswer": "Přesunout se na Dveře 2 (šance na výhru 2/3)",
+    "correctAnswer": "Přesunout se na Dveře 2",
     "explanation": "Váš počáteční výběr měl 1/3 šanci; nezadané zbývající dveře přebírají celou 2/3 pravděpodobnost z ostatních dvou dveří."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Baseballová pálka a míček stojí celkem 1,10 $. Pálka stojí o 1,00 $ více než míček. Kolik stojí míček?",
     "options": [
-      "0,05 $ (5 centů)",
-      "0,10 $ (10 centů)",
-      "0,01 $ (1 cent)",
-      "0,50 $ (50 centů)"
+      "0,05 $",
+      "0,10 $",
+      "0,01 $",
+      "0,50 $"
     ],
-    "correctAnswer": "0,05 $ (5 centů)",
+    "correctAnswer": "0,05 $",
     "explanation": "Pálka + Míček = 1,10; Pálka = Míček + 1,00; tedy 2*Míček + 1,00 = 1,10, takže Míček = 0,05 $ a Pálka = 1,05 $."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Lékař vám dá tři lékové prášky a nařídí vám brát jeden prášek každých 30 minut. Na jak dlouho prášky vydrží?",
     "options": [
-      "60 minut (1 hodina)",
+      "60 minut",
       "90 minut",
       "30 minut",
       "120 minut"
     ],
-    "correctAnswer": "60 minut (1 hodina)",
+    "correctAnswer": "60 minut",
     "explanation": "První prášek spolkněte v minutě 0, druhý prášek v minutě 30 a třetí prášek v minutě 60; celkový uplynulý čas je 60 minut."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Jak mohou dva sourozenci spravedlivě rozdělit dort s polevou tak, aby si ani jeden nemyslel, že druhý dostal větší kus?",
     "options": [
-      "Jeden sourozenec dort rozkrojí na dva kousky a druhý si vybere svůj kousek první („Já krájím, ty vybíráš“)",
+      "Jeden sourozenec dort rozkrojí na dva kousky a druhý si vybere svůj kousek první",
       "Každý kousek zvážit na poštovní váze",
       "Nechat rodiče krájet se zavázanýma očima",
       "Sníst celý dort společně"
     ],
-    "correctAnswer": "Jeden sourozenec dort rozkrojí na dva kousky a druhý si vybere svůj kousek první („Já krájím, ty vybíráš“)",
+    "correctAnswer": "Jeden sourozenec dort rozkrojí na dva kousky a druhý si vybere svůj kousek první",
     "explanation": "Kráječ má motivaci udělat oba díly co nejpodobnější, zatímco volič si zaručuje svůj preferovaný kousek."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "V ruské ruletě s šestikomorovým revolverem nabitým 2 sousedními náboji hráč 1 zmáčkne spoušť na prázdné komoře. Měl by hráč 2 zatočit válcem, nebo přímo zmáčknout spoušť?",
     "options": [
-      "Přímo zmáčknout spoušť bez otáčení (1/4 šance na výstřel oproti 2/6 = 1/3 při otočení)",
+      "Přímo zmáčknout spoušť bez otáčení",
       "Zatočit válcem, aby se komory promíchaly",
       "Nemá to matematický rozdíl",
       "Odstranit náboje"
     ],
-    "correctAnswer": "Přímo zmáčknout spoušť bez otáčení (1/4 šance na výstřel oproti 2/6 = 1/3 při otočení)",
+    "correctAnswer": "Přímo zmáčknout spoušť bez otáčení",
     "explanation": "Zůstávají čtyři prázdné komory v řadě; ze 4 komor po prázdné vede jen 1 k náboji (25 % oproti 33 %)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Proč se čistý olivový olej zakalí a stane se polotuhým, když je uložen v běžné domácí lednici?",
     "options": [
-      "Mononenasycené mastné kyseliny s vyšším bodem tání krystalizují při teplotách v lednici (okolo 4 °C)",
+      "Mononenasycené mastné kyseliny s vyšším bodem tání krystalizují při teplotách v lednici",
       "Voda v oleji zamrzá na námrazu",
       "Studený vzduch oxiduje triglyceridy",
       "Bílkoviny koagulují v důsledku bakteriální činnosti"
     ],
-    "correctAnswer": "Mononenasycené mastné kyseliny s vyšším bodem tání krystalizují při teplotách v lednici (okolo 4 °C)",
+    "correctAnswer": "Mononenasycené mastné kyseliny s vyšším bodem tání krystalizují při teplotách v lednici",
     "explanation": "Oleová kyselina a triacylglyceroly mají bod tuhnutí mezi 0 °C a 5 °C, což způsobuje jejich ztuhnutí, aniž by došlo ke zkysnutí oleje."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Proč moderní osobní automobily mají přední zóny deformace navržené tak, aby se při vážné nehodě snadno zmačkaly?",
     "options": [
-      "Prodloužení doby nárazu snižuje maximální decelerační sílu přenášenou na cestující (F = dp/dt)",
+      "Prodloužení doby nárazu snižuje maximální decelerační sílu přenášenou na cestující",
       "Aby byla vozidla levnější na výrobu",
       "Aby se zabránilo tomu, že části motoru odletí pryč",
       "Aby bylo možné bezpečně absorbovat úniky benzínu"
     ],
-    "correctAnswer": "Prodloužení doby nárazu snižuje maximální decelerační sílu přenášenou na cestující (F = dp/dt)",
+    "correctAnswer": "Prodloužení doby nárazu snižuje maximální decelerační sílu přenášenou na cestující",
     "explanation": "Postupnou deformací zóny deformace absorbují kinetickou energii po delší dobu, což zmírňuje smrtící špičky decelerace."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Proč zrcadlo z našeho pohledu otáčí vlevo a vpravo, ale nikdy ne nahoru a dolů?",
     "options": [
-      "Zrcadlo ve skutečnosti převrací přední a zadní část (osa hloubky), což náš mozek vnímá jako výměnu vlevo-vpravo.",
+      "Zrcadlo ve skutečnosti převrací přední a zadní část, což náš mozek vnímá jako výměnu vlevo-vpravo.",
       "Gravitace vertikálně zajišťuje fotony.",
       "Oči člověka jsou umístěny horizontálně.",
       "Sklo zrcadla má horizontální polaritu."
     ],
-    "correctAnswer": "Zrcadlo ve skutečnosti převrací přední a zadní část (osa hloubky), což náš mozek vnímá jako výměnu vlevo-vpravo.",
+    "correctAnswer": "Zrcadlo ve skutečnosti převrací přední a zadní část, což náš mozek vnímá jako výměnu vlevo-vpravo.",
     "explanation": "Odrazy převracejí osu z (kolmou na rovinu zrcadla). Mentálně si představujeme rotaci o 180 stupňů, abychom se obrátili k sobě, což vytváří zdánlivou laterální inverzi."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Proč ostrý kuchyňský nůž krájí syrovou zeleninu mnohem snáze než tupý nůž?",
     "options": [
-      "Mikroskopická plocha ostří soustřeďuje vyvíjenou dolů směřující sílu do mnohem vyššího řezného tlaku (P = F/A)",
+      "Mikroskopická plocha ostří soustřeďuje vyvíjenou dolů směřující sílu do mnohem vyššího řezného tlaku",
       "Ostrá ocel má vyšší hustotu",
       "Tupé čepele generují třecí teplo",
       "Zelenina chemicky přitahuje ostré hrany"
     ],
-    "correctAnswer": "Mikroskopická plocha ostří soustřeďuje vyvíjenou dolů směřující sílu do mnohem vyššího řezného tlaku (P = F/A)",
+    "correctAnswer": "Mikroskopická plocha ostří soustřeďuje vyvíjenou dolů směřující sílu do mnohem vyššího řezného tlaku",
     "explanation": "Tlak je nepřímo úměrný ploše. Mikroskopické břitové ostří vytváří tisíce liber tlaku na čtvereční palec."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Proč posypání suché kuchyňské soli (chloridu sodného) na zledovatělý chodník způsobuje, že se pevný led taje při podnulových teplotách?",
     "options": [
-      "Rozpuštěné ionty soli snižují bod tuhnutí vody pod nulu stupňů Celsia (pokles bodu tuhnutí)",
+      "Rozpuštěné ionty soli snižují bod tuhnutí vody pod nulu stupňů Celsia",
       "Sůl chemicky spaluje led s exotermickou kyselinou",
       "Sůl absorbuje sluneční záření a ohřívá se na 50 stupňů",
       "Krystaly soli mechanicky drtí led"
     ],
-    "correctAnswer": "Rozpuštěné ionty soli snižují bod tuhnutí vody pod nulu stupňů Celsia (pokles bodu tuhnutí)",
+    "correctAnswer": "Rozpuštěné ionty soli snižují bod tuhnutí vody pod nulu stupňů Celsia",
     "explanation": "Rozpuštěné ionty narušují termodynamickou rovnováhu tvorby ledových krystalů, což nutí vodu zůstat kapalnou až přibližně do -21 °C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Proč se bubliny tvoří na dně hrnce s vodou dlouho předtím, než voda dosáhne bodu varu 100 stupňů Celsia?",
     "options": [
-      "Rozpuštěné atmosférické plyny (dusík a kyslík) vyvstávají z roztoku, jak teplota vody stoupá",
+      "Rozpuštěné atmosférické plyny vyvstávají z roztoku, jak teplota vody stoupá",
       "Molekuly vody se rozkládají na vodík",
       "Kovové dno se odpařuje",
       "Vzduch prosakuje skrz nerezovou ocel"
     ],
-    "correctAnswer": "Rozpuštěné atmosférické plyny (dusík a kyslík) vyvstávají z roztoku, jak teplota vody stoupá",
+    "correctAnswer": "Rozpuštěné atmosférické plyny vyvstávají z roztoku, jak teplota vody stoupá",
     "explanation": "Rozpustnost plynů prudce klesá při ohřevu, což způsobuje, že dříve rozpuštěný vzduch tvoří viditelné bubliny při 50-70 °C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Proč se voda, která hladce teče z kuchyňské baterie, zužuje do tenčího proudu, když padá dolů?",
     "options": [
-      "Gravitační zrychlení zvyšuje rychlost vody, což vyžaduje menší průřezovou plochu k zachování objemového průtoku (A1*v1 = A2*v2)",
+      "Gravitační zrychlení zvyšuje rychlost vody, což vyžaduje menší průřezovou plochu k zachování objemového průtoku",
       "Tlak vzduchu stlačuje proud dohromady",
       "Povrchové napětí táhne vodu dovnitř",
       "Odpařování zmenšuje objem"
     ],
-    "correctAnswer": "Gravitační zrychlení zvyšuje rychlost vody, což vyžaduje menší průřezovou plochu k zachování objemového průtoku (A1*v1 = A2*v2)",
+    "correctAnswer": "Gravitační zrychlení zvyšuje rychlost vody, což vyžaduje menší průřezovou plochu k zachování objemového průtoku",
     "explanation": "Rovnice kontinuity pro nestlačitelné kapaliny určuje, že když se rychlost zvýší vlivem gravitace, průřezová plocha se musí zmenšit."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Proč se rychlobruslařka točí mnohem rychleji, když přitáhne natažené paže těsně k hrudi?",
     "options": [
-      "Zachování úhlového hybnosti určuje, že snížení momentu setrvačnosti zvyšuje úhlovou rychlost otáčení (L = I * omega)",
+      "Zachování úhlového hybnosti určuje, že snížení momentu setrvačnosti zvyšuje úhlovou rychlost otáčení",
       "Odpory vzduchu se proti jejím pažím snižují",
       "Centrifugální síla ji rozhání",
       "Její svaly generují točivý moment otáčení"
     ],
-    "correctAnswer": "Zachování úhlového hybnosti určuje, že snížení momentu setrvačnosti zvyšuje úhlovou rychlost otáčení (L = I * omega)",
+    "correctAnswer": "Zachování úhlového hybnosti určuje, že snížení momentu setrvačnosti zvyšuje úhlovou rychlost otáčení",
     "explanation": "Při nulovém vnějším momentu hybnosti zůstává úhlová hybnost konstantní. Přiblížení hmoty k ose otáčení snižuje moment setrvačnosti."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Proč se zvuk šíří přibližně čtyřikrát rychleji pevnými ocelovými kolejnicemi než volnou atmosférickou vzduchem?",
     "options": [
-      "Ocel má výrazně vyšší modul pružnosti (objemovou tuhost), který rychle vrací vystřelené atomy zpět, i přes vyšší hustotu",
+      "Ocel má výrazně vyšší modul pružnosti, který rychle vrací vystřelené atomy zpět, i přes vyšší hustotu",
       "Ocel vede elektrické a akustické vlny",
       "Molekuly vzduchu jsou příliš těžké, aby kmitaly",
       "Zvuk v oceli se šíří jako světelné vlny"
     ],
-    "correctAnswer": "Ocel má výrazně vyšší modul pružnosti (objemovou tuhost), který rychle vrací vystřelené atomy zpět, i přes vyšší hustotu",
+    "correctAnswer": "Ocel má výrazně vyšší modul pružnosti, který rychle vrací vystřelené atomy zpět, i přes vyšší hustotu",
     "explanation": "Rychlost zvuku závisí na poměru pružné tuhosti k hustotě: c = sqrt(E / rho). Ohromná tuhost oceli převládá."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Proč se topné vlákno elektrického topinkovače rozsvítí jasně červenooranžově, zatímco napájecí kabel zasunutý do zásuvky zůstává chladný?",
     "options": [
-      "Drát z nichromu má mnohem vyšší elektrický odpor než měď, takže se uvolňuje značné Jouleovo teplo (P = I^2 * R).",
+      "Drát z nichromu má mnohem vyšší elektrický odpor než měď, takže se uvolňuje značné Jouleovo teplo.",
       "Napájecí kabely obsahují chladící kapalinu.",
       "Zásuvky filtrují teplo.",
       "Měděné dráty odpuzují elektrickou energii."
     ],
-    "correctAnswer": "Drát z nichromu má mnohem vyšší elektrický odpor než měď, takže se uvolňuje značné Jouleovo teplo (P = I^2 * R).",
+    "correctAnswer": "Drát z nichromu má mnohem vyšší elektrický odpor než měď, takže se uvolňuje značné Jouleovo teplo.",
     "explanation": "Proud I je v celém sériovém obvodu stejný. Nízký odpor mědi produkuje zanedbatelné teplo, zatímco vysoký odpor nichromu způsobuje svícení."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Proč se potápěč při provádění vícenásobných rotací vpřed z vysokého můstku přitiskne kolena pevně k hrudi?",
     "options": [
-      "Minimalizace poloměru setrvačnosti snižuje moment setrvačnosti, což dramaticky zrychluje rychlost otáčení (Zákon zachování momentu hybnosti)",
+      "Minimalizace poloměru setrvačnosti snižuje moment setrvačnosti, což dramaticky zrychluje rychlost otáčení",
       "Aby odolal tlaku větru na tváři",
       "Aby se zahřál při vysokých skocích",
       "Aby zmírnil náraz do vody"
     ],
-    "correctAnswer": "Minimalizace poloměru setrvačnosti snižuje moment setrvačnosti, což dramaticky zrychluje rychlost otáčení (Zákon zachování momentu hybnosti)",
+    "correctAnswer": "Minimalizace poloměru setrvačnosti snižuje moment setrvačnosti, což dramaticky zrychluje rychlost otáčení",
     "explanation": "Protože moment hybnosti se při volném pádu zachovává, snížení rotující setrvačnosti zvyšuje úhlovou rychlost."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Proč kapka vody na horké pánvi syčí a klouže po kovu, aniž by okamžitě vyvařela, pokud je pánev extrémně horká?",
     "options": [
-      "Pod kapkou se vytvoří tenká izolační vrstva páry, která ji chrání před přímým tepelným přenosem (Leidenfrostův jev)",
+      "Pod kapkou se vytvoří tenká izolační vrstva páry, která ji chrání před přímým tepelným přenosem",
       "Voda se promění v tuhý suchý led",
       "Kov se rozpíná a magneticky odpuzuje vodu",
       "Extrémní teplo zmrazí povrch vody"
     ],
-    "correctAnswer": "Pod kapkou se vytvoří tenká izolační vrstva páry, která ji chrání před přímým tepelným přenosem (Leidenfrostův jev)",
+    "correctAnswer": "Pod kapkou se vytvoří tenká izolační vrstva páry, která ji chrání před přímým tepelným přenosem",
     "explanation": "Nad bodem Leidenfrostu se spodní voda okamžitě vypaří na páru s nízkou tepelnou vodivostí, což udržuje kapku vznášející se."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Proč elektrický generátor vyrábí elektřinu, když se jeho kovová cívka otáčí uvnitř magnetického pole?",
     "options": [
-      "Změna magnetického toku procházejícího rotující cívkou indukuje elektromotorické napětí (Faradayův zákon elektromagnetické indukce)",
+      "Změna magnetického toku procházejícího rotující cívkou indukuje elektromotorické napětí",
       "Magnet ohřívá drát, dokud nevzniknou jiskry",
       "Tření mezi mědí a železem vytváří elektřinu",
       "Ionizace vzduchu pohání obvod"
     ],
-    "correctAnswer": "Změna magnetického toku procházejícího rotující cívkou indukuje elektromotorické napětí (Faradayův zákon elektromagnetické indukce)",
+    "correctAnswer": "Změna magnetického toku procházejícího rotující cívkou indukuje elektromotorické napětí",
     "explanation": "Faradayův zákon určuje, že časově proměnné magnetické pole působí síly Lorentzovy na volné elektrony, čímž vzniká elektrické napětí."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Proč se člověk používající obyčejnou ruční pumpu cítí, že je mnohem těžší pumpovat, jakmile je pneumatiky kola plně nafouklé?",
     "options": [
-      "Vyšší vnitřní tlak v pneumatice tlačí zpět na čelo pístu pumpy větší protitlakovou silou (F = P * A)",
+      "Vyšší vnitřní tlak v pneumatice tlačí zpět na čelo pístu pumpy větší protitlakovou silou",
       "Kov pumpy se rozpíná vlivem tepla",
       "Guma pneumatiky absorbuje olej z pumpy",
       "Vzduch se mění na pevné tření"
     ],
-    "correctAnswer": "Vyšší vnitřní tlak v pneumatice tlačí zpět na čelo pístu pumpy větší protitlakovou silou (F = P * A)",
+    "correctAnswer": "Vyšší vnitřní tlak v pneumatice tlačí zpět na čelo pístu pumpy větší protitlakovou silou",
     "explanation": "Aby se otevřel ventil pneumatiky, musí tlak v pumpě převyšovat tlak v pneumatice; tlačení proti vysokému protitlaku vyžaduje větší sílu."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Loď odplouvá z přístavu v Japonsku v úterý ráno a pluje přímo na východ přes Tichý oceán po dobu 24 hodin. Když dorazí do cíle, jaký je na místním kalendáři den v týdnu?",
     "options": [
-      "Úterý ráno (nebo pondělí)",
+      "Úterý ráno",
       "Středa ráno",
       "Čtvrtek ráno",
       "Pátek ráno"
     ],
-    "correctAnswer": "Úterý ráno (nebo pondělí)",
+    "correctAnswer": "Úterý ráno",
     "explanation": "Překročení Mezinárodní datové hranice směrem na východ odečítá celý kalendářní den (24 hodin), což způsobí, že loď zopakuje stejný kalendářní datum."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Trezor má kombinaci se 3 kolečky, každé kolečko je očíslováno od 0 do 9. Zloděj ví, že správná kombinace má součet číslic 25 a všechny tři číslice jsou lichá čísla. Kolik možných kombinací musí vyzkoušet?",
     "options": [
-      "Pouze 3 kombinace (9-9-7, 9-7-9, 7-9-9)",
+      "Pouze 3 kombinace",
       "10 kombinací",
       "27 kombinací",
       "1 kombinace"
     ],
-    "correctAnswer": "Pouze 3 kombinace (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Pouze 3 kombinace",
     "explanation": "Jednociferná lichá čísla jsou 1, 3, 5, 7, 9. Maximální součet tří lichých jednociferných čísel je 9+9+9=27. Jediný způsob, jak mohou tři liché jednociferné číslice dát součet 25, je {9, 9, 7} ve třech permutacích."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Proč způsobuje čtení slova 'MODRÁ' vytištěného jasně červeným inkoustem, že lidé váhají před tím, než nahlas pojmenují barvu inkoustu?",
     "options": [
-      "Mozek zpracovává automatické čtení slov rychleji než vnímání barev, což vytváří kognitivní interferenci (Stroopův efekt)",
+      "Mozek zpracovává automatické čtení slov rychleji než vnímání barev, což vytváří kognitivní interferenci",
       "Červená a modrá jsou doplňkové barvy",
       "Zrakový nerv převrací červené světlo",
       "Motorická centra lidské řeči jsou barvami zpožděna"
     ],
-    "correctAnswer": "Mozek zpracovává automatické čtení slov rychleji než vnímání barev, což vytváří kognitivní interferenci (Stroopův efekt)",
+    "correctAnswer": "Mozek zpracovává automatické čtení slov rychleji než vnímání barev, což vytváří kognitivní interferenci",
     "explanation": "Automatizované sémantické zpracování textu zasahuje do pomalejší smyslové úlohy identifikace odstínu pigmentu, což zpomaluje reakční časy."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Detektiv objeví na místě činu rozbité náramkové hodinky. Ručička hodin je úplně zlomená, ale minutová ručička ukazuje přesně 48 minut po hodině. Jaká byla přesná poloha chybějící hodinové ručičky?",
     "options": [
-      "Čtyři pětiny cesty mezi dvěma čísly (přesně 288 stupňů hodinového cyklu)",
+      "Čtyři pětiny cesty mezi dvěma čísly",
       "Přímo na čísle 9",
       "Uprostřed mezi dvěma čísly",
       "Přímo na čísle 10"
     ],
-    "correctAnswer": "Čtyři pětiny cesty mezi dvěma čísly (přesně 288 stupňů hodinového cyklu)",
+    "correctAnswer": "Čtyři pětiny cesty mezi dvěma čísly",
     "explanation": "48 minut představuje 48/60 = 4/5 (0,8) celé hodiny; hodinová ručička se pohybuje úměrně 4/5 úhlové vzdálenosti k další hodině."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Vězni jsou předloženy dvě identické urny a 50 bílých kuliček a 50 černých kuliček. Kat náhodně vybere jednu urnu a poté náhodně vytáhne jednu kuličku. Pokud je bílá, vězeň je propuštěn; pokud je černá, je popraven. Jak by měl vězeň rozdělit kuličky, aby maximalizoval svou šanci na přežití?",
     "options": [
-      "Dejte 1 bílou kuličku do Urny A a všech 99 zbývajících kuliček (49 bílých, 50 černých) do Urny B",
+      "Dejte 1 bílou kuličku do Urny A a všech 99 zbývajících kuliček do Urny B",
       "Dejte 25 bílých a 25 černých do každé urny",
       "Dejte všech 50 bílých do Urny A a všech 50 černých do Urny B",
       "Dejte 50 černých do Urny A a 50 bílých do Urny B"
     ],
-    "correctAnswer": "Dejte 1 bílou kuličku do Urny A a všech 99 zbývajících kuliček (49 bílých, 50 černých) do Urny B",
+    "correctAnswer": "Dejte 1 bílou kuličku do Urny A a všech 99 zbývajících kuliček do Urny B",
     "explanation": "To dává: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% pravděpodobnost přežití, ve srovnání s 50% při rovnoměrném rozdělení."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Mince je hozena 9krát a pokaždé padne panna. Jaká je přesná matematická pravděpodobnost, že desátý hod padne také na pannu, za předpokladu, že jde o poctivou, férovou minci?",
     "options": [
-      "Přesně 50 procent (1 ze 2)",
+      "Přesně 50 procent",
       "Méně než 1 procento",
       "90 procent",
       "75 procent"
     ],
-    "correctAnswer": "Přesně 50 procent (1 ze 2)",
+    "correctAnswer": "Přesně 50 procent",
     "explanation": "Gamblerova chyba vede lidi k tomu, že věří, že orel je 'na řadě'. Nezávislé náhodné pokusy nemají paměť; každý hod má stále pravděpodobnost 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Detektiv vyslýchá tři svědky nehody typu hit-and-run. Svědek A říká, že auto bylo modré; svědek B říká, že bylo tmavě šedé; svědek C říká, že bylo tmavě modré. K nárazu došlo ve 2:00 ráno pod žlutým osvětlením nízkotlakých sodíkových lamp. Jaká byla skutečná barva auta?",
     "options": [
-      "Modrá (jednobarevné žluté světlo sodíkových lamp způsobuje, že čistá modrá vypadá velmi tmavě nebo jako uhlově šedá)",
+      "Modrá",
       "Jasně žlutá",
       "Bílá",
       "Jasně červená"
     ],
-    "correctAnswer": "Modrá (jednobarevné žluté světlo sodíkových lamp způsobuje, že čistá modrá vypadá velmi tmavě nebo jako uhlově šedá)",
+    "correctAnswer": "Modrá",
     "explanation": "Nízkotlaké sodíkové výbojky vyzařují úzké monochromatické světlo kolem 589 nm; modré pigmenty neodrážejí žádné žluté světlo, takže vypadají téměř černě nebo tmavě šedě."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Proč ptáci sedící na elektrickém vedení odlétají jednotně několik sekund předtím, než lidé na zemi pocítí zemětřesení?",
     "options": [
-      "Somatosenzorické mechanoreceptory ptáků na nohou (Herbstovy korpusy) detekují rychlé vysokofrekvenční primární P-vlny dlouho před tím, než dorazí ničivé S-vlny.",
+      "Somatosenzorické mechanoreceptory ptáků na nohou detekují rychlé vysokofrekvenční primární P-vlny dlouho před tím, než dorazí ničivé S-vlny.",
       "Ptáci vidí elektromagnetické záření vznikající v poruchách.",
       "Ptáci cítí ozón uvolněný praskající půdou.",
       "Ptáci slyší infrazvuk ze Zemského jádra."
     ],
-    "correctAnswer": "Somatosenzorické mechanoreceptory ptáků na nohou (Herbstovy korpusy) detekují rychlé vysokofrekvenční primární P-vlny dlouho před tím, než dorazí ničivé S-vlny.",
+    "correctAnswer": "Somatosenzorické mechanoreceptory ptáků na nohou detekují rychlé vysokofrekvenční primární P-vlny dlouho před tím, než dorazí ničivé S-vlny.",
     "explanation": "Primární kompresní seismické P-vlny cestují téměř dvakrát rychleji než smykové S-vlny, což vyvolává varovné chování u citlivých zvířecích senzorů."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Kurýr má za úkol doručit balíček přes poušť za 4 dny. Jedna osoba může nést jen 3denní zásoby vody. Kolik lidí je minimálně potřeba, aby byl balíček doručen bezpečně a všichni se vrátili živí?",
     "options": [
-      "2 lidé (pomocník vyjde 1 den, předá 1 denní zásobu vody kurýrovi, ponechá si 1 den na návrat)",
+      "2 lidé",
       "3 lidé",
       "1 osoba",
       "4 lidé"
     ],
-    "correctAnswer": "2 lidé (pomocník vyjde 1 den, předá 1 denní zásobu vody kurýrovi, ponechá si 1 den na návrat)",
+    "correctAnswer": "2 lidé",
     "explanation": "Den 1: Oba spotřebují 1 den vody. Pomocník předá 1 zásobu kurýrovi (kurýr má plné 3 dny). Pomocník použije zbývající 1 den na návrat. Kurýr překročí zbývající 3 dny."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Chemik vloží do kýble vody neotevřenou plechovku dietní koly a neotevřenou plechovku běžné slazené koly. Dietní kola plave, zatímco běžná kola klesá ke dnu. Proč?",
     "options": [
-      "Běžná kola obsahuje hustý rozpuštěný kukuřičný sirup s vysokým obsahem fruktózy (přibližně 39 gramů cukru), což zvyšuje celkovou hustotu plechovky nad hustotu vody.",
+      "Běžná kola obsahuje hustý rozpuštěný kukuřičný sirup s vysokým obsahem fruktózy, což zvyšuje celkovou hustotu plechovky nad hustotu vody.",
       "Dietní kola obsahuje helium.",
       "Plechovky běžné koly jsou ztloustlé hliníkové.",
       "Plečky dietní koly obsahují méně tekutiny."
     ],
-    "correctAnswer": "Běžná kola obsahuje hustý rozpuštěný kukuřičný sirup s vysokým obsahem fruktózy (přibližně 39 gramů cukru), což zvyšuje celkovou hustotu plechovky nad hustotu vody.",
+    "correctAnswer": "Běžná kola obsahuje hustý rozpuštěný kukuřičný sirup s vysokým obsahem fruktózy, což zvyšuje celkovou hustotu plechovky nad hustotu vody.",
     "explanation": "Cukr přidává přibližně 39 g husté hmoty, aniž by zvětšoval objem plechovky, což způsobuje, že objemová hustota běžné koly je větší než 1,0 g/cm^3."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Turista ztracený v lese za zataženého dne určí sever přesně bez kompasu nebo viditelného slunce. Kontroluje lišejník na kmenech stromů a zjišťuje, že je rovnoměrně rozložený, ale všímá si, že větve stromů rostou důsledně silněji na jedné straně. Na které straně?",
     "options": [
-      "Jih (na severní polokouli stromy dostávají více přímého slunečního světla z jihu, což podporuje bujný růst větví)",
+      "Jih",
       "Sever",
       "Východ",
       "Západ"
     ],
-    "correctAnswer": "Jih (na severní polokouli stromy dostávají více přímého slunečního světla z jihu, což podporuje bujný růst větví)",
+    "correctAnswer": "Jih",
     "explanation": "Fotosyntetický heliotropismus směruje větve a hustotu listů k dráze slunce, které se na severních mírných šířkách nachází na jihu."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Proč se obyčejný magnet na ledničku pevně přichytí k ocelovým dveřím ledničky, ale když mezi ně vložíme jeden list těžkého kartonu, pomalu sklouzává dolů?",
     "options": [
-      "Síla magnetického pole rychle klesá se vzdáleností (přibližně s třetí či čtvrtou mocninou vzdálenosti)",
+      "Síla magnetického pole rychle klesá se vzdáleností",
       "Karton odmagnetizovává magnet",
       "Karton vytváří elektromagnetické stínění",
       "Gravitace se na kartonu zvyšuje"
     ],
-    "correctAnswer": "Síla magnetického pole rychle klesá se vzdáleností (přibližně s třetí či čtvrtou mocninou vzdálenosti)",
+    "correctAnswer": "Síla magnetického pole rychle klesá se vzdáleností",
     "explanation": "Dipólová magnetická přitažlivost rychle klesá se vzdáleností (F ~ 1/r^4); zvýšení tloušťky vzduchové mezery drasticky snižuje magnetickou držící sílu."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Proč akustická kytara zní výrazně odlišně, když se prsty drnká blízko kobylky ve srovnání s drnkáním nad zvukotvorným otvoru?",
     "options": [
-      "Brnkání blízko pevného můstku vyvolává vysokofrekvenční harmonické módy (výšky), zatímco brnkání uprostřed vyvolává teplé základní frekvence",
+      "Brnkání blízko pevného můstku vyvolává vysokofrekvenční harmonické módy, zatímco brnkání uprostřed vyvolává teplé základní frekvence",
       "Struny jsou u kobylky silnější",
       "Prsty zahřívají struny u kobylky",
       "Hra na kobylku používá pouze magnetický snímač"
     ],
-    "correctAnswer": "Brnkání blízko pevného můstku vyvolává vysokofrekvenční harmonické módy (výšky), zatímco brnkání uprostřed vyvolává teplé základní frekvence",
+    "correctAnswer": "Brnkání blízko pevného můstku vyvolává vysokofrekvenční harmonické módy, zatímco brnkání uprostřed vyvolává teplé základní frekvence",
     "explanation": "Počáteční geometrie posunutí řetězce určuje Fourierovy harmonické koeficienty; blízkost hranice podporuje krátké vlnové délky (jasný, cinkavý tón)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Proč staré kyvadlové hodiny nabírají čas a jdou rychle, když jsou přeneseny na vrchol vysoké hory?",
     "options": [
-      "Ve skutečnosti běží pomaleji ve vysokých horských nadmořských výškách, protože gravitační zrychlení g klesá s vzdáleností od středu Země (T = 2*pi*sqrt(L/g))",
+      "Ve skutečnosti běží pomaleji ve vysokých horských nadmořských výškách, protože gravitační zrychlení g klesá s vzdáleností od středu Země)",
       "Běží rychle, protože vzduch je řidší",
       "Studený horský vzduch stahuje převody",
       "Atmosférický tlak táhne kyvadlo"
     ],
-    "correctAnswer": "Ve skutečnosti běží pomaleji ve vysokých horských nadmořských výškách, protože gravitační zrychlení g klesá s vzdáleností od středu Země (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "Ve skutečnosti běží pomaleji ve vysokých horských nadmořských výškách, protože gravitační zrychlení g klesá s vzdáleností od středu Země)",
     "explanation": "Gravitační síla g slábne s nadmořskou výškou; protože perioda T je nepřímo úměrná odmocnině z g, perioda se prodlužuje, zpomalujíc hodiny."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Proč se tsunami v oceánu šíří přes hluboký otevřený oceán ohromující rychlostí letadla (500 mph) s téměř žádnou viditelnou výškou vlny?",
     "options": [
-      "Tsunami jsou vlny mělké vody vzhledem k jejich obrovské vlnové délce (stovky mil), kde rychlost vlny je rovna sqrt(g * hloubka)",
+      "Tsunami jsou vlny mělké vody vzhledem k jejich obrovské vlnové délce, kde rychlost vlny je rovna sqrt",
       "Oceánské větry je pohánějí nadzvukovou rychlostí",
       "Podmořské sopečné teplo vaří vodu dopředu",
       "Zemětřesení naklání oceánskou pánev"
     ],
-    "correctAnswer": "Tsunami jsou vlny mělké vody vzhledem k jejich obrovské vlnové délce (stovky mil), kde rychlost vlny je rovna sqrt(g * hloubka)",
+    "correctAnswer": "Tsunami jsou vlny mělké vody vzhledem k jejich obrovské vlnové délce, kde rychlost vlny je rovna sqrt",
     "explanation": "Protože vlnová délka může dosahovat až 200 km, hloubka oceánu (4 km) je zlomkem mělká. Rychlost vlny v = sqrt(9,8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Proč obyčejná výfuková trubka automobilu kape tekuté kapky vody za chladného rána těsně po nastartování studeného motoru?",
     "options": [
-      "Spalování uhlovodíkového paliva přirozeně produkuje vodní páru (H2O) a oxid uhličitý, které kondenzují na studených kovových stěnách výfuku.",
+      "Spalování uhlovodíkového paliva přirozeně produkuje vodní páru a oxid uhličitý, které kondenzují na studených kovových stěnách výfuku.",
       "Chladič prosakuje do výfuku.",
       "Benzín je smíchán s kohoutkovou vodou.",
       "Katalyzátor vytváří déšť."
     ],
-    "correctAnswer": "Spalování uhlovodíkového paliva přirozeně produkuje vodní páru (H2O) a oxid uhličitý, které kondenzují na studených kovových stěnách výfuku.",
+    "correctAnswer": "Spalování uhlovodíkového paliva přirozeně produkuje vodní páru a oxid uhličitý, které kondenzují na studených kovových stěnách výfuku.",
     "explanation": "Rovnice úplného spalování: C_n H_2n+2 + O2 -> CO2 + H2O. Když je výfuková trubka studená, vlhkost z horkých spalin se kondenzuje do tekutých kapek."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Proč potápěč v hlubokých oceánských vodách vidí vše zalité temně modrými a tyrkysovými odstíny, přičemž sytá červená barva zcela chybí?",
     "options": [
-      "Molekuly vody absorbují dlouhé vlnové délky světla (červenou, oranžovou, žlutou) v první 10-15 metrech hloubky",
+      "Molekuly vody absorbují dlouhé vlnové délky světla v první 10-15 metrech hloubky",
       "Potápěčské brýle filtrují červené světlo",
       "Ryby pohlcují fotony červeného světla",
       "Voda v hlubokém oceánu vytváří modré světélkování"
     ],
-    "correctAnswer": "Molekuly vody absorbují dlouhé vlnové délky světla (červenou, oranžovou, žlutou) v první 10-15 metrech hloubky",
+    "correctAnswer": "Molekuly vody absorbují dlouhé vlnové délky světla v první 10-15 metrech hloubky",
     "explanation": "Diferenciální absorpce elektromagnetického spektra kapalnou vodou rychle zeslabuje červené vlnové délky; do hloubky proniká pouze vysoce energetická modrá."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Proč suchý led (pevný oxid uhličitý) přechází přímo do páry, aniž by na stole zůstala jakákoli louže tekutiny?",
     "options": [
-      "Atmosférický tlak na hladině moře (1 atm) je výrazně nižší než trojný bod oxidu uhličitého (5,1 atm), což způsobuje přímou sublimaci.",
+      "Atmosférický tlak na hladině moře je výrazně nižší než trojný bod oxidu uhličitého, což způsobuje přímou sublimaci.",
       "Suchý led je vyroben z lisovaného vzduchu.",
       "Tekutina se odpařuje za nanosekundy.",
       "Teplo místnosti ničí kapalný uhlík."
     ],
-    "correctAnswer": "Atmosférický tlak na hladině moře (1 atm) je výrazně nižší než trojný bod oxidu uhličitého (5,1 atm), což způsobuje přímou sublimaci.",
+    "correctAnswer": "Atmosférický tlak na hladině moře je výrazně nižší než trojný bod oxidu uhličitého, což způsobuje přímou sublimaci.",
     "explanation": "Látky mohou existovat v kapalné fázi pouze nad tlakem svého trojného bodu. Při standardním tlaku se pevný CO2 přímo sublime do plynu při -78,5 °C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Proč člověk používající obyčejné nůžky snadno řeže pevnou látku poblíž kloubu, ale při řezání na samotných hrotech čepelí má problémy?",
     "options": [
-      "Krátká vzdálenost od čepu poskytuje větší mechanickou výhodu a vyšší svěrný střihový tlak (Moment síly = Síla * Vzdálenost)",
+      "Krátká vzdálenost od čepu poskytuje větší mechanickou výhodu a vyšší svěrný střihový tlak",
       "Čepel je ostřejší blízko kloubu",
       "Hroty mají vyšší tření",
       "Látka se na hrotech natahuje"
     ],
-    "correctAnswer": "Krátká vzdálenost od čepu poskytuje větší mechanickou výhodu a vyšší svěrný střihový tlak (Moment síly = Síla * Vzdálenost)",
+    "correctAnswer": "Krátká vzdálenost od čepu poskytuje větší mechanickou výhodu a vyšší svěrný střihový tlak",
     "explanation": "Nůžky fungují jako páka 1. třídy. Rameno zatížení je nejkratší blízko dříku, což poskytuje maximální poměr mechanické řezné síly."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Proč se kabina letadla zdá suchá a způsobuje rychlé vysoušení krku a pokožky cestujících během dlouhého mezikontinentálního letu?",
     "options": [
-      "Vnější vzduch nasávaný do kabiny ve výšce křižování (-50°C) obsahuje prakticky nulovou absolutní vlhkost, která zůstává suchá i po ohřátí",
+      "Vnější vzduch nasávaný do kabiny ve výšce křižování obsahuje prakticky nulovou absolutní vlhkost, která zůstává suchá i po ohřátí",
       "Klimatizace absorbuje vlhkost z lidského těla",
       "Spalování leteckého paliva vysouší vzduch",
       "Tlak kabiny způsobuje okamžité odpařování potu"
     ],
-    "correctAnswer": "Vnější vzduch nasávaný do kabiny ve výšce křižování (-50°C) obsahuje prakticky nulovou absolutní vlhkost, která zůstává suchá i po ohřátí",
+    "correctAnswer": "Vnější vzduch nasávaný do kabiny ve výšce křižování obsahuje prakticky nulovou absolutní vlhkost, která zůstává suchá i po ohřátí",
     "explanation": "Ve výšce 10 668 metrů je okolní vzduch ledový a nemůže držet vlhkost; jeho ohřátí na 22 °C snižuje relativní vlhkost v kabině na méně než 10-15 %, což je sušší než většina pouští."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Kombinační zámek bankovní trezoru má 40 čísel. Kolik možných kombinací existuje pro standardní 3-číselný zámek?",
     "options": [
-      "64 000 kombinací (40 * 40 * 40)",
+      "64 000 kombinací",
       "120 kombinací",
       "400 kombinací",
       "1 600 kombinací"
     ],
-    "correctAnswer": "64 000 kombinací (40 * 40 * 40)",
+    "correctAnswer": "64 000 kombinací",
     "explanation": "Každá ze 3 nezávislých pozic má 40 možností: 40^3 = 64 000 jednotlivých kombinací."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Velitel ponorky pluje pod vodou tři měsíce bez vyplutí na povrch. Jak atomové ponorky vyrábějí čerstvý dýchatelný kyslík pro posádku ze slané vody?",
     "options": [
-      "Elektrolýzou odsolené vody se H2O molekuly rozdělí na dýchatelný kyslík a uvolněný vodík (2 H2O -> 2 H2 + O2)",
+      "Elektrolýzou odsolené vody se H2O molekuly rozdělí na dýchatelný kyslík a uvolněný vodík",
       "Nesou pouze stlačené vzduchové láhve",
       "Chemické řasy absorbují CO2",
       "Filtrováním kyslíku rozpuštěného v rybách"
     ],
-    "correctAnswer": "Elektrolýzou odsolené vody se H2O molekuly rozdělí na dýchatelný kyslík a uvolněný vodík (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Elektrolýzou odsolené vody se H2O molekuly rozdělí na dýchatelný kyslík a uvolněný vodík",
     "explanation": "Elektrická energie jaderného reaktoru napájí elektrolytická zařízení, která štěpí molekuly vody a zajišťují neomezený přísun čistého kyslíku."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Proč se ptáci posedávající na telefonních drátech rozmístějí přibližně rovnoměrně jeden od druhého?",
     "options": [
-      "Individuální vizuální osobní prostor (individuální vzdálenost) vyvažuje sociální instinkt shromažďování s teritoriem pro vyhýbání se zobání",
+      "Individuální vizuální osobní prostor vyvažuje sociální instinkt shromažďování s teritoriem pro vyhýbání se zobání",
       "Elektrické odpuzování odděluje jejich peří",
       "Vodiče mají stejné magnetické zářezy",
       "Aby se vyrovnala fyzická zátěž drátu"
     ],
-    "correctAnswer": "Individuální vizuální osobní prostor (individuální vzdálenost) vyvažuje sociální instinkt shromažďování s teritoriem pro vyhýbání se zobání",
+    "correctAnswer": "Individuální vizuální osobní prostor vyvažuje sociální instinkt shromažďování s teritoriem pro vyhýbání se zobání",
     "explanation": "Etologická individuální vzdálenost zajišťuje, že každé pták zůstává těsně mimo dosah zobáku svého souseda, přičemž si zachovává bezpečí hejn."
   },
   {
@@ -7921,12 +7921,12 @@
     "difficulty": "normal",
     "question": "Pokladní v bance dostane hromádku sta bankovek po 100 dolarech. Pokladní je prolistuje vlhkými prsty a okamžitě označí jednu bankovku za falešnou, aniž by ji držel pod UV světlem. Jak?",
     "options": [
-      "Falešná bankovka postrádala charakteristickou hmatatelnou texturu vyvýšeného tisku (intaglio) a pružnost pravého papíru z bavlněného a lněného vlákna.",
+      "Falešná bankovka postrádala charakteristickou hmatatelnou texturu vyvýšeného tisku a pružnost pravého papíru z bavlněného a lněného vlákna.",
       "Bankovka voněla po petroleji.",
       "Sériové číslo mělo 13 číslic.",
       "Tvář prezidenta se usmívala."
     ],
-    "correctAnswer": "Falešná bankovka postrádala charakteristickou hmatatelnou texturu vyvýšeného tisku (intaglio) a pružnost pravého papíru z bavlněného a lněného vlákna.",
+    "correctAnswer": "Falešná bankovka postrádala charakteristickou hmatatelnou texturu vyvýšeného tisku a pružnost pravého papíru z bavlněného a lněného vlákna.",
     "explanation": "Autentické měny jsou tištěny na papíře z 75 % bavlny a 25 % lnu pomocí vysokotlakého tisku intaglio, což zanechává charakteristické vyvýšené inkoustové hrany rozpoznatelné hmatem."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Proč se přirozené kličkující řeky přirozeně vyvíjejí do tvaru smyček (meandrů) místo toho, aby tekly přímo přes rovné pláně?",
     "options": [
-      "Voda teče nejrychleji kolem vnějšího břehu řeky, eroduje vnější břeh a ukládá sediment na pomalém vnitřním břehu (helikální proudění)",
+      "Voda teče nejrychleji kolem vnějšího břehu řeky, eroduje vnější břeh a ukládá sediment na pomalém vnitřním břehu",
       "Kořeny stromů odklánějí tok řeky",
       "Zemětřesení zakřivují koryta řek",
       "Některé hnízdiště ryb blokují přímé proudění"
     ],
-    "correctAnswer": "Voda teče nejrychleji kolem vnějšího břehu řeky, eroduje vnější břeh a ukládá sediment na pomalém vnitřním břehu (helikální proudění)",
+    "correctAnswer": "Voda teče nejrychleji kolem vnějšího břehu řeky, eroduje vnější břeh a ukládá sediment na pomalém vnitřním břehu",
     "explanation": "Sekundární helicalní proudění způsobuje přesun sedimentu přes tok: vnější břeh zažívá odstředivou erozi (řezaný břeh), zatímco vnitřní břeh hromadí nánosy sedimentu (point-bar silt)."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Proč netopýři, kteří se orientují v úplné tmě, nikdy nenarážejí na tenké rybářské dráty natažené přes místnost?",
     "options": [
-      "Vysílají vysokofrekvenční ultrazvukové kliky (20-100 kHz) a zpracovávají malé Dopplerovy ozvěnové zpoždění do vysoce rozlišeného 3D akustického obrazu",
+      "Vysílají vysokofrekvenční ultrazvukové kliky a zpracovávají malé Dopplerovy ozvěnové zpoždění do vysoce rozlišeného 3D akustického obrazu",
       "Netopýři mají noční vidění a infračervené oči",
       "Dráty odrážejí magnetická pole",
       "Netopýři cítí proudy vzduchu svým kožichem"
     ],
-    "correctAnswer": "Vysílají vysokofrekvenční ultrazvukové kliky (20-100 kHz) a zpracovávají malé Dopplerovy ozvěnové zpoždění do vysoce rozlišeného 3D akustického obrazu",
+    "correctAnswer": "Vysílají vysokofrekvenční ultrazvukové kliky a zpracovávají malé Dopplerovy ozvěnové zpoždění do vysoce rozlišeného 3D akustického obrazu",
     "explanation": "Laryngeální echolokační pulzy mají akustické vlnové délky v řádu milimetrů, což umožňuje netopýrovu auditivnímu kortexu rekonstruovat jemné překážky."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Ve forenzní balistice, jak vyšetřovatelé dokazují, že dvě vystřelené kulky pocházejí ze stejného hlavně pušky?",
     "options": [
-      "Mikroskopické drážky a stopy po nástroji (hřebeny a drážky) vtlačené do měkkého pláště kulky se shodují s jedinečnými mikroskopickými individuálními charakteristikami",
+      "Mikroskopické drážky a stopy po nástroji vtlačené do měkkého pláště kulky se shodují s jedinečnými mikroskopickými individuálními charakteristikami",
       "Kulky mají stejné sériové čísla",
       "Obě kulky váží přesně nula gramů",
       "Chemické složení střelného prachu je jedinečné pro každou kulku"
     ],
-    "correctAnswer": "Mikroskopické drážky a stopy po nástroji (hřebeny a drážky) vtlačené do měkkého pláště kulky se shodují s jedinečnými mikroskopickými individuálními charakteristikami",
+    "correctAnswer": "Mikroskopické drážky a stopy po nástroji vtlačené do měkkého pláště kulky se shodují s jedinečnými mikroskopickými individuálními charakteristikami",
     "explanation": "Ražení drážek v hlavni zanechává mikroskopické nedokonalosti po nástroji v oceli hlavně; tyto jedinečné škrábance vyryjí shodné drážky do každého pláště kulky."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Proč děrový otvor po kulce ve skleněné tabuli vytváří soustředné praskliny kolem otvoru na výstupní straně spíše než na vstupní straně?",
     "options": [
-      "Rázové vlny po dopadu ohýbají křehké sklo ven směrem k natažení na zadní straně, čímž vzniká širší kuželovitý odlamek (Hertzův kuželový lom)",
+      "Rázové vlny po dopadu ohýbají křehké sklo ven směrem k natažení na zadní straně, čímž vzniká širší kuželovitý odlamek",
       "Sklo se rozpouští vlivem tepla od kulky",
       "Vzduchový tlak táhne sklo dovnitř",
       "Kulky se otáčejí pouze po směru hodinových ručiček"
     ],
-    "correctAnswer": "Rázové vlny po dopadu ohýbají křehké sklo ven směrem k natažení na zadní straně, čímž vzniká širší kuželovitý odlamek (Hertzův kuželový lom)",
+    "correctAnswer": "Rázové vlny po dopadu ohýbají křehké sklo ven směrem k natažení na zadní straně, čímž vzniká širší kuželovitý odlamek",
     "explanation": "Sklo selhává při tahu spíše než při tlaku. Dopad způsobuje, že se zadní plocha ohýbá v tahu, čímž se šíří kuželovitá prasklina směrem ven."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Proč dieselový motor pracuje s výjimečnou účinností paliva, aniž by vyžadoval zapalovací svíčky ve spalovacích komorách?",
     "options": [
-      "Vysoký kompresní poměr (16:1 až 22:1) ohřívá vzduch ve válci nad 550 °C, což způsobuje samočinné vznětí vstřikovaného paliva",
+      "Vysoký kompresní poměr ohřívá vzduch ve válci nad 550 °C, což způsobuje samočinné vznětí vstřikovaného paliva",
       "Dieselové palivo obsahuje radioaktivní částice",
       "Písty vytvářejí neustálé elektrické jiskry",
       "Dieselové motory nemají výfukové ventily"
     ],
-    "correctAnswer": "Vysoký kompresní poměr (16:1 až 22:1) ohřívá vzduch ve válci nad 550 °C, což způsobuje samočinné vznětí vstřikovaného paliva",
+    "correctAnswer": "Vysoký kompresní poměr ohřívá vzduch ve válci nad 550 °C, což způsobuje samočinné vznětí vstřikovaného paliva",
     "explanation": "Adiabatické stlačení vzduchu zvyšuje teplotu nad hranici samozápalu dieselu; přímé vstřikování paliva zahajuje okamžité spalování bez elektrického zapalování."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Proč ledovec v oceánu plave s přibližně 90 procenty své masivní hmoty ponořené pod hladinou vody?",
     "options": [
-      "Hustota čistého ledovcového ledu (0,917 g/cm^3) je přibližně devět desetin hustoty studené mořské vody (1,025 g/cm^3)",
+      "Hustota čistého ledovcového ledu je přibližně devět desetin hustoty studené mořské vody",
       "Ledovce jsou magnetizovány k mořskému dnu",
       "Podvodní proudy táhnou ledovce dolů",
       "Hrot se odpařuje v chladném vzduchu"
     ],
-    "correctAnswer": "Hustota čistého ledovcového ledu (0,917 g/cm^3) je přibližně devět desetin hustoty studené mořské vody (1,025 g/cm^3)",
+    "correctAnswer": "Hustota čistého ledovcového ledu je přibližně devět desetin hustoty studené mořské vody",
     "explanation": "Archimédův zákon: podíl ponořeného objemu se rovná poměru hustoty ledu k hustotě mořské vody (0,917 / 1,025 = ~89,5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Proč posádka letadla ztlumí vnitřní osvětlení během nočního startu nebo přistání?",
     "options": [
-      "Aby se oči pasažérů a posádky přizpůsobily tmě (adaptace tyčinek rhodopsinu) v případě nouzové evakuace ve tmě",
+      "Aby se oči pasažérů a posádky přizpůsobily tmě v případě nouzové evakuace ve tmě",
       "Aby se šetřila energie baterií letadla",
       "Aby se pasažérům usnadnilo usínání",
       "Aby se zabránilo detekci radarů ze země"
     ],
-    "correctAnswer": "Aby se oči pasažérů a posádky přizpůsobily tmě (adaptace tyčinek rhodopsinu) v případě nouzové evakuace ve tmě",
+    "correctAnswer": "Aby se oči pasažérů a posádky přizpůsobily tmě v případě nouzové evakuace ve tmě",
     "explanation": "Adaptace na tmu trvá až 20-30 minut; ztlumení světel v kabině zajišťuje okamžité noční vidění, pokud by světla selhala při náhlém nočním nouzovém přistání."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "V odlehlé vesnici holič holí všechny muže, a pouze ty muže, kteří se sami neholí. Kdo holí holiče?",
     "options": [
-      "Je to logicky nemožný paradox (Russellův paradox)",
+      "Je to logicky nemožný paradox",
       "Holič se holí sám",
       "Městský starosta ho holí",
       "Jeho učedník ho holí"
     ],
-    "correctAnswer": "Je to logicky nemožný paradox (Russellův paradox)",
+    "correctAnswer": "Je to logicky nemožný paradox",
     "explanation": "Pokud se holí sám, porušuje pravidlo tím, že holí muže, který se holí sám. Pokud se neholí, musí se holit sám. Premisa je sama o sobě protichůdná."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Lano výtahu praskne ve 40. patře. Může pasažér přežít smrtelný náraz, pokud vyskočí nahoru právě v okamžiku, kdy kabina dopadne do přízemí?",
     "options": [
-      "Ne, rychlost lidského skoku (2-3 m/s) sotva kompenzuje katastrofální rychlost dopadu dolů (30+ m/s)",
+      "Ne, rychlost lidského skoku sotva kompenzuje katastrofální rychlost dopadu dolů",
       "Ano, skok zcela ruší hybnost",
       "Pouze pokud je výtah vyložen pěnou",
       "Ano, pokud vyskočí vodorovně"
     ],
-    "correctAnswer": "Ne, rychlost lidského skoku (2-3 m/s) sotva kompenzuje katastrofální rychlost dopadu dolů (30+ m/s)",
+    "correctAnswer": "Ne, rychlost lidského skoku sotva kompenzuje katastrofální rychlost dopadu dolů",
     "explanation": "Volný pád z 40. patra zrychlí kabinu a pasažéra na ~35 m/s. Nahoru směřující skok o rychlosti 3 m/s zanechává smrtelnou výslednou dopadovou rychlost 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Pokud nasvítíte baterkou vpřed z předního nárazníku vesmírné lodě, která se pohybuje rychlostí 99 procent rychlosti světla, jakou rychlostí se paprsek světla pohybuje?",
     "options": [
-      "Rychlostí světla (c) ve všech inerciálních vztažných soustavách",
+      "Rychlostí světla ve všech inerciálních vztažných soustavách",
       "Rychlostí 1,99násobku rychlosti světla",
       "Rychlostí 0,99násobku rychlosti světla",
       "Dvakrát rychlostí zvuku"
     ],
-    "correctAnswer": "Rychlostí světla (c) ve všech inerciálních vztažných soustavách",
+    "correctAnswer": "Rychlostí světla ve všech inerciálních vztažných soustavách",
     "explanation": "Einsteinův postulát speciální teorie relativity: vakuu rychlost světla c (300 000 km/s) je invariantní ve všech inerciálních vztažných soustavách."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Proč jádro jaderného reaktoru pod vodou září podivným, nadpřirozeným modrým světlem (Čerenkovovo záření)?",
     "options": [
-      "Nabité beta částice se pohybují ve vodě rychleji než fázová rychlost světla v tomto prostředí (c / 1,33)",
+      "Nabité beta částice se pohybují ve vodě rychleji než fázová rychlost světla v tomto prostředí",
       "Uran vyzařuje modré laserové světlo",
       "Voda se stává radioaktivní a svítí",
       "Olověné stínění jiskří pod vodou"
     ],
-    "correctAnswer": "Nabité beta částice se pohybují ve vodě rychleji než fázová rychlost světla v tomto prostředí (c / 1,33)",
+    "correctAnswer": "Nabité beta částice se pohybují ve vodě rychleji než fázová rychlost světla v tomto prostředí",
     "explanation": "Ve vodě se světlo pohybuje rychlostí 0,75c (~225 000 km/s). Relativistické elektrony překračující tuto místní rychlost vytvářejí optickou rázovou vlnu analogickou zvukové rázové vlně."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Proč astronauti uvnitř Mezinárodní vesmírné stanice plavou ve stavu beztíže, i když je gravitační síla Země ve výšce jejich stanice (400 km) přibližně 90 procent gravitační síly na povrchu?",
     "options": [
-      "Stanice a astronauti jsou v neustálém volném pádu směrem k Zemi, zatímco cestují kolmo k povrchu rychlostí potřebnou pro oběžnou dráhu (17 500 mph).",
+      "Stanice a astronauti jsou v neustálém volném pádu směrem k Zemi, zatímco cestují kolmo k povrchu rychlostí potřebnou pro oběžnou dráhu.",
       "Gravitace Země nekončí ve výšce 100 km.",
       "Rakety neustále tlačí proti gravitaci.",
       "Štíty vesmírné stanice blokují gravitaci."
     ],
-    "correctAnswer": "Stanice a astronauti jsou v neustálém volném pádu směrem k Zemi, zatímco cestují kolmo k povrchu rychlostí potřebnou pro oběžnou dráhu (17 500 mph).",
+    "correctAnswer": "Stanice a astronauti jsou v neustálém volném pádu směrem k Zemi, zatímco cestují kolmo k povrchu rychlostí potřebnou pro oběžnou dráhu.",
     "explanation": "Centripetální zrychlení se rovná lokálnímu gravitačnímu zrychlení (v^2 / R = g). Kosmická loď neustále padá kolem Země, což vytváří zdánlivou beztížnost."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Jak může drobný chobotnička bojovníková udeřit s tak výbušnou rychlostí pod vodou, že rozbije těžké skleněné stěny akvária?",
     "options": [
-      "Jeho kyj zrychluje rychleji než kule z pušky (10 000 G), vytvářející kavitace bubliny, jejichž kolaps produkuje obrovské akustické rázové vlny a teploty 4 000 °C",
+      "Jeho kyj zrychluje rychleji než kule z pušky, vytvářející kavitace bubliny, jejichž kolaps produkuje obrovské akustické rázové vlny a teploty 4 000 °C",
       "Má elektrické paralyzující orgány jako úhoř",
       "Střílí jehly s pod tlakem vystřikovaným jedem",
       "Řeže sklo diamantovými zuby"
     ],
-    "correctAnswer": "Jeho kyj zrychluje rychleji než kule z pušky (10 000 G), vytvářející kavitace bubliny, jejichž kolaps produkuje obrovské akustické rázové vlny a teploty 4 000 °C",
+    "correctAnswer": "Jeho kyj zrychluje rychleji než kule z pušky, vytvářející kavitace bubliny, jejichž kolaps produkuje obrovské akustické rázové vlny a teploty 4 000 °C",
     "explanation": "Biologické daktylové kluby s pružinou uvolňují uloženou elastickou energii během mikrosekund; kolaps vakua kavitačních bublinek v hydrodynamice vytváří sekundární destruktivní rázové vlny."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Proč se lžíce s vypouklou stranou umístěnou pod hladkým proudem tekoucí vody silně vtahuje do proudu vody místo aby byla odražena?",
     "options": [
-      "Tekutina přilne k vypouklému povrchu a odkloněný proud vytváří oblast nízkého tlaku, která lžíci vtahuje (Coandův efekt)",
+      "Tekutina přilne k vypouklému povrchu a odkloněný proud vytváří oblast nízkého tlaku, která lžíci vtahuje",
       "Voda magnetizuje nerezovou ocel",
       "Povrchové napětí tlačí lžíci",
       "Tlak vzduchu vytlačuje vodu ven"
     ],
-    "correctAnswer": "Tekutina přilne k vypouklému povrchu a odkloněný proud vytváří oblast nízkého tlaku, která lžíci vtahuje (Coandův efekt)",
+    "correctAnswer": "Tekutina přilne k vypouklému povrchu a odkloněný proud vytváří oblast nízkého tlaku, která lžíci vtahuje",
     "explanation": "Coandův efekt popisuje přilnavost tekutiny k zakřivenému povrchu; podle Newtonova třetího zákona odklonění tekutiny směrem ven vyvolá stejnou sílu směrem dovnitř na lžíci."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Proč se baseballový nadhazovačův křivý hod dramaticky odchyluje do strany ve vzduchu, když je hozen s vysokým topspinem nebo sidespinem?",
     "options": [
-      "Vzduch se pohybuje rychleji po straně otáčející se ve směru letu, snižuje tlak a vytváří laterální aerodynamickou sílu (Magnusův efekt)",
+      "Vzduch se pohybuje rychleji po straně otáčející se ve směru letu, snižuje tlak a vytváří laterální aerodynamickou sílu",
       "Prsty nadhazovače promazávají míč",
       "Proudění větru sleduje švy",
       "Gravitace Země ohýbá míč do strany"
     ],
-    "correctAnswer": "Vzduch se pohybuje rychleji po straně otáčející se ve směru letu, snižuje tlak a vytváří laterální aerodynamickou sílu (Magnusův efekt)",
+    "correctAnswer": "Vzduch se pohybuje rychleji po straně otáčející se ve směru letu, snižuje tlak a vytváří laterální aerodynamickou sílu",
     "explanation": "Magnusův efekt: otáčející se povrch táhne tenkou hranici vzduchu, zrychluje proudění vzduchu na jedné straně a zpomaluje ho na druhé, čímž vzniká celková laterální tlaková nerovnováha."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Proč se směs kukuřičného škrobu a vody (Oobleck) chová jako tekutina, když se jemně míchá, ale při úderu pěstí se změní na pevný povrch?",
     "options": [
-      "Vysoké smykové napětí nutí škrobové granulky mechanicky zablokovat do pevné propojené krystalické sítě (shear-thickening dilatantní kapalina)",
+      "Vysoké smykové napětí nutí škrobové granulky mechanicky zablokovat do pevné propojené krystalické sítě",
       "Voda se okamžitě odpařuje pod tlakem",
       "Tření zahřívá škrob na lepidlo",
       "Vzduchové bubliny se při nárazu zvětšují"
     ],
-    "correctAnswer": "Vysoké smykové napětí nutí škrobové granulky mechanicky zablokovat do pevné propojené krystalické sítě (shear-thickening dilatantní kapalina)",
+    "correctAnswer": "Vysoké smykové napětí nutí škrobové granulky mechanicky zablokovat do pevné propojené krystalické sítě",
     "explanation": "U nenewtonských dilatantních kapalin vysoké rychlosti deformace vytlačují mazací vodní vrstvu z prostoru mezi suspendovanými mikročásticemi, což způsobuje fyzikální zablokování částic."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Proč obyčejná flexibilní plastová sifonová hadice pokračuje v přenášení kapaliny přes vysokou překážku i uvnitř evakuované vakuové komory?",
     "options": [
-      "Kohezní mezimolekulární vazby (tažnost kapaliny) táhnou kapalinu vzhůru podél hadice jako nepřetržitý pohybující se řetěz",
+      "Kohezní mezimolekulární vazby táhnou kapalinu vzhůru podél hadice jako nepřetržitý pohybující se řetěz",
       "Atmosférický tlak tlačí kapalinu vzhůru",
       "Gravitace táhne nádrž dolů",
       "Samo sací působení kapilár pohání sifon"
     ],
-    "correctAnswer": "Kohezní mezimolekulární vazby (tažnost kapaliny) táhnou kapalinu vzhůru podél hadice jako nepřetržitý pohybující se řetěz",
+    "correctAnswer": "Kohezní mezimolekulární vazby táhnou kapalinu vzhůru podél hadice jako nepřetržitý pohybující se řetěz",
     "explanation": "Zatímco atmosférický tlak pomáhá sifonům ve vzduchu, experimenty dokazují, že sifony fungují ve vysokém vakuu díky kohezi kapaliny a nerovnováze gravitace."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Proč způsobuje vdechování hustého hexafluoridu síry (SF6), že hlas osoby zní dramaticky hluboce, barytonově a démonicky?",
     "options": [
-      "Zvuk se v těžkém plynu SF6 šíří mnohem pomaleji (přibližně 150 m/s), což posouvá rezonanční formanty hlasového traktu směrem dolů do hlubokých basových rejstříků",
+      "Zvuk se v těžkém plynu SF6 šíří mnohem pomaleji, což posouvá rezonanční formanty hlasového traktu směrem dolů do hlubokých basových rejstříků",
       "SF6 paralyzuje hlasivky v otevřené poloze",
       "SF6 ochlazuje hrtan na bod mrazu",
       "SF6 obsahuje enzymy tlumící zvuk"
     ],
-    "correctAnswer": "Zvuk se v těžkém plynu SF6 šíří mnohem pomaleji (přibližně 150 m/s), což posouvá rezonanční formanty hlasového traktu směrem dolů do hlubokých basových rejstříků",
+    "correctAnswer": "Zvuk se v těžkém plynu SF6 šíří mnohem pomaleji, což posouvá rezonanční formanty hlasového traktu směrem dolů do hlubokých basových rejstříků",
     "explanation": "SF6 je pětkrát hustší než vzduch; nižší rychlost zvuku stlačuje akustické vlnové délky a snižuje frekvence rezonančních formantů o více než jednu oktávu."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Jaký jedinečný termodynamický stav umožňuje, aby čistá voda současně existovala v fyzikální rovnováze jako pevný led, kapalná voda a vodní pára ve stejné nádobě?",
     "options": [
-      "Trojný bod vody (0,01 °C při 611,65 Pa)",
+      "Trojný bod vody",
       "Kritický bod vody",
       "Absolutní nulová teplota",
       "Prahová hodnota Leidenfrostu"
     ],
-    "correctAnswer": "Trojný bod vody (0,01 °C při 611,65 Pa)",
+    "correctAnswer": "Trojný bod vody",
     "explanation": "Podle Gibbsova pravidla fází mohou tři fáze čisté látky koexistovat v rovnováze přesně při nulové svobodě: 273,16 K a 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Proč drcení mátového bonbónu Lifesaver nebo suchého cukrového krystalu kleštěmi v naprosté tmě vytváří živý záblesk viditelného modrozeleného světla?",
     "options": [
-      "Lámání asymetrických krystalů odděluje elektrické náboje, které ionizují dusík ve vzduchu a vzbuzují fluorescence (triboluminiscence)",
+      "Lámání asymetrických krystalů odděluje elektrické náboje, které ionizují dusík ve vzduchu a vzbuzují fluorescence",
       "Tření zapaluje mini exploze cukru",
       "Kleště jiskří vlivem statické indukce",
       "Cukr se mění na radioaktivní fosfor"
     ],
-    "correctAnswer": "Lámání asymetrických krystalů odděluje elektrické náboje, které ionizují dusík ve vzduchu a vzbuzují fluorescence (triboluminiscence)",
+    "correctAnswer": "Lámání asymetrických krystalů odděluje elektrické náboje, které ionizují dusík ve vzduchu a vzbuzují fluorescence",
     "explanation": "Triboluminiscence nastává, když mechanické zlomení posouvá asymetrické krystalické roviny, generuje vysoké napětí, které se vybíjí jako mikro-blesk a vzbuzuje emisi dusíku."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Proč získal Albert Einstein Nobelovu cenu za fyziku v roce 1921 za vysvětlení fotoelektrického jevu, a ne za svou slavnou teorii relativity?",
     "options": [
-      "Prokázal, že světlo přenáší energii v diskrétních kvantovaných balíčcích (fotonů), čímž odstartoval moderní kvantovou mechaniku",
+      "Prokázal, že světlo přenáší energii v diskrétních kvantovaných balíčcích, čímž odstartoval moderní kvantovou mechaniku",
       "Nobelový výbor považoval relativitu za optický klam",
       "Fotoelektrický jev vytvořil atomové bomby",
       "Relativita už byla dříve oceněna"
     ],
-    "correctAnswer": "Prokázal, že světlo přenáší energii v diskrétních kvantovaných balíčcích (fotonů), čímž odstartoval moderní kvantovou mechaniku",
+    "correctAnswer": "Prokázal, že světlo přenáší energii v diskrétních kvantovaných balíčcích, čímž odstartoval moderní kvantovou mechaniku",
     "explanation": "Einstein ukázal, že emise elektronů závisí na frekvenci dopadajícího fotonu (E = hf), nikoliv na intenzitě vlny, čímž se stanovila vlnově-částicová dualita."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Proč princip neurčitosti Wernera Heisenberga určuje, že nikdy nemůžete současně přesně znát jak polohu, tak hybnost subatomární částice?",
     "options": [
-      "Poloha a hybnost jsou konjugované proměnné Fourierovy transformace řízené nekómutujícími kvantovými operátory (Delta x * Delta p >= h-nekonečno / 2)",
+      "Poloha a hybnost jsou konjugované proměnné Fourierovy transformace řízené nekómutujícími kvantovými operátory",
       "Mikroskopy ještě nejsou dostatečně ostré",
       "Světlo a teplo odhání částici pryč",
       "Subatomární částice ničí měřicí nástroje"
     ],
-    "correctAnswer": "Poloha a hybnost jsou konjugované proměnné Fourierovy transformace řízené nekómutujícími kvantovými operátory (Delta x * Delta p >= h-nekonečno / 2)",
+    "correctAnswer": "Poloha a hybnost jsou konjugované proměnné Fourierovy transformace řízené nekómutujícími kvantovými operátory",
     "explanation": "Princip neurčitosti není omezením měřicích přístrojů, ale vrozenou vlnovou vlastností hmoty: lokalizovaný vlnový balíček obsahuje široké spektrum vlnových délek."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Proč je noční obloha tmavá místo aby zářila stejně jasně jako povrch Slunce, i když jsou ve všech směrech biliony hvězd (Olbersův paradox)?",
     "options": [
-      "Vesmír má konečný věk (13,8 miliardy let) a rozpíná se, červeně posunuje světlo a omezuje pozorovatelný horizont.",
+      "Vesmír má konečný věk a rozpíná se, červeně posunuje světlo a omezuje pozorovatelný horizont.",
       "Mezihvězdný prach blokuje 100 procent hvězdného světla.",
       "Hvězdy svítí pouze během denních hodin.",
       "Temná hmota absorbuje veškeré daleké světlo."
     ],
-    "correctAnswer": "Vesmír má konečný věk (13,8 miliardy let) a rozpíná se, červeně posunuje světlo a omezuje pozorovatelný horizont.",
+    "correctAnswer": "Vesmír má konečný věk a rozpíná se, červeně posunuje světlo a omezuje pozorovatelný horizont.",
     "explanation": "Kdyby byl vesmír statický, nekonečně starý a nekonečný, každá úsečka pohledu by končila na hvězdě. Konečný věk a kosmologický rudý posuv vyřeší paradox."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Proč stejná tvář Měsíce vždy směřuje k Zemi, přičemž odvrácená strana zůstává trvale skrytá před pozemskými pozorovateli?",
     "options": [
-      "Gravitace způsobená slapovým třením rozptýlila rotační energii, dokud se doba otáčení Měsíce nesynchronizovala s jeho oběžnou dobou (slapová uzamčenost)",
+      "Gravitace způsobená slapovým třením rozptýlila rotační energii, dokud se doba otáčení Měsíce nesynchronizovala s jeho oběžnou dobou",
       "Odvrácená strana je příliš těžká na to, aby se otáčela",
       "Magnetický pól Země připoutává Měsíc",
       "Měsíc se vůbec neotáčí kolem své osy"
     ],
-    "correctAnswer": "Gravitace způsobená slapovým třením rozptýlila rotační energii, dokud se doba otáčení Měsíce nesynchronizovala s jeho oběžnou dobou (slapová uzamčenost)",
+    "correctAnswer": "Gravitace způsobená slapovým třením rozptýlila rotační energii, dokud se doba otáčení Měsíce nesynchronizovala s jeho oběžnou dobou",
     "explanation": "Slapové vyvýšení Země působilo gravitačním točivým momentem na Měsíc po miliardy let, čímž zpomalovalo jeho rotaci, dokud jeho oběžná doba nebyla rovna jeho otáčení kolem osy (rezonance 1:1)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Proč je Aerogel (zmražený kouř) – skládající se z více než 99 procent prázdného vzduchu – schopen chránit lidskou pokožku před přímým plamenem hořáku, aniž by se zahřál?",
     "options": [
-      "Jeho vysoce křivolaká síť křemičitanových nanopor potlačuje tepelnou vodivost, zatímco průměry pórů (20 nm) jsou menší než volná dráha molekul vzduchu (Knudsenův efekt).",
+      "Jeho vysoce křivolaká síť křemičitanových nanopor potlačuje tepelnou vodivost, zatímco průměry pórů jsou menší než volná dráha molekul vzduchu.",
       "Aerogel je vyroben z pevného ledu.",
       "Plamen hořáku se odráží od aerogelu.",
       "Vzduch uvnitř aerogelu se mění v kapalný helium."
     ],
-    "correctAnswer": "Jeho vysoce křivolaká síť křemičitanových nanopor potlačuje tepelnou vodivost, zatímco průměry pórů (20 nm) jsou menší než volná dráha molekul vzduchu (Knudsenův efekt).",
+    "correctAnswer": "Jeho vysoce křivolaká síť křemičitanových nanopor potlačuje tepelnou vodivost, zatímco průměry pórů jsou menší než volná dráha molekul vzduchu.",
     "explanation": "Knudsenův efekt: molekuly plynu v pórech o velikosti 20 nm narážejí na stěny pórů spíše než na sebe navzájem, což zcela brání kondukčnímu a konvekčnímu přenosu tepla plynem."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Proč je jednorázový klíč (Vernamova šifra) matematicky dokázán jako 100 procentně nerozluštitelný i pro protivníka s nekonečným výpočetním výkonem?",
     "options": [
-      "Při použití skutečně náhodného klíče, který je stejně dlouhý jako otevřený text a použitý pouze jednou, šifra neodhaluje žádné Shannonovy informace (perfektní tajnost)",
+      "Při použití skutečně náhodného klíče, který je stejně dlouhý jako otevřený text a použitý pouze jednou, šifra neodhaluje žádné Shannonovy informace",
       "Klíč je napsán v kvantovém inkoustu",
       "Kód ničí počítače",
       "Používá prvočísla větší než vesmír"
     ],
-    "correctAnswer": "Při použití skutečně náhodného klíče, který je stejně dlouhý jako otevřený text a použitý pouze jednou, šifra neodhaluje žádné Shannonovy informace (perfektní tajnost)",
+    "correctAnswer": "Při použití skutečně náhodného klíče, který je stejně dlouhý jako otevřený text a použitý pouze jednou, šifra neodhaluje žádné Shannonovy informace",
     "explanation": "Claude Shannon dokázal informačně-teoretickou tajnost: H(M | C) = H(M). Protože jakýkoli otevřený text stejné délky je stejně pravděpodobný, hrubou silou se získají všechny možné texty."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "V teorii pravděpodobnosti, proč potřebujete jen 23 lidí v místnosti, aby byla pravděpodobnost, že dva lidé budou mít přesně stejné narozeniny, vyšší než 50 procent (tzv. paradox narozenin)?",
     "options": [
-      "Porovnáváte dvojice lidí (253 různých dvojic) místo toho, abyste porovnávali jednotlivce s jedním konkrétním datem.",
+      "Porovnáváte dvojice lidí místo toho, abyste porovnávali jednotlivce s jedním konkrétním datem.",
       "Přestupné roky mají 366 dní.",
       "Většina lidí se rodí v létě.",
       "Lidé si zapomínají své skutečné narozeniny."
     ],
-    "correctAnswer": "Porovnáváte dvojice lidí (253 různých dvojic) místo toho, abyste porovnávali jednotlivce s jedním konkrétním datem.",
+    "correctAnswer": "Porovnáváte dvojice lidí místo toho, abyste porovnávali jednotlivce s jedním konkrétním datem.",
     "explanation": "U 23 jednotlivců je počet různých kombinací dvojic 23*22/2 = 253. Komplementární pravděpodobnost, že nebude žádná shoda, klesá pod 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "V problému Šípkové Růženky je Růženka uspána a probouzena v pondělí (a také v úterý, pokud padne panna, přičemž její paměť je vymazána). Po probuzení, jaká je její subjektivní pravděpodobnost, že padla hlava?",
     "options": [
-      "„Halfers“ tvrdí, že priorita zůstává 1/2, zatímco „Thirders“ tvrdí, že se nachází v jedné ze tří stejně pravděpodobných událostí probuzení (1/3).",
+      "„Halfers“ tvrdí, že priorita zůstává 1/2, zatímco „Thirders“ tvrdí, že se nachází v jedné ze tří stejně pravděpodobných událostí probuzení.",
       "Vypočítá přesně 3/4.",
       "Její víra klesne na nulu.",
       "Hody mincí jsou zakázány."
     ],
-    "correctAnswer": "„Halfers“ tvrdí, že priorita zůstává 1/2, zatímco „Thirders“ tvrdí, že se nachází v jedné ze tří stejně pravděpodobných událostí probuzení (1/3).",
+    "correctAnswer": "„Halfers“ tvrdí, že priorita zůstává 1/2, zatímco „Thirders“ tvrdí, že se nachází v jedné ze tří stejně pravděpodobných událostí probuzení.",
     "explanation": "Thirders poukazují, že existují tři nerozlišitelné scénáře probuzení (pondělí/hlava, pondělí/panna, úterý/panna), což činí pravděpodobnost hlavy 1/3. Halfers tvrdí, že nebyl získán žádný nový relevantní důkaz."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "V paradoxu nepředvídaného oběšení soudce odsoudí vězně k oběšení během pracovního dne ve 12 hodin, ale slíbí, že den bude úplným překvapením. Proč selhává zpětná indukce k záchraně vězně?",
     "options": [
-      "Překvapení je epistemologický stav; vězeňovo logické dedukce, že to nemůže nastat, činí pátek (nebo kterýkoli den) skutečným překvapením",
+      "Překvapení je epistemologický stav; vězeňovo logické dedukce, že to nemůže nastat, činí pátek skutečným překvapením",
       "Soudce trest zruší",
       "Věznice má pouze 3 dny",
       "Vězňové nemohou jasně myslet"
     ],
-    "correctAnswer": "Překvapení je epistemologický stav; vězeňovo logické dedukce, že to nemůže nastat, činí pátek (nebo kterýkoli den) skutečným překvapením",
+    "correctAnswer": "Překvapení je epistemologický stav; vězeňovo logické dedukce, že to nemůže nastat, činí pátek skutečným překvapením",
     "explanation": "Vězeň dedukoval, že to nemůže být v pátek, pak ve čtvrtek a tak dále, a dospěl k závěru, že to je nemožné. Když byl oběšen ve středu, byl naprosto překvapený, čímž se potvrdil soudcův rozsudek."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Ve Wasonově výběrovém úkolu, proč více než 80 procent lidí selže při testování pravidla 'Pokud karta na jedné straně ukazuje samohlásku, musí na druhé straně ukazovat sudé číslo' u karet [A, K, 4, 7]?",
     "options": [
-      "Potvrzovací zkreslení: lidé otočí kartu '4', aby pravidlo potvrdili, místo aby otočili '7', aby se pokusili pravidlo falzifikovat (modus tollens).",
+      "Potvrzovací zkreslení: lidé otočí kartu '4', aby pravidlo potvrdili, místo aby otočili '7', aby se pokusili pravidlo falzifikovat.",
       "Lidé zaměňují písmena a čísla.",
       "Karty mají prázdné zadní strany.",
       "Sudá čísla jsou šťastná."
     ],
-    "correctAnswer": "Potvrzovací zkreslení: lidé otočí kartu '4', aby pravidlo potvrdili, místo aby otočili '7', aby se pokusili pravidlo falzifikovat (modus tollens).",
+    "correctAnswer": "Potvrzovací zkreslení: lidé otočí kartu '4', aby pravidlo potvrdili, místo aby otočili '7', aby se pokusili pravidlo falzifikovat.",
     "explanation": "Pravidlo je P -> Q. Pro jeho testování je nutné zkontrolovat P (karta 'A') a not-Q (karta '7'). Otočení '4' (Q) znamená potvrzení následku a nelze tím pravidlo falzifikovat."
   },
   {
@@ -9951,7 +9951,7 @@
     "options": [
       "Poslušnost vůči autoritě: přechod do 'agentrického stavu', kdy jednotlivci vzdávají morální odpovědnost vnímané legitimní autoritě",
       "Subjekty byly sociopatickí dobrovolníci",
-      "Šoky obsahovaly směs smíchu (rajský plyn)",
+      "Šoky obsahovaly směs smíchu",
       "Laboratoř vyplácela obrovské úplatky"
     ],
     "correctAnswer": "Poslušnost vůči autoritě: přechod do 'agentrického stavu', kdy jednotlivci vzdávají morální odpovědnost vnímané legitimní autoritě",
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Proč mohou pacienti s kortikální slepotou (blindsight) přesně ukazovat na pohybující se světla po místnosti, zatímco tvrdí, že vidí absolutní černotu?",
     "options": [
-      "Subkortikální vizuální dráhy (horní colliculus) zpracovávají prostorovou polohu nezávisle na vědomé primární zrakové kůře (V1)",
+      "Subkortikální vizuální dráhy zpracovávají prostorovou polohu nezávisle na vědomé primární zrakové kůře",
       "Světlo prochází pokožkou čela",
       "Pacienti slyší, jak fotony bzučí",
       "Paměť znovu vytváří světla"
     ],
-    "correctAnswer": "Subkortikální vizuální dráhy (horní colliculus) zpracovávají prostorovou polohu nezávisle na vědomé primární zrakové kůře (V1)",
+    "correctAnswer": "Subkortikální vizuální dráhy zpracovávají prostorovou polohu nezávisle na vědomé primární zrakové kůře",
     "explanation": "Poškození V1 zruší vědomé vizuální vnímání, ale staré retinotektální dráhy obcházejí V1 přímo do středního mozku, což umožňuje nevědomou motorickou navigaci."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "V experimentu s odloženou volbou Johna Archibalda Wheelera, jak se zdá, že volba způsobu měření fotonu v přítomnosti ovlivňuje jeho minulou historii před miliardami let?",
     "options": [
-      "Foton nezíská jednoznačnou minulou historii (dráhu vlny nebo částice), dokud není vybrána konečná makroskopická konfigurační měření.",
+      "Foton nezíská jednoznačnou minulou historii, dokud není vybrána konečná makroskopická konfigurační měření.",
       "Foton fyzicky cestuje zpět v čase.",
       "Buduící detektory vysílají tachyonové vlny.",
       "Čočky ukládají fotony do krystalových dutin."
     ],
-    "correctAnswer": "Foton nezíská jednoznačnou minulou historii (dráhu vlny nebo částice), dokud není vybrána konečná makroskopická konfigurační měření.",
+    "correctAnswer": "Foton nezíská jednoznačnou minulou historii, dokud není vybrána konečná makroskopická konfigurační měření.",
     "explanation": "Wheeler ukázal, že fotony z vzdálených kvazarů ohnuté gravitační čočkovou kulisou zůstávají v superpozici drah, dokud astronom nerozhodne, zda dnes vloží dělič paprsku."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Proč je Hallův odpor při Kvantovém Hallově efektu kvantován s extrémní matematickou přesností do přesných plat je h / (n * e^2)?",
     "options": [
-      "Topologické invarianty (Chernova čísla) chrání chirální hraniční vodivé kanály proti všem nečistotám a geometrickým nedokonalostem.",
+      "Topologické invarianty chrání chirální hraniční vodivé kanály proti všem nečistotám a geometrickým nedokonalostem.",
       "Laboratoře kalibrují přístroje podle pevně daných konstant.",
       "Voltmetry automaticky zaokrouhlují čísla.",
       "Tekutý dusík zmrazí měděné defekty."
     ],
-    "correctAnswer": "Topologické invarianty (Chernova čísla) chrání chirální hraniční vodivé kanály proti všem nečistotám a geometrickým nedokonalostem.",
+    "correctAnswer": "Topologické invarianty chrání chirální hraniční vodivé kanály proti všem nečistotám a geometrickým nedokonalostem.",
     "explanation": "Thouless, Kohmoto, Nightingale a den Nijs (TKNN) ukázali, že Hallova vodivost je přímo úměrná prvnímu Chernovu číslu, topologickému celému číslu odolnému vůči spojitým deformacím a neuspořádanosti."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "V problému baryonové asymetrie, proč je náš vesmír složen téměř výhradně z hmoty, a nikoli z rovnoměrného množství hmoty a antihmoty?",
     "options": [
-      "Sakharovovy podmínky: porušování CP-symetrie, porušování baryonového čísla a odchylka od termální rovnováhy favorizovaly malý přebytek hmoty (1 z miliardy)",
+      "Sakharovovy podmínky: porušování CP-symetrie, porušování baryonového čísla a odchylka od termální rovnováhy favorizovaly malý přebytek hmoty",
       "Antihmota má zápornou gravitační hmotnost a odpadla",
       "Antihmota odpařila prostřednictvím černých děr",
       "Antihmota nikdy neexistovala"
     ],
-    "correctAnswer": "Sakharovovy podmínky: porušování CP-symetrie, porušování baryonového čísla a odchylka od termální rovnováhy favorizovaly malý přebytek hmoty (1 z miliardy)",
+    "correctAnswer": "Sakharovovy podmínky: porušování CP-symetrie, porušování baryonového čísla a odchylka od termální rovnováhy favorizovaly malý přebytek hmoty",
     "explanation": "Během časné bariogeneze, pro každých 1 000 000 000 částic antihmoty, které se zannihilovaly s hmotou, vzniklo 1 000 000 001 částic hmoty, což zanechalo zbytkovou hmotu, která tvoří naše galaxie."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Proč relativistické paprskování způsobuje, že astrofyzikální tryska směřující přímo k Zemi vypadá až 1 000krát jasněji než identická tryska směřující od Země?",
     "options": [
-      "Lorentzovy transformace soustřeďují vyzařování fotonů do úzkého směru dopředu a modře posunují frekvenci (Dopplerovo zvýšení)",
+      "Lorentzovy transformace soustřeďují vyzařování fotonů do úzkého směru dopředu a modře posunují frekvenci",
       "Přibližující se tryska spaluje čistý vodík",
       "Protikulová tryska vstupuje do tmavých mlhovin",
       "Gravitace zvětšuje přibližující se kužel"
     ],
-    "correctAnswer": "Lorentzovy transformace soustřeďují vyzařování fotonů do úzkého směru dopředu a modře posunují frekvenci (Dopplerovo zvýšení)",
+    "correctAnswer": "Lorentzovy transformace soustřeďují vyzařování fotonů do úzkého směru dopředu a modře posunují frekvenci",
     "explanation": "Díky relativistické aberaci a Dopplerovu posunu se pozorovaná hustota toku řídí vztahem S_obs = S_0 * delta^(3 + alpha), což zvyšuje záření směrem k pozorovateli a zároveň ztlumuje ustupující trysku."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Jak může ultračistá destilovaná voda zůstat v kapalném stavu při -10°C nebo -15°C, aniž by zmrzla (přechlazení)?",
     "options": [
-      "Voda vyžaduje mikroskopické zárodky krystalizace (prach nebo ledová jádra), aby se spustil přechod do krystalické mřížky.",
+      "Voda vyžaduje mikroskopické zárodky krystalizace, aby se spustil přechod do krystalické mřížky.",
       "Destilovaná voda neobsahuje atomy vodíku.",
       "Extrémní chlad mění vodu na těžkou vodu.",
       "Čistá voda má nulový bod mrazu."
     ],
-    "correctAnswer": "Voda vyžaduje mikroskopické zárodky krystalizace (prach nebo ledová jádra), aby se spustil přechod do krystalické mřížky.",
+    "correctAnswer": "Voda vyžaduje mikroskopické zárodky krystalizace, aby se spustil přechod do krystalické mřížky.",
     "explanation": "Zmrznutí je fázový přechod prvního řádu, který vyžaduje kritický poloměr zárodku, aby bylo možné překonat energetické penalizace povrchu. Bez nečistot dochází k homogenní nukleaci pouze pod -48°C."
   },
   {
@@ -11080,12 +11080,12 @@
     "difficulty": "tricky",
     "question": "Proč tenký proud nalévaného šamponu nebo tekutého mýdla občas vystřelí vzhůru (Kayeův efekt)?",
     "options": [
-      "Chování nelineárních (ne-Newtonovských) kapalin, které se ztenčují při smykovém namáhání, umožňuje klesajícímu proudu klouzat po mazací vrstvě zachyceného vzduchu na hromadě.",
+      "Chování nelineárních kapalin, které se ztenčují při smykovém namáhání, umožňuje klesajícímu proudu klouzat po mazací vrstvě zachyceného vzduchu na hromadě.",
       "Statická elektřina pohání molekuly mýdla vzhůru.",
       "Chemické reakce vytvářejí rozpínající se bubliny.",
       "Šampon obsahuje mikropružiny."
     ],
-    "correctAnswer": "Chování nelineárních (ne-Newtonovských) kapalin, které se ztenčují při smykovém namáhání, umožňuje klesajícímu proudu klouzat po mazací vrstvě zachyceného vzduchu na hromadě.",
+    "correctAnswer": "Chování nelineárních kapalin, které se ztenčují při smykovém namáhání, umožňuje klesajícímu proudu klouzat po mazací vrstvě zachyceného vzduchu na hromadě.",
     "explanation": "Alan Kaye objevil, že viskoelastické kapaliny ztenčující se při smyku vytvářejí důlek na hromadě kapaliny. Tenčí vrstva vzduchu maže proud, což umožňuje nadcházejícímu proudu klouzat a vystřelit zpět vzhůru."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Jak termočlánek generuje elektrické napětí, když jsou dva různé kovové vodiče spojeny dohromady a jejich spoje jsou udržovány při různých teplotách (Seebeckův jev)?",
     "options": [
-      "Nosiče náboje (elektrony nebo díry) difundují z horkého spoje směrem k chladnému spoji, čímž vzniká termoelektrický potenciálový rozdíl.",
+      "Nosiče náboje difundují z horkého spoje směrem k chladnému spoji, čímž vzniká termoelektrický potenciálový rozdíl.",
       "Teplo taví měď na bateriovou kyselinu.",
       "Studený kov vytváří statický tření.",
       "Tepelná roztažnost stlačuje elektrony."
     ],
-    "correctAnswer": "Nosiče náboje (elektrony nebo díry) difundují z horkého spoje směrem k chladnému spoji, čímž vzniká termoelektrický potenciálový rozdíl.",
+    "correctAnswer": "Nosiče náboje difundují z horkého spoje směrem k chladnému spoji, čímž vzniká termoelektrický potenciálový rozdíl.",
     "explanation": "Thomas Johann Seebeck objevil, že teplotní gradient nabla T způsobuje difuzi tepelných nosičů, čímž vzniká elektrické pole E = -S * nabla T, kde S je Seebeckův koeficient materiálu."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Proč vysokoteplotní supravodič umístěný nad permanentním magnetem nejenom že ho odpuzuje, ale zůstává stabilně zavěšený ve vzduchu v jakékoliv orientaci (pinování toku?",
     "options": [
-      "Magnetické siločáry pronikají skrze mikroskopické defektní kanálky (vorteksy) v supravodičích typu II, což připíná magnetický tok na místě",
+      "Magnetické siločáry pronikají skrze mikroskopické defektní kanálky v supravodičích typu II, což připíná magnetický tok na místě",
       "Statický elektrický náboj přilepuje magnet",
       "Studený dusík vytváří přísavky",
       "Gravitace je zrušena vakuem"
     ],
-    "correctAnswer": "Magnetické siločáry pronikají skrze mikroskopické defektní kanálky (vorteksy) v supravodičích typu II, což připíná magnetický tok na místě",
+    "correctAnswer": "Magnetické siločáry pronikají skrze mikroskopické defektní kanálky v supravodičích typu II, což připíná magnetický tok na místě",
     "explanation": "U supravodičů typu II mezi H_c1 a H_c2 proniká magnetický tok formou kvantovaných Abrikosovových vortexů. Nepřesnosti materiálu připínají jádra těchto vortexů, což pevně zajišťuje prostorové rozestupy."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Proč se kapka vody na lotosovém listu vytvoří téměř dokonalou kulovou perličku a smekne pryč, přičemž odnáší všechny nečistoty (efekt lotosu)?",
     "options": [
-      "Mikroskopické epidermální papily pokryté hydrofobním voskem zachycují pod kapkou vzduchové kapsy (stav navlhčení Cassie-Baxter)",
+      "Mikroskopické epidermální papily pokryté hydrofobním voskem zachycují pod kapkou vzduchové kapsy",
       "Lotosové listy vylučují tekutý teflon",
       "List vibruje ultrazvukovými frekvencemi",
       "Voda chemicky reaguje s bílkovinami listu"
     ],
-    "correctAnswer": "Mikroskopické epidermální papily pokryté hydrofobním voskem zachycují pod kapkou vzduchové kapsy (stav navlhčení Cassie-Baxter)",
+    "correctAnswer": "Mikroskopické epidermální papily pokryté hydrofobním voskem zachycují pod kapkou vzduchové kapsy",
     "explanation": "Hierarchická mikro- a nano-strukturovaná povrchová textura zachycuje vzduchové polštáře pod kapalinou (stav Cassie-Baxter). Kontaktní úhly přesahují 160 stupňů, což umožňuje, aby se pohybující se kapičky sbíraly prach díky povrchové adhezi."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Proč může květ ležící na 2milimetrové vrstvě silikátového aerogelu zůstat zcela nepopálený a čerstvý, zatímco pod ním hoří hořák o teplotě 1 000 °C?",
     "options": [
-      "Nanopórová křemíková kostra aerogelu se skládá z 99,8 procenta vzduchu, zachycujícího plyn v pórech menších než průměrná volná dráha molekul vzduchu (Knudsenův efekt).",
+      "Nanopórová křemíková kostra aerogelu se skládá z 99,8 procenta vzduchu, zachycujícího plyn v pórech menších než průměrná volná dráha molekul vzduchu.",
       "Aerogel odráží teplo jako stříbrné zrcadlo.",
       "Gel absorbuje termální fotony prostřednictvím fotosyntézy.",
       "Teplo z hořáku se přeměňuje na elektřinu."
     ],
-    "correctAnswer": "Nanopórová křemíková kostra aerogelu se skládá z 99,8 procenta vzduchu, zachycujícího plyn v pórech menších než průměrná volná dráha molekul vzduchu (Knudsenův efekt).",
+    "correctAnswer": "Nanopórová křemíková kostra aerogelu se skládá z 99,8 procenta vzduchu, zachycujícího plyn v pórech menších než průměrná volná dráha molekul vzduchu.",
     "explanation": "S velikostí pórů (~20 nm) menší než průměrná volná dráha molekul vzduchu (~70 nm) nemohou molekuly plynu kolidovat a předávat kinetickou energii. Ve spojení s křivolakou křemíkovou sítí je tepelná vodivost ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Jak mohou umělé optické metamateriály ohýbat světlo v úplně „špatném“ směru, což umožňuje teoretické neviditelné pláště?",
     "options": [
-      "Mají současně zápornou elektrickou permitivitu (epsilon) a magnetickou permeabilitu (mu), čímž vytvářejí záporný index lomu",
+      "Mají současně zápornou elektrickou permitivitu a magnetickou permeabilitu, čímž vytvářejí záporný index lomu",
       "Používají tisíce mikrozrcadel odrážejících lasery",
       "Absorbují světlo a znovu vyzařují rádiové vlny",
       "Ohřívají vzduch, aby vytvořily mračna"
     ],
-    "correctAnswer": "Mají současně zápornou elektrickou permitivitu (epsilon) a magnetickou permeabilitu (mu), čímž vytvářejí záporný index lomu",
+    "correctAnswer": "Mají současně zápornou elektrickou permitivitu a magnetickou permeabilitu, čímž vytvářejí záporný index lomu",
     "explanation": "Victor Veselago předpověděl, že materiály se záporným indexem (NIM) obracejí Snellův zákon: světlo se při lomu ohýbá ke stejné straně normály. Rezonační pod- vlnové rozdělené kroužky směřují vlnoplochy hladce kolem objektů."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Proč průchod paprsku lineárně polarizovaného světla sklem umístěným v silném magnetickém poli otáčí rovinu polarizace (Faradayův efekt)?",
     "options": [
-      "Magnetické pole rozděluje atomové energetické hladiny (Zeemanův efekt), což způsobuje, že levotočivě a pravotočivě kruhově polarizované světlo se šíří různými fázovými rychlostmi",
+      "Magnetické pole rozděluje atomové energetické hladiny, což způsobuje, že levotočivě a pravotočivě kruhově polarizované světlo se šíří různými fázovými rychlostmi",
       "Magnetické pole fyzikálně ohýbá sklo",
       "Světlo se stává elektricky vodivým",
       "Foton kolidují s magnetickými ionty"
     ],
-    "correctAnswer": "Magnetické pole rozděluje atomové energetické hladiny (Zeemanův efekt), což způsobuje, že levotočivě a pravotočivě kruhově polarizované světlo se šíří různými fázovými rychlostmi",
+    "correctAnswer": "Magnetické pole rozděluje atomové energetické hladiny, což způsobuje, že levotočivě a pravotočivě kruhově polarizované světlo se šíří různými fázovými rychlostmi",
     "explanation": "Michael Faraday objevil magnetooptiku: podélné magnetické pole B indukuje kruhovou dvojlomnost. Úhel natočení je θ = V * B * L, kde V je Verdetova konstanta."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Proč mikroskop s obyčejnými skleněnými čočkami dosahuje základního, nepřekonatelného limitu rozlišení přibližně 200 nanometrů (Abbeův difrakční limit)?",
     "options": [
-      "Difrakce: světelné vlny procházející konečným otvorem se šíří do stran, tvoří Airyho disky, které se rozpouštějí dohromady, když jsou blíže než lambda / (2 * NA)",
+      "Difrakce: světelné vlny procházející konečným otvorem se šíří do stran, tvoří Airyho disky, které se rozpouštějí dohromady, když jsou blíže než lambda /",
       "Skleněné čočky se pod lampami mikroskopu taví",
       "Mikroskopické preparáty vibrují kvůli hluku v místnosti",
       "Lidské sítnice postrádají dostatek tyčinek"
     ],
-    "correctAnswer": "Difrakce: světelné vlny procházející konečným otvorem se šíří do stran, tvoří Airyho disky, které se rozpouštějí dohromady, když jsou blíže než lambda / (2 * NA)",
+    "correctAnswer": "Difrakce: světelné vlny procházející konečným otvorem se šíří do stran, tvoří Airyho disky, které se rozpouštějí dohromady, když jsou blíže než lambda /",
     "explanation": "Ernst Abbe prokázal, že vlnová difrakce ukládá minimální rozlišitelnou vzdálenost d = lambda / (2 * n * sin alpha). Struktury menší než polovina vlnové délky viditelného světla nelze rozlišit pomocí dalekopolního optického systému."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Proč se atomové hodiny v satelitech GPS posouvají asi o 38 mikrosekund za den ve srovnání s hodinami na povrchu Země, pokud nejsou korigovány?",
     "options": [
-      "Speciální relativita zpomaluje satelitní hodiny o 7 mikrosekund (rychlost), zatímco obecná relativita je zrychluje o 45 mikrosekund (slabší gravitace)",
+      "Speciální relativita zpomaluje satelitní hodiny o 7 mikrosekund, zatímco obecná relativita je zrychluje o 45 mikrosekund",
       "Sluneční vítr tlačí na satelitní obvody",
       "Satelity vybijí elektrickou baterii",
       "Kosmické paprsky ruší počítání cesia"
     ],
-    "correctAnswer": "Speciální relativita zpomaluje satelitní hodiny o 7 mikrosekund (rychlost), zatímco obecná relativita je zrychluje o 45 mikrosekund (slabší gravitace)",
+    "correctAnswer": "Speciální relativita zpomaluje satelitní hodiny o 7 mikrosekund, zatímco obecná relativita je zrychluje o 45 mikrosekund",
     "explanation": "Kinematická dilatace času zpomaluje pohybující se hodiny: -7 mikrosekund/den. Gravitational blueshift zrychluje hodiny ve vysoké nadmořské výšce: +45 mikrosekund/den. Čistý posun je +38 mikrosekund/den, což způsobuje denní navigační chyby 11 km, pokud je ignorován."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Jak může „samoléčivý beton“ autonomně zacelit své vlastní vnitřní praskliny, když dešťová voda prosakuje do stavebních trhlin?",
     "options": [
-      "Neaktivní bakteriální spory (Bacillus pseudofirmus) spotřebovávají živiny a kyslík k vysrážení pevného uhličitanu vápenatého (vápence)",
+      "Neaktivní bakteriální spory spotřebovávají živiny a kyslík k vysrážení pevného uhličitanu vápenatého",
       "Beton obsahuje mikroskopické hydraulické lepidlo",
       "Ocelová výztuž se taví, aby svařila praskliny",
       "Dešťová voda rozšiřuje cement v betonu"
     ],
-    "correctAnswer": "Neaktivní bakteriální spory (Bacillus pseudofirmus) spotřebovávají živiny a kyslík k vysrážení pevného uhličitanu vápenatého (vápence)",
+    "correctAnswer": "Neaktivní bakteriální spory spotřebovávají živiny a kyslík k vysrážení pevného uhličitanu vápenatého",
     "explanation": "Henk Jonkers smíchal do betonu alkalím odolné bakteriální spory a laktát vápenatý. Vnikající voda probouzí bakterie, které vysrážejí vápenec (CaCO3), který zacelí trhliny až do šířky 0,8 mm."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Proč se Brewsterův úhel používá u vysokovýkonných plynových laserů k dosažení 100procentního přenosu světla přes okna trubice bez ztrát odrazem?",
     "options": [
-      "Světlo polarizované rovnoběžně s rovinou dopadu (p-polarizované) nemá při Brewsterově úhlu odraz, přenáší se 100 procent do média",
+      "Světlo polarizované rovnoběžně s rovinou dopadu nemá při Brewsterově úhlu odraz, přenáší se 100 procent do média",
       "Laserové sklo je pokryto neviditelnými diamanty",
       "Při Brewsterově úhlu světlo zrychluje do nekonečna",
       "Zrcadla absorbují lomené paprsky"
     ],
-    "correctAnswer": "Světlo polarizované rovnoběžně s rovinou dopadu (p-polarizované) nemá při Brewsterově úhlu odraz, přenáší se 100 procent do média",
+    "correctAnswer": "Světlo polarizované rovnoběžně s rovinou dopadu nemá při Brewsterově úhlu odraz, přenáší se 100 procent do média",
     "explanation": "Při theta_B = arctan(n2/n1) jsou odražené a lomené paprsky kolmé (90 stupňů). Elektrické dipóly kmitající na povrchu nemohou vyzařovat podél osy svého kmitání, což vede k nulovému odrazu."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Proč Alan Turing dokázal, že je matematicky nemožné napsat hlavní počítačový program, který by dokázal určit, zda libovolný program skončí nebo poběží navždy (problém zastavení)?",
     "options": [
-      "Sebereferenční rozpor: vložení invertovaného programu do sebe samotného vytváří nevyhnutelný logický paradox (diagonalizace)",
+      "Sebereferenční rozpor: vložení invertovaného programu do sebe samotného vytváří nevyhnutelný logický paradox",
       "Paměťové čipy počítače se přehřívají",
       "Kompilátory nemohou číst while smyčky",
       "Turingovy stroje nemají dostatečnou rychlost hodin"
     ],
-    "correctAnswer": "Sebereferenční rozpor: vložení invertovaného programu do sebe samotného vytváří nevyhnutelný logický paradox (diagonalizace)",
+    "correctAnswer": "Sebereferenční rozpor: vložení invertovaného programu do sebe samotného vytváří nevyhnutelný logický paradox",
     "explanation": "Turing použil Cantorovu diagonalizaci: předpokládejme, že program H(P, i) rozhoduje o zastavení. Sestavíme program D, který se zastaví, pokud H říká, že běží stále, a běží stále, pokud H říká, že se zastaví. Spuštění D(D) vede k přímému rozporu."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "V teoretické informatice, jaká základní otázka je položena miliónovým problémem Millennium Prize 'P versus NP'?",
     "options": [
-      "Zda každý výpočetní problém, jehož navrhované řešení lze rychle ověřit (v polynomiálním čase), lze také rychle vyřešit",
+      "Zda každý výpočetní problém, jehož navrhované řešení lze rychle ověřit, lze také rychle vyřešit",
       "Zda počítače mohou myslet jako lidé",
       "Zda kvantové počítače mohou rozbít sklo",
       "Zda rychlosti internetu mohou překonat světlo"
     ],
-    "correctAnswer": "Zda každý výpočetní problém, jehož navrhované řešení lze rychle ověřit (v polynomiálním čase), lze také rychle vyřešit",
+    "correctAnswer": "Zda každý výpočetní problém, jehož navrhované řešení lze rychle ověřit, lze také rychle vyřešit",
     "explanation": "P je třída problémů řešitelných v polynomiálním čase; NP je třída problémů ověřitelných v polynomiálním čase. Pokud P = NP, pak je nalezení jehly v kupce sena výpočetně stejně snadné jako rozpoznání jehly, jakmile je nalezena."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Ve Franku Jacksonově myšlenkovém experimentu „Maryina místnost“ nastává jaké filozofické odhalení, když Mary—neurovědkyně, která zná všechny fyzikální fakta o barvách, aniž by opustila černobílou místnost—vyjde ven a uvidí červenou růži?",
     "options": [
-      "Získává ne-fyzikální zkušenostní znalosti (kvalia), což ukazuje, že fyzikalismus nemůže úplně popsat vědomou zkušenost",
+      "Získává ne-fyzikální zkušenostní znalosti, což ukazuje, že fyzikalismus nemůže úplně popsat vědomou zkušenost",
       "Zjistí, že růže jsou vyrobené z vosku",
       "Její zrakové nervy oslepí slunečním světlem",
       "Uvědomí si, že červená je akustická iluze"
     ],
-    "correctAnswer": "Získává ne-fyzikální zkušenostní znalosti (kvalia), což ukazuje, že fyzikalismus nemůže úplně popsat vědomou zkušenost",
+    "correctAnswer": "Získává ne-fyzikální zkušenostní znalosti, což ukazuje, že fyzikalismus nemůže úplně popsat vědomou zkušenost",
     "explanation": "Argument znalosti tvrdí, že navzdory tomu, že zná všechna objektivní fyzikální fakta (vlnové délky, nervové výboje), vidění červené poskytuje Mary novou zkušenostní znalost toho, „jaké to je“ vidět červenou (kvalia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Proč Bertrandův Russellův slavný paradox o 'množině všech množin, které neobsahují samy sebe' otřásl základy teorie množin?",
     "options": [
-      "Pokud množina patří sama sobě, porušuje svou definici; pokud nepatří sama sobě, musí patřit sama sobě (R v R <=> R není v R)",
+      "Pokud množina patří sama sobě, porušuje svou definici; pokud nepatří sama sobě, musí patřit sama sobě",
       "Množiny jsou pro matematiku příliš těžké",
       "Cantorovy tužky se během výpočtu zlomily",
       "Nula není povolené matematické číslo"
     ],
-    "correctAnswer": "Pokud množina patří sama sobě, porušuje svou definici; pokud nepatří sama sobě, musí patřit sama sobě (R v R <=> R není v R)",
+    "correctAnswer": "Pokud množina patří sama sobě, porušuje svou definici; pokud nepatří sama sobě, musí patřit sama sobě",
     "explanation": "Naivní teorie množin umožňovala neomezené vymezení {x : P(x)}. Russellův paradox dokázal, že naivní vymezení vede k fatálním rozporům, což vyžaduje axiomatickou Zermelo-Fraenkelovu teorii množin s typovými hierarchiemi."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Jak Rolf Landauer vyřešil zdánlivý termodynamický paradox Maxwellova démona (Landauerův princip)?",
     "options": [
-      "Smazání nebo resetování 1 bitu fyzické informace v počítačové paměti uvolní minimálně k_B * T * ln(2) tepla do okolí",
+      "Smazání nebo resetování 1 bitu fyzické informace v počítačové paměti uvolní minimálně k_B * T * ln tepla do okolí",
       "Démon umírá hlady",
       "Past na dveře zamrzá od odporu vzduchu",
       "Molekuly nesou magnetická hesla"
     ],
-    "correctAnswer": "Smazání nebo resetování 1 bitu fyzické informace v počítačové paměti uvolní minimálně k_B * T * ln(2) tepla do okolí",
+    "correctAnswer": "Smazání nebo resetování 1 bitu fyzické informace v počítačové paměti uvolní minimálně k_B * T * ln tepla do okolí",
     "explanation": "Informace je fyzická. Zatímco démon může třídit molekuly bez vykonání práce, vymazání jeho vnitřní paměti o tom, které molekuly prošly, zvyšuje entropii prostředí, čímž dokonale zachovává druhý zákon."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Proč Fitchův paradox poznatelnosti logicky dokazuje, že pokud by všechny pravdy mohly být potenciálně známy, pak každá jednotlivá pravda musí být už teď známa?",
     "options": [
-      "Předpoklad, že existuje neznámá pravda (p a ne-Kp), vede k logickému rozporu, když je aplikován operátor poznatelnosti",
+      "Předpoklad, že existuje neznámá pravda, vede k logickému rozporu, když je aplikován operátor poznatelnosti",
       "Lidské znalosti jsou uloženy v kvantových počítačích",
       "Knihy obsahují všechny univerzální fakta",
       "Mozek nemůže zpracovat nepravdivá tvrzení"
     ],
-    "correctAnswer": "Předpoklad, že existuje neznámá pravda (p a ne-Kp), vede k logickému rozporu, když je aplikován operátor poznatelnosti",
+    "correctAnswer": "Předpoklad, že existuje neznámá pravda, vede k logickému rozporu, když je aplikován operátor poznatelnosti",
     "explanation": "Frederic Fitch dokázal, že pokud 'pro všechna p: p -> Poss(Kp)', pak vložení neznámé pravdy 'p a ne-Kp' vede k nemožnému závěru, že by člověk mohl znát jak p, tak že nezná p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Proč Curryho paradox umožňuje člověku logicky dokázat jakoukoli libovolnou absurditu (například 'Měsíc je ze zeleného sýra') pomocí sebereference bez jakéhokoli popření?",
     "options": [
-      "Sebeodkazující podmíněné tvrzení ('Pokud je tato věta pravdivá, pak je X pravdivé') se potvrzuje samo pomocí přirozené dedukce",
+      "Sebeodkazující podmíněné tvrzení se potvrzuje samo pomocí přirozené dedukce",
       "Věty o sýru obcházejí pravidla gramatiky",
       "Měsíc odráží žluté světlo",
       "Lži se v zimě mění v pravdy"
     ],
-    "correctAnswer": "Sebeodkazující podmíněné tvrzení ('Pokud je tato věta pravdivá, pak je X pravdivé') se potvrzuje samo pomocí přirozené dedukce",
+    "correctAnswer": "Sebeodkazující podmíněné tvrzení se potvrzuje samo pomocí přirozené dedukce",
     "explanation": "Haskell Curry ukázal, že definování věty C = 'C -> B' umožňuje odvodit B přes podmíněný důkaz a modus ponens, aniž by se kdy použilo logické negace (~), což odhaluje paradoxy v naivní logice."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Podle 'Hypotézy vzácné Země' Petera Warda a Donalda Brownleeho, proč by mohlo být složité mnohobuněčné živočišné života v Mléčné dráze mimořádně vzácné?",
     "options": [
-      "I když může být jednoduchý mikrobní život běžný, složitý život vyžaduje jemný řetězec astrofyzikálních a geologických náhod (tektonika desek, velký Měsíc, štít Jupiteru)",
+      "I když může být jednoduchý mikrobní život běžný, složitý život vyžaduje jemný řetězec astrofyzikálních a geologických náhod",
       "Naše galaxie je pro DNA příliš horká",
       "Cizí civilizace kolonizovaly všechny planety",
       "Hvězdy vyzařují toxickou antihmotu"
     ],
-    "correctAnswer": "I když může být jednoduchý mikrobní život běžný, složitý život vyžaduje jemný řetězec astrofyzikálních a geologických náhod (tektonika desek, velký Měsíc, štít Jupiteru)",
+    "correctAnswer": "I když může být jednoduchý mikrobní život běžný, složitý život vyžaduje jemný řetězec astrofyzikálních a geologických náhod",
     "explanation": "Hypotéza tvrdí, že inteligentní život vyžaduje úzkou Galaktickou obyvatelnou zónu, stabilizující Měsíc pro náklon osy, deskovou tektoniku pro cyklus uhlíku a plynovou planetu jako Jupiter k odklánění dopadů komet."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Na Nikolai Kardashevově škále kosmických civilizací, čím se Type II civilizace liší od Type I civilizace?",
     "options": [
-      "Type II civilizace využívá celkovou energetickou produkci své hostitelské hvězdy (10^26 wattů), zatímco Type I využívá pouze energii své domovské planety.",
+      "Type II civilizace využívá celkovou energetickou produkci své hostitelské hvězdy, zatímco Type I využívá pouze energii své domovské planety.",
       "Type II civilizace žijí pod zemí.",
       "Type II civilizace mají dvě slunce.",
       "Type II civilizace používají uhlí místo ropy."
     ],
-    "correctAnswer": "Type II civilizace využívá celkovou energetickou produkci své hostitelské hvězdy (10^26 wattů), zatímco Type I využívá pouze energii své domovské planety.",
+    "correctAnswer": "Type II civilizace využívá celkovou energetickou produkci své hostitelské hvězdy, zatímco Type I využívá pouze energii své domovské planety.",
     "explanation": "Kardashev klasifikoval civilizace podle spotřeby energie: Type I využívá veškerou planetární energii (~10^16 W), Type II zachycuje celkovou záři své hvězdy (~10^26 W přes Dysonovy sféry) a Type III zachycuje celou galaxii (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Ve fyzice cestování časem, jak princip Novikova seberekonzistence řeší dědečkův paradox, aniž by vytvářel paralelní časové linie?",
     "options": [
-      "Pouze sebe-konzistentní historie s nulovými logickými rozpory mohou fyzicky nastat na uzavřených časopodobných křivkách (pravděpodobnost rozpornosti je přísně nula)",
+      "Pouze sebe-konzistentní historie s nulovými logickými rozpory mohou fyzicky nastat na uzavřených časopodobných křivkách",
       "Stroje času dochází chronitonové palivo",
       "Dědečkové se v minulosti stávají nezranitelnými",
       "Cestovatelé časem ztrácejí své vzpomínky"
     ],
-    "correctAnswer": "Pouze sebe-konzistentní historie s nulovými logickými rozpory mohou fyzicky nastat na uzavřených časopodobných křivkách (pravděpodobnost rozpornosti je přísně nula)",
+    "correctAnswer": "Pouze sebe-konzistentní historie s nulovými logickými rozpory mohou fyzicky nastat na uzavřených časopodobných křivkách",
     "explanation": "Igor Novikov navrhl, že místní fyzikální zákony platí globálně na uzavřených časoprostorových křivkách. Jakákoli akce cestovatele časem musí již být integrována a nekontradiktorní součástí minulých dějin."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Proč může vysoce energetický foton gama záření úplně zmizet a materializovat se do páru elektron–pozitron v blízkosti atomového jádra (tvorba párů)?",
     "options": [
-      "Einsteinova rovnost hmoty a energie (E = mc^2) umožňuje, aby energie fotonu přesahující 1,022 MeV byla přeměněna na klidovou hmotnost částic v Coulombově poli.",
+      "Einsteinova rovnost hmoty a energie umožňuje, aby energie fotonu přesahující 1,022 MeV byla přeměněna na klidovou hmotnost částic v Coulombově poli.",
       "Fotony se mechanicky rozdělí na polovinu.",
       "Atomová jádra fungují jako továrny na částice.",
       "Gama záření obsahuje uvězněné elektrony."
     ],
-    "correctAnswer": "Einsteinova rovnost hmoty a energie (E = mc^2) umožňuje, aby energie fotonu přesahující 1,022 MeV byla přeměněna na klidovou hmotnost částic v Coulombově poli.",
+    "correctAnswer": "Einsteinova rovnost hmoty a energie umožňuje, aby energie fotonu přesahující 1,022 MeV byla přeměněna na klidovou hmotnost částic v Coulombově poli.",
     "explanation": "Diracova rovnice určuje, že foton s energií E >= 2 * m_e * c^2 (1,022 MeV) se může přeměnit na elektron a pozitron. Diváci jádra absorbují zpětný ráz, aby byla zachována zákonitost zachování."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "V teoretické astrofyzice, co je to 'Kugelblitz'?",
     "options": [
-      "Černá díra vzniklá výhradně z extrémní koncentrace zaměřeného elektromagnetického záření (světla) namísto hmoty",
+      "Černá díra vzniklá výhradně z extrémní koncentrace zaměřeného elektromagnetického záření namísto hmoty",
       "Blesk zmrazený v kapalném heliu",
       "Plazmová zbraň používaná námořními loděmi",
       "Asteroid složený z uranu"
     ],
-    "correctAnswer": "Černá díra vzniklá výhradně z extrémní koncentrace zaměřeného elektromagnetického záření (světla) namísto hmoty",
+    "correctAnswer": "Černá díra vzniklá výhradně z extrémní koncentrace zaměřeného elektromagnetického záření namísto hmoty",
     "explanation": "V obecné teorii relativity zakřivuje energie časoprostor skrze tenzor energie a hybnosti T_munu. Zaměření dostatečného množství záření do malého objemu uvězní světlo uvnitř jeho vlastního gravitačního Schwarzschildova poloměru a vytvoří Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Proč raketový motor při zážehu v periapsoidě (nejblíže k tělesu a při nejvyšší oběžné rychlosti) vyprodukuje významně více celkové kinetické energie než v apoapsidě (Oberthův efekt)?",
     "options": [
-      "Získaná kinetická energie je úměrná okamžité rychlosti vozidla: ΔKE = m * v * Δv + 0,5 * m * (Δv)^2",
+      "Získaná kinetická energie je úměrná okamžité rychlosti vozidla: ΔKE = m * v * Δv + 0,5 * m *^2",
       "V periapsoidě není žádný odpor atmosféry",
       "Planetární gravitace působí jako raketové palivo",
       "Raketové trysky se rozšiřují při vysokých rychlostech"
     ],
-    "correctAnswer": "Získaná kinetická energie je úměrná okamžité rychlosti vozidla: ΔKE = m * v * Δv + 0,5 * m * (Δv)^2",
+    "correctAnswer": "Získaná kinetická energie je úměrná okamžité rychlosti vozidla: ΔKE = m * v * Δv + 0,5 * m *^2",
     "explanation": "Hermann Oberth objevil, že protože kinetická energie je úměrná v^2, použití Δv při vyšší rychlosti v převádí chemický potenciál pohonných látek na kinetickou energii vozidla mnohem efektivněji."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Proč iontové motory pro hluboký vesmír poskytují jen jemný tah odpovídající hmotnosti listu papíru, a přitom pohánějí sondy k vzdáleným planetám rychleji než chemické rakety?",
     "options": [
-      "Iontové motory dosahují mimořádného specifického impulsu a rychlosti výtoku (30 až 50 km/s), přičemž pracují nepřetržitě po celá léta.",
+      "Iontové motory dosahují mimořádného specifického impulsu a rychlosti výtoku, přičemž pracují nepřetržitě po celá léta.",
       "Chemické rakety jsou v hlubokém vesmíru zakázány.",
       "Iontové motory používají solární panely k odrazu slunečního světla.",
       "Vesmírné vakuum rozpouští xenonový plyn."
     ],
-    "correctAnswer": "Iontové motory dosahují mimořádného specifického impulsu a rychlosti výtoku (30 až 50 km/s), přičemž pracují nepřetržitě po celá léta.",
+    "correctAnswer": "Iontové motory dosahují mimořádného specifického impulsu a rychlosti výtoku, přičemž pracují nepřetržitě po celá léta.",
     "explanation": "Zatímco tah F = m_dot * v_e je malý kvůli nízkému průtoku hmoty m_dot, rychlost výtoku v_e je 10krát vyšší než u chemického spalování. Nepřetržité vypalování po 10 000 hodin hromadí obrovské celkové Delta v."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Jak může solární plachta pohánět kosmickou loď napříč mezihvězdným prostorem, aniž by na palubě nesla jedinou kapku paliva?",
     "options": [
-      "Odrážené fotony přenášejí dvakrát svůj hybný moment (p = 2E/c) na odraznou plachtu prostřednictvím tlaku elektromagnetického záření",
+      "Odrážené fotony přenášejí dvakrát svůj hybný moment na odraznou plachtu prostřednictvím tlaku elektromagnetického záření",
       "Sluneční vítr žene plachtu jako oceánský vítr na plátně",
       "Plachta generuje elektrostatické blesky",
       "Sluneční světlo nabíjí solární baterie pro pohon ventilátorů"
     ],
-    "correctAnswer": "Odrážené fotony přenášejí dvakrát svůj hybný moment (p = 2E/c) na odraznou plachtu prostřednictvím tlaku elektromagnetického záření",
+    "correctAnswer": "Odrážené fotony přenášejí dvakrát svůj hybný moment na odraznou plachtu prostřednictvím tlaku elektromagnetického záření",
     "explanation": "Fotony nesou hybnost p = E/c. Perfektně odrážející zrcadlo odrazí fotony a předá hybnost Delta p = 2 * E / c. Kontinuální tlak záření (~9 mikro-Newtonů/m^2 poblíž Země) neustále zrychluje kosmickou loď."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Jak revoluční optogenetika umožňuje neurovědcům zapínat a vypínat konkrétní vzpomínky a chování pomocí pulzů modrého laserového světla?",
     "options": [
-      "Světlu citlivé mikrobiální opsinové iontové kanály (Channelrhodopsin-2) jsou geneticky vloženy do konkrétních neuronů, což způsobí, že začnou střílet při modrém osvětlení.",
+      "Světlu citlivé mikrobiální opsinové iontové kanály jsou geneticky vloženy do konkrétních neuronů, což způsobí, že začnou střílet při modrém osvětlení.",
       "Světlo termicky spálí špatné vzpomínky.",
       "Modré lasery ohřívají neurony, aby spustily neurotransmitery.",
       "Fotony nahrazují krevní buňky v mozkových žilách."
     ],
-    "correctAnswer": "Světlu citlivé mikrobiální opsinové iontové kanály (Channelrhodopsin-2) jsou geneticky vloženy do konkrétních neuronů, což způsobí, že začnou střílet při modrém osvětlení.",
+    "correctAnswer": "Světlu citlivé mikrobiální opsinové iontové kanály jsou geneticky vloženy do konkrétních neuronů, což způsobí, že začnou střílet při modrém osvětlení.",
     "explanation": "Ed Boyden a Karl Deisseroth zavedli geny ChR2 pomocí virových vektorů. Modré světlo (470 nm) otevírá opsinový iontový kanál, což způsobuje rychlý příliv Na+ iontů, který depolarizuje cílový neuron během milisekund."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Jak mohou mikroskopičtí vodní medvědi (Tardigrady) přežít úplné vyschnutí, vakuum ve vesmíru a tisíckrát větší radiaci než lidé (kriptobióza)?",
     "options": [
-      "Nahrazují tělesnou vodu specializovanými intrinsicky neuspořádanými ochrannými skleněnými proteiny (TDP), vstupují do vitrifikovaného stavu pozastavené animace.",
+      "Nahrazují tělesnou vodu specializovanými intrinsicky neuspořádanými ochrannými skleněnými proteiny, vstupují do vitrifikovaného stavu pozastavené animace.",
       "Vyrůstají jim těžké titanové pancéřové šupiny.",
       "Rozdělují se na duplicitní spory.",
       "Absorbují kosmické záření jako potravu."
     ],
-    "correctAnswer": "Nahrazují tělesnou vodu specializovanými intrinsicky neuspořádanými ochrannými skleněnými proteiny (TDP), vstupují do vitrifikovaného stavu pozastavené animace.",
+    "correctAnswer": "Nahrazují tělesnou vodu specializovanými intrinsicky neuspořádanými ochrannými skleněnými proteiny, vstupují do vitrifikovaného stavu pozastavené animace.",
     "explanation": "Tardigrady exprimují tardigradně neuspořádané proteiny (TDP) a trehalózu. Dehydratace vitrifikuje jejich buněčné vnitřky do biologického skla, immobilizuje makromolekuly a zastavuje metabolickou aktivitu (tun stav) na neurčito."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Proč obří trubicovité červy žijící kolem hlubinných hydrotermálních průduchů v hloubce 2 500 metrů prospívají v naprosté tmě bez jakéhokoli slunečního světla?",
     "options": [
-      "Symbiotické chemotrofní bakterie oxidují toxický sirovodík z sopečných otvorů, aby syntetizovaly organické živiny (chemosyntéza)",
+      "Symbiotické chemotrofní bakterie oxidují toxický sirovodík z sopečných otvorů, aby syntetizovaly organické živiny",
       "Trubkovci se živí výhradně padlými mrtvými velrybami",
       "Sopečné průduchy vyzařují ultrafialové světlo pro fotosyntézu",
       "Červi absorbují tepelnou magmatickou energii skrze žábry"
     ],
-    "correctAnswer": "Symbiotické chemotrofní bakterie oxidují toxický sirovodík z sopečných otvorů, aby syntetizovaly organické živiny (chemosyntéza)",
+    "correctAnswer": "Symbiotické chemotrofní bakterie oxidují toxický sirovodík z sopečných otvorů, aby syntetizovaly organické živiny",
     "explanation": "Riftia pachyptila postrádají trávicí systémy. V orgánu zvaném trofosom hostí miliardy endosymbiotických bakterií, které fixují anorganický uhlík prostřednictvím oxidace sulfidu: H2S + 2O2 -> SO4^2- + 2H+ + energie, čímž udržují ekosystémy nezávislé na solární energii."
   },
   {
@@ -12835,12 +12835,12 @@
     "difficulty": "tricky",
     "question": "Proč člověk, který má poškozené polokruhové kanálky vnitřního ucha, zažívá silné, pokojem se točící závratě, kdykoli skloní hlavu (BPPV)?",
     "options": [
-      "Uvolněné krystaly uhličitanu vápenatého (otoconie) migrace do tekutých polokruhových kanálků, nesprávně odchylují senzorické vlasové buňky vlivem gravitace",
+      "Uvolněné krystaly uhličitanu vápenatého migrace do tekutých polokruhových kanálků, nesprávně odchylují senzorické vlasové buňky vlivem gravitace",
       "tympanická blána se vyvíjí mikroskopické dírky",
       "sluchové nervy ztrácejí veškeré elektrické napětí",
       "ušní maz blokuje průtok krve do mozku"
     ],
-    "correctAnswer": "Uvolněné krystaly uhličitanu vápenatého (otoconie) migrace do tekutých polokruhových kanálků, nesprávně odchylují senzorické vlasové buňky vlivem gravitace",
+    "correctAnswer": "Uvolněné krystaly uhličitanu vápenatého migrace do tekutých polokruhových kanálků, nesprávně odchylují senzorické vlasové buňky vlivem gravitace",
     "explanation": "U benigní paroxysmální polohové vertigo se oddělené částice otoconií usazují v zadním polokruhovém kanálku. Sklon hlavy způsobuje gravitační tah na endolymfatickou tekutinu, odchylku kupuly a falešný pocit nystagmu."
   },
   {

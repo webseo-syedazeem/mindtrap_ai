@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Come fa un canguro rosso a riposo a stare in piedi sui suoi arti posteriori senza cadere all'indietro?",
     "options": [
-      "Usando la sua coda muscolosa e pesante come terza gamba di supporto stabile (posizione a treppiede)",
+      "Usando la sua coda muscolosa e pesante come terza gamba di supporto stabile",
       "Bloccando le articolazioni del ginocchio con perni",
       "Affondando gli artigli nella terra",
       "Appoggiandosi ai cespugli di eucalipto"
     ],
-    "correctAnswer": "Usando la sua coda muscolosa e pesante come terza gamba di supporto stabile (posizione a treppiede)",
+    "correctAnswer": "Usando la sua coda muscolosa e pesante come terza gamba di supporto stabile",
     "explanation": "La coda spessa e muscolosa sostiene un peso corporeo considerevole, creando una base di supporto a tre punti tipo treppiede."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Quale forma anatomica unica hanno i globuli rossi del cammello dromedario per sopportare una grave disidratazione?",
     "options": [
-      "Forma ovale (ellittica) che scorre facilmente attraverso il sangue denso e viscoso disidratato",
+      "Forma ovale che scorre facilmente attraverso il sangue denso e viscoso disidratato",
       "Forma quadrata",
       "Forma a stella",
       "Forma ad anello cavo"
     ],
-    "correctAnswer": "Forma ovale (ellittica) che scorre facilmente attraverso il sangue denso e viscoso disidratato",
+    "correctAnswer": "Forma ovale che scorre facilmente attraverso il sangue denso e viscoso disidratato",
     "explanation": "Gli eritrociti ellittici si orientano con il flusso sanguigno microvascolare, resistendo al gonfiore osmotico quando il cammello beve 30 galloni di acqua."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Qual è la massima velocità terrestre sostenuta che uno struzzo africano selvatico può raggiungere sulle praterie della savana?",
     "options": [
-      "Fino a 43 miglia all'ora (70 km/h)",
+      "Fino a 43 miglia all'ora",
       "Circa 15 miglia all'ora",
       "Oltre 90 miglia all'ora",
       "All'incirca 25 miglia all'ora"
     ],
-    "correctAnswer": "Fino a 43 miglia all'ora (70 km/h)",
+    "correctAnswer": "Fino a 43 miglia all'ora",
     "explanation": "La rimbalzo dei tendini elastici e le lunghe falcate di 15 piedi rendono lo struzzo l'animale bipede più veloce del pianeta."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Hai una clessidra da 7 minuti e una clessidra da 4 minuti. Come fai a cronometrar esattamente 9 minuti per cucinare una prelibatezza?",
     "options": [
-      "Avviale entrambe; quando la clessidra da 4 minuti finisce, inverti; quando la clessidra da 7 minuti finisce (1 minuto rimasto nella clessidra da 4 minuti), inverti la clessidra da 7 minuti; quando la clessidra da 4 minuti finisce (8 minuti), inverti la clessidra da 7 minuti per raggiungere i 9 minuti.",
+      "Avviale entrambe; quando la clessidra da 4 minuti finisce, inverti; quando la clessidra da 7 minuti finisce, inverti la clessidra da 7 minuti; quando la clessidra da 4 minuti finisce, inverti la clessidra da 7 minuti per raggiungere i 9 minuti.",
       "Usa la clessidra da 7 minuti due volte",
       "Indovina la metà dei 7 minuti",
       "Usa la clessidra da 4 minuti due volte"
     ],
-    "correctAnswer": "Avviale entrambe; quando la clessidra da 4 minuti finisce, inverti; quando la clessidra da 7 minuti finisce (1 minuto rimasto nella clessidra da 4 minuti), inverti la clessidra da 7 minuti; quando la clessidra da 4 minuti finisce (8 minuti), inverti la clessidra da 7 minuti per raggiungere i 9 minuti.",
+    "correctAnswer": "Avviale entrambe; quando la clessidra da 4 minuti finisce, inverti; quando la clessidra da 7 minuti finisce, inverti la clessidra da 7 minuti; quando la clessidra da 4 minuti finisce, inverti la clessidra da 7 minuti per raggiungere i 9 minuti.",
     "explanation": "Intervallando il flusso della sabbia si isolano incrementi di un minuto per un totale di 9 minuti."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Quattro viaggiatori devono attraversare un ponte di corda stretto di notte con una sola torcia che dura 17 minuti. Le velocità sono 1, 2, 5 e 10 minuti. Al massimo 2 possono attraversare insieme. Come fanno a far attraversare tutti e quattro in 17 minuti?",
     "options": [
-      "1 e 2 attraversano (2 min), 1 torna indietro (3 min), 5 e 10 attraversano (13 min), 2 torna indietro (15 min), 1 e 2 attraversano (17 min)",
+      "1 e 2 attraversano, 1 torna indietro, 5 e 10 attraversano, 2 torna indietro, 1 e 2 attraversano",
       "1 accompagna ogni persona attraverso, una alla volta",
       "Il più veloce corre attraverso portando gli altri",
       "Attraversano senza la torcia"
     ],
-    "correctAnswer": "1 e 2 attraversano (2 min), 1 torna indietro (3 min), 5 e 10 attraversano (13 min), 2 torna indietro (15 min), 1 e 2 attraversano (17 min)",
+    "correctAnswer": "1 e 2 attraversano, 1 torna indietro, 5 e 10 attraversano, 2 torna indietro, 1 e 2 attraversano",
     "explanation": "Accoppiare i due viaggiatori più lenti (5 e 10) insieme evita di sprecare viaggi veloci tornando con la torcia."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "In un corridoio scolastico con 100 armadietti chiusi, passano 100 studenti. Lo studente 1 apre tutti. Lo studente 2 chiude ogni 2°. Lo studente 3 cambia lo stato di ogni 3°, fino allo studente 100. Quali armadietti rimangono aperti?",
     "options": [
-      "Solo gli armadietti con numero quadrato perfetto (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Solo gli armadietti con numero quadrato perfetto",
       "Tutti gli armadietti con numero primo",
       "Tutti gli armadietti con numero pari",
       "Tutti gli armadietti con numero dispari"
     ],
-    "correctAnswer": "Solo gli armadietti con numero quadrato perfetto (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Solo gli armadietti con numero quadrato perfetto",
     "explanation": "Solo i quadrati perfetti hanno un numero dispari di divisori; tutti gli altri numeri hanno coppie di divisori che fanno sì che rimangano chiusi."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Su un palco televisivo, scegli la Porta 1 su 3. Il conduttore apre la Porta 3, mostrando una capra, e offre di cambiare alla Porta 2. Cosa ti dà la più alta probabilità matematica di vincere l'auto sportiva?",
     "options": [
-      "Cambiare alla Porta 2 (2/3 di probabilità di vincere)",
-      "Rimanere con la Porta 1 (2/3 di probabilità)",
+      "Cambiare alla Porta 2",
+      "Rimanere con la Porta 1",
       "È strettamente 50/50, nessuna differenza",
       "Lanciare una moneta"
     ],
-    "correctAnswer": "Cambiare alla Porta 2 (2/3 di probabilità di vincere)",
+    "correctAnswer": "Cambiare alla Porta 2",
     "explanation": "La tua scelta iniziale aveva 1/3 di probabilità; la porta rimanente non aperta eredita l'intera probabilità di 2/3 delle altre due porte."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Un testimone sostiene che mentre lavava i piatti in cucina, ha guardato in uno specchio a parete e ha visto il sospetto pugnalare la vittima nell'adiacente alcova da pranzo. L'investigatore la smentisce. Come?",
     "options": [
-      "La legge della riflessione (l'angolo di incidenza è uguale all'angolo di riflessione) dimostra che l'alcova è fuori dalla linea di vista",
+      "La legge della riflessione dimostra che l'alcova è fuori dalla linea di vista",
       "Lo specchio era sporco",
       "Gli specchi non possono riflettere i crimini",
       "La cucina era buia"
     ],
-    "correctAnswer": "La legge della riflessione (l'angolo di incidenza è uguale all'angolo di riflessione) dimostra che l'alcova è fuori dalla linea di vista",
+    "correctAnswer": "La legge della riflessione dimostra che l'alcova è fuori dalla linea di vista",
     "explanation": "L'ottica geometrica stabilisce che gli angoli incidenti e riflessi devono allinearsi con l'occhio dell'osservatore per riflettere una zona target."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Un medico legale ispeziona una ferita da ingresso da colpo d'arma da fuoco circondata da fitte stippling circolari di polvere da sparo e granuli di polvere non bruciata tatuati nello strato dermico. Cosa stabilisce questo sulla distanza di sparo?",
     "options": [
-      "L'arma da fuoco è stata scaricata a distanza ravvicinata (tipicamente entro uno e tre piedi dal bersaglio)",
+      "L'arma da fuoco è stata scaricata a distanza ravvicinata",
       "Il colpo proveniva da un fucile da cecchino a distanza",
       "L'arma è stata sparata in un vuoto",
       "Il proiettile non aveva polvere"
     ],
-    "correctAnswer": "L'arma da fuoco è stata scaricata a distanza ravvicinata (tipicamente entro uno e tre piedi dal bersaglio)",
+    "correctAnswer": "L'arma da fuoco è stata scaricata a distanza ravvicinata",
     "explanation": "Fiocchi di polvere bruciati e piombo vaporizzato viaggiano solo pochi piedi prima di dissiparsi nell'aria ambientale."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "Perché un prisma di vetro triangolare trasparente divide un fascio di luce solare bianca in uno spettro di colori dell'arcobaleno?",
     "options": [
-      "Diverse lunghezze d'onda della luce si piegano ad angoli diversi a causa della dispersione cromatica (il blu si piega più del rosso)",
+      "Diverse lunghezze d'onda della luce si piegano ad angoli diversi a causa della dispersione cromatica",
       "Il prisma contiene il colore dell'arcobaleno",
       "La luce bianca riscalda il vetro",
       "I prismi riflettono la luce in cerchi"
     ],
-    "correctAnswer": "Diverse lunghezze d'onda della luce si piegano ad angoli diversi a causa della dispersione cromatica (il blu si piega più del rosso)",
+    "correctAnswer": "Diverse lunghezze d'onda della luce si piegano ad angoli diversi a causa della dispersione cromatica",
     "explanation": "L'indice di rifrazione del vetro varia inversamente con la lunghezza d'onda; le onde blu corte rallentano e si rifrangono più nettamente delle onde rosse."
   },
   {
@@ -4450,12 +4450,12 @@
     "difficulty": "normal",
     "question": "Come fa un sottile tubo di Pitot riscaldato che sporge dal cono del muso di un aereo di linea a calcolare la velocità di volo in nodi?",
     "options": [
-      "Misurando la pressione dell'aria dinamica (ram) confrontata con i porti di pressione atmosferica statica",
+      "Misurando la pressione dell'aria dinamica confrontata con i porti di pressione atmosferica statica",
       "Contando le molecole d'aria che passano",
       "Ascoltando il rombo del motore",
       "Misurando l'attrito del vento sul metallo"
     ],
-    "correctAnswer": "Misurando la pressione dell'aria dinamica (ram) confrontata con i porti di pressione atmosferica statica",
+    "correctAnswer": "Misurando la pressione dell'aria dinamica confrontata con i porti di pressione atmosferica statica",
     "explanation": "L'equazione di Bernoulli afferma che la pressione totale è uguale alla pressione statica più la pressione dinamica (P_totale = P_statica + 0,5 * rho * V^2)."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "Perché le navi da navigazione commerciale si affidano ai giroscopi rotanti invece che alle bussole magnetiche tradizionali?",
     "options": [
-      "Un giroscopio motorizzato si allinea con l'asse di rotazione geografico della Terra (nord vero), senza essere influenzato dai campi magnetici dello scafo",
+      "Un giroscopio motorizzato si allinea con l'asse di rotazione geografico della Terra, senza essere influenzato dai campi magnetici dello scafo",
       "I giroscopi funzionano senza alimentazione",
       "Le bussole magnetiche si bloccano nell'acqua salata",
       "I giroscopi galleggiano sull'acqua"
     ],
-    "correctAnswer": "Un giroscopio motorizzato si allinea con l'asse di rotazione geografico della Terra (nord vero), senza essere influenzato dai campi magnetici dello scafo",
+    "correctAnswer": "Un giroscopio motorizzato si allinea con l'asse di rotazione geografico della Terra, senza essere influenzato dai campi magnetici dello scafo",
     "explanation": "La precessione causata dalla rotazione assiale quotidiana della Terra costringe l'asse di rotazione di un giroscopio pendolare a stabilizzarsi lungo le linee meridiane geografiche vere."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Prima che il Monte Everest fosse ufficialmente rilevato e misurato dal Grande Rilievo Trigonometrico nel 1856, quale era la montagna più alta della Terra?",
     "options": [
-      "Monte Everest (era comunque fisicamente la montagna più alta, anche prima della scoperta umana)",
+      "Monte Everest",
       "Monte Kilimanjaro",
       "K2",
       "Monte Bianco"
     ],
-    "correctAnswer": "Monte Everest (era comunque fisicamente la montagna più alta, anche prima della scoperta umana)",
+    "correctAnswer": "Monte Everest",
     "explanation": "L'elevazione fisica geologica esiste indipendentemente dal riconoscimento o dalla misurazione cartografica umana."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Un sospetto viaggiatore globale afferma di essere stato addormentato nel suo appartamento di Londra alle 3:00 del mattino ora locale. Quale indicazione sul suo orologio meccanico da polso rivela che era appena arrivato da Tokyo?",
     "options": [
-      "Il suo orologio era impostato esattamente nove ore avanti, corrispondente all'ora solare locale di Tokyo (12:00 PM)",
+      "Il suo orologio era impostato esattamente nove ore avanti, corrispondente all'ora solare locale di Tokyo",
       "Il suo orologio era rotto",
       "L'orologio era fatto in Svizzera",
       "Il cinturino era bagnato"
     ],
-    "correctAnswer": "Il suo orologio era impostato esattamente nove ore avanti, corrispondente all'ora solare locale di Tokyo (12:00 PM)",
+    "correctAnswer": "Il suo orologio era impostato esattamente nove ore avanti, corrispondente all'ora solare locale di Tokyo",
     "explanation": "I viaggiatori spesso mantengono il fuso orario di partenza sugli orologi analogici, tradendo viaggi intercontinentali recenti."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "In un corridoio scolastico con 100 armadietti chiusi, passano 100 studenti. Lo studente 1 apre tutti. Lo studente 2 chiude ogni 2°. Lo studente 3 cambia lo stato di ogni 3°, fino allo studente 100. Quali armadietti rimangono aperti?",
     "options": [
-      "Solo gli armadietti con numero quadrato perfetto (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Solo gli armadietti con numero quadrato perfetto",
       "Tutti gli armadietti con numero primo",
       "Tutti gli armadietti con numero pari",
       "Tutti gli armadietti con numero dispari"
     ],
-    "correctAnswer": "Solo gli armadietti con numero quadrato perfetto (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Solo gli armadietti con numero quadrato perfetto",
     "explanation": "Solo i quadrati perfetti hanno un numero dispari di divisori; tutti gli altri numeri hanno coppie di divisori che fanno sì che rimangano chiusi."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "In un gioco televisivo, scegli la Porta 1 su 3. L'ospite apre la Porta 3, rivelando una capra, e ti offre la Porta 2. Quale opzione ti dà la probabilità matematica più alta di vincere l'auto?",
     "options": [
-      "Cambiare alla Porta 2 (2/3 di probabilità di vincere)",
-      "Rimanere con la Porta 1 (2/3 di probabilità)",
+      "Cambiare alla Porta 2",
+      "Rimanere con la Porta 1",
       "È strettamente 50/50, nessuna differenza",
       "Lanciare una moneta"
     ],
-    "correctAnswer": "Cambiare alla Porta 2 (2/3 di probabilità di vincere)",
+    "correctAnswer": "Cambiare alla Porta 2",
     "explanation": "La tua scelta iniziale aveva una probabilità di 1/3; la porta rimanente non aperta eredita l'intera probabilità di 2/3 delle altre due porte."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "Una mazza da baseball e una palla costano in totale $1,10. La mazza costa $1,00 in più della palla. Quanto costa la palla?",
     "options": [
-      "$0,05 (5 centesimi)",
-      "$0,10 (10 centesimi)",
-      "$0,01 (1 centesimo)",
-      "$0,50 (50 centesimi)"
+      "$0,05",
+      "$0,10",
+      "$0,01",
+      "$0,50"
     ],
-    "correctAnswer": "$0,05 (5 centesimi)",
+    "correctAnswer": "$0,05",
     "explanation": "Mazza + Palla = 1,10; Mazza = Palla + 1,00; quindi 2*Palla + 1,00 = 1,10, quindi Palla = $0,05 e Mazza = $1,05."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Un medico ti dà tre compresse e ti istruisce di prenderne una ogni 30 minuti. Quanto dureranno le compresse?",
     "options": [
-      "60 minuti (1 ora)",
+      "60 minuti",
       "90 minuti",
       "30 minuti",
       "120 minuti"
     ],
-    "correctAnswer": "60 minuti (1 ora)",
+    "correctAnswer": "60 minuti",
     "explanation": "Ingerisci la compressa 1 al minuto 0, la compressa 2 al minuto 30 e la compressa 3 al minuto 60; il tempo totale trascorso è di 60 minuti."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Come possono due fratelli dividere una torta di compleanno glassata in modo equo affinché nessuno dei due creda che l'altro abbia ricevuto la fetta più grande?",
     "options": [
-      "Un fratello taglia la torta in due pezzi e l'altro sceglie per primo la propria fetta ('Taglio io, scegli tu')",
+      "Un fratello taglia la torta in due pezzi e l'altro sceglie per primo la propria fetta",
       "Pesare ciascun pezzo su una bilancia postale",
       "Far tagliare la torta da un genitore bendato",
       "Mangiare l'intera torta insieme"
     ],
-    "correctAnswer": "Un fratello taglia la torta in due pezzi e l'altro sceglie per primo la propria fetta ('Taglio io, scegli tu')",
+    "correctAnswer": "Un fratello taglia la torta in due pezzi e l'altro sceglie per primo la propria fetta",
     "explanation": "Chi taglia è motivato a rendere entrambe le metà il più identiche possibile, mentre chi sceglie garantisce di ottenere la fetta preferita."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "Alla roulette russa con un revolver a 6 colpi caricato con 2 proiettili adiacenti, il giocatore 1 preme il grilletto su una camera vuota. Il giocatore 2 dovrebbe girare il tamburo o premere il grilletto direttamente?",
     "options": [
-      "Premere direttamente il grilletto senza girare (1/4 di possibilità di sparare contro 2/6 = 1/3 se girato)",
+      "Premere direttamente il grilletto senza girare",
       "Girare il tamburo per mescolare le camere",
       "Non fa alcuna differenza matematica",
       "Rimuovere i proiettili"
     ],
-    "correctAnswer": "Premere direttamente il grilletto senza girare (1/4 di possibilità di sparare contro 2/6 = 1/3 se girato)",
+    "correctAnswer": "Premere direttamente il grilletto senza girare",
     "explanation": "Quattro camere vuote restano in sequenza; delle 4 camere successive a una vuota, solo 1 porta a un proiettile (25% contro 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "Perché l'olio d'oliva puro diventa torbido e semi-solido quando viene conservato all'interno di un frigorifero domestico standard?",
     "options": [
-      "Gli acidi grassi monoinsaturi con punti di fusione più alti cristallizzano a temperature da frigorifero (circa 4°C)",
+      "Gli acidi grassi monoinsaturi con punti di fusione più alti cristallizzano a temperature da frigorifero",
       "L'acqua nell'olio si congela formando brina",
       "L'aria fredda ossida i trigliceridi",
       "Le proteine coagulano a causa dell'azione batterica"
     ],
-    "correctAnswer": "Gli acidi grassi monoinsaturi con punti di fusione più alti cristallizzano a temperature da frigorifero (circa 4°C)",
+    "correctAnswer": "Gli acidi grassi monoinsaturi con punti di fusione più alti cristallizzano a temperature da frigorifero",
     "explanation": "L'acido oleico e i triacilgliceroli hanno punti di congelamento tra 0°C e 5°C, causando la loro solidificazione senza deteriorare l'olio."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "Perché le moderne automobili passeggeri sono dotate di zone di deformazione anteriori progettate per schiacciarsi facilmente durante un incidente grave?",
     "options": [
-      "Allungare la durata dell'impatto dell'incidente riduce la forza massima di decelerazione trasferita ai passeggeri (F = dp/dt)",
+      "Allungare la durata dell'impatto dell'incidente riduce la forza massima di decelerazione trasferita ai passeggeri",
       "Per rendere i veicoli più economici da produrre",
       "Per impedire che parti del motore volino via",
       "Per assorbire in sicurezza le fuoriuscite di benzina"
     ],
-    "correctAnswer": "Allungare la durata dell'impatto dell'incidente riduce la forza massima di decelerazione trasferita ai passeggeri (F = dp/dt)",
+    "correctAnswer": "Allungare la durata dell'impatto dell'incidente riduce la forza massima di decelerazione trasferita ai passeggeri",
     "explanation": "Deformandosi progressivamente, le zone di deformazione assorbono l'energia cinetica su un periodo di tempo più lungo, mitigando i picchi di decelerazione fatali."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "Perché uno specchio inverte sinistra e destra dalla nostra prospettiva, ma non inverte mai su e giù?",
     "options": [
-      "Uno specchio in realtà inverte avanti e indietro (asse della profondità), che il nostro cervello percepisce come uno scambio tra sinistra e destra",
+      "Uno specchio in realtà inverte avanti e indietro, che il nostro cervello percepisce come uno scambio tra sinistra e destra",
       "La gravità allinea i fotoni verticalmente",
       "Gli occhi umani sono distanziati orizzontalmente",
       "Il vetro dello specchio ha polarità orizzontale"
     ],
-    "correctAnswer": "Uno specchio in realtà inverte avanti e indietro (asse della profondità), che il nostro cervello percepisce come uno scambio tra sinistra e destra",
+    "correctAnswer": "Uno specchio in realtà inverte avanti e indietro, che il nostro cervello percepisce come uno scambio tra sinistra e destra",
     "explanation": "I riflessi invertono l'asse z (perpendicolare al piano dello specchio). Mentalmente immaginiamo di ruotare di 180 gradi per affrontare noi stessi, producendo un'apparente inversione laterale."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "Perché un coltello da cucina affilato taglia le verdure crude molto più facilmente di un coltello smussato e opaco?",
     "options": [
-      "Una superficie del filo minuscola concentra la forza applicata verso il basso in una pressione di taglio molto più alta (P = F/A)",
+      "Una superficie del filo minuscola concentra la forza applicata verso il basso in una pressione di taglio molto più alta",
       "L'acciaio affilato ha una densità più elevata",
       "Le lame smussate generano calore da attrito",
       "Le verdure attraggono chimicamente i bordi affilati"
     ],
-    "correctAnswer": "Una superficie del filo minuscola concentra la forza applicata verso il basso in una pressione di taglio molto più alta (P = F/A)",
+    "correctAnswer": "Una superficie del filo minuscola concentra la forza applicata verso il basso in una pressione di taglio molto più alta",
     "explanation": "La pressione è inversamente proporzionale all'area. Un filo di rasoio microscopico crea migliaia di libbre di pressione per pollice quadrato."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "Perché spargere cloruro di sodio secco sui marciapiedi ghiacciati fa sì che il ghiaccio solido si sciolga a temperature sotto zero?",
     "options": [
-      "Gli ioni di sale disciolti abbassano il punto di congelamento dell'acqua sotto lo zero Celsius (abbassamento del punto di congelamento)",
+      "Gli ioni di sale disciolti abbassano il punto di congelamento dell'acqua sotto lo zero Celsius",
       "Il sale brucia chimicamente il ghiaccio con un acido esotermico",
       "Il sale assorbe la luce del sole e si riscalda fino a 50 gradi",
       "I cristalli di sale macinano il ghiaccio meccanicamente"
     ],
-    "correctAnswer": "Gli ioni di sale disciolti abbassano il punto di congelamento dell'acqua sotto lo zero Celsius (abbassamento del punto di congelamento)",
+    "correctAnswer": "Gli ioni di sale disciolti abbassano il punto di congelamento dell'acqua sotto lo zero Celsius",
     "explanation": "Gli ioni soluti disturbano l'equilibrio termodinamico della formazione dei cristalli di ghiaccio, costringendo l'acqua a rimanere liquida fino a circa -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "Perché le bolle si formano sul fondo di una pentola d'acqua molto prima che l'acqua raggiunga il suo punto di ebollizione di 100 gradi Celsius?",
     "options": [
-      "I gas atmosferici disciolti (azoto e ossigeno) precipitano fuori dalla soluzione man mano che la temperatura dell'acqua aumenta",
+      "I gas atmosferici disciolti precipitano fuori dalla soluzione man mano che la temperatura dell'acqua aumenta",
       "Le molecole d'acqua si dividono in gas idrogeno",
       "Il fondo metallico si sta trasformando in vapore",
       "L'aria filtra attraverso l'acciaio inossidabile"
     ],
-    "correctAnswer": "I gas atmosferici disciolti (azoto e ossigeno) precipitano fuori dalla soluzione man mano che la temperatura dell'acqua aumenta",
+    "correctAnswer": "I gas atmosferici disciolti precipitano fuori dalla soluzione man mano che la temperatura dell'acqua aumenta",
     "explanation": "La solubilità dei gas diminuisce bruscamente con il riscaldamento, causando la nucleazione come bolle visibili dell'aria precedentemente disciolta a 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "Perché l'acqua che scorre fluidamente da un rubinetto della cucina si restringe in un filo più sottile mentre cade verso il basso?",
     "options": [
-      "L'accelerazione gravitazionale aumenta la velocità dell'acqua, richiedendo un'area della sezione trasversale più piccola per conservare la portata volumetrica (A1*v1 = A2*v2)",
+      "L'accelerazione gravitazionale aumenta la velocità dell'acqua, richiedendo un'area della sezione trasversale più piccola per conservare la portata volumetrica",
       "La pressione dell'aria comprime insieme il flusso",
       "La tensione superficiale tira l'acqua verso l'interno",
       "L'evaporazione riduce il volume"
     ],
-    "correctAnswer": "L'accelerazione gravitazionale aumenta la velocità dell'acqua, richiedendo un'area della sezione trasversale più piccola per conservare la portata volumetrica (A1*v1 = A2*v2)",
+    "correctAnswer": "L'accelerazione gravitazionale aumenta la velocità dell'acqua, richiedendo un'area della sezione trasversale più piccola per conservare la portata volumetrica",
     "explanation": "L'equazione di continuità per i fluidi incomprimibili stabilisce che, con l'aumentare della velocità dovuta alla gravità, l'area della sezione trasversale deve diminuire."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "Perché una pattinatrice su ghiaccio gira molto più velocemente quando porta le braccia distese vicino al petto?",
     "options": [
-      "La conservazione del momento angolare stabilisce che ridurre il momento di inerzia aumenta la velocità angolare di rotazione (L = I * omega)",
+      "La conservazione del momento angolare stabilisce che ridurre il momento di inerzia aumenta la velocità angolare di rotazione",
       "L'attrito dell'aria diminuisce contro le sue braccia",
       "La forza centrifuga la spinge in giro",
       "I suoi muscoli generano una coppia rotante"
     ],
-    "correctAnswer": "La conservazione del momento angolare stabilisce che ridurre il momento di inerzia aumenta la velocità angolare di rotazione (L = I * omega)",
+    "correctAnswer": "La conservazione del momento angolare stabilisce che ridurre il momento di inerzia aumenta la velocità angolare di rotazione",
     "explanation": "Con coppia esterna nulla, il momento angolare rimane costante. Avvicinare la massa all'asse di rotazione riduce il momento d'inerzia."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "Perché il suono viaggia circa quattro volte più velocemente attraverso rotaie di acciaio solide che attraverso l'aria atmosferica aperta?",
     "options": [
-      "L'acciaio ha un modulo elastico (rigidità complessiva) molto più alto che ripristina rapidamente gli atomi spostati nonostante la maggiore densità",
+      "L'acciaio ha un modulo elastico molto più alto che ripristina rapidamente gli atomi spostati nonostante la maggiore densità",
       "L'acciaio conduce onde acustiche elettriche",
       "Le molecole d'aria sono troppo pesanti per vibrare",
       "Il suono nell'acciaio viaggia come onde luminose"
     ],
-    "correctAnswer": "L'acciaio ha un modulo elastico (rigidità complessiva) molto più alto che ripristina rapidamente gli atomi spostati nonostante la maggiore densità",
+    "correctAnswer": "L'acciaio ha un modulo elastico molto più alto che ripristina rapidamente gli atomi spostati nonostante la maggiore densità",
     "explanation": "La velocità acustica dipende dal rapporto tra rigidità elastica e densità: c = sqrt(E / rho). L'immensa rigidità dell'acciaio domina."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "Perché il filo riscaldante di un tostapane elettrico diventa di un rosso-arancio brillante mentre il cavo di alimentazione collegato alla presa a muro rimane freddo?",
     "options": [
-      "Il filo di nicromo ha una resistenza elettrica molto più alta del rame, dissipando una notevole quantità di calore Joule (P = I^2 * R)",
+      "Il filo di nicromo ha una resistenza elettrica molto più alta del rame, dissipando una notevole quantità di calore Joule",
       "I cavi di alimentazione contengono fluido refrigerante",
       "Le prese a muro filtrano il calore",
       "I fili di rame respingono l'energia elettrica"
     ],
-    "correctAnswer": "Il filo di nicromo ha una resistenza elettrica molto più alta del rame, dissipando una notevole quantità di calore Joule (P = I^2 * R)",
+    "correctAnswer": "Il filo di nicromo ha una resistenza elettrica molto più alta del rame, dissipando una notevole quantità di calore Joule",
     "explanation": "La corrente I è identica in tutto il circuito in serie. La bassa resistenza del rame produce un calore trascurabile, mentre l'alta resistenza del nicromo produce incandescenza."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "Perché un tuffatore piega strettamente le ginocchia contro il petto quando esegue capriole multiple da una piattaforma alta?",
     "options": [
-      "Minimizzare il raggio di rotazione riduce il momento d'inerzia, accelerando notevolmente la velocità di rotazione (Conservazione del momento angolare)",
+      "Minimizzare il raggio di rotazione riduce il momento d'inerzia, accelerando notevolmente la velocità di rotazione",
       "Per resistere alla pressione del vento sul viso",
       "Per mantenersi al caldo durante le alte cadute",
       "Per ammortizzare l'impatto con l'acqua"
     ],
-    "correctAnswer": "Minimizzare il raggio di rotazione riduce il momento d'inerzia, accelerando notevolmente la velocità di rotazione (Conservazione del momento angolare)",
+    "correctAnswer": "Minimizzare il raggio di rotazione riduce il momento d'inerzia, accelerando notevolmente la velocità di rotazione",
     "explanation": "Perché una volta in volo libero il momento angolare si conserva, ridurre l'inerzia rotazionale aumenta la velocità angolare."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "Perché una goccia d'acqua su una padella calda sfrigola e scivola sul metallo senza evaporare immediatamente se la padella è estremamente calda?",
     "options": [
-      "Si forma uno strato sottile di vapore isolante sotto la goccia, isolandola dalla conduzione termica diretta (effetto Leidenfrost)",
+      "Si forma uno strato sottile di vapore isolante sotto la goccia, isolandola dalla conduzione termica diretta",
       "L'acqua si trasforma in solido ghiaccio secco",
       "Il metallo si espande e respinge l'acqua magneticamente",
       "Il calore estremo congela la superficie dell'acqua"
     ],
-    "correctAnswer": "Si forma uno strato sottile di vapore isolante sotto la goccia, isolandola dalla conduzione termica diretta (effetto Leidenfrost)",
+    "correctAnswer": "Si forma uno strato sottile di vapore isolante sotto la goccia, isolandola dalla conduzione termica diretta",
     "explanation": "Sopra il punto di Leidenfrost, l'acqua alla base evapora rapidamente in vapore con scarsa conducibilità termica, sospendendo la goccia."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "Perché un generatore elettrico produce elettricità quando la sua bobina di filo metallico viene fatta girare all'interno di un campo magnetico?",
     "options": [
-      "La variazione del flusso magnetico attraverso la bobina in rotazione induce una forza elettromotrice (Legge di Faraday dell'induzione elettromagnetica)",
+      "La variazione del flusso magnetico attraverso la bobina in rotazione induce una forza elettromotrice",
       "Il magnete riscalda il filo fino a quando non si formano scintille",
       "L'attrito tra rame e ferro produce elettricità",
       "L'ionizzazione dell'aria alimenta il circuito"
     ],
-    "correctAnswer": "La variazione del flusso magnetico attraverso la bobina in rotazione induce una forza elettromotrice (Legge di Faraday dell'induzione elettromagnetica)",
+    "correctAnswer": "La variazione del flusso magnetico attraverso la bobina in rotazione induce una forza elettromotrice",
     "explanation": "La Legge di Faraday stabilisce che il campo magnetico variabile nel tempo esercita forze di Lorentz sugli elettroni mobili, generando tensione elettrica."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "Perché una persona che utilizza una pompa a mano ordinaria sente che diventa molto più difficile spingere verso il basso man mano che la gomma della bicicletta si gonfia completamente?",
     "options": [
-      "La pressione interna più alta della gomma spinge contro la faccia dello stantuffo della pompa con una maggiore forza pneumatica opposta (F = P * A)",
+      "La pressione interna più alta della gomma spinge contro la faccia dello stantuffo della pompa con una maggiore forza pneumatica opposta",
       "Il metallo della pompa si espande a causa del calore",
       "La gomma della gomma assorbe l'olio della pompa",
       "L'aria si trasforma in attrito solido"
     ],
-    "correctAnswer": "La pressione interna più alta della gomma spinge contro la faccia dello stantuffo della pompa con una maggiore forza pneumatica opposta (F = P * A)",
+    "correctAnswer": "La pressione interna più alta della gomma spinge contro la faccia dello stantuffo della pompa con una maggiore forza pneumatica opposta",
     "explanation": "Per aprire la valvola della gomma, la pressione nel cilindro della pompa deve superare la pressione della gomma; spingere contro un'alta contropressione richiede maggiore forza."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "Una nave lascia il porto in Giappone martedì mattina e naviga verso est attraverso l'Oceano Pacifico per 24 ore. Quando arriva a destinazione, che giorno della settimana è sul calendario locale?",
     "options": [
-      "Martedì mattina (o lunedì)",
+      "Martedì mattina",
       "Mercoledì mattina",
       "Giovedì mattina",
       "Venerdì mattina"
     ],
-    "correctAnswer": "Martedì mattina (o lunedì)",
+    "correctAnswer": "Martedì mattina",
     "explanation": "Attraversare la Linea Internazionale del Cambiamento di Data verso est sottrae un intero giorno di calendario (24 ore), causando alla nave di ripetere la stessa data di calendario."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Una cassaforte ha una serratura a combinazione a 3 cifre, ciascuna cifrata da 0 a 9. Un ladro sa che la somma delle cifre corrette della combinazione è 25 e che tutte e tre le cifre sono numeri dispari. Quante combinazioni possibili deve provare?",
     "options": [
-      "Solo 3 combinazioni (9-9-7, 9-7-9, 7-9-9)",
+      "Solo 3 combinazioni",
       "10 combinazioni",
       "27 combinazioni",
       "1 combinazione"
     ],
-    "correctAnswer": "Solo 3 combinazioni (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Solo 3 combinazioni",
     "explanation": "I numeri dispari di una cifra sono 1, 3, 5, 7, 9. La somma massima di tre numeri dispari di una cifra è 9+9+9=27. L'unico modo in cui tre numeri dispari di una cifra sommano a 25 è {9, 9, 7} nelle tre permutazioni."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "Perché leggere la parola 'BLU' stampata in inchiostro rosso brillante fa sì che i soggetti umani esitino significativamente prima di nominare ad alta voce il colore dell'inchiostro?",
     "options": [
-      "Il cervello elabora la lettura automatica delle parole più velocemente della percezione del colore, creando interferenza cognitiva (l'effetto Stroop)",
+      "Il cervello elabora la lettura automatica delle parole più velocemente della percezione del colore, creando interferenza cognitiva",
       "Il rosso e il blu sono colori complementari",
       "Il nervo ottico inverte la luce rossa",
       "I centri motori del linguaggio umano sono rallentati dai colori"
     ],
-    "correctAnswer": "Il cervello elabora la lettura automatica delle parole più velocemente della percezione del colore, creando interferenza cognitiva (l'effetto Stroop)",
+    "correctAnswer": "Il cervello elabora la lettura automatica delle parole più velocemente della percezione del colore, creando interferenza cognitiva",
     "explanation": "L'elaborazione semantica automatica del testo interferisce con il compito sensoriale più lento di identificare la tonalità del pigmento, rallentando i tempi di reazione."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Un detective scopre un orologio da polso rotto sulla scena del crimine. La lancetta delle ore è completamente rotta, ma la lancetta dei minuti indica esattamente 48 minuti dopo l'ora. Qual era la posizione esatta della lancetta delle ore mancante?",
     "options": [
-      "A quattro quinti del percorso tra due numeri (precisamente 288 gradi del ciclo dell'ora)",
+      "A quattro quinti del percorso tra due numeri",
       "Direttamente sul numero 9",
       "A metà tra due numeri",
       "Direttamente sul numero 10"
     ],
-    "correctAnswer": "A quattro quinti del percorso tra due numeri (precisamente 288 gradi del ciclo dell'ora)",
+    "correctAnswer": "A quattro quinti del percorso tra due numeri",
     "explanation": "48 minuti rappresentano 48/60 = 4/5 (0,8) di un'ora completa; la lancetta delle ore si muove proporzionalmente 4/5 della distanza angolare verso l'ora successiva."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Un prigioniero si trova davanti a due urne identiche e 50 biglie bianche e 50 nere. Il boia sceglierà casualmente un'urna e poi estrarrà a caso una biglia. Se è bianca, il prigioniero sarà liberato; se è nera, sarà giustiziato. Come dovrebbe distribuire le biglie il prigioniero per massimizzare le sue possibilità di sopravvivenza?",
     "options": [
-      "Metti 1 biglia bianca nell'Urna A e tutte le altre 99 biglie (49 bianche, 50 nere) nell'Urna B",
+      "Metti 1 biglia bianca nell'Urna A e tutte le altre 99 biglie nell'Urna B",
       "Metti 25 bianche e 25 nere in ogni urna",
       "Metti tutte le 50 bianche nell'Urna A e tutte le 50 nere nell'Urna B",
       "Metti 50 nere nell'Urna A e 50 bianche nell'Urna B"
     ],
-    "correctAnswer": "Metti 1 biglia bianca nell'Urna A e tutte le altre 99 biglie (49 bianche, 50 nere) nell'Urna B",
+    "correctAnswer": "Metti 1 biglia bianca nell'Urna A e tutte le altre 99 biglie nell'Urna B",
     "explanation": "Questo dà: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% di probabilità di sopravvivenza, rispetto al 50% della divisione uguale."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "Una moneta viene lanciata 9 volte e cade su testa ogni volta. Qual è la probabilità matematica esatta che il decimo lancio cada su testa, assumendo una moneta onesta e equa?",
     "options": [
-      "Esattamente il 50 percento (1 su 2)",
+      "Esattamente il 50 percento",
       "Meno dell'1 percento",
       "90 percento",
       "75 percento"
     ],
-    "correctAnswer": "Esattamente il 50 percento (1 su 2)",
+    "correctAnswer": "Esattamente il 50 percento",
     "explanation": "L'errore del giocatore porta le persone a credere che la croce sia 'dovuta'. Le prove casuali indipendenti non hanno memoria; ogni lancio rimane 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Un detective intervista tre testimoni riguardo a un incidente con fuga. Il Testimone A dice che l'auto era blu; il Testimone B dice che era grigio scuro; il Testimone C dice che era blu scuro. La collisione è avvenuta alle 2:00 di notte sotto lampioni a sodio a bassa pressione di colore giallo. Qual era il vero colore dell'auto?",
     "options": [
-      "Blu (la luce gialla monocromatica del sodio rende il blu puro molto scuro o grigio carbone)",
+      "Blu",
       "Giallo brillante",
       "Bianco",
       "Rosso brillante"
     ],
-    "correctAnswer": "Blu (la luce gialla monocromatica del sodio rende il blu puro molto scuro o grigio carbone)",
+    "correctAnswer": "Blu",
     "explanation": "Le lampade a vapori di sodio a bassa pressione emettono luce monocromatica stretta intorno ai 589 nm; i pigmenti blu non riflettono la luce gialla, apparendo quasi neri o grigio scuro."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "Perché gli uccelli che si posano sui cavi elettrici volano via all'unisono pochi secondi prima che un sisma venga percepito dagli esseri umani a terra?",
     "options": [
-      "I meccanocettori somatosensoriali delle zampe degli uccelli (corpuscoli di Herbst) rilevano onde P primarie ad alta frequenza molto prima che arrivino le onde S distruttive.",
+      "I meccanocettori somatosensoriali delle zampe degli uccelli rilevano onde P primarie ad alta frequenza molto prima che arrivino le onde S distruttive.",
       "Gli uccelli vedono le radiazioni elettromagnetiche provenienti dalle faglie.",
       "Gli uccelli sentono l'ozono rilasciato dal terreno incrinato.",
       "Gli uccelli percepiscono gli infrasuoni dal nucleo della Terra."
     ],
-    "correctAnswer": "I meccanocettori somatosensoriali delle zampe degli uccelli (corpuscoli di Herbst) rilevano onde P primarie ad alta frequenza molto prima che arrivino le onde S distruttive.",
+    "correctAnswer": "I meccanocettori somatosensoriali delle zampe degli uccelli rilevano onde P primarie ad alta frequenza molto prima che arrivino le onde S distruttive.",
     "explanation": "Le onde sismiche compressive primarie P viaggiano quasi il doppio della velocità delle onde S di taglio, innescando comportamenti di allerta nei sensori animali sensibili."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Un corriere ha il compito di consegnare un pacco attraverso un deserto in 4 giorni. Una persona può trasportare solo 3 giorni di razioni d'acqua. Quante persone sono necessarie almeno per consegnare il pacco in sicurezza facendo tornare tutti vivi?",
     "options": [
-      "2 persone (l'aiutante cammina per 1 giorno, trasferisce 1 razione al corriere, conserva 1 giorno per tornare)",
+      "2 persone",
       "3 persone",
       "1 persona",
       "4 persone"
     ],
-    "correctAnswer": "2 persone (l'aiutante cammina per 1 giorno, trasferisce 1 razione al corriere, conserva 1 giorno per tornare)",
+    "correctAnswer": "2 persone",
     "explanation": "Giorno 1: Entrambi consumano 1 giorno di acqua. L'aiutante trasferisce 1 razione al corriere (corriere pieno con 3). L'aiutante usa l'ultima per tornare indietro. Il corriere attraversa i restanti 3 giorni."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Un chimico mette una lattina chiusa di cola dietetica e una lattina chiusa di cola zuccherata normale in un secchio d'acqua. La cola dietetica galleggia, mentre la cola normale affonda sul fondo. Perché?",
     "options": [
-      "La cola normale contiene sciroppo di mais ad alto contenuto di fruttosio denso (circa 39 grammi di zucchero), aumentando la densità complessiva della lattina oltre quella dell'acqua",
+      "La cola normale contiene sciroppo di mais ad alto contenuto di fruttosio denso, aumentando la densità complessiva della lattina oltre quella dell'acqua",
       "La cola dietetica contiene gas elio",
       "Le lattine di cola normale usano alluminio più spesso",
       "Le lattine dietetiche contengono meno volume di liquido"
     ],
-    "correctAnswer": "La cola normale contiene sciroppo di mais ad alto contenuto di fruttosio denso (circa 39 grammi di zucchero), aumentando la densità complessiva della lattina oltre quella dell'acqua",
+    "correctAnswer": "La cola normale contiene sciroppo di mais ad alto contenuto di fruttosio denso, aumentando la densità complessiva della lattina oltre quella dell'acqua",
     "explanation": "Lo zucchero aggiunge circa 39 g di massa densa senza aumentare il volume della lattina, rendendo la densità apparente della cola normale maggiore di 1,0 g/cm³."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Un escursionista perso nel bosco in una giornata nuvolosa determina con precisione il nord senza una bussola o il sole visibile. Controlla il muschio sui tronchi degli alberi e lo trova distribuito uniformemente, ma nota che la crescita dei rami degli alberi è costantemente più spessa da un lato. Quale lato?",
     "options": [
-      "Sud (nell'emisfero nord, gli alberi ricevono più luce solare diretta da sud, favorendo una crescita fogliare più vigorosa)",
+      "Sud",
       "Nord",
       "Est",
       "Ovest"
     ],
-    "correctAnswer": "Sud (nell'emisfero nord, gli alberi ricevono più luce solare diretta da sud, favorendo una crescita fogliare più vigorosa)",
+    "correctAnswer": "Sud",
     "explanation": "L'eliotropismo fotosintetico guida la crescita dei rami e la densità delle foglie verso la traiettoria del sole, che si trova a sud nelle latitudini temperate settentrionali."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "Perché un comune magnete da frigorifero si attacca saldamente alla porta di acciaio del frigorifero, ma scivola lentamente se viene inserito un singolo foglio di cartone spesso tra di loro?",
     "options": [
-      "La forza del campo magnetico diminuisce drasticamente con la distanza (inversamente più o meno al cubo o alla quarta potenza della separazione)",
+      "La forza del campo magnetico diminuisce drasticamente con la distanza",
       "Il cartone smagnetizza il magnete",
       "Il cartone crea schermatura elettromagnetica",
       "La gravità aumenta sul cartone"
     ],
-    "correctAnswer": "La forza del campo magnetico diminuisce drasticamente con la distanza (inversamente più o meno al cubo o alla quarta potenza della separazione)",
+    "correctAnswer": "La forza del campo magnetico diminuisce drasticamente con la distanza",
     "explanation": "L'attrazione magnetica dipolare cade rapidamente con la distanza (F ~ 1/r^4); aumentando lo spessore dello spazio d'aria si riduce drasticamente la forza di attrazione magnetica."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "Perché una chitarra acustica suona in modo significativamente diverso quando viene pizzicata vicino al ponte rispetto a quando viene pizzicata sopra la buca armonica?",
     "options": [
-      "Pizzicare vicino al ponte rigido eccita modi armonici ad alta frequenza (acuti), mentre pizzicare al centro eccita le frequenze fondamentali più calde.",
+      "Pizzicare vicino al ponte rigido eccita modi armonici ad alta frequenza, mentre pizzicare al centro eccita le frequenze fondamentali più calde.",
       "Le corde sono più spesse vicino al ponte.",
       "Le dita riscaldano le corde al ponte.",
       "Il pizzicare al ponte utilizza solo il pickup magnetico."
     ],
-    "correctAnswer": "Pizzicare vicino al ponte rigido eccita modi armonici ad alta frequenza (acuti), mentre pizzicare al centro eccita le frequenze fondamentali più calde.",
+    "correctAnswer": "Pizzicare vicino al ponte rigido eccita modi armonici ad alta frequenza, mentre pizzicare al centro eccita le frequenze fondamentali più calde.",
     "explanation": "La geometria dello spostamento iniziale delle corde determina i coefficienti armonici di Fourier; la vicinanza ai vincoli favorisce lunghezze d'onda brevi (timbro brillante e squillante)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "Perché un vecchio orologio a pendolo guadagna tempo e corre veloce quando viene portato alla cima di una alta montagna?",
     "options": [
-      "In realtà, corre più lentamente ad alta quota perché l'accelerazione gravitazionale g diminuisce con la distanza dal centro della Terra (T = 2*pi*sqrt(L/g))",
+      "In realtà, corre più lentamente ad alta quota perché l'accelerazione gravitazionale g diminuisce con la distanza dal centro della Terra)",
       "Corre veloce perché l'aria è più rarefatta",
       "L'aria fredda di montagna restringe gli ingranaggi",
       "La pressione atmosferica tira il pendolo"
     ],
-    "correctAnswer": "In realtà, corre più lentamente ad alta quota perché l'accelerazione gravitazionale g diminuisce con la distanza dal centro della Terra (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "In realtà, corre più lentamente ad alta quota perché l'accelerazione gravitazionale g diminuisce con la distanza dal centro della Terra)",
     "explanation": "La forza di gravità g si indebolisce con l'altitudine; poiché il periodo T è inversamente proporzionale alla radice quadrata di g, il periodo si allunga, rallentando l'orologio."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "Perché uno tsunami oceanico viaggia attraverso l'oceano aperto profondo alla stupefacente velocità di un aereo di linea (500 mph) con appena un'altezza d'onda visibile?",
     "options": [
-      "Gli tsunami sono onde a bassa profondità rispetto alla loro immensa lunghezza d'onda (centinaia di miglia), dove la velocità dell'onda è pari a sqrt(g * profondità)",
+      "Gli tsunami sono onde a bassa profondità rispetto alla loro immensa lunghezza d'onda, dove la velocità dell'onda è pari a sqrt",
       "I venti oceanici le spingono a velocità supersoniche",
       "Il calore dei vulcani sottomarini fa bollire l'acqua in avanti",
       "I terremoti inclinano il bacino oceanico"
     ],
-    "correctAnswer": "Gli tsunami sono onde a bassa profondità rispetto alla loro immensa lunghezza d'onda (centinaia di miglia), dove la velocità dell'onda è pari a sqrt(g * profondità)",
+    "correctAnswer": "Gli tsunami sono onde a bassa profondità rispetto alla loro immensa lunghezza d'onda, dove la velocità dell'onda è pari a sqrt",
     "explanation": "Poiché la lunghezza d'onda può arrivare fino a 200 km, la profondità dell'oceano (4 km) è solo una frazione. La velocità dell'onda v = sqrt(9,8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "Perché il tubo di scarico di un'automobile normale gocciola gocce d'acqua in una mattina fredda subito dopo aver avviato il motore freddo?",
     "options": [
-      "La combustione del combustibile idrocarburico produce naturalmente vapore acqueo (H2O) e anidride carbonica, che si condensano sulle pareti fredde del tubo di scarico in metallo",
+      "La combustione del combustibile idrocarburico produce naturalmente vapore acqueo e anidride carbonica, che si condensano sulle pareti fredde del tubo di scarico in metallo",
       "Il radiatore perde nel tubo di scarico",
       "La benzina è mescolata con l'acqua del rubinetto",
       "Il convertitore catalitico crea pioggia"
     ],
-    "correctAnswer": "La combustione del combustibile idrocarburico produce naturalmente vapore acqueo (H2O) e anidride carbonica, che si condensano sulle pareti fredde del tubo di scarico in metallo",
+    "correctAnswer": "La combustione del combustibile idrocarburico produce naturalmente vapore acqueo e anidride carbonica, che si condensano sulle pareti fredde del tubo di scarico in metallo",
     "explanation": "Reazione di combustione completa: C_n H_2n+2 + O2 -> CO2 + H2O. Quando il tubo di scarico è freddo, l'umidità calda dei gas di scarico condensa in gocce liquide."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "Perché un subacqueo in acque profonde dell'oceano vede tutto immerso in tonalità di blu intenso e turchese, con il rosso vivido completamente assente?",
     "options": [
-      "Le molecole d'acqua assorbono le lunghezze d'onda lunghe della luce (rosso, arancione, giallo) entro i primi 10-15 metri di profondità",
+      "Le molecole d'acqua assorbono le lunghezze d'onda lunghe della luce entro i primi 10-15 metri di profondità",
       "Gli occhialini subacquei filtrano la luce rossa",
       "I pesci consumano i fotoni della luce rossa",
       "L'acqua degli oceani profondi produce luminescenza blu"
     ],
-    "correctAnswer": "Le molecole d'acqua assorbono le lunghezze d'onda lunghe della luce (rosso, arancione, giallo) entro i primi 10-15 metri di profondità",
+    "correctAnswer": "Le molecole d'acqua assorbono le lunghezze d'onda lunghe della luce entro i primi 10-15 metri di profondità",
     "explanation": "L'assorbimento differenziale dello spettro elettromagnetico da parte dell'acqua liquida attenua rapidamente le lunghezze d'onda rosse; solo il blu ad alta energia penetra in profondità."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "Perché il ghiaccio secco (anidride carbonica solida) si trasforma direttamente in vapore senza lasciare alcuna pozza di liquido sul tavolo?",
     "options": [
-      "La pressione atmosferica al livello del mare (1 atm) è ben al di sotto della pressione del punto triplo del diossido di carbonio (5,1 atm), causando la sublimazione diretta",
+      "La pressione atmosferica al livello del mare è ben al di sotto della pressione del punto triplo del diossido di carbonio, causando la sublimazione diretta",
       "Il ghiaccio secco è fatto di aria compressa",
       "Il liquido evapora in nanosecondi",
       "Il calore della stanza distrugge il carbonio liquido"
     ],
-    "correctAnswer": "La pressione atmosferica al livello del mare (1 atm) è ben al di sotto della pressione del punto triplo del diossido di carbonio (5,1 atm), causando la sublimazione diretta",
+    "correctAnswer": "La pressione atmosferica al livello del mare è ben al di sotto della pressione del punto triplo del diossido di carbonio, causando la sublimazione diretta",
     "explanation": "Le sostanze possono esistere solo in fase liquida al di sopra della loro pressione di punto triplo. A pressione standard, il CO2 solido sublima direttamente in gas a -78,5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "Perché una persona che usa un paio di forbici ordinarie taglia facilmente un tessuto resistente vicino al perno di giunzione, ma fatica quando taglia alle punte delle lame?",
     "options": [
-      "Una distanza più corta dal perno fornisce un maggiore vantaggio meccanico e una forza di taglio più elevata (Coppia = Forza * Distanza)",
+      "Una distanza più corta dal perno fornisce un maggiore vantaggio meccanico e una forza di taglio più elevata",
       "Le lame sono più affilate vicino al perno",
       "Le punte hanno maggiore attrito",
       "Il tessuto si allunga alle punte"
     ],
-    "correctAnswer": "Una distanza più corta dal perno fornisce un maggiore vantaggio meccanico e una forza di taglio più elevata (Coppia = Forza * Distanza)",
+    "correctAnswer": "Una distanza più corta dal perno fornisce un maggiore vantaggio meccanico e una forza di taglio più elevata",
     "explanation": "Le forbici funzionano come una leva di primo tipo. Il braccio di carico è più corto vicino al fulcro, ottenendo il massimo rapporto di forza meccanica di taglio."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "Perché la cabina di un aereo sembra secca e provoca una rapida disidratazione della gola e della pelle dei passeggeri durante un lungo volo intercontinentale?",
     "options": [
-      "L'aria esterna aspirata nella cabina a quota di crociera (-50°C) contiene praticamente zero umidità assoluta, che resta secca quando viene riscaldata",
+      "L'aria esterna aspirata nella cabina a quota di crociera contiene praticamente zero umidità assoluta, che resta secca quando viene riscaldata",
       "L'aria condizionata assorbe l'umidità umana",
       "La combustione del carburante per jet secca l'aria",
       "La pressione dell'aria nella cabina fa evaporare il sudore istantaneamente"
     ],
-    "correctAnswer": "L'aria esterna aspirata nella cabina a quota di crociera (-50°C) contiene praticamente zero umidità assoluta, che resta secca quando viene riscaldata",
+    "correctAnswer": "L'aria esterna aspirata nella cabina a quota di crociera contiene praticamente zero umidità assoluta, che resta secca quando viene riscaldata",
     "explanation": "A 10.500 metri di altitudine, l'aria circostante è gelida e non può trattenere umidità; riscaldarla a 22°C riduce l'umidità relativa della cabina al di sotto del 10-15%, più secca della maggior parte dei deserti."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Un disco combinato di una cassaforte bancaria ha 40 numeri. Quante combinazioni possibili esistono per una serratura standard a 3 numeri?",
     "options": [
-      "64.000 combinazioni (40 * 40 * 40)",
+      "64.000 combinazioni",
       "120 combinazioni",
       "400 combinazioni",
       "1.600 combinazioni"
     ],
-    "correctAnswer": "64.000 combinazioni (40 * 40 * 40)",
+    "correctAnswer": "64.000 combinazioni",
     "explanation": "Ciascuna delle 3 posizioni indipendenti ha 40 possibilità: 40^3 = 64.000 combinazioni discrete."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Un comandante di sottomarino naviga sott'acqua per tre mesi senza riemergere. Come generano ossigeno fresco respirabile per l'equipaggio i sottomarini atomici dall'acqua di mare?",
     "options": [
-      "L'elettrolisi dell'acqua desalinizzata divide le molecole di H2O in ossigeno gassoso respirabile e idrogeno liberato (2 H2O -> 2 H2 + O2)",
+      "L'elettrolisi dell'acqua desalinizzata divide le molecole di H2O in ossigeno gassoso respirabile e idrogeno liberato",
       "Trasportano solo serbatoi di aria compressa",
       "Alghe chimiche assorbono CO2",
       "Filtrano l'ossigeno disciolto nei pesci"
     ],
-    "correctAnswer": "L'elettrolisi dell'acqua desalinizzata divide le molecole di H2O in ossigeno gassoso respirabile e idrogeno liberato (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "L'elettrolisi dell'acqua desalinizzata divide le molecole di H2O in ossigeno gassoso respirabile e idrogeno liberato",
     "explanation": "L'elettricità del reattore nucleare alimenta celle elettrolitiche, scindendo le molecole d'acqua per fornire una quantità illimitata di ossigeno puro."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "Perché gli uccelli posati sui fili del telefono si dispongono a distanze approssimativamente uguali l'uno dall'altro?",
     "options": [
-      "Lo spazio personale visivo individuale (distanza individuale) equilibra l'istinto sociale di gregge con il margine territoriale per evitare i beccate.",
+      "Lo spazio personale visivo individuale equilibra l'istinto sociale di gregge con il margine territoriale per evitare i beccate.",
       "La repulsione elettrica separa le loro piume.",
       "I fili hanno tacche magnetiche uguali.",
       "Per bilanciare il carico fisico del filo."
     ],
-    "correctAnswer": "Lo spazio personale visivo individuale (distanza individuale) equilibra l'istinto sociale di gregge con il margine territoriale per evitare i beccate.",
+    "correctAnswer": "Lo spazio personale visivo individuale equilibra l'istinto sociale di gregge con il margine territoriale per evitare i beccate.",
     "explanation": "La distanza individuale etologica garantisce che ogni uccello rimanga appena fuori dalla portata del becco del vicino pur mantenendo la sicurezza del gregge."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "Perché i fiumi naturali che serpeggiano sviluppano naturalmente curve a spirale (meandri) piuttosto che scorrere in linea retta su pianure piatte?",
     "options": [
-      "L'acqua scorre più velocemente intorno alla curva esterna del fiume, erodendo la sponda esterna e depositando sedimenti sulla curva interna più lenta (flusso elicoidale)",
+      "L'acqua scorre più velocemente intorno alla curva esterna del fiume, erodendo la sponda esterna e depositando sedimenti sulla curva interna più lenta",
       "Le radici degli alberi deviano i percorsi dei fiumi",
       "I terremoti curvano i letti dei fiumi",
       "I nidi di pesci bloccano le correnti rette"
     ],
-    "correctAnswer": "L'acqua scorre più velocemente intorno alla curva esterna del fiume, erodendo la sponda esterna e depositando sedimenti sulla curva interna più lenta (flusso elicoidale)",
+    "correctAnswer": "L'acqua scorre più velocemente intorno alla curva esterna del fiume, erodendo la sponda esterna e depositando sedimenti sulla curva interna più lenta",
     "explanation": "Il flusso elicoidale secondario provoca trasporto trasversale: la sponda esterna subisce erosione centrifuga (sponda tagliata), mentre la sponda interna accumula limo in barre di punta."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "Perché i pipistrelli che si muovono nell'oscurità totale non colpiscono mai fili sottili da pesca tesi in una stanza?",
     "options": [
-      "Emettono clic ultrasonici ad alta frequenza (20-100 kHz) e trasformano i piccoli ritardi degli echi Doppler in immagini acustiche 3D ad alta risoluzione.",
+      "Emettono clic ultrasonici ad alta frequenza e trasformano i piccoli ritardi degli echi Doppler in immagini acustiche 3D ad alta risoluzione.",
       "I pipistrelli hanno occhi a visione notturna a infrarossi.",
       "I fili riflettono i campi magnetici.",
       "I pipistrelli percepiscono le correnti d'aria con il loro pelo."
     ],
-    "correctAnswer": "Emettono clic ultrasonici ad alta frequenza (20-100 kHz) e trasformano i piccoli ritardi degli echi Doppler in immagini acustiche 3D ad alta risoluzione.",
+    "correctAnswer": "Emettono clic ultrasonici ad alta frequenza e trasformano i piccoli ritardi degli echi Doppler in immagini acustiche 3D ad alta risoluzione.",
     "explanation": "Gli impulsi di ecolocalizzazione laringei hanno lunghezze d'onda acustiche dell'ordine del millimetro, permettendo alla corteccia uditiva del pipistrello di ricostruire ostacoli minuti."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "Nella balistica forense, come fanno gli investigatori a dimostrare che due proiettili sparati provengono esattamente dalla stessa canna di fucile?",
     "options": [
-      "I segni microscopici di striatura (terre e costolature) impressi sul rivestimento morbido del proiettile corrispondono a caratteristiche microscopiche individuali uniche",
+      "I segni microscopici di striatura impressi sul rivestimento morbido del proiettile corrispondono a caratteristiche microscopiche individuali uniche",
       "I proiettili condividono numeri di serie identici",
       "Entrambi i proiettili pesano esattamente zero grammi",
       "La formula chimica della polvere da sparo è unica per ogni proiettile"
     ],
-    "correctAnswer": "I segni microscopici di striatura (terre e costolature) impressi sul rivestimento morbido del proiettile corrispondono a caratteristiche microscopiche individuali uniche",
+    "correctAnswer": "I segni microscopici di striatura impressi sul rivestimento morbido del proiettile corrispondono a caratteristiche microscopiche individuali uniche",
     "explanation": "Le alesatrici della rigatura lasciano imperfezioni microscopiche nella canna d'acciaio; questi graffi unici incidono striature corrispondenti su ogni rivestimento del proiettile."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "Perché un foro di proiettile attraverso un vetro produce anelli di frattura concentrici attorno al foro sul lato di uscita piuttosto che su quello di ingresso?",
     "options": [
-      "Le onde d'urto dell'impatto curvano il vetro fragile verso l'esterno in tensione sulla superficie posteriore, creando una più ampia sminuzzatura a forma di cono (frattura a cono di Hertz)",
+      "Le onde d'urto dell'impatto curvano il vetro fragile verso l'esterno in tensione sulla superficie posteriore, creando una più ampia sminuzzatura a forma di cono",
       "Il vetro si scioglie per il calore del proiettile",
       "La pressione dell'aria tira il vetro verso l'interno",
       "I proiettili ruotano solo in senso orario"
     ],
-    "correctAnswer": "Le onde d'urto dell'impatto curvano il vetro fragile verso l'esterno in tensione sulla superficie posteriore, creando una più ampia sminuzzatura a forma di cono (frattura a cono di Hertz)",
+    "correctAnswer": "Le onde d'urto dell'impatto curvano il vetro fragile verso l'esterno in tensione sulla superficie posteriore, creando una più ampia sminuzzatura a forma di cono",
     "explanation": "Il vetro cede sotto tensione piuttosto che sotto compressione. L'impatto flette la faccia posteriore in tensione, propagando una frattura conica che si irradia verso l'esterno."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "Perché un motore diesel funziona con un'efficienza del carburante eccezionale senza richiedere candele nelle sue camere di combustione?",
     "options": [
-      "L'elevato rapporto di compressione (16:1 a 22:1) riscalda l'aria del cilindro oltre 550°C, causando l'autoaccensione spontanea del carburante iniettato",
+      "L'elevato rapporto di compressione riscalda l'aria del cilindro oltre 550°C, causando l'autoaccensione spontanea del carburante iniettato",
       "Il carburante diesel contiene particelle radioattive",
       "I pistoni creano scintille elettriche perpetue",
       "I motori diesel non hanno valvole di scarico"
     ],
-    "correctAnswer": "L'elevato rapporto di compressione (16:1 a 22:1) riscalda l'aria del cilindro oltre 550°C, causando l'autoaccensione spontanea del carburante iniettato",
+    "correctAnswer": "L'elevato rapporto di compressione riscalda l'aria del cilindro oltre 550°C, causando l'autoaccensione spontanea del carburante iniettato",
     "explanation": "La compressione adiabatica dell'aria alza la temperatura oltre la soglia di autoaccensione del diesel; l'iniezione diretta del carburante innesca la combustione istantanea senza accensione elettrica."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "Perché un iceberg oceanico galleggia con circa il 90 percento della sua massa enorme sommersa e nascosta sotto la linea d'acqua?",
     "options": [
-      "La densità del ghiaccio glaciale puro (0,917 g/cm^3) è circa nove decimi della densità dell'acqua di mare fredda (1,025 g/cm^3)",
+      "La densità del ghiaccio glaciale puro è circa nove decimi della densità dell'acqua di mare fredda",
       "Gli iceberg sono magnetizzati al fondale oceanico",
       "Le correnti subacquee trascinano gli iceberg verso il basso",
       "La trottola evapora nell'aria fredda"
     ],
-    "correctAnswer": "La densità del ghiaccio glaciale puro (0,917 g/cm^3) è circa nove decimi della densità dell'acqua di mare fredda (1,025 g/cm^3)",
+    "correctAnswer": "La densità del ghiaccio glaciale puro è circa nove decimi della densità dell'acqua di mare fredda",
     "explanation": "Principio di Archimede: la frazione di volume immersa è uguale al rapporto tra la densità del ghiaccio e la densità dell'acqua di mare (0,917 / 1,025 = ~89,5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "Perché l'equipaggio di cabina di un aereo abbassa le luci interne durante un decollo o un atterraggio notturno?",
     "options": [
-      "Per permettere agli occhi dei passeggeri e dell'equipaggio di adattarsi al buio (adattamento dei bastoncelli alla rodopsina) in caso di evacuazione di emergenza al buio",
+      "Per permettere agli occhi dei passeggeri e dell'equipaggio di adattarsi al buio in caso di evacuazione di emergenza al buio",
       "Per conservare l'energia della batteria dell'aereo",
       "Per aiutare i passeggeri a dormire",
       "Per prevenire la rilevazione dai radar a terra"
     ],
-    "correctAnswer": "Per permettere agli occhi dei passeggeri e dell'equipaggio di adattarsi al buio (adattamento dei bastoncelli alla rodopsina) in caso di evacuazione di emergenza al buio",
+    "correctAnswer": "Per permettere agli occhi dei passeggeri e dell'equipaggio di adattarsi al buio in caso di evacuazione di emergenza al buio",
     "explanation": "L'adattamento al buio richiede fino a 20-30 minuti; l'abbassamento delle luci della cabina garantisce la visione notturna immediata se le luci si guastano durante un atterraggio di emergenza notturno improvviso."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "In un villaggio remoto, il barbiere rade tutti gli uomini, e solo quegli uomini, che non si radono da soli. Chi rade il barbiere?",
     "options": [
-      "È un paradosso logicamente impossibile (Paradosso di Russell)",
+      "È un paradosso logicamente impossibile",
       "Il barbiere si rade da solo",
       "Il sindaco della città lo rade",
       "Il suo apprendista lo rade"
     ],
-    "correctAnswer": "È un paradosso logicamente impossibile (Paradosso di Russell)",
+    "correctAnswer": "È un paradosso logicamente impossibile",
     "explanation": "Se si rade, viola la regola radendo un uomo che si rade da solo. Se non lo fa, deve radersi da solo. La premessa è auto-contraddittoria."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Un cavo dell'ascensore si rompe al 40° piano. Un passeggero può sopravvivere all'impatto terminale saltando verso l'alto proprio quando la cabina raggiunge il piano terra?",
     "options": [
-      "No, la velocità di salto umano (2-3 m/s) compensa appena la velocità catastrofica dell'impatto verso il basso (30+ m/s)",
+      "No, la velocità di salto umano compensa appena la velocità catastrofica dell'impatto verso il basso",
       "Sì, saltare annulla completamente l'impulso",
       "Solo se l'ascensore è imbottito di schiuma",
       "Sì, se saltano orizzontalmente"
     ],
-    "correctAnswer": "No, la velocità di salto umano (2-3 m/s) compensa appena la velocità catastrofica dell'impatto verso il basso (30+ m/s)",
+    "correctAnswer": "No, la velocità di salto umano compensa appena la velocità catastrofica dell'impatto verso il basso",
     "explanation": "La caduta libera dal 40° piano accelera la cabina e il passeggero a ~35 m/s. Un salto verso l'alto di 3 m/s lascia una velocità netta d'impatto letale di 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Se punti una torcia in avanti dal paraurti anteriore di un'astronave che viaggia al 99 percento della velocità della luce, a quale velocità viaggia il fascio di luce?",
     "options": [
-      "Alla velocità della luce (c) in tutti i sistemi di riferimento inerziali",
+      "Alla velocità della luce in tutti i sistemi di riferimento inerziali",
       "A 1,99 volte la velocità della luce",
       "A 0,99 volte la velocità della luce",
       "A doppia velocità del suono"
     ],
-    "correctAnswer": "Alla velocità della luce (c) in tutti i sistemi di riferimento inerziali",
+    "correctAnswer": "Alla velocità della luce in tutti i sistemi di riferimento inerziali",
     "explanation": "Postulato della Teoria della Relatività Ristretta di Einstein: la velocità della luce nel vuoto c (300.000 km/s) è invariante in tutti i sistemi di riferimento inerziali."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "Perché il nocciolo di un reattore nucleare emette un bagliore blu spettrale e ultraterreno sott'acqua (radiazione Cherenkov)?",
     "options": [
-      "Le particelle beta cariche viaggiano attraverso l'acqua più velocemente della velocità di fase della luce in quel mezzo (c / 1,33)",
+      "Le particelle beta cariche viaggiano attraverso l'acqua più velocemente della velocità di fase della luce in quel mezzo",
       "L'uranio emette luce laser blu",
       "L'acqua diventa radioattiva e brilla",
       "Il rivestimento di piombo scintilla sott'acqua"
     ],
-    "correctAnswer": "Le particelle beta cariche viaggiano attraverso l'acqua più velocemente della velocità di fase della luce in quel mezzo (c / 1,33)",
+    "correctAnswer": "Le particelle beta cariche viaggiano attraverso l'acqua più velocemente della velocità di fase della luce in quel mezzo",
     "explanation": "Nell'acqua, la luce viaggia a 0,75c (~225.000 km/s). Gli elettroni relativistici che superano questa velocità locale producono un'onda d'urto ottica analoga a un boom sonico."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "Perché gli astronauti all'interno della Stazione Spaziale Internazionale fluttuano in assenza di peso, anche se la gravità terrestre alla loro altitudine (400 km) è circa il 90 percento della gravità superficiale?",
     "options": [
-      "La stazione spaziale e gli astronauti sono in caduta libera continua verso la Terra mentre viaggiano lateralmente alla velocità orbitale (17.500 mph)",
+      "La stazione spaziale e gli astronauti sono in caduta libera continua verso la Terra mentre viaggiano lateralmente alla velocità orbitale",
       "La gravità terrestre si ferma a 100 km",
       "I razzi spingono costantemente contro la gravità",
       "Gli scudi della stazione spaziale bloccano la gravità"
     ],
-    "correctAnswer": "La stazione spaziale e gli astronauti sono in caduta libera continua verso la Terra mentre viaggiano lateralmente alla velocità orbitale (17.500 mph)",
+    "correctAnswer": "La stazione spaziale e gli astronauti sono in caduta libera continua verso la Terra mentre viaggiano lateralmente alla velocità orbitale",
     "explanation": "L'accelerazione centripeta è uguale all'accelerazione gravitazionale locale (v^2 / R = g). Il veicolo spaziale cade intorno alla Terra continuamente, producendo un apparente zero-G."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Come può il piccolo gambero mantide colpire con una velocità esplosiva sufficiente sotto l'acqua da frantumare i pesanti vetri dell'acquario?",
     "options": [
-      "Il suo bastone si accelera più veloce di un proiettile di fucile (10.000 G), generando bolle di cavitazione il cui collasso produce immense onde d'urto acustiche e temperature di 4.000°C.",
+      "Il suo bastone si accelera più veloce di un proiettile di fucile, generando bolle di cavitazione il cui collasso produce immense onde d'urto acustiche e temperature di 4.000°C.",
       "Ha organi elettrici stordenti come un'anguila.",
       "Spara aghi di veleno pressurizzati.",
       "Taglia il vetro con denti di diamante."
     ],
-    "correctAnswer": "Il suo bastone si accelera più veloce di un proiettile di fucile (10.000 G), generando bolle di cavitazione il cui collasso produce immense onde d'urto acustiche e temperature di 4.000°C.",
+    "correctAnswer": "Il suo bastone si accelera più veloce di un proiettile di fucile, generando bolle di cavitazione il cui collasso produce immense onde d'urto acustiche e temperature di 4.000°C.",
     "explanation": "I club dactyli biologici a molla rilasciano energia elastica immagazzinata in microsecondi; il collasso della bolla di vuoto da cavitazione idrodinamica crea onde d'urto distruttive secondarie."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "Perché un cucchiaio con il lato curvo posto sotto un flusso d'acqua liscia di un rubinetto viene attratto fortemente nel getto d'acqua invece di essere respinto?",
     "options": [
-      "Il fluido aderisce alla superficie convessa e il flusso deviato crea una zona di bassa pressione che tira il cucchiaio (effetto Coandă)",
+      "Il fluido aderisce alla superficie convessa e il flusso deviato crea una zona di bassa pressione che tira il cucchiaio",
       "L'acqua magnetizza l'acciaio inossidabile",
       "La tensione superficiale spinge il cucchiaio",
       "La pressione dell'aria spinge l'acqua verso l'esterno"
     ],
-    "correctAnswer": "Il fluido aderisce alla superficie convessa e il flusso deviato crea una zona di bassa pressione che tira il cucchiaio (effetto Coandă)",
+    "correctAnswer": "Il fluido aderisce alla superficie convessa e il flusso deviato crea una zona di bassa pressione che tira il cucchiaio",
     "explanation": "L'effetto Coandă descrive l'adesione del fluido a una superficie curva; secondo la terza legge di Newton, deviare il fluido verso l'esterno esercita una forza uguale verso l'interno sul cucchiaio."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "Perché la curva di un lanciatore di baseball devia drasticamente lateralmente in volo quando viene lanciata con un alto spin superiore o laterale?",
     "options": [
-      "L'aria scorre più velocemente sul lato che gira nella direzione del volo, abbassando la pressione e creando una forza aerodinamica laterale (effetto Magnus)",
+      "L'aria scorre più velocemente sul lato che gira nella direzione del volo, abbassando la pressione e creando una forza aerodinamica laterale",
       "Le dita del lanciatore ungono la palla",
       "Le correnti di vento seguono le cuciture",
       "La gravità terrestre piega lateralmente la palla"
     ],
-    "correctAnswer": "L'aria scorre più velocemente sul lato che gira nella direzione del volo, abbassando la pressione e creando una forza aerodinamica laterale (effetto Magnus)",
+    "correctAnswer": "L'aria scorre più velocemente sul lato che gira nella direzione del volo, abbassando la pressione e creando una forza aerodinamica laterale",
     "explanation": "L'effetto Magnus: la superficie rotante trascina uno strato limite d'aria sottile, accelerando il flusso d'aria su un lato e rallentandolo sull'altro, creando uno squilibrio di pressione laterale netto."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "Perché una miscela di amido di mais e acqua (Oobleck) si comporta come un liquido fluido quando viene mescolata delicatamente, ma diventa una superficie solida come una roccia quando viene colpita con un pugno?",
     "options": [
-      "L'elevato stress di taglio costringe i granuli di amido a bloccarsi meccanicamente in una rete cristallina rigida e interbloccata (fluido dilatante a ispessimento per taglio)",
+      "L'elevato stress di taglio costringe i granuli di amido a bloccarsi meccanicamente in una rete cristallina rigida e interbloccata",
       "L'acqua evapora istantaneamente sotto pressione",
       "L'attrito riscalda l'amido trasformandolo in colla",
       "Le bolle d'aria si espandono sotto impatto"
     ],
-    "correctAnswer": "L'elevato stress di taglio costringe i granuli di amido a bloccarsi meccanicamente in una rete cristallina rigida e interbloccata (fluido dilatante a ispessimento per taglio)",
+    "correctAnswer": "L'elevato stress di taglio costringe i granuli di amido a bloccarsi meccanicamente in una rete cristallina rigida e interbloccata",
     "explanation": "Nei fluidi dilatanti non newtoniani, alti tassi di deformazione costringono lo strato lubrificante d'acqua a uscire da tra le micro-particelle sospese, causando un blocco fisico delle particelle."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "Perché un normale tubo flessibile in plastica continua a trasferire liquido oltre una barriera alta anche all'interno di una camera a vuoto evacuata?",
     "options": [
-      "I legami intermolecolari coesivi (resistenza alla trazione del liquido) tirano il fluido verso l'alto lungo il tubo come una catena in movimento continuo",
+      "I legami intermolecolari coesivi tirano il fluido verso l'alto lungo il tubo come una catena in movimento continuo",
       "La pressione atmosferica spinge il liquido verso l'alto",
       "La gravità tira il serbatoio verso il basso",
       "Solo l'azione capillare guida il sifone"
     ],
-    "correctAnswer": "I legami intermolecolari coesivi (resistenza alla trazione del liquido) tirano il fluido verso l'alto lungo il tubo come una catena in movimento continuo",
+    "correctAnswer": "I legami intermolecolari coesivi tirano il fluido verso l'alto lungo il tubo come una catena in movimento continuo",
     "explanation": "Sebbene la pressione atmosferica aiuti i sifoni nell'aria, gli esperimenti dimostrano che i sifoni funzionano in alto vuoto grazie alla coesione del liquido e allo squilibrio della gravità."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "Perché inalare gas denso esafluoruro di zolfo (SF6) fa sembrare la voce di una persona drammaticamente profonda, baritonale e demoniaca?",
     "options": [
-      "Il suono viaggia molto più lentamente nel gas pesante SF6 (circa 150 m/s), spostando i formanti risonanti del tratto vocale verso il basso nei registri bassi profondi",
+      "Il suono viaggia molto più lentamente nel gas pesante SF6, spostando i formanti risonanti del tratto vocale verso il basso nei registri bassi profondi",
       "L'SF6 paralizza le corde vocali in posizione aperta",
       "L'SF6 raffredda la laringe fino a congelamento",
       "L'SF6 contiene enzimi smorzanti per l'audio"
     ],
-    "correctAnswer": "Il suono viaggia molto più lentamente nel gas pesante SF6 (circa 150 m/s), spostando i formanti risonanti del tratto vocale verso il basso nei registri bassi profondi",
+    "correctAnswer": "Il suono viaggia molto più lentamente nel gas pesante SF6, spostando i formanti risonanti del tratto vocale verso il basso nei registri bassi profondi",
     "explanation": "L'SF6 è cinque volte più denso dell'aria; la minore velocità del suono comprime le lunghezze d'onda acustiche, abbassando le frequenze dei formanti risonanti di oltre un'ottava."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Quale stato termodinamico unico permette all'acqua pura di esistere simultaneamente in equilibrio fisico come ghiaccio solido, acqua liquida e vapore acqueo nello stesso becher?",
     "options": [
-      "Il punto triplo dell'acqua (0,01°C a 611,65 Pa)",
+      "Il punto triplo dell'acqua",
       "Il punto critico dell'acqua",
       "Temperatura zero assoluto",
       "La soglia di Leidenfrost"
     ],
-    "correctAnswer": "Il punto triplo dell'acqua (0,01°C a 611,65 Pa)",
+    "correctAnswer": "Il punto triplo dell'acqua",
     "explanation": "Secondo la regola delle fasi di Gibbs, tre fasi di una sostanza pura possono coesistere in equilibrio con esattamente zero gradi di libertà: 273,16 K e 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "Perché schiacciare una caramella Lifesaver al wintergreen o un cristallo di zucchero secco con delle pinze nel buio completo produce un lampo vivido di luce visibile blu-verde?",
     "options": [
-      "La frattura di cristalli asimmetrici separa le cariche elettriche che ionizzano l'azoto nell'aria, eccitando la fluorescenza (triboluminescenza)",
+      "La frattura di cristalli asimmetrici separa le cariche elettriche che ionizzano l'azoto nell'aria, eccitando la fluorescenza",
       "L'attrito innesca miniature esplosioni di zucchero",
       "Le pinze scintillano per induzione statica",
       "Lo zucchero si trasforma in fosforo radioattivo"
     ],
-    "correctAnswer": "La frattura di cristalli asimmetrici separa le cariche elettriche che ionizzano l'azoto nell'aria, eccitando la fluorescenza (triboluminescenza)",
+    "correctAnswer": "La frattura di cristalli asimmetrici separa le cariche elettriche che ionizzano l'azoto nell'aria, eccitando la fluorescenza",
     "explanation": "La triboluminescenza si verifica quando la frattura meccanica taglia piani cristallini asimmetrici, generando alte tensioni che si scaricano come micro-lampi, eccitando l'emissione di azoto."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "Perché Albert Einstein vinse il Premio Nobel per la Fisica del 1921 per aver spiegato l'Effetto Fotoelettrico piuttosto che per la sua famosa Teoria della Relatività?",
     "options": [
-      "Dimostrò che la luce trasmette energia in pacchetti quantizzati discreti (fotoni), dando inizio alla meccanica quantistica moderna",
+      "Dimostrò che la luce trasmette energia in pacchetti quantizzati discreti, dando inizio alla meccanica quantistica moderna",
       "Il comitato Nobel pensava che la Relatività fosse un'illusione ottica",
       "L'Effetto Fotoelettrico ha creato le bombe atomiche",
       "La Relatività aveva già vinto prima"
     ],
-    "correctAnswer": "Dimostrò che la luce trasmette energia in pacchetti quantizzati discreti (fotoni), dando inizio alla meccanica quantistica moderna",
+    "correctAnswer": "Dimostrò che la luce trasmette energia in pacchetti quantizzati discreti, dando inizio alla meccanica quantistica moderna",
     "explanation": "Einstein dimostrò che l'emissione di elettroni dipende dalla frequenza dei fotoni incidenti (E = hf), non dall'intensità dell'onda, stabilendo la dualità onda-particella."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "Perché il Principio di Indeterminazione di Werner Heisenberg stabilisce che non si può mai conoscere simultaneamente sia la posizione esatta che il momento esatto di una particella subatomica?",
     "options": [
-      "La posizione e il momento sono variabili coniugate della trasformata di Fourier governate da operatori quantistici non commutativi (Delta x * Delta p >= h-bar / 2)",
+      "La posizione e il momento sono variabili coniugate della trasformata di Fourier governate da operatori quantistici non commutativi",
       "I microscopi non sono ancora costruiti abbastanza precisi",
       "La luce e il calore spingono via la particella",
       "Le particelle subatomiche distruggono gli strumenti di misura"
     ],
-    "correctAnswer": "La posizione e il momento sono variabili coniugate della trasformata di Fourier governate da operatori quantistici non commutativi (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "La posizione e il momento sono variabili coniugate della trasformata di Fourier governate da operatori quantistici non commutativi",
     "explanation": "Il principio di indeterminazione non è una limitazione degli strumenti di misura, ma una proprietà intrinseca ondulatoria della materia: un pacchetto d'onda localizzato contiene uno spettro ampio di lunghezze d'onda."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "Perché il cielo notturno è scuro anziché brillare intensamente come la superficie del Sole, nonostante ci siano trilioni di stelle in ogni direzione (Paradosso di Olbers)?",
     "options": [
-      "L'universo ha un'età finita (13,8 miliardi di anni) ed è in espansione, rendendo la luce più rossa e limitando l'orizzonte osservabile.",
+      "L'universo ha un'età finita ed è in espansione, rendendo la luce più rossa e limitando l'orizzonte osservabile.",
       "La polvere interstellare blocca il 100 percento della luce delle stelle.",
       "Le stelle brillano solo durante le ore diurne.",
       "La materia oscura assorbe tutta la luce distante."
     ],
-    "correctAnswer": "L'universo ha un'età finita (13,8 miliardi di anni) ed è in espansione, rendendo la luce più rossa e limitando l'orizzonte osservabile.",
+    "correctAnswer": "L'universo ha un'età finita ed è in espansione, rendendo la luce più rossa e limitando l'orizzonte osservabile.",
     "explanation": "Se l'universo fosse statico, infinitamente vecchio e infinito, ogni linea di vista terminerebbe su una stella. L'età finita e lo spostamento verso il rosso cosmologico risolvono il paradosso."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "Perché la stessa faccia della Luna guarda sempre la Terra, lasciando l'emisfero opposto permanentemente nascosto agli osservatori terrestri?",
     "options": [
-      "La frizione delle maree gravitazionali dissipò l'energia rotazionale fino a quando il periodo di rotazione della Luna si sincronizzò con il suo periodo orbitale (blocco mareale)",
+      "La frizione delle maree gravitazionali dissipò l'energia rotazionale fino a quando il periodo di rotazione della Luna si sincronizzò con il suo periodo orbitale",
       "Il lato lontano è troppo pesante per girarsi",
       "Il polo magnetico della Terra ancora la Luna",
       "La Luna non ruota affatto sul proprio asse"
     ],
-    "correctAnswer": "La frizione delle maree gravitazionali dissipò l'energia rotazionale fino a quando il periodo di rotazione della Luna si sincronizzò con il suo periodo orbitale (blocco mareale)",
+    "correctAnswer": "La frizione delle maree gravitazionali dissipò l'energia rotazionale fino a quando il periodo di rotazione della Luna si sincronizzò con il suo periodo orbitale",
     "explanation": "I rigonfiamenti mareali della Terra esercitarono una coppia gravitazionale sulla Luna per miliardi di anni, rallentandone la rotazione fino a quando il suo periodo orbitale eguagliò la rotazione assiale (risonanza 1:1)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "Perché l'aerogel (fumo congelato)—composto per oltre il 99 percento da aria vuota—è in grado di proteggere la pelle umana dalla fiamma diretta di un cannello senza scaldarsi?",
     "options": [
-      "La sua rete di nanopori di silice altamente tortuosa sopprime la conduzione termica, mentre i diametri dei pori (20 nm) sono più piccoli del percorso libero medio dell'aria (effetto Knudsen)",
+      "La sua rete di nanopori di silice altamente tortuosa sopprime la conduzione termica, mentre i diametri dei pori sono più piccoli del percorso libero medio dell'aria",
       "L'aerogel è fatto di ghiaccio solido",
       "Il cannello riflette sull'aerogel",
       "L'aria all'interno dell'aerogel si trasforma in elio liquido"
     ],
-    "correctAnswer": "La sua rete di nanopori di silice altamente tortuosa sopprime la conduzione termica, mentre i diametri dei pori (20 nm) sono più piccoli del percorso libero medio dell'aria (effetto Knudsen)",
+    "correctAnswer": "La sua rete di nanopori di silice altamente tortuosa sopprime la conduzione termica, mentre i diametri dei pori sono più piccoli del percorso libero medio dell'aria",
     "explanation": "L'effetto Knudsen: le molecole di gas in pori da 20 nm collidono con le pareti dei pori piuttosto che tra di loro, bloccando completamente il trasferimento di calore conduttivo e convettivo del gas."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "Perché il One-Time Pad (cifrario di Vernam) è matematicamente dimostrato essere completamente infrangibile anche per un avversario con potenza di calcolo infinita?",
     "options": [
-      "Quando si utilizza una chiave veramente casuale lunga quanto il testo in chiaro, usata una sola volta, il testo cifrato rivela zero informazioni di Shannon (segretezza perfetta)",
+      "Quando si utilizza una chiave veramente casuale lunga quanto il testo in chiaro, usata una sola volta, il testo cifrato rivela zero informazioni di Shannon",
       "La chiave è scritta con inchiostro quantistico",
       "Il codice distrugge i computer",
       "Usa numeri primi più grandi dell'universo"
     ],
-    "correctAnswer": "Quando si utilizza una chiave veramente casuale lunga quanto il testo in chiaro, usata una sola volta, il testo cifrato rivela zero informazioni di Shannon (segretezza perfetta)",
+    "correctAnswer": "Quando si utilizza una chiave veramente casuale lunga quanto il testo in chiaro, usata una sola volta, il testo cifrato rivela zero informazioni di Shannon",
     "explanation": "Claude Shannon ha dimostrato la segretezza teorica dell'informazione: H(M | C) = H(M). Poiché ogni testo in chiaro della stessa lunghezza è ugualmente probabile, l'attacco brute-force restituisce tutti i testi possibili."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "Nella teoria della probabilità, perché servono solo 23 persone in una stanza per avere una probabilità superiore al 50% che due persone condividano esattamente lo stesso compleanno (il Paradosso del Compleanno)?",
     "options": [
-      "Si confrontano coppie di persone (253 coppie distinte) invece di confrontare individui con una singola data",
+      "Si confrontano coppie di persone invece di confrontare individui con una singola data",
       "Gli anni bisestili hanno 366 giorni",
       "La maggior parte delle persone nasce in estate",
       "Le persone dimenticano le loro date di nascita effettive"
     ],
-    "correctAnswer": "Si confrontano coppie di persone (253 coppie distinte) invece di confrontare individui con una singola data",
+    "correctAnswer": "Si confrontano coppie di persone invece di confrontare individui con una singola data",
     "explanation": "Con 23 individui, il numero di combinazioni di coppie distinte è 23*22/2 = 253. La probabilità complementare di zero corrispondenze scende al di sotto di 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "Nel problema di Bella Addormentata, Bella viene messa a dormire e svegliata il lunedì (e anche il martedì se una moneta cade su Croce, con la sua memoria cancellata). Al risveglio, qual è la sua credenza soggettiva che la moneta sia caduta su Testa?",
     "options": [
-      "I 'Mezzisti' sostengono che la probabilità a priori rimanga 1/2, mentre i 'Terzisti' sostengono che ella si trovi in uno dei 3 eventi di risveglio ugualmente probabili (1/3).",
+      "I 'Mezzisti' sostengono che la probabilità a priori rimanga 1/2, mentre i 'Terzisti' sostengono che ella si trovi in uno dei 3 eventi di risveglio ugualmente probabili.",
       "Calcola esattamente 3/4.",
       "La sua credenza scende a zero.",
       "Il lancio della moneta è proibito."
     ],
-    "correctAnswer": "I 'Mezzisti' sostengono che la probabilità a priori rimanga 1/2, mentre i 'Terzisti' sostengono che ella si trovi in uno dei 3 eventi di risveglio ugualmente probabili (1/3).",
+    "correctAnswer": "I 'Mezzisti' sostengono che la probabilità a priori rimanga 1/2, mentre i 'Terzisti' sostengono che ella si trovi in uno dei 3 eventi di risveglio ugualmente probabili.",
     "explanation": "I Terzisti osservano che ci sono tre scenari di risveglio indistinguibili (Lun/Testa, Lun/Croce, Mar/Croce), rendendo Testa 1/3. I Mezzisti sostengono che non è stata acquisita nuova evidenza rilevante."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "Nel Paradosso della Impiccagione Inaspettata, un giudice condanna un prigioniero a essere impiccato in un giorno feriale a mezzogiorno, ma promette che il giorno sarà una totale sorpresa. Perché l'induzione all'indietro non salva il prigioniero?",
     "options": [
-      "Una sorpresa è uno stato epistemologico; la deduzione logica del prigioniero che non possa accadere rende venerdì (o qualsiasi giorno) una vera sorpresa",
+      "Una sorpresa è uno stato epistemologico; la deduzione logica del prigioniero che non possa accadere rende venerdì una vera sorpresa",
       "Il giudice annulla l'esecuzione",
       "Il carcere ha solo 3 giorni",
       "I prigionieri non riescono a pensare chiaramente"
     ],
-    "correctAnswer": "Una sorpresa è uno stato epistemologico; la deduzione logica del prigioniero che non possa accadere rende venerdì (o qualsiasi giorno) una vera sorpresa",
+    "correctAnswer": "Una sorpresa è uno stato epistemologico; la deduzione logica del prigioniero che non possa accadere rende venerdì una vera sorpresa",
     "explanation": "Il prigioniero dedusse che non poteva accadere venerdì, poi giovedì, e così via, concludendo che era impossibile. Quando fu impiccato mercoledì, rimase completamente sorpreso, convalidando il decreto del giudice."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "Nell'Esperimento di Selezione di Wason, perché oltre l'80% delle persone non riesce a testare la regola 'Se una carta mostra una vocale da un lato, deve mostrare un numero pari dall'altro' con le carte [A, K, 4, 7]?",
     "options": [
-      "Bias di conferma: le persone girano la carta '4' per confermare la regola invece di girare la '7' per cercare di falsificarla (modus tollens)",
+      "Bias di conferma: le persone girano la carta '4' per confermare la regola invece di girare la '7' per cercare di falsificarla",
       "Le persone confondono lettere e numeri",
       "Le carte hanno il retro vuoto",
       "I numeri pari portano fortuna"
     ],
-    "correctAnswer": "Bias di conferma: le persone girano la carta '4' per confermare la regola invece di girare la '7' per cercare di falsificarla (modus tollens)",
+    "correctAnswer": "Bias di conferma: le persone girano la carta '4' per confermare la regola invece di girare la '7' per cercare di falsificarla",
     "explanation": "La regola è P -> Q. Per testarla, bisogna controllare P (carta 'A') e non-Q (carta '7'). Girare '4' (Q) significa affermare il conseguente e non può falsificare la regola."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "Perché i pazienti con cecità corticale (blindsight) possono indicare con precisione le luci in movimento in una stanza mentre giurano di vedere un buio assoluto?",
     "options": [
-      "Le vie visive sottocorticali (collicolo superiore) elaborano la posizione spaziale indipendentemente dalla coscienza della corteccia visiva primaria (V1).",
+      "Le vie visive sottocorticali elaborano la posizione spaziale indipendentemente dalla coscienza della corteccia visiva primaria.",
       "La luce passa attraverso la pelle della fronte.",
       "I pazienti sentono ronzare i fotoni.",
       "La memoria ricrea le luci."
     ],
-    "correctAnswer": "Le vie visive sottocorticali (collicolo superiore) elaborano la posizione spaziale indipendentemente dalla coscienza della corteccia visiva primaria (V1).",
+    "correctAnswer": "Le vie visive sottocorticali elaborano la posizione spaziale indipendentemente dalla coscienza della corteccia visiva primaria.",
     "explanation": "Le lesioni a V1 estinguono la consapevolezza visiva cosciente, ma le antiche vie retinotettali bypassano V1 direttamente verso il mesencefalo, permettendo la navigazione motoria inconscia."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "Nell'Esperimento della Scelta Ritardata di John Archibald Wheeler, come appare il fatto che la scelta di come misurare un fotone nel presente influenzi la sua storia passata di miliardi di anni?",
     "options": [
-      "Il fotone non acquisisce una storia passata definita (percorso ondulatorio o particellare) fino a quando non viene scelta la configurazione di misura macroscopica finale",
+      "Il fotone non acquisisce una storia passata definita fino a quando non viene scelta la configurazione di misura macroscopica finale",
       "Il fotone viaggia fisicamente all'indietro nel tempo",
       "I rilevatori futuri emettono onde di tachioni",
       "Le lenti immagazzinano fotoni in cavità di cristallo"
     ],
-    "correctAnswer": "Il fotone non acquisisce una storia passata definita (percorso ondulatorio o particellare) fino a quando non viene scelta la configurazione di misura macroscopica finale",
+    "correctAnswer": "Il fotone non acquisisce una storia passata definita fino a quando non viene scelta la configurazione di misura macroscopica finale",
     "explanation": "Wheeler ha mostrato che i fotoni provenienti da quasar distanti deviati dal lensing gravitazionale rimangono in una sovrapposizione di percorsi fino a quando l'astronomo sceglie oggi se inserire uno splitter del fascio."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "Perché la resistenza di Hall nell'Effetto Hall Quantistico è quantizzata con estrema precisione matematica in esatti plateau di h / (n * e^2)?",
     "options": [
-      "Gli invarianti topologici (numeri di Chern) proteggono i canali di conduzione chiralità periferica contro tutte le impurità e imperfezioni geometriche",
+      "Gli invarianti topologici proteggono i canali di conduzione chiralità periferica contro tutte le impurità e imperfezioni geometriche",
       "I laboratori calibrano gli strumenti su costanti fisse",
       "I voltmetri arrotondano automaticamente i numeri",
       "L'azoto liquido congela i difetti del rame"
     ],
-    "correctAnswer": "Gli invarianti topologici (numeri di Chern) proteggono i canali di conduzione chiralità periferica contro tutte le impurità e imperfezioni geometriche",
+    "correctAnswer": "Gli invarianti topologici proteggono i canali di conduzione chiralità periferica contro tutte le impurità e imperfezioni geometriche",
     "explanation": "Thouless, Kohmoto, Nightingale e den Nijs (TKNN) hanno mostrato che la conduttanza di Hall è direttamente proporzionale al primo numero di Chern, un intero topologico immune a deformazioni continue e disordine."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "Nel Problema dell'Asimmetria Baryonica, perché il nostro universo è composto quasi interamente da materia piuttosto che da parti uguali di materia e antimateria?",
     "options": [
-      "Condizioni di Sakharov: violazione CP, violazione del numero barionico e allontanamento dall'equilibrio termico favorirono un piccolo eccesso di materia (1 su un miliardo)",
+      "Condizioni di Sakharov: violazione CP, violazione del numero barionico e allontanamento dall'equilibrio termico favorirono un piccolo eccesso di materia",
       "L'antimateria ha massa gravitazionale negativa ed è caduta via",
       "L'antimateria è evaporata attraverso i buchi neri",
       "L'antimateria non è mai esistita"
     ],
-    "correctAnswer": "Condizioni di Sakharov: violazione CP, violazione del numero barionico e allontanamento dall'equilibrio termico favorirono un piccolo eccesso di materia (1 su un miliardo)",
+    "correctAnswer": "Condizioni di Sakharov: violazione CP, violazione del numero barionico e allontanamento dall'equilibrio termico favorirono un piccolo eccesso di materia",
     "explanation": "Durante la bariongenesi primordiale, per ogni 1.000.000.000 di particelle di antimateria annichilite con la materia, 1.000.000.001 particelle di materia furono formate, lasciando dietro di sé la materia residua che forma le nostre galassie."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "Perché il beaming relativistico fa sembrare un getto astrofisico diretto verso la Terra fino a 1.000 volte più luminoso rispetto al getto identico diretto lontano?",
     "options": [
-      "Le trasformazioni di Lorentz concentrano l'emissione di fotoni in un cono stretto rivolto in avanti e spostano la frequenza verso il blu (Doppler boosting)",
+      "Le trasformazioni di Lorentz concentrano l'emissione di fotoni in un cono stretto rivolto in avanti e spostano la frequenza verso il blu",
       "Il getto in avvicinamento brucia idrogeno puro",
       "Il contro-getto entra in nebulose oscure",
       "La gravità magnifica il cono in avvicinamento"
     ],
-    "correctAnswer": "Le trasformazioni di Lorentz concentrano l'emissione di fotoni in un cono stretto rivolto in avanti e spostano la frequenza verso il blu (Doppler boosting)",
+    "correctAnswer": "Le trasformazioni di Lorentz concentrano l'emissione di fotoni in un cono stretto rivolto in avanti e spostano la frequenza verso il blu",
     "explanation": "A causa dell'aberrazione relativistica e dello spostamento Doppler, la densità di flusso osservata scala come S_obs = S_0 * delta^(3 + alpha), aumentando la radiazione verso l'osservatore mentre attenua il getto in allontanamento."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Come può l'acqua distillata ultra-pura rimanere in forma liquida a -10°C o -15°C senza congelare (Sovroraffreddamento)?",
     "options": [
-      "L'acqua richiede un seme di nucleazione microscopico (polvere o nucleo di ghiaccio) per innescare la transizione di fase del reticolo cristallino.",
+      "L'acqua richiede un seme di nucleazione microscopico per innescare la transizione di fase del reticolo cristallino.",
       "L'acqua distillata manca di atomi di idrogeno.",
       "Il freddo estremo trasforma l'acqua in acqua pesante.",
       "L'acqua pura ha punto di congelamento zero."
     ],
-    "correctAnswer": "L'acqua richiede un seme di nucleazione microscopico (polvere o nucleo di ghiaccio) per innescare la transizione di fase del reticolo cristallino.",
+    "correctAnswer": "L'acqua richiede un seme di nucleazione microscopico per innescare la transizione di fase del reticolo cristallino.",
     "explanation": "Il congelamento è una transizione di fase di primo ordine che richiede un raggio critico di nucleazione per superare le penalità dovute all'energia superficiale. In assenza di impurità, la nucleazione omogenea si verifica solo al di sotto di -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Come fa un termocoppia a generare una tensione elettrica quando due fili metallici dissimili sono uniti tra loro con le loro giunzioni mantenute a temperature diverse (l'effetto Seebeck)?",
     "options": [
-      "I portatori di carica (elettroni o lacune) diffondono dalla giunzione calda verso la giunzione fredda, creando una differenza di potenziale termoelettrica.",
+      "I portatori di carica diffondono dalla giunzione calda verso la giunzione fredda, creando una differenza di potenziale termoelettrica.",
       "Il calore fonde il rame in acido della batteria.",
       "Il metallo freddo produce attrito statico.",
       "L'espansione termica comprime gli elettroni."
     ],
-    "correctAnswer": "I portatori di carica (elettroni o lacune) diffondono dalla giunzione calda verso la giunzione fredda, creando una differenza di potenziale termoelettrica.",
+    "correctAnswer": "I portatori di carica diffondono dalla giunzione calda verso la giunzione fredda, creando una differenza di potenziale termoelettrica.",
     "explanation": "Thomas Johann Seebeck scoprì che un gradiente di temperatura nabla T induce la diffusione dei portatori termici, generando un campo elettrico E = -S * nabla T, dove S è il coefficiente di Seebeck del materiale."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "Perché un superconduttore ad alta temperatura posto sopra un magnete permanente non lo respinge semplicemente, ma rimane saldamente sospeso in aria in qualsiasi orientamento (Pinning del flusso)?",
     "options": [
-      "Le linee del campo magnetico penetrano attraverso canali di difetto microscopici (vortici) nei superconduttori di Tipo II, bloccando le linee del flusso magnetico al loro posto",
+      "Le linee del campo magnetico penetrano attraverso canali di difetto microscopici nei superconduttori di Tipo II, bloccando le linee del flusso magnetico al loro posto",
       "La carica elettrica statica incolla il magnete",
       "L'azoto freddo crea ventose",
       "La gravità è annullata dal vuoto"
     ],
-    "correctAnswer": "Le linee del campo magnetico penetrano attraverso canali di difetto microscopici (vortici) nei superconduttori di Tipo II, bloccando le linee del flusso magnetico al loro posto",
+    "correctAnswer": "Le linee del campo magnetico penetrano attraverso canali di difetto microscopici nei superconduttori di Tipo II, bloccando le linee del flusso magnetico al loro posto",
     "explanation": "Nei superconduttori di Tipo II tra H_c1 e H_c2, il flusso magnetico penetra come vortici quantizzati di Abrikosov. Le impurità del materiale bloccano questi nuclei di vortice, fissando rigidamente la separazione spaziale."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "Perché una goccia d'acqua forma una perla quasi perfettamente sferica su una foglia di loto e rotola via portando con sé tutte le particelle di sporco (Effetto Loto)?",
     "options": [
-      "Papille epidermiche microscopiche rivestite di cera idrofobica intrappolano sacche d'aria sotto la goccia (stato di bagnatura di Cassie-Baxter)",
+      "Papille epidermiche microscopiche rivestite di cera idrofobica intrappolano sacche d'aria sotto la goccia",
       "Le foglie di loto secernono teflon liquido",
       "La foglia vibra a frequenze ultrasoniche",
       "L'acqua reagisce chimicamente con le proteine della foglia"
     ],
-    "correctAnswer": "Papille epidermiche microscopiche rivestite di cera idrofobica intrappolano sacche d'aria sotto la goccia (stato di bagnatura di Cassie-Baxter)",
+    "correctAnswer": "Papille epidermiche microscopiche rivestite di cera idrofobica intrappolano sacche d'aria sotto la goccia",
     "explanation": "La superficie gerarchica con micro e nanotessitura intrappola cuscini d'aria sotto il liquido (stato di Cassie-Baxter). Gli angoli di contatto superano i 160 gradi, permettendo alle gocce rotolanti di raccogliere polvere tramite l'adesione superficiale."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "Perché un fiore adagiato su una lastra di Aerogel di silice spessa 2 millimetri può rimanere completamente intatto e fresco mentre un cannello a 1.000°C viene acceso direttamente sotto di esso?",
     "options": [
-      "Lo scheletro nanoporoso di silice dell’aerogel è costituito per il 99,8% da aria, intrappolando gas in pori più piccoli del percorso libero medio delle molecole d’aria (Effetto Knudsen).",
+      "Lo scheletro nanoporoso di silice dell’aerogel è costituito per il 99,8% da aria, intrappolando gas in pori più piccoli del percorso libero medio delle molecole d’aria.",
       "L’aerogel riflette il calore come uno specchio d’argento.",
       "Il gel assorbe fotoni termici tramite fotosintesi.",
       "Il calore del cannello viene convertito in elettricità."
     ],
-    "correctAnswer": "Lo scheletro nanoporoso di silice dell’aerogel è costituito per il 99,8% da aria, intrappolando gas in pori più piccoli del percorso libero medio delle molecole d’aria (Effetto Knudsen).",
+    "correctAnswer": "Lo scheletro nanoporoso di silice dell’aerogel è costituito per il 99,8% da aria, intrappolando gas in pori più piccoli del percorso libero medio delle molecole d’aria.",
     "explanation": "Con dimensioni dei pori (~20 nm) inferiori al percorso libero medio delle molecole d’aria (~70 nm), le molecole di gas non possono urtarsi per trasferire energia cinetica. Combinato con una rete tortuosa di silice, la conducibilità termica è ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Come possono i metamateriali ottici artificiali piegare la luce in una direzione completamente 'sbagliata', permettendo teoricamente di creare mantelli di invisibilità?",
     "options": [
-      "Possiedono simultaneamente permittività elettrica (epsilon) e permeabilità magnetica (mu) negative, producendo un indice di rifrazione negativo",
+      "Possiedono simultaneamente permittività elettrica e permeabilità magnetica negative, producendo un indice di rifrazione negativo",
       "Usano migliaia di micro-specchi che riflettono i laser",
       "Assorbono la luce e riemettono onde radio",
       "Riscaldano l'aria per creare miraggi"
     ],
-    "correctAnswer": "Possiedono simultaneamente permittività elettrica (epsilon) e permeabilità magnetica (mu) negative, producendo un indice di rifrazione negativo",
+    "correctAnswer": "Possiedono simultaneamente permittività elettrica e permeabilità magnetica negative, producendo un indice di rifrazione negativo",
     "explanation": "Victor Veselago ha previsto che i materiali a indice negativo (NIM) invertano la legge di Snell: la luce si piega sullo stesso lato della normale durante la rifrazione. I risonatori a anello diviso sub-lunghezza d'onda guidano i fronti d'onda dolcemente intorno agli oggetti."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "Perché facendo passare un fascio di luce polarizzata linearmente attraverso del vetro posto in un forte campo magnetico la direzione di polarizzazione ruota (l'effetto Faraday)?",
     "options": [
-      "Il campo magnetico separa i livelli energetici atomici (effetto Zeeman), causando alle luci polarizzate circolarmente a sinistra e a destra di viaggiare a velocità di fase diverse",
+      "Il campo magnetico separa i livelli energetici atomici, causando alle luci polarizzate circolarmente a sinistra e a destra di viaggiare a velocità di fase diverse",
       "Il campo magnetico piega fisicamente il vetro",
       "La luce diventa elettricamente conduttiva",
       "I fotoni collidono con ioni magnetici"
     ],
-    "correctAnswer": "Il campo magnetico separa i livelli energetici atomici (effetto Zeeman), causando alle luci polarizzate circolarmente a sinistra e a destra di viaggiare a velocità di fase diverse",
+    "correctAnswer": "Il campo magnetico separa i livelli energetici atomici, causando alle luci polarizzate circolarmente a sinistra e a destra di viaggiare a velocità di fase diverse",
     "explanation": "Michael Faraday scoprì la magneto-ottica: un campo magnetico longitudinale B induce birifrangenza circolare. L'angolo di rotazione è theta = V * B * L, dove V è la costante di Verdet."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "Perché un microscopio con ottiche in vetro ordinario raggiunge un limite fondamentale e insormontabile di risoluzione di circa 200 nanometri (il Limite di Diffrazione di Abbe)?",
     "options": [
-      "Diffrazione: le onde luminose che passano attraverso un'apertura finita si diffondono, formando dischi di Airy che si sovrappongono quando sono più vicini di lambda / (2 * NA)",
+      "Diffrazione: le onde luminose che passano attraverso un'apertura finita si diffondono, formando dischi di Airy che si sovrappongono quando sono più vicini di lambda /",
       "Le lenti di vetro si fondono sotto le lampade del microscopio",
       "I vetrini del microscopio vibrano per il rumore della stanza",
       "La retina umana non ha sufficiente numero di bastoncelli"
     ],
-    "correctAnswer": "Diffrazione: le onde luminose che passano attraverso un'apertura finita si diffondono, formando dischi di Airy che si sovrappongono quando sono più vicini di lambda / (2 * NA)",
+    "correctAnswer": "Diffrazione: le onde luminose che passano attraverso un'apertura finita si diffondono, formando dischi di Airy che si sovrappongono quando sono più vicini di lambda /",
     "explanation": "Ernst Abbe dimostrò che la diffrazione delle onde impone una distanza minima risolvibile d = lambda / (2 * n * sin alpha). Caratteristiche più piccole della metà della lunghezza d'onda della luce visibile non possono essere risolte utilizzando ottiche in campo lontano."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "Perché un orologio atomico nei satelliti GPS deriva di circa 38 microsecondi al giorno rispetto agli orologi sulla superficie terrestre se non corretto?",
     "options": [
-      "La relatività speciale rallenta gli orologi dei satelliti di 7 microsecondi (velocità), mentre la relatività generale li accelera di 45 microsecondi (gravità più debole)",
+      "La relatività speciale rallenta gli orologi dei satelliti di 7 microsecondi, mentre la relatività generale li accelera di 45 microsecondi",
       "Il vento solare spinge i circuiti del satellite",
       "I satelliti esauriscono la batteria elettrica",
       "I raggi cosmici confondono i conteggi del cesio"
     ],
-    "correctAnswer": "La relatività speciale rallenta gli orologi dei satelliti di 7 microsecondi (velocità), mentre la relatività generale li accelera di 45 microsecondi (gravità più debole)",
+    "correctAnswer": "La relatività speciale rallenta gli orologi dei satelliti di 7 microsecondi, mentre la relatività generale li accelera di 45 microsecondi",
     "explanation": "La dilatazione del tempo cinematica rallenta l'orologio in movimento: -7 microsecondi/giorno. Lo spostamento verso il blu gravitazionale accelera l'orologio ad alta quota: +45 microsecondi/giorno. La deriva netta è di +38 microsecondi/giorno, causando errori di navigazione di 11 km al giorno se ignorata."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Come può il \"calcestruzzo autoriparante\" sigillare autonomamente le proprie crepe interne quando l'acqua piovana penetra nelle fessure degli edifici?",
     "options": [
-      "Spore batteriche dormienti (Bacillus pseudofirmus) consumano nutrienti e ossigeno per precipitare carbonato di calcio solido (calcare)",
+      "Spore batteriche dormienti consumano nutrienti e ossigeno per precipitare carbonato di calcio solido",
       "Il calcestruzzo contiene colla idraulica microscopica",
       "Le barre d'acciaio si fondono per saldare le crepe",
       "L'acqua piovana espande il cemento del calcestruzzo"
     ],
-    "correctAnswer": "Spore batteriche dormienti (Bacillus pseudofirmus) consumano nutrienti e ossigeno per precipitare carbonato di calcio solido (calcare)",
+    "correctAnswer": "Spore batteriche dormienti consumano nutrienti e ossigeno per precipitare carbonato di calcio solido",
     "explanation": "Henk Jonkers ha miscelato spore batteriche resistenti agli alcalini e lattato di calcio nel calcestruzzo. L'acqua in ingresso risveglia i batteri, facendo precipitare calcare (CaCO3) che sigilla le fessure fino a 0,8 mm di larghezza."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "Perché l'angolo di Brewster viene utilizzato nei laser a gas ad alta potenza per ottenere il 100 percento di trasmissione della luce attraverso le finestre del tubo senza perdite per riflessione?",
     "options": [
-      "La luce polarizzata parallelamente al piano di incidenza (polarizzazione p) non subisce riflessione all'angolo di Brewster, trasmettendo il 100 percento nel mezzo",
+      "La luce polarizzata parallelamente al piano di incidenza non subisce riflessione all'angolo di Brewster, trasmettendo il 100 percento nel mezzo",
       "Il vetro del laser è rivestito con diamanti invisibili",
       "All'angolo di Brewster la luce accelera all'infinito",
       "Gli specchi assorbono i raggi rifratti"
     ],
-    "correctAnswer": "La luce polarizzata parallelamente al piano di incidenza (polarizzazione p) non subisce riflessione all'angolo di Brewster, trasmettendo il 100 percento nel mezzo",
+    "correctAnswer": "La luce polarizzata parallelamente al piano di incidenza non subisce riflessione all'angolo di Brewster, trasmettendo il 100 percento nel mezzo",
     "explanation": "A θ_B = arctan(n2/n1), i raggi riflessi e rifratti sono perpendicolari (90 gradi). I dipoli elettrici che oscillano sulla superficie non possono emettere lungo il loro asse di oscillazione, producendo riflessione zero."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "Perché Alan Turing ha dimostrato che è matematicamente impossibile scrivere un programma informatico principale che possa determinare se un qualsiasi programma arbitrario terminerà l'esecuzione o continuerà a funzionare per sempre (il problema dell'arresto)?",
     "options": [
-      "Contraddizione autoriferita: inserire un programma invertito in se stesso crea un paradosso logico inevitabile (diagonalizzazione)",
+      "Contraddizione autoriferita: inserire un programma invertito in se stesso crea un paradosso logico inevitabile",
       "I chip di memoria del computer si surriscaldano",
       "I compilatori non possono leggere i cicli while",
       "Le macchine di Turing mancano di una velocità di clock sufficiente"
     ],
-    "correctAnswer": "Contraddizione autoriferita: inserire un programma invertito in se stesso crea un paradosso logico inevitabile (diagonalizzazione)",
+    "correctAnswer": "Contraddizione autoriferita: inserire un programma invertito in se stesso crea un paradosso logico inevitabile",
     "explanation": "Turing utilizzò la diagonalizzazione di Cantor: supponiamo che il programma H(P, i) decida l'arresto. Costruiamo il programma D che si arresta se H dice che cicla, e cicla se H dice che si arresta. Eseguire D(D) produce una contraddizione diretta."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "Nella scienza informatica teorica, quale domanda fondamentale viene posta dal problema del Premio del Millennio da un milione di dollari 'P contro NP'?",
     "options": [
-      "Se ogni problema computazionale la cui soluzione proposta può essere verificata rapidamente (in tempo polinomiale) può anche essere risolto rapidamente",
+      "Se ogni problema computazionale la cui soluzione proposta può essere verificata rapidamente può anche essere risolto rapidamente",
       "Se i computer possono pensare come gli esseri umani",
       "Se i computer quantistici possono rompere il vetro",
       "Se la velocità di internet può superare quella della luce"
     ],
-    "correctAnswer": "Se ogni problema computazionale la cui soluzione proposta può essere verificata rapidamente (in tempo polinomiale) può anche essere risolto rapidamente",
+    "correctAnswer": "Se ogni problema computazionale la cui soluzione proposta può essere verificata rapidamente può anche essere risolto rapidamente",
     "explanation": "P è la classe di problemi risolvibili in tempo polinomiale; NP è la classe dei problemi verificabili in tempo polinomiale. Se P = NP, allora trovare un ago in un pagliaio è computazionalmente facile quanto riconoscere l'ago una volta trovato."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "Nell'esperimento mentale 'La stanza di Mary' di Frank Jackson, quale rivelazione filosofica si verifica quando Mary—una neuroscienziata che conosce tutti i fatti fisici sul colore da una stanza in bianco e nero—esce e vede una rosa rossa?",
     "options": [
-      "Acquisisce conoscenza esperienziale non fisica (qualia), dimostrando che il fisicalismo non può descrivere completamente l'esperienza cosciente",
+      "Acquisisce conoscenza esperienziale non fisica, dimostrando che il fisicalismo non può descrivere completamente l'esperienza cosciente",
       "Scopre che le rose sono fatte di cera",
       "I suoi nervi ottici diventano ciechi a causa della luce del sole",
       "Si rende conto che il rosso è un'illusione acustica"
     ],
-    "correctAnswer": "Acquisisce conoscenza esperienziale non fisica (qualia), dimostrando che il fisicalismo non può descrivere completamente l'esperienza cosciente",
+    "correctAnswer": "Acquisisce conoscenza esperienziale non fisica, dimostrando che il fisicalismo non può descrivere completamente l'esperienza cosciente",
     "explanation": "L'Argomento della Conoscenza sostiene che, nonostante conosca tutti i fatti fisici oggettivi (lunghezze d'onda, attivazioni neurali), vedere il rosso dona a Mary una nuova conoscenza esperienziale di 'com'è vedere il rosso' (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "Perché il famoso paradosso di Bertrand Russell sul 'insieme di tutti gli insiemi che non contengono se stessi' ha scosso le fondamenta della teoria degli insiemi?",
     "options": [
-      "Se l'insieme appartiene a se stesso, viola la sua definizione; se non appartiene a se stesso, deve appartenere a se stesso (R in R <=> R non in R)",
+      "Se l'insieme appartiene a se stesso, viola la sua definizione; se non appartiene a se stesso, deve appartenere a se stesso",
       "Gli insiemi sono troppo pesanti per la matematica",
       "Le matite di Cantor si sono rotte durante il calcolo",
       "Zero non è un numero matematico consentito"
     ],
-    "correctAnswer": "Se l'insieme appartiene a se stesso, viola la sua definizione; se non appartiene a se stesso, deve appartenere a se stesso (R in R <=> R non in R)",
+    "correctAnswer": "Se l'insieme appartiene a se stesso, viola la sua definizione; se non appartiene a se stesso, deve appartenere a se stesso",
     "explanation": "La teoria ingenua degli insiemi permetteva la comprensione illimitata {x : P(x)}. Il paradosso di Russell ha dimostrato che la comprensione ingenua porta a contraddizioni fatali, rendendo necessaria la teoria assiomatica degli insiemi di Zermelo-Fraenkel con gerarchie di tipi."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Come ha risolto Rolf Landauer il paradosso termodinamico apparente del Demone di Maxwell (Principio di Landauer)?",
     "options": [
-      "Cancellare o resettare 1 bit di informazione fisica nella memoria del computer dissipa un minimo di k_B * T * ln(2) di calore nell'ambiente",
+      "Cancellare o resettare 1 bit di informazione fisica nella memoria del computer dissipa un minimo di k_B * T * ln di calore nell'ambiente",
       "Il Demone muore di fame",
       "Le botole si congelano a causa dell'attrito dell'aria",
       "Le molecole trasportano password magnetiche"
     ],
-    "correctAnswer": "Cancellare o resettare 1 bit di informazione fisica nella memoria del computer dissipa un minimo di k_B * T * ln(2) di calore nell'ambiente",
+    "correctAnswer": "Cancellare o resettare 1 bit di informazione fisica nella memoria del computer dissipa un minimo di k_B * T * ln di calore nell'ambiente",
     "explanation": "L'informazione è fisica. Mentre il Demone può ordinare le molecole senza lavoro, cancellare la sua memoria interna su quali molecole sono passate aumenta l'entropia ambientale, preservando perfettamente la Seconda Legge."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "Perché il paradosso della conoscibilità di Fitch prova logicamente che se tutte le verità fossero potenzialmente conoscibili, allora ogni singola verità deve già essere conosciuta proprio ora?",
     "options": [
-      "Assumere che esista una verità sconosciuta (p e non-Kp) porta a una contraddizione logica quando viene applicato l'operatore di conoscibilità",
+      "Assumere che esista una verità sconosciuta porta a una contraddizione logica quando viene applicato l'operatore di conoscibilità",
       "La conoscenza umana è immagazzinata nei computer quantistici",
       "I libri contengono tutti i fatti universali",
       "Il cervello non può elaborare dichiarazioni false"
     ],
-    "correctAnswer": "Assumere che esista una verità sconosciuta (p e non-Kp) porta a una contraddizione logica quando viene applicato l'operatore di conoscibilità",
+    "correctAnswer": "Assumere che esista una verità sconosciuta porta a una contraddizione logica quando viene applicato l'operatore di conoscibilità",
     "explanation": "Frederic Fitch dimostrò che se 'per ogni p: p -> Poss(Kp)', allora inserire la verità sconosciuta 'p e non-Kp' produce la conclusione impossibile che si potrebbe conoscere sia p sia il fatto che non si conosce p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "Perché il paradosso di Curry permette a una persona di dimostrare logicamente qualsiasi assurdità arbitraria (come 'La Luna è fatta di formaggio verde') usando l'autoriferimento senza alcuna negazione?",
     "options": [
-      "Una proposizione condizionale autoriferita ('Se questa frase è vera, allora X è vero') si convalida da sola tramite deduzione naturale",
+      "Una proposizione condizionale autoriferita si convalida da sola tramite deduzione naturale",
       "Le frasi sul formaggio bypassano le regole grammaticali",
       "La luna riflette luce gialla",
       "Le falsità si trasformano in verità in inverno"
     ],
-    "correctAnswer": "Una proposizione condizionale autoriferita ('Se questa frase è vera, allora X è vero') si convalida da sola tramite deduzione naturale",
+    "correctAnswer": "Una proposizione condizionale autoriferita si convalida da sola tramite deduzione naturale",
     "explanation": "Haskell Curry ha mostrato che definire la proposizione C = 'C -> B' permette di derivare B tramite la dimostrazione condizionale e modus ponens senza mai usare la negazione logica (~), rivelando paradossi nella logica ingenua."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Secondo la 'Ipotesi della Terra Rara' di Peter Ward e Donald Brownlee, perché la vita animale multicellulare complessa potrebbe essere straordinariamente rara nella galassia della Via Lattea?",
     "options": [
-      "Mentre la vita microbica semplice potrebbe essere comune, la vita complessa richiede una delicata catena di coincidenze astrofisiche e geologiche (tettonica a placche, Grande Luna, scudo di Giove).",
+      "Mentre la vita microbica semplice potrebbe essere comune, la vita complessa richiede una delicata catena di coincidenze astrofisiche e geologiche.",
       "La nostra galassia è troppo calda per il DNA.",
       "Le civiltà aliene hanno colonizzato tutti i pianeti.",
       "Le stelle emettono antimateria tossica."
     ],
-    "correctAnswer": "Mentre la vita microbica semplice potrebbe essere comune, la vita complessa richiede una delicata catena di coincidenze astrofisiche e geologiche (tettonica a placche, Grande Luna, scudo di Giove).",
+    "correctAnswer": "Mentre la vita microbica semplice potrebbe essere comune, la vita complessa richiede una delicata catena di coincidenze astrofisiche e geologiche.",
     "explanation": "L'ipotesi sostiene che la vita intelligente richiede una ristretta Zona Galattica Abitabile, una Luna stabilizzante per l'inclinazione assiale, la tettonica a placche per il ciclo del carbonio e un gigante gassoso come Giove per deviare l'impatto delle comete."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Sulla scala delle civiltà cosmiche di Nikolai Kardashev, cosa distingue una civiltà di Tipo II da una civiltà di Tipo I?",
     "options": [
-      "Una civiltà di Tipo II sfrutta l'intera energia della sua stella ospite (10^26 Watt), mentre una di Tipo I sfrutta solo l'energia del suo pianeta natale",
+      "Una civiltà di Tipo II sfrutta l'intera energia della sua stella ospite, mentre una di Tipo I sfrutta solo l'energia del suo pianeta natale",
       "Le civiltà di Tipo II vivono sottoterra",
       "Le civiltà di Tipo II hanno due soli",
       "Le civiltà di Tipo II usano il carbone invece del petrolio"
     ],
-    "correctAnswer": "Una civiltà di Tipo II sfrutta l'intera energia della sua stella ospite (10^26 Watt), mentre una di Tipo I sfrutta solo l'energia del suo pianeta natale",
+    "correctAnswer": "Una civiltà di Tipo II sfrutta l'intera energia della sua stella ospite, mentre una di Tipo I sfrutta solo l'energia del suo pianeta natale",
     "explanation": "Kardashev classificò le civiltà in base al consumo di energia: il Tipo I usa tutta l'energia planetaria (~10^16 W), il Tipo II cattura la luminosità totale della sua stella (~10^26 W tramite sfere di Dyson), e il Tipo III cattura un'intera galassia (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "Nella fisica del viaggio nel tempo, come il Principio di Auto-Consistenza di Novikov risolve il Paradosso del Nonno senza generare linee temporali parallele?",
     "options": [
-      "Solo storie auto-consistenti senza contraddizioni logiche possono verificarsi fisicamente sulle curve temporali chiuse (la probabilità di contraddizione è rigorosamente zero)",
+      "Solo storie auto-consistenti senza contraddizioni logiche possono verificarsi fisicamente sulle curve temporali chiuse",
       "Le macchine del tempo esauriscono il carburante di croniton",
       "I nonni diventano a prova di proiettile nel passato",
       "I viaggiatori nel tempo perdono la memoria"
     ],
-    "correctAnswer": "Solo storie auto-consistenti senza contraddizioni logiche possono verificarsi fisicamente sulle curve temporali chiuse (la probabilità di contraddizione è rigorosamente zero)",
+    "correctAnswer": "Solo storie auto-consistenti senza contraddizioni logiche possono verificarsi fisicamente sulle curve temporali chiuse",
     "explanation": "Igor Novikov propose che le leggi fisiche locali si applichino globalmente sulle curve temporali chiuse. Qualsiasi azione di un viaggiatore nel tempo deve già essere una parte integrata e non contraddittoria della storia passata."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "Perché un fotone gamma ad alta energia può scomparire completamente e materializzarsi in una coppia elettrone-positrone vicino a un nucleo atomico (Produzione di Coppie)?",
     "options": [
-      "L'equivalenza massa-energia di Einstein (E = mc^2) permette all'energia del fotone superiore a 1,022 MeV di convertirsi in massa a riposo delle particelle in un campo di Coulomb.",
+      "L'equivalenza massa-energia di Einstein permette all'energia del fotone superiore a 1,022 MeV di convertirsi in massa a riposo delle particelle in un campo di Coulomb.",
       "I fotoni si dividono meccanicamente a metà.",
       "I nuclei atomici agiscono come fabbriche di particelle.",
       "I raggi gamma contengono elettroni intrappolati."
     ],
-    "correctAnswer": "L'equivalenza massa-energia di Einstein (E = mc^2) permette all'energia del fotone superiore a 1,022 MeV di convertirsi in massa a riposo delle particelle in un campo di Coulomb.",
+    "correctAnswer": "L'equivalenza massa-energia di Einstein permette all'energia del fotone superiore a 1,022 MeV di convertirsi in massa a riposo delle particelle in un campo di Coulomb.",
     "explanation": "L'equazione di Dirac stabilisce che un fotone con energia E >= 2 * m_e * c^2 (1,022 MeV) può trasformarsi in un elettrone e un positrone. Un nucleo spettatore assorbe il momento di rinculo per soddisfare le leggi di conservazione."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "Nell'astrofisica teorica, cos'è un 'Kugelblitz'?",
     "options": [
-      "Un buco nero formato interamente da un'estrema concentrazione di radiazione elettromagnetica focalizzata (luce) invece che di materia",
+      "Un buco nero formato interamente da un'estrema concentrazione di radiazione elettromagnetica focalizzata invece che di materia",
       "Un fulmine congelato in elio liquido",
       "Un'arma al plasma utilizzata dalle navi da guerra",
       "Un asteroide composto di uranio"
     ],
-    "correctAnswer": "Un buco nero formato interamente da un'estrema concentrazione di radiazione elettromagnetica focalizzata (luce) invece che di materia",
+    "correctAnswer": "Un buco nero formato interamente da un'estrema concentrazione di radiazione elettromagnetica focalizzata invece che di materia",
     "explanation": "Nella Relatività Generale, l'energia curva lo spaziotempo tramite il tensore energia-impulso T_munu. Concentrando una quantità sufficiente di radiazione in un volume minuscolo, la luce viene intrappolata entro il proprio raggio di Schwarzschild gravitazionale, formando un Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "Perché un motore a razzo genera molta più energia cinetica totale quando viene acceso al perigeo (punto di massimo avvicinamento e massima velocità orbitale) rispetto all'apogeo (l'effetto Oberth)?",
     "options": [
-      "L'energia cinetica guadagnata scala con la velocità istantanea del veicolo: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+      "L'energia cinetica guadagnata scala con la velocità istantanea del veicolo: Delta KE = m * v * Delta v + 0,5 * m *^2",
       "Il perigeo non ha resistenza atmosferica",
       "La gravità planetaria agisce come carburante per il razzo",
       "Gli ugelli dei razzi espandono ad alte velocità"
     ],
-    "correctAnswer": "L'energia cinetica guadagnata scala con la velocità istantanea del veicolo: Delta KE = m * v * Delta v + 0,5 * m * (Delta v)^2",
+    "correctAnswer": "L'energia cinetica guadagnata scala con la velocità istantanea del veicolo: Delta KE = m * v * Delta v + 0,5 * m *^2",
     "explanation": "Hermann Oberth scoprì che poiché l'energia cinetica è proporzionale a v^2, applicare Delta v a velocità più alta v converte il potenziale del propellente chimico in energia cinetica del veicolo in modo molto più efficiente."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "Perché i propulsori ionici per lo Spazio Profondo forniscono solo la spinta delicata equivalente al peso di un foglio di carta, eppure spingono le sonde verso pianeti lontani più velocemente dei razzi chimici?",
     "options": [
-      "I propulsori ionici raggiungono un'impulso specifico e velocità di scarico straordinarie (30 a 50 km/s), operando continuamente per anni",
+      "I propulsori ionici raggiungono un'impulso specifico e velocità di scarico straordinarie, operando continuamente per anni",
       "I razzi chimici sono illegali nello spazio profondo",
       "I motori ionici utilizzano pannelli solari per riflettere la luce del sole",
       "Il vuoto dello spazio dissolve il gas xeno"
     ],
-    "correctAnswer": "I propulsori ionici raggiungono un'impulso specifico e velocità di scarico straordinarie (30 a 50 km/s), operando continuamente per anni",
+    "correctAnswer": "I propulsori ionici raggiungono un'impulso specifico e velocità di scarico straordinarie, operando continuamente per anni",
     "explanation": "Mentre la spinta F = m_dot * v_e è piccola a causa del basso flusso di massa m_dot, la velocità di scarico v_e è 10 volte più alta rispetto alla combustione chimica. Sparando ininterrottamente per 10.000 ore si accumula un enorme Delta v totale."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Come può una vela solare spingere un'astronave attraverso lo spazio interstellare senza trasportare neanche una goccia di carburante a bordo?",
     "options": [
-      "I fotoni riflessi trasferiscono due volte il loro momento (p = 2E/c) alla vela riflettente tramite la pressione della radiazione elettromagnetica",
+      "I fotoni riflessi trasferiscono due volte il loro momento alla vela riflettente tramite la pressione della radiazione elettromagnetica",
       "Il vento solare soffia sulla vela come il vento oceanico sulle vele di tela",
       "La vela genera fulmini elettrostatici",
       "La luce solare carica le batterie solari per far funzionare i ventilatori"
     ],
-    "correctAnswer": "I fotoni riflessi trasferiscono due volte il loro momento (p = 2E/c) alla vela riflettente tramite la pressione della radiazione elettromagnetica",
+    "correctAnswer": "I fotoni riflessi trasferiscono due volte il loro momento alla vela riflettente tramite la pressione della radiazione elettromagnetica",
     "explanation": "I fotoni trasportano momento p = E/c. Uno specchio perfettamente riflettente fa rimbalzare i fotoni, impartendo momento Delta p = 2 * E / c. La pressione della radiazione continua (~9 micro-Newton/m^2 vicino alla Terra) accelera continuamente l'astronave."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "In che modo la rivoluzionaria Optogenetica permette ai neuroscienziati di accendere e spegnere specifici ricordi e comportamenti utilizzando impulsi di luce laser blu?",
     "options": [
-      "Canali ionici opsin microbici sensibili alla luce (Channelrhodopsin-2) vengono inseriti geneticamente in specifici neuroni, causandone l'attivazione alla luce blu.",
+      "Canali ionici opsin microbici sensibili alla luce vengono inseriti geneticamente in specifici neuroni, causandone l'attivazione alla luce blu.",
       "La luce cancella i cattivi ricordi termicamente.",
       "I laser blu riscaldano i neuroni per attivare i neurotrasmettitori.",
       "I fotoni sostituiscono le cellule del sangue nelle vene cerebrali."
     ],
-    "correctAnswer": "Canali ionici opsin microbici sensibili alla luce (Channelrhodopsin-2) vengono inseriti geneticamente in specifici neuroni, causandone l'attivazione alla luce blu.",
+    "correctAnswer": "Canali ionici opsin microbici sensibili alla luce vengono inseriti geneticamente in specifici neuroni, causandone l'attivazione alla luce blu.",
     "explanation": "Ed Boyden e Karl Deisseroth hanno introdotto geni ChR2 tramite vettori virali. La luce blu (470 nm) apre il canale ionico opsin, guidando un rapido flusso interno di Na+ che depolarizza il neurone bersaglio in pochi millisecondi."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Come possono i tardigradi microscopici (Orsi d'acqua) sopravvivere alla completa disidratazione, al vuoto dello spazio esterno e a migliaia di volte più radiazione rispetto agli esseri umani (Crittobiosi)?",
     "options": [
-      "Sostituiscono l'acqua corporea con proteine protettive specializzate intrinsecamente disordinate (TDP), entrando in uno stato di animazione sospesa vetrificata.",
+      "Sostituiscono l'acqua corporea con proteine protettive specializzate intrinsecamente disordinate, entrando in uno stato di animazione sospesa vetrificata.",
       "Crescono pesanti scaglie di armatura di titanio.",
       "Si dividono in spore duplicate.",
       "Assorbono la radiazione cosmica come cibo."
     ],
-    "correctAnswer": "Sostituiscono l'acqua corporea con proteine protettive specializzate intrinsecamente disordinate (TDP), entrando in uno stato di animazione sospesa vetrificata.",
+    "correctAnswer": "Sostituiscono l'acqua corporea con proteine protettive specializzate intrinsecamente disordinate, entrando in uno stato di animazione sospesa vetrificata.",
     "explanation": "I tardigradi esprimono proteine disordinate dei tardigradi (TDP) e trealosio. La disidratazione vetrifica l'interno cellulare in vetro biologico, immobilizzando le macromolecole e fermando l'attività metabolica (stato tun) indefinitamente."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "Perché i vermi tubolari giganti che vivono intorno ai camini idrotermali nelle profondità marine a 2.500 metri prosperano nell'oscurità totale senza alcuna luce solare?",
     "options": [
-      "I batteri chemotrofi simbionti ossidano l'idrogeno solforato tossico proveniente dai camini vulcanici per sintetizzare nutrienti organici (Chemosintesi)",
+      "I batteri chemotrofi simbionti ossidano l'idrogeno solforato tossico proveniente dai camini vulcanici per sintetizzare nutrienti organici",
       "I vermi tubolari si nutrono esclusivamente di balene morte in caduta",
       "I camini vulcanici emettono luce ultravioletta per la fotosintesi",
       "I vermi assorbono energia termica del magma attraverso le branchie"
     ],
-    "correctAnswer": "I batteri chemotrofi simbionti ossidano l'idrogeno solforato tossico proveniente dai camini vulcanici per sintetizzare nutrienti organici (Chemosintesi)",
+    "correctAnswer": "I batteri chemotrofi simbionti ossidano l'idrogeno solforato tossico proveniente dai camini vulcanici per sintetizzare nutrienti organici",
     "explanation": "Riftia pachyptila non possiede sistemi digestivi. Ospita miliardi di batteri endosimbionti in un organo chiamato trofosoma che fissa il carbonio inorganico tramite ossidazione del solfuro: H2S + 2O2 -> SO4^2- + 2H+ + energia, sostenendo ecosistemi indipendenti dall'energia solare."
   },
   {

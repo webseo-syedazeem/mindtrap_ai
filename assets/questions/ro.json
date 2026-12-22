@@ -2916,12 +2916,12 @@
     "difficulty": "easy",
     "question": "Cum stă un cangur roșu odihnit în picioare pe membrele din spate fără să cadă pe spate?",
     "options": [
-      "Folosind coada sa musculară și grea ca al treilea suport stabil (o poziție în formă de trepied)",
+      "Folosind coada sa musculară și grea ca al treilea suport stabil",
       "Blocând articulațiile genunchiului cu pini",
       "Săpând cu ghearele în pământ",
       "Sprijinindu-se de tufișuri de eucalipt"
     ],
-    "correctAnswer": "Folosind coada sa musculară și grea ca al treilea suport stabil (o poziție în formă de trepied)",
+    "correctAnswer": "Folosind coada sa musculară și grea ca al treilea suport stabil",
     "explanation": "Coada groasă și musculară suportă o greutate corporală semnificativă, creând o bază de sprijin cu trei puncte în formă de trepied."
   },
   {
@@ -2929,12 +2929,12 @@
     "difficulty": "easy",
     "question": "Ce formă anatomică unică au celulele roșii ale sângelui cămilei dromader pentru a rezista deshidratării severe?",
     "options": [
-      "Formă ovală (eliptică) care curge ușor prin sângele gros și vâscos deshidratat",
+      "Formă ovală care curge ușor prin sângele gros și vâscos deshidratat",
       "Formă pătrată",
       "Formă de stea",
       "Formă de inel gol"
     ],
-    "correctAnswer": "Formă ovală (eliptică) care curge ușor prin sângele gros și vâscos deshidratat",
+    "correctAnswer": "Formă ovală care curge ușor prin sângele gros și vâscos deshidratat",
     "explanation": "Eritrocitele eliptice se orientează după fluxul sanguin microvascular, rezistând umflării osmotice atunci când cămila bea 30 de galoane de apă."
   },
   {
@@ -3072,12 +3072,12 @@
     "difficulty": "easy",
     "question": "Ce viteză maximă susținută poate atinge un struț african sălbatic pe pajiștile savanei?",
     "options": [
-      "Până la 43 mile pe oră (70 km/h)",
+      "Până la 43 mile pe oră",
       "În jur de 15 mile pe oră",
       "Peste 90 mile pe oră",
       "Aproximativ 25 mile pe oră"
     ],
-    "correctAnswer": "Până la 43 mile pe oră (70 km/h)",
+    "correctAnswer": "Până la 43 mile pe oră",
     "explanation": "Tendonul elastic care acționează ca un arc și lungimea mare a pasului de 15 picioare fac ca struțul să fie cel mai rapid animal biped de pe Pământ."
   },
   {
@@ -3280,12 +3280,12 @@
     "difficulty": "normal",
     "question": "Ai un clepsidru de nisip de 7 minute și un clepsidru de nisip de 4 minute. Cum poți cronometra exact 9 minute pentru a găti o delicatesă?",
     "options": [
-      "Porniți ambele; când se termină cele 4 minute, inversați-l; când se termină cele 7 minute (1 minut rămas din cele 4), inversați cele 7 minute; când se termină cele 4 minute (8 minute), inversați cele 7 minute pentru a ajunge la 9",
+      "Porniți ambele; când se termină cele 4 minute, inversați-l; când se termină cele 7 minute, inversați cele 7 minute; când se termină cele 4 minute, inversați cele 7 minute pentru a ajunge la 9",
       "Aleargă 7 minute de două ori",
       "Ghicește mijlocul unui 7-min",
       "Aleargă 4 minute de două ori"
     ],
-    "correctAnswer": "Porniți ambele; când se termină cele 4 minute, inversați-l; când se termină cele 7 minute (1 minut rămas din cele 4), inversați cele 7 minute; când se termină cele 4 minute (8 minute), inversați cele 7 minute pentru a ajunge la 9",
+    "correctAnswer": "Porniți ambele; când se termină cele 4 minute, inversați-l; când se termină cele 7 minute, inversați cele 7 minute; când se termină cele 4 minute, inversați cele 7 minute pentru a ajunge la 9",
     "explanation": "Intervalele de flux de nisip dezechilibrate izolează incrementurile de un minut pentru a totaliza 9 minute."
   },
   {
@@ -3319,12 +3319,12 @@
     "difficulty": "normal",
     "question": "Patru călători trebuie să traverseze un pod îngust de frânghie noaptea cu o singură torță care arde timp de 17 minute. Vitezele sunt 1, 2, 5 și 10 minute. Cel mult 2 pot traversa împreună. Cum trec toți patru în 17 minute?",
     "options": [
-      "1 și 2 trec (2 min), 1 se întoarce (3 min), 5 și 10 trec (13 min), 2 se întoarce (15 min), 1 și 2 trec (17 min)",
+      "1 și 2 trec, 1 se întoarce, 5 și 10 trec, 2 se întoarce, 1 și 2 trec",
       "1 escortează fiecare persoană pe rând",
       "Cel mai rapid aleargă peste pod luând pe ceilalți",
       "Ei traversează fără torță"
     ],
-    "correctAnswer": "1 și 2 trec (2 min), 1 se întoarce (3 min), 5 și 10 trec (13 min), 2 se întoarce (15 min), 1 și 2 trec (17 min)",
+    "correctAnswer": "1 și 2 trec, 1 se întoarce, 5 și 10 trec, 2 se întoarce, 1 și 2 trec",
     "explanation": "Asocierea celor doi călători cei mai lenți (5 și 10) împreună evită risipirea timpului prin întoarcerea torței de către cei rapizi."
   },
   {
@@ -3345,12 +3345,12 @@
     "difficulty": "normal",
     "question": "Într-un coridor de școală cu 100 de dulapuri închise, trec 100 de elevi. Elevul 1 deschide toate. Elevul 2 închide fiecare al 2-lea. Elevul 3 schimbă starea fiecărui al 3-lea, până la elevul 100. Care dulapuri rămân deschise?",
     "options": [
-      "Doar dulapurile cu numere pătrat perfect (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Doar dulapurile cu numere pătrat perfect",
       "Toate dulapurile cu numere prime",
       "Toate dulapurile cu numere pare",
       "Toate dulapurile cu numere impare"
     ],
-    "correctAnswer": "Doar dulapurile cu numere pătrat perfect (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Doar dulapurile cu numere pătrat perfect",
     "explanation": "Doar pătratele perfecte au un număr impar de factori; toate celelalte numere au perechi de factori, rezultând că rămân închise."
   },
   {
@@ -3397,12 +3397,12 @@
     "difficulty": "normal",
     "question": "Pe o scenă de televiziune, selectezi Ușa 1 din 3. Gazda deschide Ușa 3, dezvăluind o capră, și îți oferă să schimbi cu Ușa 2. Ce îți oferă cea mai mare probabilitate matematică de a câștiga mașina sport?",
     "options": [
-      "Schimbarea la Ușa 2 (șansă de 2/3 de câștig)",
-      "Rămânerea cu Ușa 1 (șansă de 2/3)",
+      "Schimbarea la Ușa 2",
+      "Rămânerea cu Ușa 1",
       "Este strict 50/50, fără diferență",
       "Aruncarea unei monede"
     ],
-    "correctAnswer": "Schimbarea la Ușa 2 (șansă de 2/3 de câștig)",
+    "correctAnswer": "Schimbarea la Ușa 2",
     "explanation": "Alegerea inițială avea o șansă de 1/3; ușa rămasă neagră preia întreaga probabilitate de 2/3 a celorlalte două uși."
   },
   {
@@ -3761,12 +3761,12 @@
     "difficulty": "normal",
     "question": "Un martor susține că, în timp ce spăla vasele în bucătărie, s-a uitat într-o oglindă de perete și l-a văzut pe suspect înjunghiind victima în alcuța de luat masa adiacentă. Investigatorul îi contrazice declarația. Cum?",
     "options": [
-      "Legea reflexiei (unghiul de incidență este egal cu unghiul de reflexie) demonstrează că alcuța se află în afara câmpului vizual",
+      "Legea reflexiei demonstrează că alcuța se află în afara câmpului vizual",
       "Oglinda era murdară",
       "Oglinzile nu pot reflecta infracțiuni",
       "Bucătăria era întunecată"
     ],
-    "correctAnswer": "Legea reflexiei (unghiul de incidență este egal cu unghiul de reflexie) demonstrează că alcuța se află în afara câmpului vizual",
+    "correctAnswer": "Legea reflexiei demonstrează că alcuța se află în afara câmpului vizual",
     "explanation": "Optica geometrică dictează că unghiurile de incidență și de reflexie trebuie să se alinieze cu ochiul observatorului pentru a reflecta o zonă țintă."
   },
   {
@@ -3813,12 +3813,12 @@
     "difficulty": "normal",
     "question": "Un medic legist efectuează o inspecție a unei răni produse prin împușcare, în jurul căreia se află pete dense circulare de pulbere de arme și granule nearsate de pulbere impregnate în derm. Ce indică acest lucru despre distanța de tragere?",
     "options": [
-      "Arma de foc a fost descărcată de aproape (de obicei la o distanță de unu până la trei picioare de țintă)",
+      "Arma de foc a fost descărcată de aproape",
       "Împușcătura a venit de la o pușcă de lunetist de la distanță",
       "Arma a fost trasă într-un vid",
       "Glonțul nu avea pulbere"
     ],
-    "correctAnswer": "Arma de foc a fost descărcată de aproape (de obicei la o distanță de unu până la trei picioare de țintă)",
+    "correctAnswer": "Arma de foc a fost descărcată de aproape",
     "explanation": "Fulgi de pulbere în flacără și plumb vaporizat călătoresc doar câțiva pași înainte de a se dispersa în aerul ambiental."
   },
   {
@@ -4112,12 +4112,12 @@
     "difficulty": "normal",
     "question": "De ce un prismă de sticlă triunghiulară clară împarte un fascicul de lumină albă de soare într-un spectru de culori curcubeu?",
     "options": [
-      "Lungimi de undă diferite ale luminii se abat în unghiuri diferite din cauza dispersiei cromatice (albastrul se abate mai mult decât roșul)",
+      "Lungimi de undă diferite ale luminii se abat în unghiuri diferite din cauza dispersiei cromatice",
       "Prismul conține colorant curcubeu",
       "Lumina albă încălzește sticla",
       "Prismele reflectă lumina în cercuri"
     ],
-    "correctAnswer": "Lungimi de undă diferite ale luminii se abat în unghiuri diferite din cauza dispersiei cromatice (albastrul se abate mai mult decât roșul)",
+    "correctAnswer": "Lungimi de undă diferite ale luminii se abat în unghiuri diferite din cauza dispersiei cromatice",
     "explanation": "Indicele de refracție al sticlei variază invers proporțional cu lungimea de undă; undele albastre scurte încetinesc și se refractă mai puternic decât undele roșii."
   },
   {
@@ -4281,12 +4281,12 @@
     "difficulty": "normal",
     "question": "De ce inginerii structurali auto moderni proiectează părțile frontale ale vehiculelor să se strâmbe ca un acordeon la coliziune în loc să construiască cadre de oțel rigide și indestructibile?",
     "options": [
-      "Prelungirea timpului de decelerare la impact reduce drastic forțele de decelerare maxime (g) resimțite de pasageri",
+      "Prelungirea timpului de decelerare la impact reduce drastic forțele de decelerare maxime resimțite de pasageri",
       "Pentru a face mașinile mai ieftine de asamblat",
       "Pentru a proteja pavimentul drumului",
       "Pentru a recicla ușor metalul deșeu"
     ],
-    "correctAnswer": "Prelungirea timpului de decelerare la impact reduce drastic forțele de decelerare maxime (g) resimțite de pasageri",
+    "correctAnswer": "Prelungirea timpului de decelerare la impact reduce drastic forțele de decelerare maxime resimțite de pasageri",
     "explanation": "Teorema impulsului de moment (F = delta p / delta t) dictează că creșterea duratei impactului delta t minimizează forța maximă de decelerare F."
   },
   {
@@ -4476,12 +4476,12 @@
     "difficulty": "normal",
     "question": "De ce navele comerciale de navigație maritimă se bazează pe girocompase rotative în locul busolelor magnetice tradiționale?",
     "options": [
-      "Un giroscop motorizat se aliniază cu axa de rotație geografică a Pământului (nordul adevărat), nefiind influențat de câmpurile magnetice ale corpului navei",
+      "Un giroscop motorizat se aliniază cu axa de rotație geografică a Pământului, nefiind influențat de câmpurile magnetice ale corpului navei",
       "Girocompasele funcționează fără energie electrică",
       "Busolele magnetice se blochează în apa sărată",
       "Girocompasele plutesc pe apă"
     ],
-    "correctAnswer": "Un giroscop motorizat se aliniază cu axa de rotație geografică a Pământului (nordul adevărat), nefiind influențat de câmpurile magnetice ale corpului navei",
+    "correctAnswer": "Un giroscop motorizat se aliniază cu axa de rotație geografică a Pământului, nefiind influențat de câmpurile magnetice ale corpului navei",
     "explanation": "Precesiunea cauzată de rotația axială zilnică a Pământului forțează axa de rotație a unui giroscop pendular să se stabilizeze de-a lungul liniilor meridiane geografice adevărate."
   },
   {
@@ -4671,12 +4671,12 @@
     "difficulty": "normal",
     "question": "Înaine ca Muntele Everest să fie măsurat și cartografiat oficial de Marele Sondaj Trigonometrical în 1856, care era cel mai înalt munte de pe Pământ?",
     "options": [
-      "Muntele Everest (era în continuare cel mai înalt munte din punct de vedere fizic, chiar înainte de descoperirea sa de către oameni)",
+      "Muntele Everest",
       "Muntele Kilimanjaro",
       "K2",
       "Muntele Blanc"
     ],
-    "correctAnswer": "Muntele Everest (era în continuare cel mai înalt munte din punct de vedere fizic, chiar înainte de descoperirea sa de către oameni)",
+    "correctAnswer": "Muntele Everest",
     "explanation": "Elevarea fizică geologică există independent de recunoașterea sau măsurarea cartografică umană."
   },
   {
@@ -4801,12 +4801,12 @@
     "difficulty": "normal",
     "question": "Un suspect călător în întreaga lume susține că dormea în apartamentul său din Londra la ora 3:00 AM ora locală. Ce indiciu de pe ceasul său mecanic de mână dezvăluie că tocmai sosise din Tokyo?",
     "options": [
-      "Ceasul său de mână era setat exact cu nouă ore înainte, corespunzând orei solare locale din Tokyo (12:00 PM)",
+      "Ceasul său de mână era setat exact cu nouă ore înainte, corespunzând orei solare locale din Tokyo",
       "Ceasul său era stricat",
       "Ceasul era fabricat în Elveția",
       "Cureaua era udă"
     ],
-    "correctAnswer": "Ceasul său de mână era setat exact cu nouă ore înainte, corespunzând orei solare locale din Tokyo (12:00 PM)",
+    "correctAnswer": "Ceasul său de mână era setat exact cu nouă ore înainte, corespunzând orei solare locale din Tokyo",
     "explanation": "Călătorii păstrează adesea fusul orar de plecare pe ceasurile analogice, trădând zborurile intercontinentale recente."
   },
   {
@@ -5087,12 +5087,12 @@
     "difficulty": "normal",
     "question": "Într-un hol de școală cu 100 de dulapuri închise, trec 100 de elevi. Elevul 1 deschide toate. Elevul 2 închide fiecare al doilea. Elevul 3 comută fiecare al treilea, până la elevul 100. Care dulapuri rămân deschise?",
     "options": [
-      "Doar dulapurile numerotate cu pătrate perfecte (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+      "Doar dulapurile numerotate cu pătrate perfecte",
       "Toate dulapurile numerotate cu numere prime",
       "Toate dulapurile numerotate cu numere pare",
       "Toate dulapurile numerotate cu numere impare"
     ],
-    "correctAnswer": "Doar dulapurile numerotate cu pătrate perfecte (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)",
+    "correctAnswer": "Doar dulapurile numerotate cu pătrate perfecte",
     "explanation": "Doar pătratele perfecte au un număr impar de divizori; toate celelalte numere au perechi de divizori, rezultând închise."
   },
   {
@@ -5139,12 +5139,12 @@
     "difficulty": "normal",
     "question": "La un concurs TV, alegi Ușa 1 din 3. Gazda deschide Ușa 3, dezvăluind o capră, și îți oferă Ușa 2. Ce îți oferă cea mai mare probabilitate matematică de a câștiga mașina?",
     "options": [
-      "Schimbarea la Ușa 2 (2/3 șanse de câștig)",
-      "Rămânerea la Ușa 1 (2/3 șanse)",
+      "Schimbarea la Ușa 2",
+      "Rămânerea la Ușa 1",
       "Este strict 50/50, fără diferență",
       "Aruncarea unei monede"
     ],
-    "correctAnswer": "Schimbarea la Ușa 2 (2/3 șanse de câștig)",
+    "correctAnswer": "Schimbarea la Ușa 2",
     "explanation": "Alegerea inițială avea o șansă de 1/3; ușa rămasă necunoscută moștenește întreaga probabilitate de 2/3 a celorlalte două uși."
   },
   {
@@ -5295,12 +5295,12 @@
     "difficulty": "normal",
     "question": "O bâtă de baseball și o minge costă împreună 1,10 USD. Bățul costă cu 1,00 USD mai mult decât mingea. Cât costă mingea?",
     "options": [
-      "0,05 USD (5 cenți)",
-      "0,10 USD (10 cenți)",
-      "0,01 USD (1 cent)",
-      "0,50 USD (50 de cenți)"
+      "0,05 USD",
+      "0,10 USD",
+      "0,01 USD",
+      "0,50 USD"
     ],
-    "correctAnswer": "0,05 USD (5 cenți)",
+    "correctAnswer": "0,05 USD",
     "explanation": "Bâtă + Mingea = 1,10; Bâtă = Mingea + 1,00; prin urmare 2*Mingea + 1,00 = 1,10, deci Mingea = 0,05 USD și Bâtă = 1,05 USD."
   },
   {
@@ -5373,12 +5373,12 @@
     "difficulty": "normal",
     "question": "Un medic îți dă trei pastile de medicament și îți spune să iei câte o pastilă la fiecare 30 de minute. Câte minute vor dura pastilele?",
     "options": [
-      "60 de minute (1 oră)",
+      "60 de minute",
       "90 de minute",
       "30 de minute",
       "120 de minute"
     ],
-    "correctAnswer": "60 de minute (1 oră)",
+    "correctAnswer": "60 de minute",
     "explanation": "Înghiți pastila 1 la minutul 0, pastila 2 la minutul 30 și pastila 3 la minutul 60; timpul total scurs este de 60 de minute."
   },
   {
@@ -5412,12 +5412,12 @@
     "difficulty": "normal",
     "question": "Cum pot doi frați să împartă un tort de ziua cu frișcă în mod echitabil, astfel încât niciunul să nu creadă că celălalt a primit felia mai mare?",
     "options": [
-      "Un frate taie tortul în două bucăți, iar celălalt frate își alege mai întâi bucata („Eu tai, tu alegi”)",
+      "Un frate taie tortul în două bucăți, iar celălalt frate își alege mai întâi bucata",
       "Cântăriți fiecare bucată pe o balanță poștală",
       "Rugați un părinte să taie tortul cu ochii închiși",
       "Mâncați întregul tort împreună"
     ],
-    "correctAnswer": "Un frate taie tortul în două bucăți, iar celălalt frate își alege mai întâi bucata („Eu tai, tu alegi”)",
+    "correctAnswer": "Un frate taie tortul în două bucăți, iar celălalt frate își alege mai întâi bucata",
     "explanation": "Cel care taie este motivat să facă ambele jumătăți cât mai identice posibil, în timp ce cel care alege își garantează bucata preferată."
   },
   {
@@ -5425,12 +5425,12 @@
     "difficulty": "normal",
     "question": "La ruleta rusească cu un revolver cu 6 camere încărcat cu 2 gloanțe adiacente, jucătorul 1 trage pe un cilindru gol. Ar trebui ca jucătorul 2 să învârte cilindrul sau să tragă direct?",
     "options": [
-      "Trage direct fără a roti (șansă de 1/4 să tragă vs 2/6 = 1/3 dacă se rotește)",
+      "Trage direct fără a roti",
       "Rotește cilindrul pentru a amesteca camerele",
       "Nu face nicio diferență matematică",
       "Eliminați marcatorii"
     ],
-    "correctAnswer": "Trage direct fără a roti (șansă de 1/4 să tragă vs 2/6 = 1/3 dacă se rotește)",
+    "correctAnswer": "Trage direct fără a roti",
     "explanation": "Rămân patru camere goale în succesiune; din cele 4 camere care urmează după o cameră goală, doar 1 conduce la un glonț (25% față de 33%)."
   },
   {
@@ -5789,12 +5789,12 @@
     "difficulty": "normal",
     "question": "De ce uleiul de măsline pur devine tulbure și semi-solid atunci când este depozitat într-un frigider obișnuit de uz casnic?",
     "options": [
-      "Acizii grași mononesaturați cu puncte de topire mai ridicate cristalizează la temperaturi de frigider (aproximativ 4°C)",
+      "Acizii grași mononesaturați cu puncte de topire mai ridicate cristalizează la temperaturi de frigider",
       "Apa din ulei îngheață transformându-se în brumă",
       "Aerul rece oxidează trigliceridele",
       "Proteinele coagulează din cauza acțiunii bacteriene"
     ],
-    "correctAnswer": "Acizii grași mononesaturați cu puncte de topire mai ridicate cristalizează la temperaturi de frigider (aproximativ 4°C)",
+    "correctAnswer": "Acizii grași mononesaturați cu puncte de topire mai ridicate cristalizează la temperaturi de frigider",
     "explanation": "Acidul oleic și triacilglicerolii au puncte de îngheț între 0°C și 5°C, ceea ce îi face să se solidifice fără a strica uleiul."
   },
   {
@@ -5802,12 +5802,12 @@
     "difficulty": "normal",
     "question": "De ce automobilele moderne de pasageri au zone frontale de deformare proiectate să se zdrobească ușor în timpul unui accident grav?",
     "options": [
-      "Extinderea duratei impactului în cazul unui accident reduce forța maximă de decelerare transmisă pasagerilor (F = dp/dt)",
+      "Extinderea duratei impactului în cazul unui accident reduce forța maximă de decelerare transmisă pasagerilor",
       "Pentru a face vehiculele mai ieftine de fabricat",
       "Pentru a împiedica piesele motorului să zboare",
       "A absorbi scurgerile de benzină în siguranță"
     ],
-    "correctAnswer": "Extinderea duratei impactului în cazul unui accident reduce forța maximă de decelerare transmisă pasagerilor (F = dp/dt)",
+    "correctAnswer": "Extinderea duratei impactului în cazul unui accident reduce forța maximă de decelerare transmisă pasagerilor",
     "explanation": "Prin deformare progresivă, zonele de absorție a șocurilor absorb energia cinetică pe o perioadă mai lungă de timp, diminuând vârfurile fatale de decelerare."
   },
   {
@@ -5867,12 +5867,12 @@
     "difficulty": "normal",
     "question": "De ce o oglindă inversează stânga și dreapta din perspectiva noastră, dar niciodată sus și jos?",
     "options": [
-      "O oglindă de fapt inversează înainte-înapoi (axa adâncimii), pe care creierul nostru o percepe ca o inversare stânga-dreapta",
+      "O oglindă de fapt inversează înainte-înapoi, pe care creierul nostru o percepe ca o inversare stânga-dreapta",
       "Gravitatea aliniaza fotonii vertical",
       "Ochii umani sunt poziționați orizontal",
       "Sticla oglinzii are polaritate orizontală"
     ],
-    "correctAnswer": "O oglindă de fapt inversează înainte-înapoi (axa adâncimii), pe care creierul nostru o percepe ca o inversare stânga-dreapta",
+    "correctAnswer": "O oglindă de fapt inversează înainte-înapoi, pe care creierul nostru o percepe ca o inversare stânga-dreapta",
     "explanation": "Reflecțiile inversează axa z (perpendiculară pe planul oglinzii). Ne imaginăm mental rotirea cu 180 de grade pentru a ne confrunta cu noi înșine, ceea ce produce inversarea laterală aparentă."
   },
   {
@@ -5880,12 +5880,12 @@
     "difficulty": "normal",
     "question": "De ce un cuțit de bucătărie ascuțit taie legumele crude mult mai ușor decât un cuțit tocit și neascuțit?",
     "options": [
-      "O suprafață extrem de mică a marginii concentrează forța aplicată în jos într-o presiune de tăiere mult mai mare (P = F/A)",
+      "O suprafață extrem de mică a marginii concentrează forța aplicată în jos într-o presiune de tăiere mult mai mare",
       "Oțelul ascuțit are densitate mai mare",
       "Lamele tocite generează căldură prin frecare",
       "Legumele atrag chimic marginile ascuțite"
     ],
-    "correctAnswer": "O suprafață extrem de mică a marginii concentrează forța aplicată în jos într-o presiune de tăiere mult mai mare (P = F/A)",
+    "correctAnswer": "O suprafață extrem de mică a marginii concentrează forța aplicată în jos într-o presiune de tăiere mult mai mare",
     "explanation": "Presiunea este invers proporțională cu aria. O margine microscopică de ras creează mii de kilograme de presiune pe pătrățică inch."
   },
   {
@@ -5906,12 +5906,12 @@
     "difficulty": "normal",
     "question": "De ce pulverizarea sării uscate de clorură de sodiu pe trotuarele înghețate determină topirea gheții solide la temperaturi sub zero?",
     "options": [
-      "Ionii de sare dizolvați scad punctul de congelare al apei sub zero grade Celsius (depresiunea punctului de congelare)",
+      "Ionii de sare dizolvați scad punctul de congelare al apei sub zero grade Celsius",
       "Sarea arde chimic gheața printr-o reacție exergonică de acid",
       "Sarea absoarbe lumina soarelui și se încălzește până la 50 de grade",
       "Cristalele de sare macină mecanic gheața"
     ],
-    "correctAnswer": "Ionii de sare dizolvați scad punctul de congelare al apei sub zero grade Celsius (depresiunea punctului de congelare)",
+    "correctAnswer": "Ionii de sare dizolvați scad punctul de congelare al apei sub zero grade Celsius",
     "explanation": "Ionii solutului perturbă echilibrul termodinamic al formării cristalelor de gheață, forțând apa să rămână lichidă până la aproximativ -21°C."
   },
   {
@@ -5971,12 +5971,12 @@
     "difficulty": "normal",
     "question": "De ce se formează bule pe fundul unui vas cu apă cu mult înainte ca apa să atingă punctul de fierbere de 100 de grade Celsius?",
     "options": [
-      "Gazele atmosferice dizolvate (azot și oxigen) precipită din soluție pe măsură ce temperatura apei crește",
+      "Gazele atmosferice dizolvate precipită din soluție pe măsură ce temperatura apei crește",
       "Moleculele de apă se despart în gaz de hidrogen",
       "Fundul metalic se topește în vapori",
       "Aerul pătrunde prin oțelul inoxidabil"
     ],
-    "correctAnswer": "Gazele atmosferice dizolvate (azot și oxigen) precipită din soluție pe măsură ce temperatura apei crește",
+    "correctAnswer": "Gazele atmosferice dizolvate precipită din soluție pe măsură ce temperatura apei crește",
     "explanation": "Solubilitatea gazului scade brusc prin încălzire, determinând ca aerul anterior dizolvat să se nuclezeze sub formă de bule vizibile la 50-70°C."
   },
   {
@@ -6153,12 +6153,12 @@
     "difficulty": "normal",
     "question": "De ce apa care curge lin dintr-un robinet de bucătărie se îngustează într-un flux mai subțire pe măsură ce cade în jos?",
     "options": [
-      "Accelerația gravitațională crește viteza apei, necesitând o secțiune transversală mai mică pentru a conserva debitul volumic (A1*v1 = A2*v2)",
+      "Accelerația gravitațională crește viteza apei, necesitând o secțiune transversală mai mică pentru a conserva debitul volumic",
       "Presiunea aerului strânge fluxul împreună",
       "Tensiunea superficială atrage apa spre interior",
       "Evaporarea micșorează volumul"
     ],
-    "correctAnswer": "Accelerația gravitațională crește viteza apei, necesitând o secțiune transversală mai mică pentru a conserva debitul volumic (A1*v1 = A2*v2)",
+    "correctAnswer": "Accelerația gravitațională crește viteza apei, necesitând o secțiune transversală mai mică pentru a conserva debitul volumic",
     "explanation": "Ecuația continuității pentru fluide incompresibile dictează că pe măsură ce viteza crește datorită gravitației, aria secțiunii transversale trebuie să scadă."
   },
   {
@@ -6309,12 +6309,12 @@
     "difficulty": "normal",
     "question": "De ce se învârte mult mai repede o patinatoare când își aduce brațele întinse aproape de piept?",
     "options": [
-      "Conservarea momentului unghiular dictează că reducerea momentului de inerție crește viteza unghiulară de rotație (L = I * omega)",
+      "Conservarea momentului unghiular dictează că reducerea momentului de inerție crește viteza unghiulară de rotație",
       "Fricțiunea cu aerul scade împotriva brațelor ei",
       "Forța centrifugă o împinge să se rotească",
       "Mușchii ei generează cuplu de rotație"
     ],
-    "correctAnswer": "Conservarea momentului unghiular dictează că reducerea momentului de inerție crește viteza unghiulară de rotație (L = I * omega)",
+    "correctAnswer": "Conservarea momentului unghiular dictează că reducerea momentului de inerție crește viteza unghiulară de rotație",
     "explanation": "Cu cuplu extern zero, momentul unghiular rămâne constant. Aducerea masei mai aproape de axa de rotație reduce momentul de inerție."
   },
   {
@@ -6348,12 +6348,12 @@
     "difficulty": "normal",
     "question": "De ce sunetul călătorește aproximativ de patru ori mai repede prin șinele solide de oțel decât prin aerul atmosferic deschis?",
     "options": [
-      "Oțelul are un modul elastic mult mai mare (rigiditate la compresiune) care restabilește rapid atomii deplasați în ciuda densității mai mari",
+      "Oțelul are un modul elastic mult mai mare care restabilește rapid atomii deplasați în ciuda densității mai mari",
       "Oțelul conduce unde acustice electrice",
       "Moleculele de aer sunt prea grele pentru a vibra",
       "Sunetul în oțel călătorește ca unde luminoase"
     ],
-    "correctAnswer": "Oțelul are un modul elastic mult mai mare (rigiditate la compresiune) care restabilește rapid atomii deplasați în ciuda densității mai mari",
+    "correctAnswer": "Oțelul are un modul elastic mult mai mare care restabilește rapid atomii deplasați în ciuda densității mai mari",
     "explanation": "Viteza acustică depinde de raportul dintre rigiditatea elastică și densitate: c = sqrt(E / rho). Rigiditatea imensă a oțelului domină."
   },
   {
@@ -6387,12 +6387,12 @@
     "difficulty": "normal",
     "question": "De ce firul de încălzire al unui toaster electric strălucește roșu-portocaliu intens, în timp ce cablul de alimentare conectat la priză rămâne rece?",
     "options": [
-      "Firul de nicrom are o rezistență electrică mult mai mare decât cuprul, disipând o cantitate semnificativă de căldură Joule (P = I^2 * R)",
+      "Firul de nicrom are o rezistență electrică mult mai mare decât cuprul, disipând o cantitate semnificativă de căldură Joule",
       "Cablurile de alimentare conțin fluid refrigerant",
       "Prizele filtrază căldura",
       "Firele de cupru resping energia electrică"
     ],
-    "correctAnswer": "Firul de nicrom are o rezistență electrică mult mai mare decât cuprul, disipând o cantitate semnificativă de căldură Joule (P = I^2 * R)",
+    "correctAnswer": "Firul de nicrom are o rezistență electrică mult mai mare decât cuprul, disipând o cantitate semnificativă de căldură Joule",
     "explanation": "Curentul I este identic în întregul circuit în serie. Rezistența scăzută a cuprului produce căldură neglijabilă, în timp ce rezistența mare a nicromului face să strălucească."
   },
   {
@@ -6504,12 +6504,12 @@
     "difficulty": "normal",
     "question": "De ce își strânge un scafandru genunchii lipiți de piept atunci când efectuează sărituri cu mai multe rotații de pe o platformă înaltă?",
     "options": [
-      "Reducerea razei de girare reduce momentul de inerție, accelerând dramatic viteza de rotație (Conservarea momentului unghiular)",
+      "Reducerea razei de girare reduce momentul de inerție, accelerând dramatic viteza de rotație",
       "Pentru a rezista presiunii vântului împotriva feței",
       "Pentru a se încălzi în timpul căderilor înalte",
       "Pentru a înmuia impactul cu apa"
     ],
-    "correctAnswer": "Reducerea razei de girare reduce momentul de inerție, accelerând dramatic viteza de rotație (Conservarea momentului unghiular)",
+    "correctAnswer": "Reducerea razei de girare reduce momentul de inerție, accelerând dramatic viteza de rotație",
     "explanation": "Pentru că momentul unghiular este conservat odată ce este în zbor liber, reducerea inerției rotative crește viteza unghiulară."
   },
   {
@@ -6530,12 +6530,12 @@
     "difficulty": "normal",
     "question": "De ce o picătură de apă pe o tigaie fierbinte sfârâie și alunecă peste metal fără a fierbe imediat dacă tigaia este extrem de încinsă?",
     "options": [
-      "Se formează un strat subțire de vapori izolatori sub picătură, izolând-o de conducerea termică directă (efect Leidenfrost)",
+      "Se formează un strat subțire de vapori izolatori sub picătură, izolând-o de conducerea termică directă",
       "Apa se transformă în gheață uscată solidă",
       "Metalul se dilată și respinge apa magnetic",
       "Căldura extremă îngheață suprafața apei"
     ],
-    "correctAnswer": "Se formează un strat subțire de vapori izolatori sub picătură, izolând-o de conducerea termică directă (efect Leidenfrost)",
+    "correctAnswer": "Se formează un strat subțire de vapori izolatori sub picătură, izolând-o de conducerea termică directă",
     "explanation": "Peste punctul Leidenfrost, apa de la bază se vaporizează brusc în abur cu conductivitate termică slabă, suspendând picătura."
   },
   {
@@ -6647,12 +6647,12 @@
     "difficulty": "normal",
     "question": "De ce produce un generator electric electricitate atunci când bobina sa de sârmă metalică este rotită într-un câmp magnetic?",
     "options": [
-      "Schimbarea fluxului magnetic prin bobina rotativă induce o forță electromotoare (Legea inducției electromagnetice a lui Faraday)",
+      "Schimbarea fluxului magnetic prin bobina rotativă induce o forță electromotoare",
       "Magnetul încălzește firul până când apar scântei",
       "Fricțiunea dintre cupru și fier produce electricitate",
       "Ionizarea aerului alimentează circuitul"
     ],
-    "correctAnswer": "Schimbarea fluxului magnetic prin bobina rotativă induce o forță electromotoare (Legea inducției electromagnetice a lui Faraday)",
+    "correctAnswer": "Schimbarea fluxului magnetic prin bobina rotativă induce o forță electromotoare",
     "explanation": "Legea lui Faraday dictează că câmpul magnetic variabil în timp exercită forțe Lorentz asupra electronilor mobili, generând tensiune electrică."
   },
   {
@@ -6790,12 +6790,12 @@
     "difficulty": "normal",
     "question": "De ce o persoană care folosește o pompă manuală obișnuită simte că devine mult mai greu să apese în jos pe măsură ce anvelopa bicicletei se umflă complet?",
     "options": [
-      "Presiunea internă mai mare a anvelopei împinge înapoi împotriva feței pistonului pompei cu o forță pneumatică opusă mai mare (F = P * A)",
+      "Presiunea internă mai mare a anvelopei împinge înapoi împotriva feței pistonului pompei cu o forță pneumatică opusă mai mare",
       "Metalul pompei se dilată din cauza căldurii",
       "Cauciucul anvelopei absoarbe uleiul pompei",
       "Aerul se transformă în frecare solidă"
     ],
-    "correctAnswer": "Presiunea internă mai mare a anvelopei împinge înapoi împotriva feței pistonului pompei cu o forță pneumatică opusă mai mare (F = P * A)",
+    "correctAnswer": "Presiunea internă mai mare a anvelopei împinge înapoi împotriva feței pistonului pompei cu o forță pneumatică opusă mai mare",
     "explanation": "Pentru a deschide valvei anvelopei, presiunea din cilindrul pompei trebuie să depășească presiunea anvelopei; împingerea împotriva unei presiuni mari de retur necesită o forță mai mare."
   },
   {
@@ -6946,12 +6946,12 @@
     "difficulty": "normal",
     "question": "O navă părăsește portul din Japonia marți dimineața și navighează direct spre est peste Oceanul Pacific timp de 24 de ore. Când ajunge la destinație, ce zi a săptămânii este pe calendarul local?",
     "options": [
-      "Marți dimineața (sau luni)",
+      "Marți dimineața",
       "Miercuri dimineața",
       "Joi dimineața",
       "Vineri dimineața"
     ],
-    "correctAnswer": "Marți dimineața (sau luni)",
+    "correctAnswer": "Marți dimineața",
     "explanation": "Traversarea Liniei Internaționale a Datei către est scade o zi calendaristică întreagă (24 de ore), determinând nava să repete aceeași dată calendaristică."
   },
   {
@@ -6959,12 +6959,12 @@
     "difficulty": "normal",
     "question": "Un seif are un lacăt cu combinație cu 3 cadrane, fiecare cadran numerotat de la 0 la 9. Un hoț știe că cifrele corecte ale combinației însumează 25 și că toate cele trei cifre sunt numere impare. Câte combinații posibile trebuie să încerce?",
     "options": [
-      "Doar 3 combinații (9-9-7, 9-7-9, 7-9-9)",
+      "Doar 3 combinații",
       "10 combinații",
       "27 combinații",
       "1 combinație"
     ],
-    "correctAnswer": "Doar 3 combinații (9-9-7, 9-7-9, 7-9-9)",
+    "correctAnswer": "Doar 3 combinații",
     "explanation": "Numerele impare cu o singură cifră sunt 1, 3, 5, 7, 9. Suma maximă a trei cifre impare cu o singură cifră este 9+9+9=27. Singura modalitate ca trei cifre impare cu o singură cifră să însumeze 25 este {9, 9, 7}, în trei permutări."
   },
   {
@@ -6985,12 +6985,12 @@
     "difficulty": "normal",
     "question": "De ce citirea cuvântului „ALBASTRU” tipărit cu cerneală roșie aprinsă determină subiecții umani să ezite semnificativ înainte de a rosti cu voce tare culoarea cernelii?",
     "options": [
-      "Creierul procesează citirea automată a cuvintelor mai repede decât percepția culorii, creând interferență cognitivă (Efectul Stroop)",
+      "Creierul procesează citirea automată a cuvintelor mai repede decât percepția culorii, creând interferență cognitivă",
       "Roșul și albastrul sunt culori complementare",
       "Nervul optic inversează lumina roșie",
       "Centrele motorii ale vorbirii umane sunt întârziate de culori"
     ],
-    "correctAnswer": "Creierul procesează citirea automată a cuvintelor mai repede decât percepția culorii, creând interferență cognitivă (Efectul Stroop)",
+    "correctAnswer": "Creierul procesează citirea automată a cuvintelor mai repede decât percepția culorii, creând interferență cognitivă",
     "explanation": "Procesarea automată a semnificației textului interferează cu sarcina senzorială mai lentă de identificare a nuanței pigmentului, încetinind timpii de reacție."
   },
   {
@@ -6998,12 +6998,12 @@
     "difficulty": "normal",
     "question": "Un detectiv descoperă un ceas de mână rupt la locul crimei. Aceasta are indicatorul orei complet rupt, dar indicatorul minutelor arată exact 48 de minute după oră. Care era poziția exactă a indicatorului orei lipsă?",
     "options": [
-      "Patru cincimi din distanța dintre două cifre (exact 288 de grade ale ciclului orei)",
+      "Patru cincimi din distanța dintre două cifre",
       "Direct pe cifra 9",
       "La jumătatea distanței dintre două cifre",
       "Direct pe cifra 10"
     ],
-    "correctAnswer": "Patru cincimi din distanța dintre două cifre (exact 288 de grade ale ciclului orei)",
+    "correctAnswer": "Patru cincimi din distanța dintre două cifre",
     "explanation": "48 de minute reprezintă 48/60 = 4/5 (0,8) dintr-o oră completă; indicatorul orei se mișcă proporțional 4/5 din distanța unghiulară până la ora următoare."
   },
   {
@@ -7024,12 +7024,12 @@
     "difficulty": "normal",
     "question": "Un deținut are în față două urne identice și 50 de bile albe și 50 de bile negre. Executorul va alege la întâmplare o urnă și apoi va extrage la întâmplare o bilă. Dacă este albă, deținutul este eliberat; dacă este neagră, este executat. Cum ar trebui să distribuie deținutul bilele pentru a-și maximiza șansa de supraviețuire?",
     "options": [
-      "Puneți 1 bilă albă în Urna A și restul de 99 de bile (49 albe, 50 negre) în Urna B",
+      "Puneți 1 bilă albă în Urna A și restul de 99 de bile în Urna B",
       "Puneți 25 de bile albe și 25 de bile negre în fiecare urnă",
       "Puneți toate cele 50 de bile albe în Urna A și toate cele 50 de bile negre în Urna B",
       "Puneți 50 de bile negre în Urna A și 50 de bile albe în Urna B"
     ],
-    "correctAnswer": "Puneți 1 bilă albă în Urna A și restul de 99 de bile (49 albe, 50 negre) în Urna B",
+    "correctAnswer": "Puneți 1 bilă albă în Urna A și restul de 99 de bile în Urna B",
     "explanation": "Acest lucru dă: 0,5 * (1/1) + 0,5 * (49/99) = 0,5 + 0,247 = ~74,7% probabilitate de supraviețuire, comparativ cu 50% pentru împărțirile egale."
   },
   {
@@ -7089,12 +7089,12 @@
     "difficulty": "normal",
     "question": "O monedă este aruncată de 9 ori și iese cap de fiecare dată. Care este probabilitatea matematică exactă ca a 10-a aruncare să iasă cap, presupunând o monedă corectă, echitabilă?",
     "options": [
-      "Exact 50 la sută (1 din 2)",
+      "Exact 50 la sută",
       "Mai puțin de 1 la sută",
       "90 la sută",
       "75 la sută"
     ],
-    "correctAnswer": "Exact 50 la sută (1 din 2)",
+    "correctAnswer": "Exact 50 la sută",
     "explanation": "Eroarea jucătorului (Gambler's Fallacy) îl face pe om să creadă că pajura este „datorată”. Tragerile aleatorii independente nu au memorie; fiecare aruncare rămâne 50/50."
   },
   {
@@ -7141,12 +7141,12 @@
     "difficulty": "normal",
     "question": "Un detectiv intervievează trei martori după un accident de tip hit-and-run. Martorul A spune că mașina era albastră; martorul B spune că era gri închis; martorul C spune că era albastru închis. Coliziunea a avut loc la ora 2:00 AM, sub becuri stradale galbene cu sodiu la joasă presiune. Care era culoarea reală a mașinii?",
     "options": [
-      "Albastru (lumina galbenă monocromatică a sodiului face ca albastrul pur să pară foarte închis sau gri cărbune)",
+      "Albastru",
       "Galben aprins",
       "Alb",
       "Roșu aprins"
     ],
-    "correctAnswer": "Albastru (lumina galbenă monocromatică a sodiului face ca albastrul pur să pară foarte închis sau gri cărbune)",
+    "correctAnswer": "Albastru",
     "explanation": "Lămpile cu vapori de sodiu la joasă presiune emit lumină monocromatică îngustă în jur de 589 nm; pigmenții albaștri nu reflectă lumina galbenă, apărând aproape negri sau gri închis."
   },
   {
@@ -7154,12 +7154,12 @@
     "difficulty": "normal",
     "question": "De ce păsările care stau pe firele de electricitate zboară în același timp cu câteva secunde înainte ca oamenii de pe sol să simtă un cutremur?",
     "options": [
-      "Mecanoreceptorii somatosenzoriali ai picioarelor păsărilor (corpusculii Herbst) detectează valuri P primare rapide, de înaltă frecvență, cu mult înainte ca valurile S distructive să sosească.",
+      "Mecanoreceptorii somatosenzoriali ai picioarelor păsărilor detectează valuri P primare rapide, de înaltă frecvență, cu mult înainte ca valurile S distructive să sosească.",
       "Păsările pot vedea radiațiile electromagnetice provenind de la falii.",
       "Păsările simt miros de ozon eliberat de solul crăpat.",
       "Păsările aud infrasonicul provenit din nucleul Pământului."
     ],
-    "correctAnswer": "Mecanoreceptorii somatosenzoriali ai picioarelor păsărilor (corpusculii Herbst) detectează valuri P primare rapide, de înaltă frecvență, cu mult înainte ca valurile S distructive să sosească.",
+    "correctAnswer": "Mecanoreceptorii somatosenzoriali ai picioarelor păsărilor detectează valuri P primare rapide, de înaltă frecvență, cu mult înainte ca valurile S distructive să sosească.",
     "explanation": "Valurile seismice compresive primare P călătoresc aproape de două ori mai repede decât valurile de forfecare S, declanșând comportamente de alertă la senzorii sensibili ai animalelor."
   },
   {
@@ -7167,12 +7167,12 @@
     "difficulty": "normal",
     "question": "Un curier are sarcina de a livra un pachet peste un deșert în 4 zile. O persoană poate purta doar 3 zile de rație de apă. Câți oameni sunt necesari minim pentru a livra pachetul în siguranță, cu toți revenind în viață?",
     "options": [
-      "2 persoane (ajutorul merge 1 zi, transferă 1 rație de apă curierului, păstrează 1 zi pentru a se întoarce)",
+      "2 persoane",
       "3 persoane",
       "1 persoană",
       "4 persoane"
     ],
-    "correctAnswer": "2 persoane (ajutorul merge 1 zi, transferă 1 rație de apă curierului, păstrează 1 zi pentru a se întoarce)",
+    "correctAnswer": "2 persoane",
     "explanation": "Ziua 1: Amândoi consumă 1 zi de apă. Ajutorul transferă 1 rație curierului (curierul ajunge plin cu 3). Ajutorul folosește rația rămasă pentru a se întoarce. Curierul parcurge restul de 3 zile."
   },
   {
@@ -7219,12 +7219,12 @@
     "difficulty": "normal",
     "question": "Un chimist plasează o cutie nedeschisă de cola dietetică și o cutie nedeschisă de cola obișnuită cu zahăr într-o găleată cu apă. Cola dietetică plutește, în timp ce cola obișnuită se scufundă la fund. De ce?",
     "options": [
-      "Cola obișnuită conține sirop de porumb cu conținut ridicat de fructoză (aproximativ 39 de grame de zahăr), crescând densitatea totală a cutiei peste cea a apei",
+      "Cola obișnuită conține sirop de porumb cu conținut ridicat de fructoză, crescând densitatea totală a cutiei peste cea a apei",
       "Cola dietetică conține gaz heliu",
       "Cutii de cola obișnuită folosesc aluminiu mai gros",
       "Cutii de cola dietetică conțin un volum mai mic de lichid"
     ],
-    "correctAnswer": "Cola obișnuită conține sirop de porumb cu conținut ridicat de fructoză (aproximativ 39 de grame de zahăr), crescând densitatea totală a cutiei peste cea a apei",
+    "correctAnswer": "Cola obișnuită conține sirop de porumb cu conținut ridicat de fructoză, crescând densitatea totală a cutiei peste cea a apei",
     "explanation": "Zahărul adaugă aproximativ 39 g de masă densă fără a mări volumul cutiei, făcând ca densitatea totală a colaii obișnuite să fie mai mare de 1,0 g/cm^3."
   },
   {
@@ -7245,12 +7245,12 @@
     "difficulty": "normal",
     "question": "Un drumeț pierdut în pădure într-o zi înnorată determină corect nordul fără busolă sau soare vizibil. Verifică mușchiul de pe trunchiurile copacilor și îl găsește distribuit uniform, dar observă că ramurile copacilor cresc constant mai groase pe o parte. Pe care parte?",
     "options": [
-      "Sud (în emisfera nordică, copacii primesc mai multă lumină directă de la sud, promovând o creștere viguroasă a frunzișului)",
+      "Sud",
       "Nord",
       "Est",
       "Vest"
     ],
-    "correctAnswer": "Sud (în emisfera nordică, copacii primesc mai multă lumină directă de la sud, promovând o creștere viguroasă a frunzișului)",
+    "correctAnswer": "Sud",
     "explanation": "Heliotropismul fotosintetic determină ca ramurile și densitatea frunzelor să se îndrepte spre traiectoria soarelui, care se află la sud în latitudinile temperate nordice."
   },
   {
@@ -7271,12 +7271,12 @@
     "difficulty": "normal",
     "question": "De ce aderă un magnet obișnuit de frigider strâns la ușa de oțel a frigiderului, dar alunecă încet dacă se plasează o singură foaie de carton gros între ele?",
     "options": [
-      "Intensitatea câmpului magnetic scade dramatic odată cu distanța (invers proporțional cu aproximativ a treia sau a patra putere a separării)",
+      "Intensitatea câmpului magnetic scade dramatic odată cu distanța",
       "Cartonul demagnetizează magnetul",
       "Cartonul creează ecranare electromagnetică",
       "Gravitația crește pe carton"
     ],
-    "correctAnswer": "Intensitatea câmpului magnetic scade dramatic odată cu distanța (invers proporțional cu aproximativ a treia sau a patra putere a separării)",
+    "correctAnswer": "Intensitatea câmpului magnetic scade dramatic odată cu distanța",
     "explanation": "Atracția magnetică dipolă scade rapid odată cu distanța (F ~ 1/r^4); creșterea grosimii stratului de aer reduce drastic forța de menținere magnetică."
   },
   {
@@ -7453,12 +7453,12 @@
     "difficulty": "normal",
     "question": "De ce sună diferit o chitară acustică atunci când este ciupită aproape de pod în comparație cu ciupirea deasupra orificiului de rezonanță?",
     "options": [
-      "Ciupirea aproape de podul rigid excită moduri armonice de frecvență înaltă (tobe), în timp ce ciupirea la centru excită frecvențele fundamentale calde.",
+      "Ciupirea aproape de podul rigid excită moduri armonice de frecvență înaltă, în timp ce ciupirea la centru excită frecvențele fundamentale calde.",
       "Corzile sunt mai groase aproape de pod.",
       "Degetele încălzesc corzile la pod.",
       "Ciupirea la pod folosește doar pickup-ul magnetic."
     ],
-    "correctAnswer": "Ciupirea aproape de podul rigid excită moduri armonice de frecvență înaltă (tobe), în timp ce ciupirea la centru excită frecvențele fundamentale calde.",
+    "correctAnswer": "Ciupirea aproape de podul rigid excită moduri armonice de frecvență înaltă, în timp ce ciupirea la centru excită frecvențele fundamentale calde.",
     "explanation": "Geometria deplasării inițiale a corzii determină coeficienții armonici Fourier; proximitatea marginilor favorizează lungimi de undă scurte (timbru strălucitor, metalic)."
   },
   {
@@ -7479,12 +7479,12 @@
     "difficulty": "normal",
     "question": "De ce un ceas vechi cu pendul câștigă timp și merge repede când este dus pe vârful unui munte înalt?",
     "options": [
-      "De fapt, acesta merge mai încet la altitudini mari deoarece accelerația gravitațională g scade odată cu distanța față de centrul Pământului (T = 2*pi*sqrt(L/g))",
+      "De fapt, acesta merge mai încet la altitudini mari deoarece accelerația gravitațională g scade odată cu distanța față de centrul Pământului)",
       "Merge repede pentru că aerul este mai rar",
       "Aerul rece de munte contractă rotițele",
       "Presiunea atmosferică trage pendulul"
     ],
-    "correctAnswer": "De fapt, acesta merge mai încet la altitudini mari deoarece accelerația gravitațională g scade odată cu distanța față de centrul Pământului (T = 2*pi*sqrt(L/g))",
+    "correctAnswer": "De fapt, acesta merge mai încet la altitudini mari deoarece accelerația gravitațională g scade odată cu distanța față de centrul Pământului)",
     "explanation": "Forța gravitațională g slăbește odată cu altitudinea; deoarece perioada T este invers proporțională cu sqrt(g), perioada se mărește, încetinind ceasul."
   },
   {
@@ -7505,12 +7505,12 @@
     "difficulty": "normal",
     "question": "De ce un tsunami oceanic călătorește prin oceanul deschis adânc cu viteza uluitoare a unui avion de linie (500 mph) aproape fără nicio înălțime vizibilă a valului?",
     "options": [
-      "Tsunamii sunt valuri de apă puțin adâncă în raport cu lungimea lor de undă imensă (sute de mile), unde viteza undei este egală cu sqrt(g * adâncime)",
+      "Tsunamii sunt valuri de apă puțin adâncă în raport cu lungimea lor de undă imensă, unde viteza undei este egală cu sqrt",
       "Vânturile oceanice le împing cu viteze supersonice",
       "Căldura vulcanică subacvatică fierbe apa înainte",
       "Cutremurele înclină bazinul oceanic"
     ],
-    "correctAnswer": "Tsunamii sunt valuri de apă puțin adâncă în raport cu lungimea lor de undă imensă (sute de mile), unde viteza undei este egală cu sqrt(g * adâncime)",
+    "correctAnswer": "Tsunamii sunt valuri de apă puțin adâncă în raport cu lungimea lor de undă imensă, unde viteza undei este egală cu sqrt",
     "explanation": "Deoarece lungimea de undă se întinde până la 200 km, adâncimea oceanului (4 km) este doar parțial superficială. Viteza undei v = sqrt(9,8 * 4000) ~ 200 m/s (~720 km/h)."
   },
   {
@@ -7518,12 +7518,12 @@
     "difficulty": "normal",
     "question": "De ce picură țeava de eșapament a unei automobile obișnuite picături de apă lichidă într-o dimineață răcoroasă imediat după pornirea motorului rece?",
     "options": [
-      "Combustia combustibilului hidrocarburic produce în mod natural vapori de apă (H2O) și dioxid de carbon, care se condensează pe pereții reci ai eșapamentului metalic.",
+      "Combustia combustibilului hidrocarburic produce în mod natural vapori de apă și dioxid de carbon, care se condensează pe pereții reci ai eșapamentului metalic.",
       "Radiatorul picură în eșapament.",
       "Benzina este amestecată cu apă de la robinet.",
       "Convertorul catalitic creează ploaie."
     ],
-    "correctAnswer": "Combustia combustibilului hidrocarburic produce în mod natural vapori de apă (H2O) și dioxid de carbon, care se condensează pe pereții reci ai eșapamentului metalic.",
+    "correctAnswer": "Combustia combustibilului hidrocarburic produce în mod natural vapori de apă și dioxid de carbon, care se condensează pe pereții reci ai eșapamentului metalic.",
     "explanation": "Reacție completă de combustie: C_n H_2n+2 + O2 -> CO2 + H2O. Când țeava de eșapament este rece, umiditatea fierbinte a gazelor de eșapament se condensează în picături lichide."
   },
   {
@@ -7531,12 +7531,12 @@
     "difficulty": "normal",
     "question": "De ce vede un scafandru în apele adânci ale oceanului totul scăldat în nuanțe de albastru intens și turcoaz, cu roșul vivid complet absent?",
     "options": [
-      "Moleculele de apă absorb lungimile de undă lungi ale luminii (roșu, portocaliu, galben) în primii 10-15 metri de adâncime",
+      "Moleculele de apă absorb lungimile de undă lungi ale luminii în primii 10-15 metri de adâncime",
       "Ochelarii de scufundare filtrează lumina roșie",
       "Peștii consumă fotoni de lumină roșie",
       "Apa adâncurilor oceanului produce luminiscență albastră"
     ],
-    "correctAnswer": "Moleculele de apă absorb lungimile de undă lungi ale luminii (roșu, portocaliu, galben) în primii 10-15 metri de adâncime",
+    "correctAnswer": "Moleculele de apă absorb lungimile de undă lungi ale luminii în primii 10-15 metri de adâncime",
     "explanation": "Absorbția diferențială a spectrului electromagnetic de către apa lichidă atenuează rapid lungimile de undă roșii; doar albastrul de energie înaltă pătrunde adânc."
   },
   {
@@ -7596,12 +7596,12 @@
     "difficulty": "normal",
     "question": "De ce gheața uscată (dioxid de carbon solid) se transformă direct în vapori fără a lăsa vreo băltoacă de lichid pe masă?",
     "options": [
-      "Presiunea atmosferică la nivelul mării (1 atm) este mult sub presiunea punctului triplu a dioxidului de carbon (5,1 atm), ceea ce cauzează sublimarea directă.",
+      "Presiunea atmosferică la nivelul mării este mult sub presiunea punctului triplu a dioxidului de carbon, ceea ce cauzează sublimarea directă.",
       "Gheața uscată este făcută din aer comprimat.",
       "Lichidul se evaporă în nanosecunde.",
       "Căldura din cameră distruge carbonul lichid."
     ],
-    "correctAnswer": "Presiunea atmosferică la nivelul mării (1 atm) este mult sub presiunea punctului triplu a dioxidului de carbon (5,1 atm), ceea ce cauzează sublimarea directă.",
+    "correctAnswer": "Presiunea atmosferică la nivelul mării este mult sub presiunea punctului triplu a dioxidului de carbon, ceea ce cauzează sublimarea directă.",
     "explanation": "Substanțele pot exista în faza lichidă numai deasupra presiunii lor de punct triplu. La presiune standard, CO2 solid sublima direct în gaz la -78,5°C."
   },
   {
@@ -7635,12 +7635,12 @@
     "difficulty": "normal",
     "question": "De ce o persoană care folosește o pereche obișnuită de foarfeci taie ușor materialul rezistent aproape de pivotul balamalei, dar întâmpină dificultăți când taie la vârfurile lamei?",
     "options": [
-      "Distanța mai scurtă de pivot oferă un avantaj mecanic mai mare și o forță de tăiere mai mare (Cuplu = Forță * Distanță)",
+      "Distanța mai scurtă de pivot oferă un avantaj mecanic mai mare și o forță de tăiere mai mare",
       "Lamele sunt mai ascuțite aproape de balama",
       "Vârfurile au frecare mai mare",
       "Materialul se întinde la vârfuri"
     ],
-    "correctAnswer": "Distanța mai scurtă de pivot oferă un avantaj mecanic mai mare și o forță de tăiere mai mare (Cuplu = Forță * Distanță)",
+    "correctAnswer": "Distanța mai scurtă de pivot oferă un avantaj mecanic mai mare și o forță de tăiere mai mare",
     "explanation": "Foarfecile acționează ca o pârghie de clasa 1. Brațul sarcinii este cel mai scurt aproape de punctul de sprijin, ceea ce duce la raportul maxim al forței mecanice de tăiere."
   },
   {
@@ -7778,12 +7778,12 @@
     "difficulty": "normal",
     "question": "De ce cabina unui avion se simte uscată și cauzează uscarea rapidă a gâtului și pielii pasagerilor în timpul unui zbor intercontinental lung?",
     "options": [
-      "Aerul exterior atras în cabină la altitudinea de croazieră (-50°C) conține practic zero umiditate absolută, care rămâne uscată atunci când este încălzit",
+      "Aerul exterior atras în cabină la altitudinea de croazieră conține practic zero umiditate absolută, care rămâne uscată atunci când este încălzit",
       "Aerul condiționat absoarbe umezeala umană",
       "Arderea combustibilului pentru avioane usucă aerul",
       "Presiunea aerului din cabină evaporă instantaneu transpirația"
     ],
-    "correctAnswer": "Aerul exterior atras în cabină la altitudinea de croazieră (-50°C) conține practic zero umiditate absolută, care rămâne uscată atunci când este încălzit",
+    "correctAnswer": "Aerul exterior atras în cabină la altitudinea de croazieră conține practic zero umiditate absolută, care rămâne uscată atunci când este încălzit",
     "explanation": "La 35.000 de picioare, aerul ambiental este înghețat și nu poate reține umiditatea; încălzindu-l la 22°C scade umiditatea relativă a cabinei sub 10-15%, mai uscat decât majoritatea deșerturilor."
   },
   {
@@ -7856,12 +7856,12 @@
     "difficulty": "normal",
     "question": "Un cadran de combinație pentru seiful unei bănci are 40 de numere. Câte combinații posibile există pentru un lacăt standard cu 3 cifre?",
     "options": [
-      "64.000 de combinații (40 * 40 * 40)",
+      "64.000 de combinații",
       "120 de combinații",
       "400 de combinații",
       "1.600 de combinații"
     ],
-    "correctAnswer": "64.000 de combinații (40 * 40 * 40)",
+    "correctAnswer": "64.000 de combinații",
     "explanation": "Fiecare dintre cele 3 poziții independente are 40 de posibilități: 40^3 = 64.000 combinații distincte."
   },
   {
@@ -7882,12 +7882,12 @@
     "difficulty": "normal",
     "question": "Un comandant de submarin navighează sub apă timp de trei luni fără a ieși la suprafață. Cum generează submarinele atomice oxigen proaspăt respirabil pentru echipaj din apa de mare?",
     "options": [
-      "Electroliza apei desalinizate descompune moleculele de H2O în gaz oxigen respirabil și hidrogen evacuat (2 H2O -> 2 H2 + O2)",
+      "Electroliza apei desalinizate descompune moleculele de H2O în gaz oxigen respirabil și hidrogen evacuat",
       "Ei transportă doar rezervoare cu aer comprimat",
       "Algele chimice absorb CO2",
       "Filtrează oxigenul dizolvat în pești"
     ],
-    "correctAnswer": "Electroliza apei desalinizate descompune moleculele de H2O în gaz oxigen respirabil și hidrogen evacuat (2 H2O -> 2 H2 + O2)",
+    "correctAnswer": "Electroliza apei desalinizate descompune moleculele de H2O în gaz oxigen respirabil și hidrogen evacuat",
     "explanation": "Electricitatea reactorului nuclear alimentează celulele electrolitice, spargând moleculele de apă pentru a oferi un aport nelimitat de oxigen pur."
   },
   {
@@ -7908,12 +7908,12 @@
     "difficulty": "normal",
     "question": "De ce se așază păsările pe firele de telefon la distanțe aproximativ egale una de alta?",
     "options": [
-      "Spațiul vizual personal individual (distanța individuală) echilibrează instinctul social de grup cu marginea teritorială de evitare a ciocănirii",
+      "Spațiul vizual personal individual echilibrează instinctul social de grup cu marginea teritorială de evitare a ciocănirii",
       "Respingerea electrică le separă penele",
       "Firele au crestături magnetice egale",
       "Pentru a echilibra sarcina fizică a firului"
     ],
-    "correctAnswer": "Spațiul vizual personal individual (distanța individuală) echilibrează instinctul social de grup cu marginea teritorială de evitare a ciocănirii",
+    "correctAnswer": "Spațiul vizual personal individual echilibrează instinctul social de grup cu marginea teritorială de evitare a ciocănirii",
     "explanation": "Distanța individuală etologică asigură că fiecare pasăre rămâne tocmai în afara razei de ciugulit a vecinului său, păstrând în același timp siguranța stolului."
   },
   {
@@ -8012,12 +8012,12 @@
     "difficulty": "normal",
     "question": "De ce râurile sinuoase naturale dezvoltă în mod natural bucle (meandre) mai degrabă decât să curgă în linie dreaptă peste câmpii plate?",
     "options": [
-      "Apa curge cel mai repede în jurul cotului exterior al râului, erodând malul exterior în timp ce depozitează sedimente pe cotul interior mai lent (curgere elicoidală)",
+      "Apa curge cel mai repede în jurul cotului exterior al râului, erodând malul exterior în timp ce depozitează sedimente pe cotul interior mai lent",
       "Rădăcinile copacilor deviază cursul râurilor",
       "Cutremurele curbează albiile râurilor",
       "Cuiburile de pești blochează curenții drepți"
     ],
-    "correctAnswer": "Apa curge cel mai repede în jurul cotului exterior al râului, erodând malul exterior în timp ce depozitează sedimente pe cotul interior mai lent (curgere elicoidală)",
+    "correctAnswer": "Apa curge cel mai repede în jurul cotului exterior al râului, erodând malul exterior în timp ce depozitează sedimente pe cotul interior mai lent",
     "explanation": "Curgea secundară elicoidală provoacă transport transversal între canale: malul exterior experimentează eroziune centrifugală (mal tăiat), în timp ce malul interior acumulează nămol de tip banchet punctiform."
   },
   {
@@ -8051,12 +8051,12 @@
     "difficulty": "normal",
     "question": "De ce nu se ciocnesc liliecii care navighează în întuneric total de firele subțiri de pescuit întinse într-o cameră?",
     "options": [
-      "Ei emit clicuri ultrasonice de înaltă frecvență (20-100 kHz) și procesează întârzierile mici ale ecoului Doppler în imagini acustice 3D de înaltă rezoluție",
+      "Ei emit clicuri ultrasonice de înaltă frecvență și procesează întârzierile mici ale ecoului Doppler în imagini acustice 3D de înaltă rezoluție",
       "Liliacii au ochi cu vedere nocturnă în infraroșu",
       "Firele reflectă câmpurile magnetice",
       "Liliacii simt curenții de aer cu blana lor"
     ],
-    "correctAnswer": "Ei emit clicuri ultrasonice de înaltă frecvență (20-100 kHz) și procesează întârzierile mici ale ecoului Doppler în imagini acustice 3D de înaltă rezoluție",
+    "correctAnswer": "Ei emit clicuri ultrasonice de înaltă frecvență și procesează întârzierile mici ale ecoului Doppler în imagini acustice 3D de înaltă rezoluție",
     "explanation": "Impulsurile de ecolocație laringiană au lungimi de undă acustice de scară milimetrică, permițând cortexului auditiv al liliecului să reconstruiască obstacolele fine."
   },
   {
@@ -8077,12 +8077,12 @@
     "difficulty": "normal",
     "question": "În balistica criminalistică, cum demonstrează anchetatorii că două gloanțe trase provin din același țeavă de pușcă?",
     "options": [
-      "Urmele microscopice de unelte (căi și caneluri) imprimate pe mantaua moale a glonțului se potrivesc cu caracteristicile individuale microscopice unice",
+      "Urmele microscopice de unelte imprimate pe mantaua moale a glonțului se potrivesc cu caracteristicile individuale microscopice unice",
       "Gloanțele au același număr de serie",
       "Ambele gloanțe cântăresc exact zero grame",
       "Formula chimică a pulberii este unică pentru fiecare glonț"
     ],
-    "correctAnswer": "Urmele microscopice de unelte (căi și caneluri) imprimate pe mantaua moale a glonțului se potrivesc cu caracteristicile individuale microscopice unice",
+    "correctAnswer": "Urmele microscopice de unelte imprimate pe mantaua moale a glonțului se potrivesc cu caracteristicile individuale microscopice unice",
     "explanation": "Broșele de rulare lasă imperfecțiuni microscopice de scule în oțelul țevii; aceste zgârieturi unice gravau striații corespunzătoare pe fiecare manta de glonț."
   },
   {
@@ -8090,12 +8090,12 @@
     "difficulty": "normal",
     "question": "De ce o gaură de glonț printr-o foaie de geam produce inele de fractură concentrice în jurul găurii pe partea de ieșire, și nu pe partea de intrare?",
     "options": [
-      "Undele de șoc de impact îndoaie sticla fragilă spre exterior sub tensiune pe suprafața din spate, creând o spărtură mai largă sub formă de con (fractură în con Hertzian).",
+      "Undele de șoc de impact îndoaie sticla fragilă spre exterior sub tensiune pe suprafața din spate, creând o spărtură mai largă sub formă de con.",
       "Sticla se dizolvă din cauza căldurii glonțului.",
       "Presiunea aerului trage sticla către interior.",
       "Gloanțele se rotește doar în sensul acelor de ceasornic."
     ],
-    "correctAnswer": "Undele de șoc de impact îndoaie sticla fragilă spre exterior sub tensiune pe suprafața din spate, creând o spărtură mai largă sub formă de con (fractură în con Hertzian).",
+    "correctAnswer": "Undele de șoc de impact îndoaie sticla fragilă spre exterior sub tensiune pe suprafața din spate, creând o spărtură mai largă sub formă de con.",
     "explanation": "Sticla cedează la întindere mai degrabă decât la compresiune. Impactul flexează fața din spate sub tensiune, propagând o fractură conică care radiază spre exterior."
   },
   {
@@ -8103,12 +8103,12 @@
     "difficulty": "normal",
     "question": "De ce funcționează un motor diesel cu o eficiență excepțională a combustibilului fără a necesita bujii în camerele sale de combustie?",
     "options": [
-      "Raportul de compresie ridicat (16:1 până la 22:1) încălzește aerul din cilindru peste 550°C, determinând combustibilul injectat să se aprindă spontan",
+      "Raportul de compresie ridicat încălzește aerul din cilindru peste 550°C, determinând combustibilul injectat să se aprindă spontan",
       "Combustibilul diesel conține particule radioactive",
       "Pistoanele creează scântei electrice perpetue",
       "Motoarele diesel nu au supape de evacuare"
     ],
-    "correctAnswer": "Raportul de compresie ridicat (16:1 până la 22:1) încălzește aerul din cilindru peste 550°C, determinând combustibilul injectat să se aprindă spontan",
+    "correctAnswer": "Raportul de compresie ridicat încălzește aerul din cilindru peste 550°C, determinând combustibilul injectat să se aprindă spontan",
     "explanation": "Compresia adiabatica a aerului crește temperatura peste pragul de autoaprindere al dieselului; injecția directă a combustibilului declanșează combustia instantanee fără aprindere electrică."
   },
   {
@@ -8324,12 +8324,12 @@
     "difficulty": "normal",
     "question": "De ce un aisberg oceanic plutește cu aproximativ 90 la sută din volumul său imens scufundat, ascuns sub linia apei?",
     "options": [
-      "Densitatea gheții glaciare pure (0,917 g/cm^3) este aproximativ nouăzeci la sută din densitatea apei de mare reci (1,025 g/cm^3)",
+      "Densitatea gheții glaciare pure este aproximativ nouăzeci la sută din densitatea apei de mare reci",
       "Bancurile de gheață sunt magnetizate la fundul oceanului",
       "Curenții subacvatici trag aisbergurile în jos",
       "Vârful se evaporă în aer rece"
     ],
-    "correctAnswer": "Densitatea gheții glaciare pure (0,917 g/cm^3) este aproximativ nouăzeci la sută din densitatea apei de mare reci (1,025 g/cm^3)",
+    "correctAnswer": "Densitatea gheții glaciare pure este aproximativ nouăzeci la sută din densitatea apei de mare reci",
     "explanation": "Principiul lui Arhimede: fracțiunea volumului scufundat este egală cu raportul dintre densitatea gheții și densitatea apei de mare (0,917 / 1,025 = ~89,5%)."
   },
   {
@@ -8376,12 +8376,12 @@
     "difficulty": "normal",
     "question": "De ce echipajul unei aeronave reduce lumina interioară a cabinei în timpul unei decolări sau aterizări nocturne?",
     "options": [
-      "Pentru a permite ochilor pasagerilor și ai echipajului să se adapteze la întuneric (adaptarea bastonașilor cu rodopsină) în caz de evacuare de urgență în întuneric",
+      "Pentru a permite ochilor pasagerilor și ai echipajului să se adapteze la întuneric în caz de evacuare de urgență în întuneric",
       "Pentru a conserva energia bateriei aeronavei",
       "Pentru a ajuta pasagerii să adoarmă",
       "Pentru a preveni detectarea radarului de la sol"
     ],
-    "correctAnswer": "Pentru a permite ochilor pasagerilor și ai echipajului să se adapteze la întuneric (adaptarea bastonașilor cu rodopsină) în caz de evacuare de urgență în întuneric",
+    "correctAnswer": "Pentru a permite ochilor pasagerilor și ai echipajului să se adapteze la întuneric în caz de evacuare de urgență în întuneric",
     "explanation": "Adaptarea la întuneric durează până la 20-30 de minute; reducerea luminii din cabină asigură vedere nocturnă imediată dacă luminile se defectează în timpul unei aterizări de urgență nocturne."
   },
   {
@@ -8519,12 +8519,12 @@
     "difficulty": "tricky",
     "question": "Într-un sat izolat, frizerul rade toți bărbații și doar pe acei bărbați care nu se rad singuri. Cine rade frizerul?",
     "options": [
-      "Este un paradox logic imposibil (Paradoxul lui Russell)",
+      "Este un paradox logic imposibil",
       "Frizerul se rade pe sine",
       "Primarul satului îl rade",
       "Ucenicul său îl rade"
     ],
-    "correctAnswer": "Este un paradox logic imposibil (Paradoxul lui Russell)",
+    "correctAnswer": "Este un paradox logic imposibil",
     "explanation": "Dacă se rade singur, încalcă regula, rade un bărbat care se rade singur. Dacă nu o face, trebuie să se rade singur. Premisa este autocontradictorie."
   },
   {
@@ -8532,12 +8532,12 @@
     "difficulty": "tricky",
     "question": "Un cablu de lift se rupe la etajul 40. Poate un pasager să supraviețuiască impactului terminal sărind în sus exact în momentul în care cabina ajunge la parter?",
     "options": [
-      "Nu, viteza de săritură a omului (2-3 m/s) abia compensează viteza catastrofală de impact în jos (peste 30 m/s)",
+      "Nu, viteza de săritură a omului abia compensează viteza catastrofală de impact în jos",
       "Da, săritul anulează complet impulsul",
       "Doar dacă liftul este căptușit cu spumă",
       "Da, dacă sar orizontal"
     ],
-    "correctAnswer": "Nu, viteza de săritură a omului (2-3 m/s) abia compensează viteza catastrofală de impact în jos (peste 30 m/s)",
+    "correctAnswer": "Nu, viteza de săritură a omului abia compensează viteza catastrofală de impact în jos",
     "explanation": "Căderea liberă de la etajul 40 accelerează cabina și pasagerul la ~35 m/s. O săritură în sus de 3 m/s lasă o viteză netă de impact fatală de 32 m/s."
   },
   {
@@ -8662,12 +8662,12 @@
     "difficulty": "tricky",
     "question": "Dacă luminezi cu un bliț din bara de protecție frontală a unei nave spațiale care călătorește cu 99 la sută din viteza luminii, cu ce viteză călătorește fasciculul de lumină?",
     "options": [
-      "La viteza luminii (c) în toate cadrele de referință inerțiale",
+      "La viteza luminii în toate cadrele de referință inerțiale",
       "La 1,99 ori viteza luminii",
       "La 0,99 ori viteza luminii",
       "La dublul vitezei sunetului"
     ],
-    "correctAnswer": "La viteza luminii (c) în toate cadrele de referință inerțiale",
+    "correctAnswer": "La viteza luminii în toate cadrele de referință inerțiale",
     "explanation": "Postulatul Teoriei Speciale a Relativității a lui Einstein: viteza luminii în vid c (300.000 km/s) este invariantă în toate cadrele de referință inerțiale."
   },
   {
@@ -8688,12 +8688,12 @@
     "difficulty": "tricky",
     "question": "De ce nucleul unui reactor nuclear strălucește cu o lumină albastră ciudată, de altă lume, sub apă (radiația Cherenkov)?",
     "options": [
-      "Particulele beta încărcate călătoresc prin apă mai repede decât viteza fazică a luminii în acel mediu (c / 1,33)",
+      "Particulele beta încărcate călătoresc prin apă mai repede decât viteza fazică a luminii în acel mediu",
       "Uranul emite lumină albastră laser",
       "Apa devine radioactivă și luminează",
       "Blindajul de plumb scânteiază sub apă"
     ],
-    "correctAnswer": "Particulele beta încărcate călătoresc prin apă mai repede decât viteza fazică a luminii în acel mediu (c / 1,33)",
+    "correctAnswer": "Particulele beta încărcate călătoresc prin apă mai repede decât viteza fazică a luminii în acel mediu",
     "explanation": "În apă, lumina călătorește cu 0,75c (~225.000 km/s). Electronii relativiști care depășesc această viteză locală produc un șoc optic analog unui boom sonor."
   },
   {
@@ -8701,12 +8701,12 @@
     "difficulty": "tricky",
     "question": "De ce astronauții din Stația Spațială Internațională plutesc în imponderabilitate, deși gravitația Pământului la altitudinea lor (400 km) este aproximativ 90% din gravitatea de la suprafață?",
     "options": [
-      "Stația spațială și astronauții sunt într-o cădere liberă continuă spre Pământ în timp ce se deplasează lateral cu viteza orbitală (17.500 mph)",
+      "Stația spațială și astronauții sunt într-o cădere liberă continuă spre Pământ în timp ce se deplasează lateral cu viteza orbitală",
       "Gravitația Pământului se oprește la 100 km",
       "Propulsoarele rachetelor împing constant împotriva gravitației",
       "Scuturile stației spațiale blochează gravitația"
     ],
-    "correctAnswer": "Stația spațială și astronauții sunt într-o cădere liberă continuă spre Pământ în timp ce se deplasează lateral cu viteza orbitală (17.500 mph)",
+    "correctAnswer": "Stația spațială și astronauții sunt într-o cădere liberă continuă spre Pământ în timp ce se deplasează lateral cu viteza orbitală",
     "explanation": "Accelerația centripetă este egală cu accelerația gravitațională locală (v^2 / R = g). Nava spațială cade continuu în jurul Pământului, producând aparența gravitației zero."
   },
   {
@@ -8727,12 +8727,12 @@
     "difficulty": "tricky",
     "question": "Cum poate micul creveț mantis să lovească cu o viteză explozivă suficientă sub apă pentru a sparge pereții grei ai acvariului?",
     "options": [
-      "Călcâiul său se accelerează mai repede decât un glonț de pușcă (10.000 G), generând bule de cavitație a căror colaps produce unde de șoc acustice imense și temperaturi de 4.000°C.",
+      "Călcâiul său se accelerează mai repede decât un glonț de pușcă, generând bule de cavitație a căror colaps produce unde de șoc acustice imense și temperaturi de 4.000°C.",
       "Are organe electrice de paralizare ca un știuc.",
       "Trage ace de venin sub presiune.",
       "Taie sticla cu dinți de diamant."
     ],
-    "correctAnswer": "Călcâiul său se accelerează mai repede decât un glonț de pușcă (10.000 G), generând bule de cavitație a căror colaps produce unde de șoc acustice imense și temperaturi de 4.000°C.",
+    "correctAnswer": "Călcâiul său se accelerează mai repede decât un glonț de pușcă, generând bule de cavitație a căror colaps produce unde de șoc acustice imense și temperaturi de 4.000°C.",
     "explanation": "Ciocanele dactilice biologice cu arc eliberează energia elastică stocată în microsecunde; colapsul bulei de vid generat de cavitația hidrodinamică creează unde secundare distructive de șoc."
   },
   {
@@ -8740,12 +8740,12 @@
     "difficulty": "tricky",
     "question": "De ce o lingură cu partea curbată plasată sub un flux lin de apă curgătoare de la robinet este atrasă puternic în fluxul de apă în loc să fie împinsă departe?",
     "options": [
-      "Fluidul se atașează de suprafața convexă, iar fluxul deviat creează o zonă de presiune redusă care atrage lingura (efectul Coandă)",
+      "Fluidul se atașează de suprafața convexă, iar fluxul deviat creează o zonă de presiune redusă care atrage lingura",
       "Apa magnetizează oțelul inoxidabil",
       "Tensiunea superficială împinge lingura",
       "Presiunea aerului împinge apa afară"
     ],
-    "correctAnswer": "Fluidul se atașează de suprafața convexă, iar fluxul deviat creează o zonă de presiune redusă care atrage lingura (efectul Coandă)",
+    "correctAnswer": "Fluidul se atașează de suprafața convexă, iar fluxul deviat creează o zonă de presiune redusă care atrage lingura",
     "explanation": "Efectul Coandă descrie aderența fluidului la o suprafață curbată; prin Legea a Treia a lui Newton, devierea fluidului în exterior exercită o forță egală spre interior asupra lingurii."
   },
   {
@@ -8753,12 +8753,12 @@
     "difficulty": "tricky",
     "question": "De ce se abate brusc pe lateral mingea cu efect de curbă a unui pitcher de baseball în aer atunci când este aruncată cu un topspin sau sidespin ridicat?",
     "options": [
-      "Aerul călătorește mai repede deasupra părții care se rotește în direcția zborului, scăzând presiunea și creând o forță aerodinamică laterală (efectul Magnus)",
+      "Aerul călătorește mai repede deasupra părții care se rotește în direcția zborului, scăzând presiunea și creând o forță aerodinamică laterală",
       "Degetele pitcher-ului ung mingea",
       "Curentii de aer urmează cusăturile",
       "Gravitația Pământului curbează mingea lateral"
     ],
-    "correctAnswer": "Aerul călătorește mai repede deasupra părții care se rotește în direcția zborului, scăzând presiunea și creând o forță aerodinamică laterală (efectul Magnus)",
+    "correctAnswer": "Aerul călătorește mai repede deasupra părții care se rotește în direcția zborului, scăzând presiunea și creând o forță aerodinamică laterală",
     "explanation": "Efectul Magnus: suprafața care se rotește trage un strat subțire de aer adiacent, accelerând fluxul de aer pe o parte și decelerându-l pe cealaltă, creând o dezechilibru net de presiune lateral."
   },
   {
@@ -8766,12 +8766,12 @@
     "difficulty": "tricky",
     "question": "De ce un amestec de amidon de porumb și apă (Oobleck) se comportă ca un lichid apos atunci când este amestecat ușor, dar se transformă într-o suprafață solidă precum piatra atunci când este lovit cu pumnul?",
     "options": [
-      "Stresul de forfecare ridicat forțează granulele de amidon să se blocheze mecanic într-o rețea cristalină rigidă interblocată (fluid dilatant cu îngroșare prin forfecare)",
+      "Stresul de forfecare ridicat forțează granulele de amidon să se blocheze mecanic într-o rețea cristalină rigidă interblocată",
       "Apa se evaporă instantaneu sub presiune",
       "Frecarea încălzește amidonul transformându-l în lipici",
       "Bulele de aer se dilată la impact"
     ],
-    "correctAnswer": "Stresul de forfecare ridicat forțează granulele de amidon să se blocheze mecanic într-o rețea cristalină rigidă interblocată (fluid dilatant cu îngroșare prin forfecare)",
+    "correctAnswer": "Stresul de forfecare ridicat forțează granulele de amidon să se blocheze mecanic într-o rețea cristalină rigidă interblocată",
     "explanation": "În fluidele dilatante nenewtoniene, ratele mari de deformare forțează stratul de apă lubrifiant să iasă dintre micro-particulele suspendate, cauzând blocarea fizică a particulelor."
   },
   {
@@ -8779,12 +8779,12 @@
     "difficulty": "tricky",
     "question": "De ce un furtun de sifon flexibil din plastic obișnuit continuă să transfere lichid peste o barieră înaltă chiar și în interiorul unui recipient sub vid?",
     "options": [
-      "Legăturile intermoleculare coezive (tensiunea lichidului) trag lichidul în sus de-a lungul furtunului ca un lanț continuu în mișcare",
+      "Legăturile intermoleculare coezive trag lichidul în sus de-a lungul furtunului ca un lanț continuu în mișcare",
       "Presiunea atmosferică împinge lichidul în sus",
       "Gravitația trage rezervorul în jos",
       "Acțiunea capilară singură conduce sifonul"
     ],
-    "correctAnswer": "Legăturile intermoleculare coezive (tensiunea lichidului) trag lichidul în sus de-a lungul furtunului ca un lanț continuu în mișcare",
+    "correctAnswer": "Legăturile intermoleculare coezive trag lichidul în sus de-a lungul furtunului ca un lanț continuu în mișcare",
     "explanation": "Deși presiunea atmosferică ajută sifonurile în aer, experimentele demonstrează că sifonurile funcționează în vid înalt prin coeziunea lichidului și dezechilibrul gravitațional."
   },
   {
@@ -8831,12 +8831,12 @@
     "difficulty": "tricky",
     "question": "De ce inhalarea gazului dens hexafluorură de sulf (SF6) face ca vocea unei persoane să sune dramatic de adâncă, bariton și demonic?",
     "options": [
-      "Sunetul călătorește mult mai încet în gazul greu SF6 (aproximativ 150 m/s), mutând formantele rezonante ale tractului vocal către registre joase de bas",
+      "Sunetul călătorește mult mai încet în gazul greu SF6, mutând formantele rezonante ale tractului vocal către registre joase de bas",
       "SF6 paralizează corzile vocale într-o poziție deschisă",
       "SF6 răcește laringele până la îngheț",
       "SF6 conține enzime de atenuare a sunetului"
     ],
-    "correctAnswer": "Sunetul călătorește mult mai încet în gazul greu SF6 (aproximativ 150 m/s), mutând formantele rezonante ale tractului vocal către registre joase de bas",
+    "correctAnswer": "Sunetul călătorește mult mai încet în gazul greu SF6, mutând formantele rezonante ale tractului vocal către registre joase de bas",
     "explanation": "SF6 este de cinci ori mai dens decât aerul; viteza mai mică a sunetului comprimă lungimile de undă acustice, coborând frecvențele formantelor rezonante cu peste o octavă."
   },
   {
@@ -8844,12 +8844,12 @@
     "difficulty": "tricky",
     "question": "Ce stare termodinamică unică permite apei pure să existe simultan în echilibru fizic ca gheață solidă, apă lichidă și vapori de apă în același pahar?",
     "options": [
-      "Punctul triplu al apei (0,01°C la 611,65 Pa)",
+      "Punctul triplu al apei",
       "Punctul critic al apei",
       "Temperatura de zero absolut",
       "Pragul Leidenfrost"
     ],
-    "correctAnswer": "Punctul triplu al apei (0,01°C la 611,65 Pa)",
+    "correctAnswer": "Punctul triplu al apei",
     "explanation": "Conform regulii fazelor lui Gibbs, trei faze ale unei substanțe pure pot coexista în echilibru cu exact zero grade de libertate: 273,16 K și 0,006 atm."
   },
   {
@@ -8883,12 +8883,12 @@
     "difficulty": "tricky",
     "question": "De ce zdrobirea unei bomboane Lifesaver cu aromă de brad sau a unui cristal de zahăr uscat cu un clește în întuneric total produce o sclipire vie de lumină vizibilă albastru-verde?",
     "options": [
-      "Fracturarea cristalelor asimetrice separă sarcinile electrice care ionizează azotul din aer, excitând fluorescența (triboluminescența)",
+      "Fracturarea cristalelor asimetrice separă sarcinile electrice care ionizează azotul din aer, excitând fluorescența",
       "Fricțiunea aprinde mici explozii de zahăr",
       "Cleștii scântesc din inducție statică",
       "Zahărul se transformă în fosfor radioactiv"
     ],
-    "correctAnswer": "Fracturarea cristalelor asimetrice separă sarcinile electrice care ionizează azotul din aer, excitând fluorescența (triboluminescența)",
+    "correctAnswer": "Fracturarea cristalelor asimetrice separă sarcinile electrice care ionizează azotul din aer, excitând fluorescența",
     "explanation": "Triboluminescența apare atunci când fractura mecanică taie planuri cristaline asimetrice, generând tensiuni înalte care se descarcă ca fulgere mici, excitând emisia de azot."
   },
   {
@@ -8909,12 +8909,12 @@
     "difficulty": "tricky",
     "question": "De ce a câștigat Albert Einstein Premiul Nobel pentru Fizică în 1921 pentru explicarea Efectului Fotoelectric și nu pentru celebra sa Teorie a Relativității?",
     "options": [
-      "El a demonstrat că lumina furnizează energie în pachete cuantificate discrete (fotoni), lansând mecanica cuantică modernă",
+      "El a demonstrat că lumina furnizează energie în pachete cuantificate discrete, lansând mecanica cuantică modernă",
       "Comitetul Nobel a considerat că Relativitatea era o iluzie optică",
       "Efectul Fotoelectric a creat bombe atomice",
       "Relativitatea câștigase deja mai devreme"
     ],
-    "correctAnswer": "El a demonstrat că lumina furnizează energie în pachete cuantificate discrete (fotoni), lansând mecanica cuantică modernă",
+    "correctAnswer": "El a demonstrat că lumina furnizează energie în pachete cuantificate discrete, lansând mecanica cuantică modernă",
     "explanation": "Einstein a demonstrat că emisia de electroni depinde de frecvența fotonului incident (E = hf), nu de intensitatea undei, stabilind dualitatea undă-particulă."
   },
   {
@@ -8961,12 +8961,12 @@
     "difficulty": "tricky",
     "question": "De ce Principiul incertitudinii al lui Werner Heisenberg dictează că nu poți cunoaște niciodată simultan atât poziția exactă, cât și impulsul exact al unei particule subatomice?",
     "options": [
-      "Poziția și impulsul sunt variabile conjugate prin transformata Fourier, guvernate de operatori cuantici care nu comută (Delta x * Delta p >= h-bar / 2)",
+      "Poziția și impulsul sunt variabile conjugate prin transformata Fourier, guvernate de operatori cuantici care nu comută",
       "Microscoapele nu sunt încă construite suficient de precise",
       "Lumina și căldura împing particula",
       "Particulele subatomice distrug instrumentele de măsură"
     ],
-    "correctAnswer": "Poziția și impulsul sunt variabile conjugate prin transformata Fourier, guvernate de operatori cuantici care nu comută (Delta x * Delta p >= h-bar / 2)",
+    "correctAnswer": "Poziția și impulsul sunt variabile conjugate prin transformata Fourier, guvernate de operatori cuantici care nu comută",
     "explanation": "Principiul incertitudinii nu este o limitare a instrumentelor de măsură, ci o proprietate intrinsecă a undelor materiei: un pachet de unde localizat conține un spectru larg de lungimi de undă."
   },
   {
@@ -9039,12 +9039,12 @@
     "difficulty": "tricky",
     "question": "De ce cerul nopții este întunecat, în loc să ardă la fel de puternic ca suprafața Soarelui, chiar dacă există trilioane de stele în toate direcțiile (Paradoxul lui Olbers)?",
     "options": [
-      "Universul are o vârstă finită (13,8 miliarde de ani) și se extinde, deplasând lumina spre roșu și limitând orizontul observabil.",
+      "Universul are o vârstă finită și se extinde, deplasând lumina spre roșu și limitând orizontul observabil.",
       "Praful interstelar blochează 100% din lumina stelelor.",
       "Stelele strălucesc doar în timpul zilei.",
       "Materia întunecată absoarbe toată lumina îndepărtată."
     ],
-    "correctAnswer": "Universul are o vârstă finită (13,8 miliarde de ani) și se extinde, deplasând lumina spre roșu și limitând orizontul observabil.",
+    "correctAnswer": "Universul are o vârstă finită și se extinde, deplasând lumina spre roșu și limitând orizontul observabil.",
     "explanation": "Dacă universul ar fi static, infinit de vechi și infinit, fiecare linie de vedere s-ar termina pe o stea. Vârsta finită și deplasarea cosmologică spre roșu rezolvă paradoxul."
   },
   {
@@ -9091,12 +9091,12 @@
     "difficulty": "tricky",
     "question": "De ce aceeași față a Lunii este întotdeauna îndreptată către Pământ, lăsând cealaltă parte permanent ascunsă de observatorii terestri?",
     "options": [
-      "Frecarea gravitațională mareică a disipat energia de rotație până când perioada de rotație a Lunii s-a sincronizat cu perioada sa orbitală (blocare mareică)",
+      "Frecarea gravitațională mareică a disipat energia de rotație până când perioada de rotație a Lunii s-a sincronizat cu perioada sa orbitală",
       "Cealaltă parte este prea grea pentru a se întoarce",
       "Polul magnetic al Pământului fixează Luna",
       "Luna nu se rotește deloc în jurul axei sale"
     ],
-    "correctAnswer": "Frecarea gravitațională mareică a disipat energia de rotație până când perioada de rotație a Lunii s-a sincronizat cu perioada sa orbitală (blocare mareică)",
+    "correctAnswer": "Frecarea gravitațională mareică a disipat energia de rotație până când perioada de rotație a Lunii s-a sincronizat cu perioada sa orbitală",
     "explanation": "Umflăturile mareice ale Pământului au exercitat un cuplu gravitațional asupra Lunii de-a lungul a miliarde de ani, încetinindu-i rotația până când perioada sa orbitală a egalat rotația axială (rezonanță 1:1)."
   },
   {
@@ -9377,12 +9377,12 @@
     "difficulty": "tricky",
     "question": "De ce este Aerogelul (fum înghețat)—compus din peste 99% aer gol—capabil să protejeze pielea umană de flacăra directă a unui pistol cu gaz fără a se încălzi?",
     "options": [
-      "Rețeaua sa de nanopori de silice extrem de tortuoasă suprimă conducția termică, în timp ce diametrele porilor (20 nm) sunt mai mici decât lungimea liberă medie a aerului (efectul Knudsen)",
+      "Rețeaua sa de nanopori de silice extrem de tortuoasă suprimă conducția termică, în timp ce diametrele porilor sunt mai mici decât lungimea liberă medie a aerului",
       "Aerogelul este făcut din gheață solidă",
       "Pistolul de sudură se reflectă pe aerogel",
       "Aerul din interiorul aerogelului se transformă în heliu lichid"
     ],
-    "correctAnswer": "Rețeaua sa de nanopori de silice extrem de tortuoasă suprimă conducția termică, în timp ce diametrele porilor (20 nm) sunt mai mici decât lungimea liberă medie a aerului (efectul Knudsen)",
+    "correctAnswer": "Rețeaua sa de nanopori de silice extrem de tortuoasă suprimă conducția termică, în timp ce diametrele porilor sunt mai mici decât lungimea liberă medie a aerului",
     "explanation": "Efectul Knudsen: moleculele de gaz din porii de 20 nm se ciocnesc cu pereții porilor mai degrabă decât între ele, blocând complet transferul de căldură al gazului prin conducție și convecție."
   },
   {
@@ -9468,12 +9468,12 @@
     "difficulty": "tricky",
     "question": "De ce este One-Time Pad (cifrul Vernam) demonstrat matematic a fi 100% de neînvins chiar și pentru un adversar cu putere de calcul infinită?",
     "options": [
-      "Când se folosește o cheie cu adevărat aleatorie, la fel de lungă ca textul clar și utilizată o singură dată, textul cifrat nu dezvăluie nicio informație Shannon (secreție perfectă).",
+      "Când se folosește o cheie cu adevărat aleatorie, la fel de lungă ca textul clar și utilizată o singură dată, textul cifrat nu dezvăluie nicio informație Shannon.",
       "Cheia este scrisă cu cerneală cuantică.",
       "Codul distruge calculatoarele.",
       "Folosește numere prime mai mari decât universul."
     ],
-    "correctAnswer": "Când se folosește o cheie cu adevărat aleatorie, la fel de lungă ca textul clar și utilizată o singură dată, textul cifrat nu dezvăluie nicio informație Shannon (secreție perfectă).",
+    "correctAnswer": "Când se folosește o cheie cu adevărat aleatorie, la fel de lungă ca textul clar și utilizată o singură dată, textul cifrat nu dezvăluie nicio informație Shannon.",
     "explanation": "Claude Shannon a demonstrat secreția teoretică a informației: H(M | C) = H(M). Deoarece orice text clar de aceeași lungime este la fel de probabil, atacul prin forță brută generează toate textele posibile."
   },
   {
@@ -9520,12 +9520,12 @@
     "difficulty": "tricky",
     "question": "În teoria probabilităților, de ce ai nevoie doar de 23 de persoane într-o cameră pentru a avea o șansă mai mare de 50% ca două persoane să aibă exact aceeași zi de naștere (Paradoxul zilei de naștere)?",
     "options": [
-      "Compari perechi de persoane (253 de perechi distincte) mai degrabă decât să compari indivizi cu o singură dată",
+      "Compari perechi de persoane mai degrabă decât să compari indivizi cu o singură dată",
       "Anul bisect are 366 de zile",
       "Majoritatea oamenilor se nasc vara",
       "Oamenii uită datele lor reale de naștere"
     ],
-    "correctAnswer": "Compari perechi de persoane (253 de perechi distincte) mai degrabă decât să compari indivizi cu o singură dată",
+    "correctAnswer": "Compari perechi de persoane mai degrabă decât să compari indivizi cu o singură dată",
     "explanation": "Cu 23 de indivizi, numărul combinațiilor de perechi distincte este 23*22/2 = 253. Probabilitatea complementară de zero potriviri scade sub 0,5."
   },
   {
@@ -9663,12 +9663,12 @@
     "difficulty": "tricky",
     "question": "În Problema Frumoasei Adormite, Frumoasa este adormită și trezită luni (și de asemenea marți dacă moneda cade pe Tails, cu memoria ștearsă). La trezire, care este credința ei subiectivă că moneda a căzut pe Heads?",
     "options": [
-      "„Halfers” susțin că probabilitatea inițială rămâne 1/2, în timp ce „Thirders” susțin că ea se află într-unul din cele 3 evenimente de trezire la fel de probabile (1/3).",
+      "„Halfers” susțin că probabilitatea inițială rămâne 1/2, în timp ce „Thirders” susțin că ea se află într-unul din cele 3 evenimente de trezire la fel de probabile.",
       "Ea calculează exact 3/4.",
       "Credința ei scade la zero.",
       "Aruncările de monedă sunt interzise."
     ],
-    "correctAnswer": "„Halfers” susțin că probabilitatea inițială rămâne 1/2, în timp ce „Thirders” susțin că ea se află într-unul din cele 3 evenimente de trezire la fel de probabile (1/3).",
+    "correctAnswer": "„Halfers” susțin că probabilitatea inițială rămâne 1/2, în timp ce „Thirders” susțin că ea se află într-unul din cele 3 evenimente de trezire la fel de probabile.",
     "explanation": "Thirders subliniază că există trei scenarii de trezire indistinguibile (Lun/Heads, Lun/Tails, Mar/Tails), făcând ca Heads să fie 1/3. Halfers argumentează că nu a fost dobândită nicio dovadă relevantă nouă."
   },
   {
@@ -9715,12 +9715,12 @@
     "difficulty": "tricky",
     "question": "În Paradoxul Spânzurării Inesperate, un judecător condamnă un deținut la spânzurătoare într-o zi lucrătoare la prânz, dar promite că ziua va fi o surpriză totală. De ce eșuează inducția inversă în salvarea deținutului?",
     "options": [
-      "O surpriză este o stare epistemologică; deducția logică a deținutului că nu se poate întâmpla face ca vinerea (sau orice zi) să fie o surpriză reală",
+      "O surpriză este o stare epistemologică; deducția logică a deținutului că nu se poate întâmpla face ca vinerea să fie o surpriză reală",
       "Judecătorul anulează execuția",
       "Închisoarea are doar 3 zile",
       "Deținuții nu pot gândi clar"
     ],
-    "correctAnswer": "O surpriză este o stare epistemologică; deducția logică a deținutului că nu se poate întâmpla face ca vinerea (sau orice zi) să fie o surpriză reală",
+    "correctAnswer": "O surpriză este o stare epistemologică; deducția logică a deținutului că nu se poate întâmpla face ca vinerea să fie o surpriză reală",
     "explanation": "Deținutul a dedus că nu se poate întâmpla vineri, apoi joi și așa mai departe, ajungând la concluzia că este imposibil. Când a fost spânzurat miercuri, a fost complet surprins, validând decretul judecătorului."
   },
   {
@@ -9858,12 +9858,12 @@
     "difficulty": "tricky",
     "question": "În sarcina de selecție Wason, de ce peste 80 la sută dintre oameni nu reușesc să testeze regula „Dacă o carte arată o vocală pe o parte, trebuie să arate un număr par pe cealaltă” cu cărțile care arată [A, K, 4, 7]?",
     "options": [
-      "Efectul de confirmare: oamenii întorc cartea '4' pentru a confirma regula în loc să întoarcă '7' pentru a încerca să o falsifice (modus tollens)",
+      "Efectul de confirmare: oamenii întorc cartea '4' pentru a confirma regula în loc să întoarcă '7' pentru a încerca să o falsifice",
       "Oamenii confundă literele cu cifrele",
       "Cărțile au spatele alb",
       "Numerele pare aduc noroc"
     ],
-    "correctAnswer": "Efectul de confirmare: oamenii întorc cartea '4' pentru a confirma regula în loc să întoarcă '7' pentru a încerca să o falsifice (modus tollens)",
+    "correctAnswer": "Efectul de confirmare: oamenii întorc cartea '4' pentru a confirma regula în loc să întoarcă '7' pentru a încerca să o falsifice",
     "explanation": "Regula este P -> Q. Pentru a o testa, trebuie să verifici P (cartonașul 'A') și nu-Q (cartonașul '7'). Întoarcerea cartonașului '4' (Q) implică afirmarea consecventului și nu poate falsifica regula."
   },
   {
@@ -10118,12 +10118,12 @@
     "difficulty": "tricky",
     "question": "De ce pot pacienții cu orbire corticală (Blindsight) să indice corect luminile care se mișcă printr-o cameră, în timp ce jură că văd o întunecime absolută?",
     "options": [
-      "Căile vizuale subcorticale (coliculul superior) procesează locația spațială independent de cortexul vizual primar conștient (V1)",
+      "Căile vizuale subcorticale procesează locația spațială independent de cortexul vizual primar conștient",
       "Lumina trece prin pielea frunții",
       "Pacienții aud freamătul fotonilor",
       "Memoria recreează luminile"
     ],
-    "correctAnswer": "Căile vizuale subcorticale (coliculul superior) procesează locația spațială independent de cortexul vizual primar conștient (V1)",
+    "correctAnswer": "Căile vizuale subcorticale procesează locația spațială independent de cortexul vizual primar conștient",
     "explanation": "Leziunile la V1 anulează percepția vizuală conștientă, dar căile retinotectale vechi ocolesc direct V1 către creierul mijlociu, permițând navigarea motorie inconștientă."
   },
   {
@@ -10248,12 +10248,12 @@
     "difficulty": "tricky",
     "question": "În Experimentul de Alegere Întârziată al lui John Archibald Wheeler, cum pare că alegerea modului de a măsura un foton în prezent îi afectează istoria trecută de acum miliarde de ani?",
     "options": [
-      "Fotonul nu dobândește o istorie trecută definită (cale de undă sau particulă) până când nu este aleasă configurația finală de măsurare macroscopică.",
+      "Fotonul nu dobândește o istorie trecută definită până când nu este aleasă configurația finală de măsurare macroscopică.",
       "Fotonul călătorește fizic înapoi în timp.",
       "Detectorii viitori emit unde de tachioni.",
       "Lentilele stochează fotonii în cavități de cristal."
     ],
-    "correctAnswer": "Fotonul nu dobândește o istorie trecută definită (cale de undă sau particulă) până când nu este aleasă configurația finală de măsurare macroscopică.",
+    "correctAnswer": "Fotonul nu dobândește o istorie trecută definită până când nu este aleasă configurația finală de măsurare macroscopică.",
     "explanation": "Wheeler a demonstrat că fotonii proveniți de la quasari îndepărtați, curbați de lentile gravitaționale, rămân în superpoziția căilor până când astronomul alege astăzi să introducă un divizor de fascicul."
   },
   {
@@ -10365,12 +10365,12 @@
     "difficulty": "tricky",
     "question": "De ce rezistența Hall în Efectul Hall Cuantic este cuantizată cu o precizie matematică extremă în plaje exacte de h / (n * e^2)?",
     "options": [
-      "Invariantii topologici (numerele Chern) protejează canalele de conducție chirală de margine împotriva tuturor impurităților și imperfecțiunilor geometrice.",
+      "Invariantii topologici protejează canalele de conducție chirală de margine împotriva tuturor impurităților și imperfecțiunilor geometrice.",
       "Laboratoarele calibrează instrumentele după constante fixe.",
       "Voltmeter-ele rotunjesc automat numerele.",
       "Azotul lichid îngheață defectele de cupru."
     ],
-    "correctAnswer": "Invariantii topologici (numerele Chern) protejează canalele de conducție chirală de margine împotriva tuturor impurităților și imperfecțiunilor geometrice.",
+    "correctAnswer": "Invariantii topologici protejează canalele de conducție chirală de margine împotriva tuturor impurităților și imperfecțiunilor geometrice.",
     "explanation": "Thouless, Kohmoto, Nightingale și den Nijs (TKNN) au arătat că conductanța Hall este direct proporțională cu primul număr Chern, un întreg topologic imun la deformații continue și dezordine."
   },
   {
@@ -10534,12 +10534,12 @@
     "difficulty": "tricky",
     "question": "În Problema Asimetriei Barionice, de ce este universul nostru alcătuit aproape în întregime din materie, mai degrabă decât din părți egale de materie și antimaterie?",
     "options": [
-      "Condițiile Sakharov: încălcarea CP, încălcarea numărului barionic și părăsirea echilibrului termic au favorizat un exces mic de materie (1 dintr-un miliard)",
+      "Condițiile Sakharov: încălcarea CP, încălcarea numărului barionic și părăsirea echilibrului termic au favorizat un exces mic de materie",
       "Antimateria are masă gravitațională negativă și s-a îndepărtat",
       "Antimateria s-a evaporat prin găuri negre",
       "Antimateria nu a existat niciodată"
     ],
-    "correctAnswer": "Condițiile Sakharov: încălcarea CP, încălcarea numărului barionic și părăsirea echilibrului termic au favorizat un exces mic de materie (1 dintr-un miliard)",
+    "correctAnswer": "Condițiile Sakharov: încălcarea CP, încălcarea numărului barionic și părăsirea echilibrului termic au favorizat un exces mic de materie",
     "explanation": "În timpul bariogenezei timpurii, pentru fiecare 1.000.000.000 de particule de antimaterie anihilate cu materia, s-au format 1.000.000.001 particule de materie, lăsând în urmă materia reziduală care formează galaxiile noastre."
   },
   {
@@ -10651,12 +10651,12 @@
     "difficulty": "tricky",
     "question": "De ce face fasciculul astrophysical relativist care îndreaptă direct spre Pământ să pară de până la 1.000 de ori mai luminos decât fasciculul identic care se îndreaptă în direcția opusă?",
     "options": [
-      "Transformările Lorentz concentrează emisia de fotoni într-un con îngust orientat înainte și deplasează frecvența spre albastru (amplificare Doppler)",
+      "Transformările Lorentz concentrează emisia de fotoni într-un con îngust orientat înainte și deplasează frecvența spre albastru",
       "Fasciculul care se apropie arde hidrogen curat",
       "Fasciculul opus intră în nebuloase întunecate",
       "Gravitația mărește conul care se apropie"
     ],
-    "correctAnswer": "Transformările Lorentz concentrează emisia de fotoni într-un con îngust orientat înainte și deplasează frecvența spre albastru (amplificare Doppler)",
+    "correctAnswer": "Transformările Lorentz concentrează emisia de fotoni într-un con îngust orientat înainte și deplasează frecvența spre albastru",
     "explanation": "Datorită aberației relativiste și efectului Doppler, densitatea fluxului observat se scalează ca S_obs = S_0 * delta^(3 + alpha), amplificând radiația către observator în timp ce estompează fasciculul care se îndepărtează."
   },
   {
@@ -10989,12 +10989,12 @@
     "difficulty": "tricky",
     "question": "Cum poate apa distilată ultra-pură să rămână în formă lichidă la -10°C sau -15°C fără a îngheța (Suprarăcire)?",
     "options": [
-      "Apa necesită o sămânță microscopică de nucleație (praf sau nucleu de gheață) pentru a declanșa tranziția fazei rețelei cristaline.",
+      "Apa necesită o sămânță microscopică de nucleație pentru a declanșa tranziția fazei rețelei cristaline.",
       "Apa distilată nu are atomi de hidrogen.",
       "Frigul extrem transformă apa în apă grea.",
       "Apa pură are punct de congelare zero."
     ],
-    "correctAnswer": "Apa necesită o sămânță microscopică de nucleație (praf sau nucleu de gheață) pentru a declanșa tranziția fazei rețelei cristaline.",
+    "correctAnswer": "Apa necesită o sămânță microscopică de nucleație pentru a declanșa tranziția fazei rețelei cristaline.",
     "explanation": "Înghețarea este o tranziție de fază de ordin întâi care necesită un rând critic de nucleație pentru a depăși penalizările energiei de suprafață. Fără impurități, nucleația omogenă apare doar sub -48°C."
   },
   {
@@ -11145,12 +11145,12 @@
     "difficulty": "tricky",
     "question": "Cum generează un termocuplu o tensiune electrică atunci când două fire metalice diferite sunt unite și joncțiunile lor sunt păstrate la temperaturi diferite (efectul Seebeck)?",
     "options": [
-      "Purătorii de sarcină (electroni sau goluri) difuzează de la joncțiunea fierbinte către joncțiunea rece, creând o diferență de potențial termo-electrică.",
+      "Purătorii de sarcină difuzează de la joncțiunea fierbinte către joncțiunea rece, creând o diferență de potențial termo-electrică.",
       "Căldura topește cuprul în acid de baterie.",
       "Metalul rece produce frecare statică.",
       "Expansiunea termică comprimă electronii."
     ],
-    "correctAnswer": "Purătorii de sarcină (electroni sau goluri) difuzează de la joncțiunea fierbinte către joncțiunea rece, creând o diferență de potențial termo-electrică.",
+    "correctAnswer": "Purătorii de sarcină difuzează de la joncțiunea fierbinte către joncțiunea rece, creând o diferență de potențial termo-electrică.",
     "explanation": "Thomas Johann Seebeck a descoperit că un gradient de temperatură nabla T determină difuzia purtătorilor termici, generând un câmp electric E = -S * nabla T, unde S este coeficientul Seebeck al materialului."
   },
   {
@@ -11197,12 +11197,12 @@
     "difficulty": "tricky",
     "question": "De ce un superconductor la înaltă temperatură plasat deasupra unui magnet permanent nu îl respinge pur și simplu, ci rămâne blocat stabil în aer în orice orientare (Fixarea fluxului)?",
     "options": [
-      "Liniile câmpului magnetic pătrund prin canale microscopice cu defecte (vârtejuri) în superconductori de tip II, fixând liniile fluxului magnetic în loc.",
+      "Liniile câmpului magnetic pătrund prin canale microscopice cu defecte în superconductori de tip II, fixând liniile fluxului magnetic în loc.",
       "Sarcina electrică statică lipește magnetul.",
       "Azotul rece creează ventuze.",
       "Gravitația este anulată de vid."
     ],
-    "correctAnswer": "Liniile câmpului magnetic pătrund prin canale microscopice cu defecte (vârtejuri) în superconductori de tip II, fixând liniile fluxului magnetic în loc.",
+    "correctAnswer": "Liniile câmpului magnetic pătrund prin canale microscopice cu defecte în superconductori de tip II, fixând liniile fluxului magnetic în loc.",
     "explanation": "În superconductori de tip II, între H_c1 și H_c2, fluxul magnetic pătrunde sub formă de vârtejuri Abrikosov cuantificate. Impuritățile materiale fixează aceste nuclee de vârtej, blocând rigid separarea spațială."
   },
   {
@@ -11288,12 +11288,12 @@
     "difficulty": "tricky",
     "question": "De ce se formează un picătură de apă sub forma unei perle aproape perfecte pe o frunză de lotus și se rostogolește luând cu ea toate particulele de murdărie (Efectul Lotus)?",
     "options": [
-      "Microscopicele papile epidermice acoperite cu ceară hidrofobă captează buzunare de aer sub picătură (starea de umezire Cassie-Baxter)",
+      "Microscopicele papile epidermice acoperite cu ceară hidrofobă captează buzunare de aer sub picătură",
       "Frunza de lotus secretă Teflon lichid",
       "Frunza vibrează la frecvențe ultrasonice",
       "Apa reacționează chimic cu proteinele frunzei"
     ],
-    "correctAnswer": "Microscopicele papile epidermice acoperite cu ceară hidrofobă captează buzunare de aer sub picătură (starea de umezire Cassie-Baxter)",
+    "correctAnswer": "Microscopicele papile epidermice acoperite cu ceară hidrofobă captează buzunare de aer sub picătură",
     "explanation": "Suprafața ierarhică micro- și nano-texturată captează perne de aer sub lichid (starea Cassie-Baxter). Unghiurile de contact depășesc 160 de grade, permițând picăturilor care se rostogolesc să colecteze praful prin adeziune la suprafață."
   },
   {
@@ -11301,12 +11301,12 @@
     "difficulty": "tricky",
     "question": "De ce poate o floare așezată deasupra unui strat de 2 milimetri de Aerogel de siliciu să rămână complet nearsă și proaspătă în timp ce un flacără de 1.000°C arde direct dedesubt?",
     "options": [
-      "Scheletul nanoporos de siliciu al Aerogelului este alcătuit din 99,8% aer, prinzând gaz în pori mai mici decât drumul liber mediu al moleculelor de aer (Efectul Knudsen).",
+      "Scheletul nanoporos de siliciu al Aerogelului este alcătuit din 99,8% aer, prinzând gaz în pori mai mici decât drumul liber mediu al moleculelor de aer.",
       "Aerogelul reflectă căldura precum o oglindă de argint.",
       "Gelul absoarbe fotoni termici prin fotosinteză.",
       "Căldura flăcării este transformată în electricitate."
     ],
-    "correctAnswer": "Scheletul nanoporos de siliciu al Aerogelului este alcătuit din 99,8% aer, prinzând gaz în pori mai mici decât drumul liber mediu al moleculelor de aer (Efectul Knudsen).",
+    "correctAnswer": "Scheletul nanoporos de siliciu al Aerogelului este alcătuit din 99,8% aer, prinzând gaz în pori mai mici decât drumul liber mediu al moleculelor de aer.",
     "explanation": "Cu dimensiuni ale porilor (~20 nm) mai mici decât drumul liber mediu al moleculelor de aer (~70 nm), moleculele de gaz nu pot să colizioneze pentru a transfera energia cinetică. Combinat cu o rețea tortuoasă de siliciu, conductivitatea termică este de ~0,015 W/mK."
   },
   {
@@ -11340,12 +11340,12 @@
     "difficulty": "tricky",
     "question": "Cum pot metamaterialele optice artificiale să îndoaie lumina într-o direcție complet „greșită”, permițând teoretic crearea de pelerine de invizibilitate?",
     "options": [
-      "Ele posedă simultan permitivitate electrică negativă (epsilon) și permeabilitate magnetică (mu), producând un indice negativ de refracție.",
+      "Ele posedă simultan permitivitate electrică negativă și permeabilitate magnetică, producând un indice negativ de refracție.",
       "Ele folosesc mii de micro-oglinduri care reflectă lasere.",
       "Ele absorb lumina și reemit unde radio.",
       "Ele încălzesc aerul pentru a crea miraje."
     ],
-    "correctAnswer": "Ele posedă simultan permitivitate electrică negativă (epsilon) și permeabilitate magnetică (mu), producând un indice negativ de refracție.",
+    "correctAnswer": "Ele posedă simultan permitivitate electrică negativă și permeabilitate magnetică, producând un indice negativ de refracție.",
     "explanation": "Victor Veselago a prezis că materialele cu indice negativ (NIM) inversează legea lui Snell: lumina se îndoaie către aceeași parte a normalului la refracție. Rezonatoarele cu inele despărțite, sublungimea de undă, direcționează fronturile de undă lin în jurul obiectelor."
   },
   {
@@ -11405,12 +11405,12 @@
     "difficulty": "tricky",
     "question": "De ce trecerea unui fascicul de lumină polarizată liniar prin sticlă plasată într-un câmp magnetic puternic rotește planul de polarizare (Efectul Faraday)?",
     "options": [
-      "Câmpul magnetic împarte nivelele de energie atomică (efectul Zeeman), determinând ca lumina polarizată circular stânga și dreapta să călătorească cu viteze de fază diferite",
+      "Câmpul magnetic împarte nivelele de energie atomică, determinând ca lumina polarizată circular stânga și dreapta să călătorească cu viteze de fază diferite",
       "Câmpul magnetic îndoaie fizic sticla",
       "Lumina devine conductivă electric",
       "Fotonii colizionează cu ionii magnetici"
     ],
-    "correctAnswer": "Câmpul magnetic împarte nivelele de energie atomică (efectul Zeeman), determinând ca lumina polarizată circular stânga și dreapta să călătorească cu viteze de fază diferite",
+    "correctAnswer": "Câmpul magnetic împarte nivelele de energie atomică, determinând ca lumina polarizată circular stânga și dreapta să călătorească cu viteze de fază diferite",
     "explanation": "Michael Faraday a descoperit magneto-optica: câmpul magnetic longitudinal B induce birifringență circulară. Unghiul de rotație este theta = V * B * L, unde V este constanta lui Verdet."
   },
   {
@@ -11444,12 +11444,12 @@
     "difficulty": "tricky",
     "question": "De ce un microscop cu optică din sticlă obișnuită atinge un limită fundamentală și insurmontabilă a rezoluției de aproximativ 200 nanometri (Limita de Difracție Abbe)?",
     "options": [
-      "Difracție: undele de lumină care trec printr-o deschidere finită se răspândesc, formând discuri Airy care se amestecă atunci când sunt mai apropiate decât lambda / (2 * NA)",
+      "Difracție: undele de lumină care trec printr-o deschidere finită se răspândesc, formând discuri Airy care se amestecă atunci când sunt mai apropiate decât lambda /",
       "Lentilele de sticlă se topesc sub lămpile microscopului",
       "Prosoapele microscopului vibrează din cauza sunetului ambiental",
       "Retinele umane nu au suficienți bastonași"
     ],
-    "correctAnswer": "Difracție: undele de lumină care trec printr-o deschidere finită se răspândesc, formând discuri Airy care se amestecă atunci când sunt mai apropiate decât lambda / (2 * NA)",
+    "correctAnswer": "Difracție: undele de lumină care trec printr-o deschidere finită se răspândesc, formând discuri Airy care se amestecă atunci când sunt mai apropiate decât lambda /",
     "explanation": "Ernst Abbe a demonstrat că difracția undelor impune o distanță minimă rezolvabilă d = lambda / (2 * n * sin alpha). Caracteristicile mai mici decât jumătate din lungimea de undă a luminii vizibile nu pot fi rezolvate folosind optica de câmp îndepărtat."
   },
   {
@@ -11470,12 +11470,12 @@
     "difficulty": "tricky",
     "question": "De ce un ceas atomic din sateliții GPS se abate cu aproximativ 38 de microsecunde pe zi în raport cu ceasurile de la suprafața Pământului dacă nu este corectat?",
     "options": [
-      "Relativitatea specială încetinește ceasurile sateliților cu 7 microsecunde (din cauza vitezei), în timp ce Relativitatea generală le accelerează cu 45 de microsecunde (gravitație mai slabă)",
+      "Relativitatea specială încetinește ceasurile sateliților cu 7 microsecunde, în timp ce Relativitatea generală le accelerează cu 45 de microsecunde",
       "Vântul solar împinge circuitele satelitului",
       "Satelitul rămâne fără baterie electrică",
       "Raiurile cosmice perturbă numărătoarea cesiului"
     ],
-    "correctAnswer": "Relativitatea specială încetinește ceasurile sateliților cu 7 microsecunde (din cauza vitezei), în timp ce Relativitatea generală le accelerează cu 45 de microsecunde (gravitație mai slabă)",
+    "correctAnswer": "Relativitatea specială încetinește ceasurile sateliților cu 7 microsecunde, în timp ce Relativitatea generală le accelerează cu 45 de microsecunde",
     "explanation": "Diluarea timpului kinematic încetinește ceasul aflat în mișcare: -7 microsecunde/zi. Albastrirea gravitațională accelerează ceasul aflat la altitudine mare: +45 microsecunde/zi. Abaterea netă este de +38 microsecunde/zi, cauzând erori de navigație de 11 km pe zi dacă este ignorată."
   },
   {
@@ -11600,12 +11600,12 @@
     "difficulty": "tricky",
     "question": "Cum poate \"betonul auto-vindecător\" să sigileze autonom propriile fisuri interne atunci când apa de ploaie pătrunde în fisurile clădirilor?",
     "options": [
-      "Sporele bacteriene dormante (Bacillus pseudofirmus) consumă nutrienți și oxigen pentru a precipita calcar solid din carbonat de calciu",
+      "Sporele bacteriene dormante consumă nutrienți și oxigen pentru a precipita calcar solid din carbonat de calciu",
       "Betonul conține adeziv hidraulic microscopic",
       "Barele de oțel se topesc pentru a suda crăpăturile",
       "Apa de ploaie dilată cimentul betonului"
     ],
-    "correctAnswer": "Sporele bacteriene dormante (Bacillus pseudofirmus) consumă nutrienți și oxigen pentru a precipita calcar solid din carbonat de calciu",
+    "correctAnswer": "Sporele bacteriene dormante consumă nutrienți și oxigen pentru a precipita calcar solid din carbonat de calciu",
     "explanation": "Henk Jonkers a amestecat spore bacteriene rezistente la alcalin și lactat de calciu în beton. Apa pătrunzătoare trezește bacteriile, precipită calcar (CaCO3) care sigilează fisurile de până la 0,8 mm lățime."
   },
   {
@@ -11639,12 +11639,12 @@
     "difficulty": "tricky",
     "question": "De ce este unghiul lui Brewster folosit în laserele cu gaz de mare putere pentru a obține transmiterea a 100 de procente a luminii prin ferestrele tubului fără pierderi prin reflexie?",
     "options": [
-      "Lumina polarizată paralel cu planul de incidență (polarizată p) are reflexie zero la unghiul lui Brewster, transmițând 100% în mediul respectiv",
+      "Lumina polarizată paralel cu planul de incidență are reflexie zero la unghiul lui Brewster, transmițând 100% în mediul respectiv",
       "Sticla laserului este acoperită cu diamante invizibile",
       "La unghiul lui Brewster lumina accelerează la infinit",
       "Oglinzile absorb razele refractate"
     ],
-    "correctAnswer": "Lumina polarizată paralel cu planul de incidență (polarizată p) are reflexie zero la unghiul lui Brewster, transmițând 100% în mediul respectiv",
+    "correctAnswer": "Lumina polarizată paralel cu planul de incidență are reflexie zero la unghiul lui Brewster, transmițând 100% în mediul respectiv",
     "explanation": "La θ_B = arctan(n2/n1), razele reflectate și refractate sunt perpendiculare (90 de grade). Dipolii electrici care oscilează la suprafață nu pot emite de-a lungul axei lor de oscilație, rezultând reflexie zero."
   },
   {
@@ -11652,12 +11652,12 @@
     "difficulty": "tricky",
     "question": "De ce a demonstrat Alan Turing că este matematic imposibil să scrii un program master care să poată determina dacă orice program arbitrar se va termina sau va rula la nesfârșit (Problema opririi)?",
     "options": [
-      "Contradicție auto-referențială: alimentarea unui program inversat în el însuși creează un paradox logic inevitabil (diagonalizare)",
+      "Contradicție auto-referențială: alimentarea unui program inversat în el însuși creează un paradox logic inevitabil",
       "Plăcile de memorie ale computerului se supraîncălzesc",
       "Compilatoarele nu pot citi buclele while",
       "Mașinile Turing nu au viteză de ceas suficientă"
     ],
-    "correctAnswer": "Contradicție auto-referențială: alimentarea unui program inversat în el însuși creează un paradox logic inevitabil (diagonalizare)",
+    "correctAnswer": "Contradicție auto-referențială: alimentarea unui program inversat în el însuși creează un paradox logic inevitabil",
     "explanation": "Turing a folosit diagonalizarea lui Cantor: presupunem că programul H(P, i) decide oprirea. Construim programul D care se oprește dacă H spune că acesta rulează la nesfârșit și rulează la nesfârșit dacă H spune că se oprește. Rularea lui D(D) generează o contradicție directă."
   },
   {
@@ -11678,12 +11678,12 @@
     "difficulty": "tricky",
     "question": "În informatica teoretică, ce întrebare de bază este pusă de problema de un milion de dolari Millennium Prize 'P versus NP'?",
     "options": [
-      "Dacă fiecare problemă computațională a cărei soluție propusă poate fi verificată rapid (în timp polinomial) poate fi și rezolvată rapid",
+      "Dacă fiecare problemă computațională a cărei soluție propusă poate fi verificată rapid poate fi și rezolvată rapid",
       "Dacă calculatoarele pot gândi ca oamenii",
       "Dacă calculatoarele cuantice pot sparge sticla",
       "Dacă viteza internetului poate depăși lumina"
     ],
-    "correctAnswer": "Dacă fiecare problemă computațională a cărei soluție propusă poate fi verificată rapid (în timp polinomial) poate fi și rezolvată rapid",
+    "correctAnswer": "Dacă fiecare problemă computațională a cărei soluție propusă poate fi verificată rapid poate fi și rezolvată rapid",
     "explanation": "P este clasa de probleme rezolvabile în timp polinomial; NP este clasa verificabilă în timp polinomial. Dacă P = NP, atunci găsirea unui ac într-un car de fân este computațional la fel de ușoară ca recunoașterea acului odată ce a fost găsit."
   },
   {
@@ -11730,12 +11730,12 @@
     "difficulty": "tricky",
     "question": "În experimentul mental „Camera Mariei” al lui Frank Jackson, ce revelație filozofică apare atunci când Maria—o neurocercetătoare care cunoaște toate faptele fizice despre culoare dintr-o cameră alb-negru—iese afară și vede o trandafir roșu?",
     "options": [
-      "Ea obține cunoștințe experiențiale non-fizice (qualia), demonstrând că fizicalismul nu poate descrie complet experiența conștientă",
+      "Ea obține cunoștințe experiențiale non-fizice, demonstrând că fizicalismul nu poate descrie complet experiența conștientă",
       "Descoperă că trandafirii sunt făcuți din ceară",
       "Nervii ei optici devin orbi din cauza luminii soarelui",
       "Își dă seama că roșul este o iluzie acustică"
     ],
-    "correctAnswer": "Ea obține cunoștințe experiențiale non-fizice (qualia), demonstrând că fizicalismul nu poate descrie complet experiența conștientă",
+    "correctAnswer": "Ea obține cunoștințe experiențiale non-fizice, demonstrând că fizicalismul nu poate descrie complet experiența conștientă",
     "explanation": "Argumentul Cunoașterii susține că, în ciuda faptului că știe toate faptele fizice obiective (lungimi de undă, activarea neuronilor), văzând roșul, Maria dobândește noi cunoștințe experiențiale despre „cum este” să vezi roșu (qualia)."
   },
   {
@@ -11821,12 +11821,12 @@
     "difficulty": "tricky",
     "question": "De ce paradoxul faimos al lui Bertrand Russell despre „mulțimea tuturor mulțimilor care nu se conțin pe ele însele” a zdruncinat bazele teoriei mulțimilor?",
     "options": [
-      "Dacă mulțimea aparține sieși, încalcă definiția sa; dacă nu aparține sieși, trebuie să aparțină sieși (R în R <=> R nu în R)",
+      "Dacă mulțimea aparține sieși, încalcă definiția sa; dacă nu aparține sieși, trebuie să aparțină sieși",
       "Mulțimile sunt prea grele pentru matematică",
       "Creioanele lui Cantor s-au rupt în timpul calculului",
       "Zero nu este un număr matematic permis"
     ],
-    "correctAnswer": "Dacă mulțimea aparține sieși, încalcă definiția sa; dacă nu aparține sieși, trebuie să aparțină sieși (R în R <=> R nu în R)",
+    "correctAnswer": "Dacă mulțimea aparține sieși, încalcă definiția sa; dacă nu aparține sieși, trebuie să aparțină sieși",
     "explanation": "Teoria mulțimilor naive permitea înțelegerea nelimitată {x : P(x)}. Paradoxul lui Russell a demonstrat că înțelegerea naivă duce la contradicții fatale, necesitând teoria mulțimilor axiomatice Zermelo-Fraenkel cu ierarhii de tipuri."
   },
   {
@@ -11912,12 +11912,12 @@
     "difficulty": "tricky",
     "question": "Cum a rezolvat Rolf Landauer aparentul paradox termodinamic al Demonului lui Maxwell (Principiul lui Landauer)?",
     "options": [
-      "Ștergerea sau resetarea a 1 bit de informație fizică în memoria unui calculator disipează un minim de k_B * T * ln(2) de căldură în mediu",
+      "Ștergerea sau resetarea a 1 bit de informație fizică în memoria unui calculator disipează un minim de k_B * T * ln de căldură în mediu",
       "Demonul moare de foame",
       "Ușile capcană îngheață din cauza frecării cu aerul",
       "Moleculele poartă parole magnetice"
     ],
-    "correctAnswer": "Ștergerea sau resetarea a 1 bit de informație fizică în memoria unui calculator disipează un minim de k_B * T * ln(2) de căldură în mediu",
+    "correctAnswer": "Ștergerea sau resetarea a 1 bit de informație fizică în memoria unui calculator disipează un minim de k_B * T * ln de căldură în mediu",
     "explanation": "Informația este fizică. În timp ce Demonul poate sorta molecule fără a depune muncă, ștergerea memoriei sale interne despre care molecule au trecut crește entropia mediului, conservând perfect a Doua Lege."
   },
   {
@@ -12003,12 +12003,12 @@
     "difficulty": "tricky",
     "question": "De ce Paradoxul Cunoașterii al lui Fitch dovedește logic că, dacă toate adevărurile ar fi potențial cunoscute, atunci fiecare adevăr trebuie deja cunoscut chiar acum?",
     "options": [
-      "Presupunerea că există un adevăr necunoscut (p și nu-Kp) conduce la o contradicție logică atunci când se aplică operatorul de cunoaștere posibilă",
+      "Presupunerea că există un adevăr necunoscut conduce la o contradicție logică atunci când se aplică operatorul de cunoaștere posibilă",
       "Cunoașterea umană este stocată în calculatoare cuantice",
       "Cărțile conțin toate faptele universale",
       "Creierul nu poate procesa afirmații false"
     ],
-    "correctAnswer": "Presupunerea că există un adevăr necunoscut (p și nu-Kp) conduce la o contradicție logică atunci când se aplică operatorul de cunoaștere posibilă",
+    "correctAnswer": "Presupunerea că există un adevăr necunoscut conduce la o contradicție logică atunci când se aplică operatorul de cunoaștere posibilă",
     "explanation": "Frederic Fitch a demonstrat că, dacă „pentru toate p: p -> Poss(Kp)”, atunci introducerea adevărului necunoscut „p și nu-Kp” conduce la concluzia imposibilă că cineva ar putea cunoaște atât p, cât și că nu cunoaște p."
   },
   {
@@ -12016,12 +12016,12 @@
     "difficulty": "tricky",
     "question": "De ce permite Paradoxul lui Curry unei persoane să demonstreze logic orice absurditate arbitrară (cum ar fi 'Luna este făcută din brânză verde') folosind autoreferința fără nicio negație?",
     "options": [
-      "O propoziție condițională autoreferențială ('Dacă această propoziție este adevărată, atunci X este adevărat') se validează singură prin deducție naturală",
+      "O propoziție condițională autoreferențială se validează singură prin deducție naturală",
       "Propozițiile despre brânză ignoră regulile gramaticale",
       "Luna reflectă lumina galbenă",
       "Falsitățile se transformă în adevăruri iarna"
     ],
-    "correctAnswer": "O propoziție condițională autoreferențială ('Dacă această propoziție este adevărată, atunci X este adevărat') se validează singură prin deducție naturală",
+    "correctAnswer": "O propoziție condițională autoreferențială se validează singură prin deducție naturală",
     "explanation": "Haskell Curry a arătat că definirea propoziției C = 'C -> B' permite deducerea lui B prin demonstrație condițională și modus ponens fără a folosi vreodată negația logică (~), dezvăluind paradoxuri în logica naivă."
   },
   {
@@ -12172,12 +12172,12 @@
     "difficulty": "tricky",
     "question": "Potrivit „Ipotezei Pământului Rar” a lui Peter Ward și Donald Brownlee, de ce ar putea fi viața animală complexă multicelulară extraordinar de rară în galaxia Calea Lactee?",
     "options": [
-      "Deși viața microbiană simplă poate fi comună, viața complexă necesită un lanț delicat de coincidențe astrofizice și geologice (tectonica plăcilor, Lună mare, scutul lui Jupiter).",
+      "Deși viața microbiană simplă poate fi comună, viața complexă necesită un lanț delicat de coincidențe astrofizice și geologice.",
       "Galaxia noastră este prea fierbinte pentru ADN.",
       "Civilizațiile extraterestre au colonizat toate planetele.",
       "Stelele emit antimaterie toxică."
     ],
-    "correctAnswer": "Deși viața microbiană simplă poate fi comună, viața complexă necesită un lanț delicat de coincidențe astrofizice și geologice (tectonica plăcilor, Lună mare, scutul lui Jupiter).",
+    "correctAnswer": "Deși viața microbiană simplă poate fi comună, viața complexă necesită un lanț delicat de coincidențe astrofizice și geologice.",
     "explanation": "Ipoteza susține că viața inteligentă necesită o Zonă Galactică Locuibilă îngustă, o Lună stabilizatoare pentru înclinarea axei, tectonica plăcilor pentru ciclul carbonului și un gigant de gaz precum Jupiter pentru a devia impacturile cometelor."
   },
   {
@@ -12211,12 +12211,12 @@
     "difficulty": "tricky",
     "question": "Pe scara civilizațiilor cosmice a lui Nikolai Kardashev, ce distinge o civilizație de Tip II de o civilizație de Tip I?",
     "options": [
-      "O civilizație de Tip II folosește întreaga energie a stelei gazdă (10^26 wați), în timp ce Tip I folosește doar energia planetei sale de origine.",
+      "O civilizație de Tip II folosește întreaga energie a stelei gazdă, în timp ce Tip I folosește doar energia planetei sale de origine.",
       "Civilizațiile de Tip II trăiesc sub pământ.",
       "Civilizațiile de Tip II au două sori.",
       "Civilizațiile de Tip II folosesc cărbune în loc de petrol."
     ],
-    "correctAnswer": "O civilizație de Tip II folosește întreaga energie a stelei gazdă (10^26 wați), în timp ce Tip I folosește doar energia planetei sale de origine.",
+    "correctAnswer": "O civilizație de Tip II folosește întreaga energie a stelei gazdă, în timp ce Tip I folosește doar energia planetei sale de origine.",
     "explanation": "Kardashev a clasificat civilizațiile după consumul de energie: Tip I folosește toată energia planetei (~10^16 W), Tip II capturează întreaga luminozitate a stelei sale (~10^26 W prin sfere Dyson), iar Tip III capturează o întreagă galaxie (~10^37 W)."
   },
   {
@@ -12289,12 +12289,12 @@
     "difficulty": "tricky",
     "question": "În fizica călătoriei în timp, cum rezolvă Principiul de Auto-Consistență Novikov Paradoxul Bunicului fără a genera linii temporale paralele?",
     "options": [
-      "Doar istoriile auto-consistente, fără contradicții logice, pot avea loc fizic pe curbe timp-like închise (probabilitatea de contradicție este strict zero)",
+      "Doar istoriile auto-consistente, fără contradicții logice, pot avea loc fizic pe curbe timp-like închise",
       "Mașinile timpului rămân fără combustibil de cronitoni",
       "Bunicii devin rezistenți la gloanțe în trecut",
       "Călătorii în timp își pierd amintirile"
     ],
-    "correctAnswer": "Doar istoriile auto-consistente, fără contradicții logice, pot avea loc fizic pe curbe timp-like închise (probabilitatea de contradicție este strict zero)",
+    "correctAnswer": "Doar istoriile auto-consistente, fără contradicții logice, pot avea loc fizic pe curbe timp-like închise",
     "explanation": "Igor Novikov a propus că legile fizice locale se aplică global pe curbele timp-like închise. Orice acțiune a unui călător în timp trebuie să fie deja o parte integrată și necontradictorie a istoriei trecute."
   },
   {
@@ -12432,12 +12432,12 @@
     "difficulty": "tricky",
     "question": "De ce poate un foton gamma cu energie mare să dispară complet și să se materializeze într-o pereche electron-pozitron în apropierea unui nucleu atomic (Producerea de perechi)?",
     "options": [
-      "Echivalența masă-energie a lui Einstein (E = mc^2) permite ca energia fotonului care depășește 1,022 MeV să se transforme în masa în repaus a particulelor într-un câmp Coulomb.",
+      "Echivalența masă-energie a lui Einstein permite ca energia fotonului care depășește 1,022 MeV să se transforme în masa în repaus a particulelor într-un câmp Coulomb.",
       "Fotonii se divid mecanic în două.",
       "Nucleele atomice acționează ca fabrici de particule.",
       "Razele gamma conțin electroni capturați."
     ],
-    "correctAnswer": "Echivalența masă-energie a lui Einstein (E = mc^2) permite ca energia fotonului care depășește 1,022 MeV să se transforme în masa în repaus a particulelor într-un câmp Coulomb.",
+    "correctAnswer": "Echivalența masă-energie a lui Einstein permite ca energia fotonului care depășește 1,022 MeV să se transforme în masa în repaus a particulelor într-un câmp Coulomb.",
     "explanation": "Ecuația lui Dirac dictează că un foton cu energie E >= 2 * m_e * c^2 (1,022 MeV) se poate transforma într-un electron și un pozitron. Un nucleu spectator absoarbe impulsul de recul pentru a respecta legile conservării."
   },
   {
@@ -12536,12 +12536,12 @@
     "difficulty": "tricky",
     "question": "În astrofizica teoretică, ce este un 'Kugelblitz'?",
     "options": [
-      "O gaură neagră formată în întregime dintr-o concentrație extremă de radiație electromagnetică focalizată (lumină) și nu din materie",
+      "O gaură neagră formată în întregime dintr-o concentrație extremă de radiație electromagnetică focalizată și nu din materie",
       "Un fulger înghețat în heliu lichid",
       "O armă cu plasmă folosită de navele navale",
       "Un asteroid compus din uraniu"
     ],
-    "correctAnswer": "O gaură neagră formată în întregime dintr-o concentrație extremă de radiație electromagnetică focalizată (lumină) și nu din materie",
+    "correctAnswer": "O gaură neagră formată în întregime dintr-o concentrație extremă de radiație electromagnetică focalizată și nu din materie",
     "explanation": "În Relativitatea Generală, energia curbază spațiu-timpul prin tensorul stres-energie T_munu. Concentrând suficientă radiație într-un volum mic se captează lumina în interiorul propriului său raza Schwarzschild gravitațională, formând un Kugelblitz."
   },
   {
@@ -12627,12 +12627,12 @@
     "difficulty": "tricky",
     "question": "De ce generează un motor de rachetă semnificativ mai multă energie cinetică totală atunci când este aprins la periapsis (apropierea cea mai apropiată și viteza orbitală cea mai mare) decât la apoapsis (Efectul Oberth)?",
     "options": [
-      "Energia cinetică câștigată se scalează cu viteza instantanee a vehiculului: ΔKE = m * v * Δv + 0,5 * m * (Δv)^2",
+      "Energia cinetică câștigată se scalează cu viteza instantanee a vehiculului: ΔKE = m * v * Δv + 0,5 * m *^2",
       "Periapsisul nu are rezistență atmosferică",
       "Gravitația planetară acționează ca combustibil pentru rachetă",
       "Duzele rachetei se extind la viteze mari"
     ],
-    "correctAnswer": "Energia cinetică câștigată se scalează cu viteza instantanee a vehiculului: ΔKE = m * v * Δv + 0,5 * m * (Δv)^2",
+    "correctAnswer": "Energia cinetică câștigată se scalează cu viteza instantanee a vehiculului: ΔKE = m * v * Δv + 0,5 * m *^2",
     "explanation": "Hermann Oberth a descoperit că, deoarece energia cinetică este proporțională cu v^2, aplicarea Δv la viteze mai mari v transformă potențialul propulsorului chimic în energie cinetică a vehiculului mult mai eficient."
   },
   {
@@ -12679,12 +12679,12 @@
     "difficulty": "tricky",
     "question": "De ce propulsoarele cu ioni Deep Space oferă doar o tracțiune blândă echivalentă cu greutatea unei coli de hârtie, dar impulsionează sondele către planete îndepărtate mai rapid decât rachetele chimice?",
     "options": [
-      "Propulsoarele cu ioni obțin un impuls specific și viteze de evacuare extraordinare (30 până la 50 km/s), funcționând continuu timp de ani de zile.",
+      "Propulsoarele cu ioni obțin un impuls specific și viteze de evacuare extraordinare, funcționând continuu timp de ani de zile.",
       "Rachetele chimice sunt ilegale în spațiul profund.",
       "Motoarele cu ioni folosesc panouri solare pentru a reflecta lumina soarelui.",
       "Vidul spațial dizolvă gazul de xenon."
     ],
-    "correctAnswer": "Propulsoarele cu ioni obțin un impuls specific și viteze de evacuare extraordinare (30 până la 50 km/s), funcționând continuu timp de ani de zile.",
+    "correctAnswer": "Propulsoarele cu ioni obțin un impuls specific și viteze de evacuare extraordinare, funcționând continuu timp de ani de zile.",
     "explanation": "Deși tracțiunea F = m_dot * v_e este mică din cauza debitului de masă scăzut m_dot, viteza de evacuare v_e este de 10 ori mai mare decât în combustia chimică. Funcționarea neîntreruptă timp de 10.000 de ore acumulează un Delta v total imens."
   },
   {
@@ -12692,12 +12692,12 @@
     "difficulty": "tricky",
     "question": "Cum poate o Pânză Solară să propulseze o navă spațială prin spațiul interstelar fără a transporta nici măcar o picătură de combustibil la bord?",
     "options": [
-      "Fotoni reflectați transferă de două ori momentul lor (p = 2E/c) către pânza reflectorizantă prin presiunea radiației electromagnetice",
+      "Fotoni reflectați transferă de două ori momentul lor către pânza reflectorizantă prin presiunea radiației electromagnetice",
       "Vântul solar suflă pânza ca vântul oceanic pe pânze",
       "Pânza generează fulgere electrostatice",
       "Lumina soarelui încarcă bateriile solare pentru a funcționa ventilatoarele"
     ],
-    "correctAnswer": "Fotoni reflectați transferă de două ori momentul lor (p = 2E/c) către pânza reflectorizantă prin presiunea radiației electromagnetice",
+    "correctAnswer": "Fotoni reflectați transferă de două ori momentul lor către pânza reflectorizantă prin presiunea radiației electromagnetice",
     "explanation": "Fotonii poartă momentul p = E/c. O oglindă perfect reflectorizantă respinge fotonii, dându-le un moment Delta p = 2 * E / c. Presiunea continuă a radiației (~9 micro-Newtoni/m^2 lângă Pământ) accelerează continuu nava spațială."
   },
   {
@@ -12783,12 +12783,12 @@
     "difficulty": "tricky",
     "question": "Cum permite revoluționarul Optogenetic oamenilor de știință să pornească și să oprească anumite amintiri și comportamente folosind impulsuri de lumină albastră laser?",
     "options": [
-      "Canale ionice opsin microbiene sensibile la lumină (Channelrhodopsin-2) sunt introduse genetic în anumiți neuroni, determinându-i să se activeze la iluminare albastră",
+      "Canale ionice opsin microbiene sensibile la lumină sunt introduse genetic în anumiți neuroni, determinându-i să se activeze la iluminare albastră",
       "Lumina arde termic amintirile rele",
       "Laserele albastre încălzesc neuronii pentru a declanșa neurotransmițători",
       "Fotonii înlocuiesc celulele sanguine în venele cerebrale"
     ],
-    "correctAnswer": "Canale ionice opsin microbiene sensibile la lumină (Channelrhodopsin-2) sunt introduse genetic în anumiți neuroni, determinându-i să se activeze la iluminare albastră",
+    "correctAnswer": "Canale ionice opsin microbiene sensibile la lumină sunt introduse genetic în anumiți neuroni, determinându-i să se activeze la iluminare albastră",
     "explanation": "Ed Boyden și Karl Deisseroth au introdus genele ChR2 prin vectori virali. Lumina albastră (470 nm) deschide canalul ionic opsin, generând un flux rapid de Na+ în interior care depolarizează neuronul țintă în câteva milisecunde."
   },
   {
@@ -12809,12 +12809,12 @@
     "difficulty": "tricky",
     "question": "Cum pot supraviețui microscopicii Tardigrade (Ursuleți de Apă) deshidratării complete, vidului din spațiul cosmic și miilor de ori mai multă radiație decât oamenii (Criptobioză)?",
     "options": [
-      "Ei înlocuiesc apa din corp cu proteine speciale dezordonate intrinsec (TDP-uri), intrând într-o stare de animație suspendată vitrificată.",
+      "Ei înlocuiesc apa din corp cu proteine speciale dezordonate intrinsec, intrând într-o stare de animație suspendată vitrificată.",
       "Ei cresc solzi grei de armură din titan.",
       "Se împart în spori duplicati.",
       "Absorb radiația cosmică ca hrană."
     ],
-    "correctAnswer": "Ei înlocuiesc apa din corp cu proteine speciale dezordonate intrinsec (TDP-uri), intrând într-o stare de animație suspendată vitrificată.",
+    "correctAnswer": "Ei înlocuiesc apa din corp cu proteine speciale dezordonate intrinsec, intrând într-o stare de animație suspendată vitrificată.",
     "explanation": "Tardigradele exprimă proteine dezordonate de tardigrad (TDP-uri) și trehaloză. Deshidratarea vitrifică interiorul celular în sticlă biologică, imobilizând macromoleculele și oprind activitatea metabolică (starea de tun) indefinit."
   },
   {
@@ -12822,12 +12822,12 @@
     "difficulty": "tricky",
     "question": "De ce viermii tubigeni gigantici care trăiesc în jurul gheizerelor hidrotermale din adâncurile mării, la 2.500 de metri adâncime, prosperă în întuneric total fără niciun fel de lumină solară?",
     "options": [
-      "Bacteriile simbiotice chemotrofe oxidează sulful de hidrogen toxic provenit de la gheizerele vulcanice pentru a sintetiza nutrienți organici (Chemosinteză)",
+      "Bacteriile simbiotice chemotrofe oxidează sulful de hidrogen toxic provenit de la gheizerele vulcanice pentru a sintetiza nutrienți organici",
       "Viermii tubigeni se hrănesc exclusiv cu balene moarte care cad",
       "Gheizerele vulcanice emit lumină ultravioletă pentru fotosinteză",
       "Viermii absorb energia termală a magmei prin branhii"
     ],
-    "correctAnswer": "Bacteriile simbiotice chemotrofe oxidează sulful de hidrogen toxic provenit de la gheizerele vulcanice pentru a sintetiza nutrienți organici (Chemosinteză)",
+    "correctAnswer": "Bacteriile simbiotice chemotrofe oxidează sulful de hidrogen toxic provenit de la gheizerele vulcanice pentru a sintetiza nutrienți organici",
     "explanation": "Riftia pachyptila nu are sisteme digestive. Ei găzduiesc miliarde de bacterii endosimbiote în organul trofosom, care fixează carbonul inorganice prin oxidarea sulfului: H2S + 2O2 -> SO4^2- + 2H+ + energie, susținând ecosisteme independente de energia solară."
   },
   {
