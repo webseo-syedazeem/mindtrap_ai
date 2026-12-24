@@ -2017,7 +2017,7 @@
   {
     "id": 156,
     "difficulty": "easy",
-    "question": "What fragile film of soapy water floats in the breeze, reflecting iridescent rainbows before popping into mist?",
+    "question": "What fragile iridescent sphere drifts on the breeze, reflecting rainbows before vanishing the instant you touch it?",
     "options": [
       "A soap bubble",
       "A glass bead",
@@ -2069,7 +2069,7 @@
   {
     "id": 160,
     "difficulty": "easy",
-    "question": "What dark hollow passage is blasted straight through solid mountain rock to let express trains travel through?",
+    "question": "What dark hollow passage runs straight through solid rock so express trains can reach the other side?",
     "options": [
       "A mountain tunnel",
       "A natural cave cleft",
@@ -2095,7 +2095,7 @@
   {
     "id": 162,
     "difficulty": "easy",
-    "question": "What architectural junction forms where two perpendicular interior plaster walls meet the level floor?",
+    "question": "What spot in a room is formed where two perpendicular walls meet and neither wall can go any farther?",
     "options": [
       "A room corner",
       "A doorway",
@@ -9050,7 +9050,7 @@
   {
     "id": 697,
     "difficulty": "tricky",
-    "question": "Physicist Enrico Fermi famously asked: 'If intelligent alien life is mathematically probable across billions of stars, where is everybody?' What is this dilemma called?",
+    "question": "If intelligent alien life is mathematically probable across billions of stars, why haven't we heard from anyone? What is this famous dilemma called?",
     "options": [
       "The Fermi Paradox",
       "The Drake Dilemma",
